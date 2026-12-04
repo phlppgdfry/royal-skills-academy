@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "kind": "fictional-scenario-seeds",
+  "scenarios": [
+    {
+      "id": "skeptical-buyer",
+      "title": "Sceptische zaakvoerder",
+      "mode": "scripted",
+      "kind": "fictional",
+      "goal": "Eerst kopercontext onderzoeken",
+      "rubricId": "sales-v1",
+      "initialNodeId": "start",
+      "nodes": [
+        {
+          "id": "start",
+          "speaker": "buyer",
+          "text": "Ik krijg iedere week aanbiedingen van AI-bedrijven. Waarom zou ik hiervoor betalen?",
+          "terminal": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Omdat onze AI geavanceerder is.",
+              "feedback": "Dit antwoord neemt iets aan of zet druk zonder de context te onderzoeken.",
+              "nextNodeId": "repair"
+            },
+            {
+              "id": "b",
+              "text": "Dat moet een aantoonbaar voordeel hebben. Hoe hebben jullie de laatste terugkerende vraag afgehandeld?",
+              "feedback": "Een relevante vraag onderzoekt gedrag. Een technisch superlatief is nog geen koopreden.",
+              "nextNodeId": "explore"
+            },
+            {
+              "id": "c",
+              "text": "Ik begrijp de twijfel. Mag ik eerst uitleggen wat we bouwen?",
+              "feedback": "Dit kan een stap zijn, maar de belangrijkste context ontbreekt nog.",
+              "nextNodeId": "repair"
+            }
+          ]
+        },
+        {
+          "id": "explore",
+          "speaker": "buyer",
+          "text": "Dat kan. Wat wil je concreet begrijpen?",
+          "terminal": false,
+          "choices": [
+            {
+              "id": "recent",
+              "text": "Eén recente situatie, jullie huidige aanpak en wat er toen goed of lastig ging.",
+              "feedback": "Concreet gedrag geeft een bruikbaar startpunt. Controleer je interpretatie.",
+              "nextNodeId": "end"
+            },
+            {
+              "id": "pitch",
+              "text": "Vooral of je onze functies interessant vindt.",
+              "feedback": "Dit stuurt terug naar je aanbod voordat de context duidelijk is.",
+              "nextNodeId": "end"
+            }
+          ]
+        },
+        {
+          "id": "repair",
+          "speaker": "coach",
+          "text": "Je hebt nog onvoldoende informatie om een aanbod of conclusie te onderbouwen.",
+          "terminal": false,
+          "choices": [
+            {
+              "id": "reframe",
+              "text": "Een stap terug: eerst begrijpen wat er werkelijk gebeurt en of een vervolg nuttig is.",
+              "feedback": "Een correctie is nuttig. Noteer wat je eerst te snel aannam.",
+              "nextNodeId": "end"
+            }
+          ]
+        },
+        {
+          "id": "end",
+          "speaker": "coach",
+          "text": "Schrijf een observatie, een hypothese en een passende volgende stap. Een afwijzing mag blijven staan.",
+          "terminal": true,
+          "choices": []
+        }
+      ],
+      "reflectionPrompts": [
+        "Welk feit weet je nu werkelijk?",
+        "Wat vulde je zelf in?",
+        "Welke vervolgstap past bij het bewijs?"
+      ],
+      "scoringNote": "Feedback bij keuzes is deterministisch. Vrije tekst vraagt zelfreview; geen objectieve soft-skillmeting."
+    },
+    {
+      "id": "unknown-impact",
+      "title": "Impact nog onbekend",
+      "mode": "scripted",
+      "kind": "fictional",
+      "goal": "Impact onderzoeken zonder een getal in te vullen",
+      "rubricId": "sales-v1",
+      "initialNodeId": "start",
+      "nodes": [
+        {
+          "id": "start",
+          "speaker": "buyer",
+          "text": "Dat administratieve werk is vervelend, maar ik weet niet hoeveel tijd het kost.",
+          "terminal": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Dan kost het waarschijnlijk zeker tien uur per week.",
+              "feedback": "Dit antwoord neemt iets aan of zet druk zonder de context te onderzoeken.",
+              "nextNodeId": "repair"
+            },
+            {
+              "id": "b",
+              "text": "Kunnen we de laatste keer doorlopen en kijken welke stappen tijd vroegen?",
+              "feedback": "De koper noemt irritatie, geen meetbare impact. Onderzoek een concreet voorbeeld en eventueel een kleine telling.",
+              "nextNodeId": "explore"
+            },
+            {
+              "id": "c",
+              "text": "Ik zal alvast de prijs sturen.",
+              "feedback": "Dit kan een stap zijn, maar de belangrijkste context ontbreekt nog.",
+              "nextNodeId": "repair"
+            }
+          ]
+        },
+        {
+          "id": "explore",
+          "speaker": "buyer",
+          "text": "Dat kan. Wat wil je concreet begrijpen?",
+          "terminal": false,
+          "choices": [
+            {
+              "id": "recent",
+              "text": "Eén recente situatie, jullie huidige aanpak en wat er toen goed of lastig ging.",
+              "feedback": "Concreet gedrag geeft een bruikbaar startpunt. Controleer je interpretatie.",
+              "nextNodeId": "end"
+            },
+            {
+              "id": "pitch",
+              "text": "Vooral of je onze functies interessant vindt.",
+              "feedback": "Dit stuurt terug naar je aanbod voordat de context duidelijk is.",
+              "nextNodeId": "end"
+            }
+          ]
+        },
+        {
+          "id": "repair",
+          "speaker": "coach",
+          "text": "Je hebt nog onvoldoende informatie om een aanbod of conclusie te onderbouwen.",
+          "terminal": false,
+          "choices": [
+            {
+              "id": "reframe",
+              "text": "Een stap terug: eerst begrijpen wat er werkelijk gebeurt en of een vervolg nuttig is.",
+              "feedback": "Een correctie is nuttig. Noteer wat je eerst te snel aannam.",
+              "nextNodeId": "end"
+            }
+          ]
+        },
+        {
+          "id": "end",
+          "speaker": "coach",
+          "text": "Schrijf een observatie, een hypothese en een passende volgende stap. Een afwijzing mag blijven staan.",
+          "terminal": true,
+          "choices": []
+        }
+      ],
+      "reflectionPrompts": [
+        "Welk feit weet je nu werkelijk?",
+        "Wat vulde je zelf in?",
+        "Welke vervolgstap past bij het bewijs?"
+      ],
+      "scoringNote": "Feedback bij keuzes is deterministisch. Vrije tekst vraagt zelfreview; geen objectieve soft-skillmeting."
+    },
+    {
+      "id": "price-objection",
+      "title": "Prijsbezwaar",
+      "mode": "scripted",
+      "kind": "fictional",
+      "goal": "Het bezwaar en het vergelijkingspunt begrijpen",
+      "rubricId": "sales-v1",
+      "initialNodeId": "start",
+      "nodes": [
+        {
+          "id": "start",
+          "speaker": "buyer",
+          "text": "Dat vind ik te duur.",
+          "terminal": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Dan geef ik direct vijftig procent korting.",
+              "feedback": "Dit antwoord neemt iets aan of zet druk zonder de context te onderzoeken.",
+              "nextNodeId": "repair"
+            },
+            {
+              "id": "b",
+              "text": "Waarmee vergelijk je de prijs en welk deel van het voorstel voelt niet passend?",
+              "feedback": "Onderzoek of het om budget, waarde, vertrouwen of scope gaat. Korting lost niet automatisch de echte vraag op.",
+              "nextNodeId": "explore"
+            },
+            {
+              "id": "c",
+              "text": "Als je vandaag tekent, kan ik een extra functie beloven.",
+              "feedback": "Dit kan een stap zijn, maar de belangrijkste context ontbreekt nog.",
+              "nextNodeId": "repair"
+            }
+          ]
+        },
+        {
+          "id": "explore",
+          "speaker": "buyer",
+          "text": "Dat kan. Wat wil je concreet begrijpen?",
+          "terminal": false,
+          "choices": [
+            {
+              "id": "recent",
+              "text": "Eén recente situatie, jullie huidige aanpak en wat er toen goed of lastig ging.",
+              "feedback": "Concreet gedrag geeft een bruikbaar startpunt. Controleer je interpretatie.",
+              "nextNodeId": "end"
+            },
+            {
+              "id": "pitch",
+              "text": "Vooral of je onze functies interessant vindt.",
+              "feedback": "Dit stuurt terug naar je aanbod voordat de context duidelijk is.",
+              "nextNodeId": "end"
+            }
+          ]
+        },
+        {
+          "id": "repair",
+          "speaker": "coach",
+          "text": "Je hebt nog onvoldoende informatie om een aanbod of conclusie te onderbouwen.",
+          "terminal": false,
+          "choices": [
+            {
+              "id": "reframe",
+              "text": "Een stap terug: eerst begrijpen wat er werkelijk gebeurt en of een vervolg nuttig is.",
+              "feedback": "Een correctie is nuttig. Noteer wat je eerst te snel aannam.",
+              "nextNodeId": "end"
+            }
+          ]
+        },
+        {
+          "id": "end",
+          "speaker": "coach",
+          "text": "Schrijf een observatie, een hypothese en een passende volgende stap. Een afwijzing mag blijven staan.",
+          "terminal": true,
+          "choices": []
+        }
+      ],
+      "reflectionPrompts": [
+        "Welk feit weet je nu werkelijk?",
+        "Wat vulde je zelf in?",
+        "Welke vervolgstap past bij het bewijs?"
+      ],
+      "scoringNote": "Feedback bij keuzes is deterministisch. Vrije tekst vraagt zelfreview; geen objectieve soft-skillmeting."
+    },
+    {
+      "id": "respectful-no",
+      "title": "Respectvolle afwijzing",
+      "mode": "scripted",
+      "kind": "fictional",
+      "goal": "Een afwijzing respecteren en een passende grens zoeken",
+      "rubricId": "sales-v1",
+      "initialNodeId": "start",
+      "nodes": [
+        {
+          "id": "start",
+          "speaker": "buyer",
+          "text": "We gaan dit kwartaal niets veranderen.",
+          "terminal": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Dan loop je achter op je concurrenten.",
+              "feedback": "Dit antwoord neemt iets aan of zet druk zonder de context te onderzoeken.",
+              "nextNodeId": "repair"
+            },
+            {
+              "id": "b",
+              "text": "Duidelijk. Is het nuttig dat ik later terugkom, of sluiten we dit voorlopig af?",
+              "feedback": "De koper mag geen vervolg willen. Een duidelijke grens is een legitieme uitkomst.",
+              "nextNodeId": "explore"
+            },
+            {
+              "id": "c",
+              "text": "Ik blijf toch iedere week even bellen.",
+              "feedback": "Dit kan een stap zijn, maar de belangrijkste context ontbreekt nog.",
+              "nextNodeId": "repair"
+            }
+          ]
+        },
+        {
+          "id": "explore",
+          "speaker": "buyer",
+          "text": "Dat kan. Wat wil je concreet begrijpen?",
+          "terminal": false,
+          "choices": [
+            {
+              "id": "recent",
+              "text": "Eén recente situatie, jullie huidige aanpak en wat er toen goed of lastig ging.",
+              "feedback": "Concreet gedrag geeft een bruikbaar startpunt. Controleer je interpretatie.",
+              "nextNodeId": "end"
+            },
+            {
+              "id": "pitch",
+              "text": "Vooral of je onze functies interessant vindt.",
+              "feedback": "Dit stuurt terug naar je aanbod voordat de context duidelijk is.",
+              "nextNodeId": "end"
+            }
+          ]
+        },
+        {
+          "id": "repair",
+          "speaker": "coach",
+          "text": "Je hebt nog onvoldoende informatie om een aanbod of conclusie te onderbouwen.",
+          "terminal": false,
+          "choices": [
+            {
+              "id": "reframe",
+              "text": "Een stap terug: eerst begrijpen wat er werkelijk gebeurt en of een vervolg nuttig is.",
+              "feedback": "Een correctie is nuttig. Noteer wat je eerst te snel aannam.",
+              "nextNodeId": "end"
+            }
+          ]
+        },
+        {
+          "id": "end",
+          "speaker": "coach",
+          "text": "Schrijf een observatie, een hypothese en een passende volgende stap. Een afwijzing mag blijven staan.",
+          "terminal": true,
+          "choices": []
+        }
+      ],
+      "reflectionPrompts": [
+        "Welk feit weet je nu werkelijk?",
+        "Wat vulde je zelf in?",
+        "Welke vervolgstap past bij het bewijs?"
+      ],
+      "scoringNote": "Feedback bij keuzes is deterministisch. Vrije tekst vraagt zelfreview; geen objectieve soft-skillmeting."
+    }
+  ]
+}

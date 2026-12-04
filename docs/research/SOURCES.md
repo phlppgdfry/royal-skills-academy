@@ -1,0 +1,31 @@
+# Bronnenregister
+
+Gecontroleerd op 3 december 2026 via webzoekopdrachten en geopende pagina's; de oorspronkelijke podcastpagina's daarnaast via Firecrawl. Geen boeken of volledige commerciële cursussen overgenomen. Samenvattingen zijn kort en origineel. Een gevonden bron bewijst niet de effectiviteit van onze Academy.
+
+| ID | Bron en type | Gecontroleerde inhoud | Beperking / gebruik |
+|---|---|---|---|
+| S01 | [Russell Brunson, afleveringpagina](https://www.russellbrunson.com/blog/curiosity-copy-and-fast-execution-marketing-lessons-from-tai-lopez-marketing-ep-56), primaire publicatie | Aflevering met Tai Lopez en ingebedde speler gevonden. | Geen audio beluisterd; pagina dateert 22 september 2025, transcript vermeldt 28 juli 2025. Publicatiedatum niet gelijkstellen aan opnamedatum. |
+| S02 | [Podscripts-transcript](https://podscripts.co/podcasts/the-russell-brunson-show/curiosity-copy-and-fast-execution-marketing-lessons-from-tai-lopez-marketing-ep-56), secundaire transcriptie | Rond 28:51–30:25: Emperor producten die de wereld wil; King marketing; Queen sales. | Toeschrijving bevestigd in transcript, geen eerste ontstaan of wetenschappelijke rangorde bewezen. Transcript kan fouten bevatten. Gebruik alleen deze begripskoppeling; overige biografische en inkomensclaims niet overnemen. |
+| S03 | [YC Startup School](https://www.startupschool.org/), primaire aanbieder | Gratis startupcursus; MVP, groei, teams en wekelijkse voortgang komen op de pagina voor. | Inspiratie voor compacte leercyclus en uitvoering. Geen partnerschap of YC-erkenning. |
+| S04 | [HubSpot Academy Inbound Sales](https://academy.hubspot.com/courses/inbound-sales), primaire aanbieder | Gratis cursus met doelgroepen, prospectkeuze, gesprekken en presentaties. | Salesreferentie met commerciële invalshoek. Onze toetsen geven geen HubSpot-certificering. |
+| S05 | [MIT OCW New Enterprises](https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/), primaire cursuspagina | Ondernemingskansen analyseren en een onderneming uitwerken; opdrachten beschikbaar. | Lesjaar 2013; niet gebruiken als bewijs voor actuele kanalen of AI-tools. Extern linken, geen cursus klonen. |
+| S06 | [Damodaran Corporate Finance Online](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcastcfonline.htm), primaire docent | Corporate finance-webcasts met slides en oefentoetsen. | Conceptuele verdieping voor Finance/Capital. Marktdata en aannames per case dateren; geen persoonlijk beleggingsadvies. |
+| S07 | [Karpicke & Bauernschmidt (2011)](https://learninglab.psych.purdue.edu/downloads/2011/2011_Karpicke_Bauernschmidt_JEPLMC.pdf), primaire experimentele studie | Gespreid ophalen ondersteunt retentie in de onderzochte geheugentaak; geen intrinsieke winnaar tussen geteste relatieve schema's. | Onderzoek naar geheugen, geen direct bewijs van betere verkoop of ondernemersinkomen. Onze intervallen blijven productkeuzes. |
+| S08 | [Coursera Plus](https://www.coursera.org/courseraplus), primaire productpagina | Breed zelfgestuurd cursusaanbod en certificaten. | Momentopname; geen prijzen vastgelegd of onafhankelijke kwaliteitsvergelijking uitgevoerd. |
+| S09 | [Maven](https://maven.com/), primaire productpagina | Expertcursussen in onder meer marketing, product en leiderschap; live cursussen zichtbaar. | Momentopname; geen volledige cursuservaring getest. |
+| S10 | [Next.js static exports](https://nextjs.org/docs/app/guides/static-exports), officiële technische documentatie via Context7 | Browser-API's pas in browser gebruiken; static export ondersteunt geen serverafhankelijke features. | Context7 gaf canary-bronfragmenten; bij uitvoering stabiele versie vastleggen en opnieuw controleren. |
+| S11 | [Next.js generateStaticParams](https://nextjs.org/docs/app/api-reference/functions/generate-static-params), officiële technische documentatie via Context7 | Parameters voor bekende dynamische routes tijdens build genereren. | API/config hangt samen met gekozen versie. Geen API uit canary blind kopiëren. |
+| S12 | [MDN Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API), technische referentie | Opslag per origin; localStorage is synchroon en blijft normaal over sessies bestaan. | Opslag is geen backup en geen encryptie. Browserinstellingen en limieten blijven relevant. |
+| S13 | [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/), primaire standaard | Toetsbare toegankelijkheidscriteria voor webinterfaces. | AA is ontwerp- en testdoel; geen conformiteitsclaim zonder volledige audit. |
+
+## Niet als geverifieerd presenteren
+
+- Een afzonderlijke Commercive Podcast-bron voor hetzelfde model is hier niet geverifieerd.
+- De naam Royal Skills Academy is niet als vrij merk of beschikbare domeinnaam gecontroleerd.
+- We kennen geen omzet, retentie, klantenbestand of bewezen vraag voor Reviewell, SOLRIO, QDocs/Etsy of Shatterpath uit deze opdracht.
+- Marktgrootte, betalingsbereidheid voor deze Academy en transfer van AI-oefeningen naar echte sales zijn onbekend.
+- Boeken zoals SPIN Selling, The Mom Test, Influence, The Outsiders en de Hormozi-boeken zijn kandidaten voor een latere leeslijst. Geen volledige teksten onderzocht; geen boekgebonden claims aan ontlenen zonder controle.
+
+## Onderhoud
+
+Voor elke nieuwe bron: ID, auteur/organisatie, titel, URL, datum gecontroleerd, primaire/secundaire bron, ondersteunde claim, beperking, hergebruikbeleid. Controleer actuele kanaal-, platform- en financiële data vóór publicatie. Bewaar geen volledige gescrapete teksten in de publieke repository. De genegeerde `.firecrawl/`-cache is lokaal onderzoeksmateriaal, geen vrij te publiceren cursusinhoud.

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "kind": "fictional-reference-fixtures",
+  "currency": "EUR",
+  "taxTreatment": "ignored-for-learning",
+  "tolerance": 1e-08,
+  "fixtures": [
+    {
+      "id": "contribution",
+      "calculator": "contribution",
+      "input": {
+        "price": 100,
+        "variableCost": 40
+      },
+      "expected": {
+        "amount": 60,
+        "ratio": 0.6
+      }
+    },
+    {
+      "id": "break-even",
+      "calculator": "breakEven",
+      "input": {
+        "fixedCosts": 3000,
+        "price": 100,
+        "variableCost": 40
+      },
+      "expected": 50
+    },
+    {
+      "id": "break-even-round-up",
+      "calculator": "breakEven",
+      "input": {
+        "fixedCosts": 3001,
+        "price": 100,
+        "variableCost": 40
+      },
+      "expected": 51
+    },
+    {
+      "id": "break-even-negative",
+      "calculator": "breakEven",
+      "input": {
+        "fixedCosts": 3000,
+        "price": 30,
+        "variableCost": 40
+      },
+      "expected": null,
+      "reason": "Geen eindig break-evenpunt binnen dit model bij bijdrage <=0."
+    },
+    {
+      "id": "runway",
+      "calculator": "runway",
+      "input": {
+        "cash": 30000,
+        "netBurnPerMonth": 5000
+      },
+      "expected": 6
+    },
+    {
+      "id": "runway-no-burn",
+      "calculator": "runway",
+      "input": {
+        "cash": 30000,
+        "netBurnPerMonth": 0
+      },
+      "expected": null,
+      "reason": "Geen eindige runway volgens deze formule; niet Infinity tonen."
+    },
+    {
+      "id": "cac",
+      "calculator": "cac",
+      "input": {
+        "acquisitionSpend": 1200,
+        "newCustomers": 6
+      },
+      "expected": 200
+    },
+    {
+      "id": "cac-no-customers",
+      "calculator": "cac",
+      "input": {
+        "acquisitionSpend": 1200,
+        "newCustomers": 0
+      },
+      "expected": null
+    },
+    {
+      "id": "payback",
+      "calculator": "payback",
+      "input": {
+        "cac": 200,
+        "monthlyContributionPerCustomer": 50
+      },
+      "expected": 4
+    },
+    {
+      "id": "npv",
+      "calculator": "npv",
+      "input": {
+        "initialInvestment": 1000,
+        "ratePerPeriod": 0.1,
+        "cashflows": [
+          600,
+          600
+        ]
+      },
+      "expected": 41.32231404958668
+    },
+    {
+      "id": "npv-zero-rate",
+      "calculator": "npv",
+      "input": {
+        "initialInvestment": 1000,
+        "ratePerPeriod": 0,
+        "cashflows": [
+          600,
+          600
+        ]
+      },
+      "expected": 200
+    },
+    {
+      "id": "npv-invalid-rate",
+      "calculator": "npv",
+      "input": {
+        "initialInvestment": 1000,
+        "ratePerPeriod": -1,
+        "cashflows": [
+          600,
+          600
+        ]
+      },
+      "expected": null,
+      "reason": "Discontovoet moet groter zijn dan -1."
+    }
+  ]
+}

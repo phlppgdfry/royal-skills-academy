@@ -1,0 +1,945 @@
+{
+  "schemaVersion": 1,
+  "kind": "curriculum-plan",
+  "weeks": [
+    {
+      "week": 1,
+      "academyId": "queen",
+      "phase": "Queen — Sales",
+      "topic": "Kopercontext en luisteren",
+      "lessonBriefs": [
+        "Een vraag over recent gedrag formuleren",
+        "Waarneming van interpretatie onderscheiden",
+        "Een passende vervolgstap bepalen"
+      ],
+      "mission": "Eén discoverygesprek voorbereiden en geanonimiseerd samenvatten",
+      "sourceIds": [
+        "S04"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 2,
+      "academyId": "queen",
+      "phase": "Queen — Sales",
+      "topic": "Probleem, impact en kwalificatie",
+      "lessonBriefs": [
+        "Probleem en gevolg uitvragen",
+        "Prioriteit en koopproces onderzoeken",
+        "Een kans onderbouwd kwalificeren"
+      ],
+      "mission": "Drie gesprekken vergelijken op probleem, impact en onbekenden",
+      "sourceIds": [
+        "S04"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 3,
+      "academyId": "queen",
+      "phase": "Queen — Sales",
+      "topic": "Aanbod, bezwaren en onderhandelen",
+      "lessonBriefs": [
+        "Een relevant aanbod formuleren",
+        "Bezwaren onderzoeken zonder druk",
+        "Concessies en alternatieven afwegen"
+      ],
+      "mission": "Eén aanbod en drie bezwaarreacties herschrijven op basis van bewijs",
+      "sourceIds": [
+        "S04"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 4,
+      "academyId": "queen",
+      "phase": "Queen — Sales",
+      "topic": "Besluit, opvolging en relatie",
+      "lessonBriefs": [
+        "Een gezamenlijke volgende stap afspreken",
+        "Opvolging en afwijzing respecteren",
+        "Een gesprek kritisch terugkijken"
+      ],
+      "mission": "Een onbekende salescase uitvoeren en een eigen gesprek evalueren",
+      "sourceIds": [
+        "S04"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 5,
+      "academyId": "king",
+      "phase": "King — Marketing",
+      "topic": "Segment en positionering",
+      "lessonBriefs": [
+        "Een bruikbaar klantsegment kiezen",
+        "Alternatieven en onderscheid onderzoeken",
+        "Een positioneringshypothese formuleren"
+      ],
+      "mission": "Een positioneringsblad voor één segment maken",
+      "sourceIds": [
+        "S03",
+        "S04"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 6,
+      "academyId": "king",
+      "phase": "King — Marketing",
+      "topic": "Belofte, copy en bewijs",
+      "lessonBriefs": [
+        "Een concrete belofte schrijven",
+        "Copy structureren rond kopercontext",
+        "Claims onderbouwen en begrenzen"
+      ],
+      "mission": "Drie boodschappen schrijven en hun aannames benoemen",
+      "sourceIds": [
+        "S03",
+        "S04"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 7,
+      "academyId": "king",
+      "phase": "King — Marketing",
+      "topic": "Kanalen en distributie",
+      "lessonBriefs": [
+        "Kanalen selecteren op doelgroepgedrag",
+        "Content en zoekintentie verbinden",
+        "Een kleine acquisitieroute ontwerpen"
+      ],
+      "mission": "Eén kanaalexperiment met meetperiode voorbereiden",
+      "sourceIds": [
+        "S03",
+        "S04"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 8,
+      "academyId": "king",
+      "phase": "King — Marketing",
+      "topic": "Funnel, conversie en experiment",
+      "lessonBriefs": [
+        "Funnelstappen met noemers definiëren",
+        "Conversie en attributie begrenzen",
+        "Een experiment beoordelen"
+      ],
+      "mission": "Resultaatlog en vervolgkeuze opstellen zonder schijnzekerheid",
+      "sourceIds": [
+        "S03",
+        "S04"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 9,
+      "academyId": "emperor",
+      "phase": "Emperor — Product",
+      "topic": "Probleemonderzoek",
+      "lessonBriefs": [
+        "Een probleemhypothese formuleren",
+        "Gedrag en alternatieven onderzoeken",
+        "Een interviewpatroon kritisch beoordelen"
+      ],
+      "mission": "Probleemkaart met drie concrete observaties maken",
+      "sourceIds": [
+        "S03",
+        "S05"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 10,
+      "academyId": "emperor",
+      "phase": "Emperor — Product",
+      "topic": "Waarde en doelgroepfit",
+      "lessonBriefs": [
+        "Een taak en gewenste uitkomst beschrijven",
+        "Kosten van verandering onderzoeken",
+        "Een waardepropositie afbakenen"
+      ],
+      "mission": "Eén doelgroep en prioriteitsprobleem kiezen",
+      "sourceIds": [
+        "S03",
+        "S05"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 11,
+      "academyId": "emperor",
+      "phase": "Emperor — Product",
+      "topic": "Experimenten en MVP",
+      "lessonBriefs": [
+        "De riskantste aanname kiezen",
+        "Een minimale proef ontwerpen",
+        "Vooraf besliscriteria bepalen"
+      ],
+      "mission": "Testplan met stop-, pas-aan- en doorgaancriteria schrijven",
+      "sourceIds": [
+        "S03",
+        "S05"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 12,
+      "academyId": "emperor",
+      "phase": "Emperor — Product",
+      "topic": "Pricing en betalingsbereidheid",
+      "lessonBriefs": [
+        "Prijs en waarde onderscheiden",
+        "Prijsopties economisch vergelijken",
+        "Interesse van betalingsgedrag scheiden"
+      ],
+      "mission": "Een prijsproef voorbereiden met expliciete aannames",
+      "sourceIds": [
+        "S03",
+        "S05"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 13,
+      "academyId": "emperor",
+      "phase": "Emperor — Product",
+      "topic": "Gebruik, retentie en fit",
+      "lessonBriefs": [
+        "Activering en herhaalgebruik definiëren",
+        "Cohorten en kleine aantallen interpreteren",
+        "Een productbesluit onderbouwen"
+      ],
+      "mission": "Validatiememo: doorgaan, aanpassen of stoppen",
+      "sourceIds": [
+        "S03",
+        "S05"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 14,
+      "academyId": "financial",
+      "phase": "Financial Intelligence",
+      "topic": "Omzet, kosten en winst",
+      "lessonBriefs": [
+        "Resultatenrekening lezen",
+        "Vaste en variabele kosten onderscheiden",
+        "Marge met eenheden berekenen"
+      ],
+      "mission": "Een fictieve resultatenrekening controleren",
+      "sourceIds": [
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 15,
+      "academyId": "financial",
+      "phase": "Financial Intelligence",
+      "topic": "Balans en werkkapitaal",
+      "lessonBriefs": [
+        "Bezittingen en financiering verbinden",
+        "Vorderingen en voorraad begrijpen",
+        "Werkkapitaal en liquiditeit afwegen"
+      ],
+      "mission": "Een eenvoudige balans en kasconsequenties uitleggen",
+      "sourceIds": [
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 16,
+      "academyId": "financial",
+      "phase": "Financial Intelligence",
+      "topic": "Cashflow en runway",
+      "lessonBriefs": [
+        "Winst en kasstroom onderscheiden",
+        "Netto burn en runway berekenen",
+        "Betaalmomenten modelleren"
+      ],
+      "mission": "Een dertienweken-kasplan met scenario maken",
+      "sourceIds": [
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 17,
+      "academyId": "financial",
+      "phase": "Financial Intelligence",
+      "topic": "Unit economics",
+      "lessonBriefs": [
+        "Bijdrage per product berekenen",
+        "CAC met consistente definities bepalen",
+        "LTV-aannames en terugverdientijd beoordelen"
+      ],
+      "mission": "Eén venturemodel maken met onbekenden als null",
+      "sourceIds": [
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 18,
+      "academyId": "financial",
+      "phase": "Financial Intelligence",
+      "topic": "Break-even en scenarioanalyse",
+      "lessonBriefs": [
+        "Break-even onder voorwaarden bepalen",
+        "Gevoeligheid voor prijs en kosten onderzoeken",
+        "Een tegenvallerscenario modelleren"
+      ],
+      "mission": "Drie scenario’s vergelijken op kasimpact",
+      "sourceIds": [
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 19,
+      "academyId": "financial",
+      "phase": "Financial Intelligence",
+      "topic": "Managementinformatie",
+      "lessonBriefs": [
+        "Een klein financieel dashboard kiezen",
+        "Misleidende ratio’s herkennen",
+        "Een zakelijk besluit onderbouwen"
+      ],
+      "mission": "Een financieel memo schrijven met beperkingen",
+      "sourceIds": [
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 20,
+      "academyId": "leverage",
+      "phase": "AI & Business Systems",
+      "topic": "Processen en knelpunten",
+      "lessonBriefs": [
+        "Een proces in stappen beschrijven",
+        "Een knelpunt observeren",
+        "Waarde van verbetering ramen"
+      ],
+      "mission": "Eén bestaand proces tekenen met fout- en tijdmetingen",
+      "sourceIds": [],
+      "sourceStatus": "research-required",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 21,
+      "academyId": "leverage",
+      "phase": "AI & Business Systems",
+      "topic": "SOP en kwaliteit",
+      "lessonBriefs": [
+        "Een uitvoerbare SOP schrijven",
+        "Invoer en uitvoercriteria vastleggen",
+        "Controle en escalatie ontwerpen"
+      ],
+      "mission": "Een ander je werkinstructie laten volgen of een droge proef doen",
+      "sourceIds": [],
+      "sourceStatus": "research-required",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 22,
+      "academyId": "leverage",
+      "phase": "AI & Business Systems",
+      "topic": "AI-keuze en evaluatie",
+      "lessonBriefs": [
+        "Een taak op AI-geschiktheid beoordelen",
+        "Regels en modelwerk onderscheiden",
+        "Een kleine evaluatieset ontwerpen"
+      ],
+      "mission": "Tien voorbeelden met verwachte kwaliteitscriteria verzamelen",
+      "sourceIds": [],
+      "sourceStatus": "research-required",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 23,
+      "academyId": "leverage",
+      "phase": "AI & Business Systems",
+      "topic": "Automatisering en herstel",
+      "lessonBriefs": [
+        "Een trigger en toestand definiëren",
+        "Dubbele acties en fouten afhandelen",
+        "Een terugvalprocedure ontwerpen"
+      ],
+      "mission": "Een automatiseringsontwerp met stopknop en foutpad maken",
+      "sourceIds": [],
+      "sourceStatus": "research-required",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 24,
+      "academyId": "leverage",
+      "phase": "AI & Business Systems",
+      "topic": "Delegeren en uitbesteden",
+      "lessonBriefs": [
+        "Een resultaatgerichte opdracht schrijven",
+        "Controlepunten en eigenaarschap kiezen",
+        "Totale kosten van delegatie afwegen"
+      ],
+      "mission": "Een taakbrief met voorbeeld en acceptatiecriteria opstellen",
+      "sourceIds": [],
+      "sourceStatus": "research-required",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 25,
+      "academyId": "leverage",
+      "phase": "AI & Business Systems",
+      "topic": "Schaalbaarheid en operatie",
+      "lessonBriefs": [
+        "Een capaciteitsgrens herkennen",
+        "Betrouwbaarheid en snelheid afwegen",
+        "Een systeemverbetering meten"
+      ],
+      "mission": "Een proces vóór en na een kleine wijziging evalueren",
+      "sourceIds": [],
+      "sourceStatus": "research-required",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 26,
+      "academyId": "leadership",
+      "phase": "Strategic Leadership",
+      "topic": "Doelen en focus",
+      "lessonBriefs": [
+        "Een uitkomst van activiteit onderscheiden",
+        "Beperkingen en prioriteiten kiezen",
+        "Een klein doelensysteem maken"
+      ],
+      "mission": "Eén kwartaaldoel naar weekbesluiten vertalen",
+      "sourceIds": [
+        "S03"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 27,
+      "academyId": "leadership",
+      "phase": "Strategic Leadership",
+      "topic": "Beslissen onder onzekerheid",
+      "lessonBriefs": [
+        "Feit en aanname scheiden",
+        "Reversibiliteit beoordelen",
+        "Een beslislogboek gebruiken"
+      ],
+      "mission": "Een besluitmemo vóór de uitkomst schrijven",
+      "sourceIds": [
+        "S03"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 28,
+      "academyId": "leadership",
+      "phase": "Strategic Leadership",
+      "topic": "Strategie en concurrentie",
+      "lessonBriefs": [
+        "Een keuze en trade-off formuleren",
+        "Concurrentie en substituten onderzoeken",
+        "Een strategie op samenhang toetsen"
+      ],
+      "mission": "Een strategische keuze met uitgesloten alternatieven vastleggen",
+      "sourceIds": [
+        "S03"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 29,
+      "academyId": "leadership",
+      "phase": "Strategic Leadership",
+      "topic": "Rollen en verantwoordelijkheid",
+      "lessonBriefs": [
+        "Een rol op resultaat beschrijven",
+        "Beslisrechten verduidelijken",
+        "Afhankelijkheden zichtbaar maken"
+      ],
+      "mission": "Een rollen- en overdrachtsblad opstellen",
+      "sourceIds": [
+        "S03"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 30,
+      "academyId": "leadership",
+      "phase": "Strategic Leadership",
+      "topic": "Feedback en communicatie",
+      "lessonBriefs": [
+        "Concreet gedrag bespreken",
+        "Een moeilijk gesprek voorbereiden",
+        "Feedback in een actie omzetten"
+      ],
+      "mission": "Een fictief feedbackgesprek met rubric oefenen",
+      "sourceIds": [
+        "S03"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 31,
+      "academyId": "leadership",
+      "phase": "Strategic Leadership",
+      "topic": "Onderhandelen en belangen",
+      "lessonBriefs": [
+        "Standpunten van belangen onderscheiden",
+        "Een alternatief en grens bepalen",
+        "Een wederzijds werkbare afspraak zoeken"
+      ],
+      "mission": "Een onderhandelingsmemo met grenzen en opties schrijven",
+      "sourceIds": [
+        "S03"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 32,
+      "academyId": "leadership",
+      "phase": "Strategic Leadership",
+      "topic": "Risico en premortem",
+      "lessonBriefs": [
+        "Een mislukking vooraf verkennen",
+        "Waarschuwingssignalen kiezen",
+        "Een reactie en eigenaar toewijzen"
+      ],
+      "mission": "Een premortem met vijf concrete risico’s maken",
+      "sourceIds": [
+        "S03"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 33,
+      "academyId": "leadership",
+      "phase": "Strategic Leadership",
+      "topic": "Cultuur en uitvoering",
+      "lessonBriefs": [
+        "Gedrag en prikkels verbinden",
+        "Een vergaderritme beoordelen",
+        "Een besluit achteraf eerlijk evalueren"
+      ],
+      "mission": "Een operationele review en leerbesluit opleveren",
+      "sourceIds": [
+        "S03"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 34,
+      "academyId": "capital",
+      "phase": "Capital Allocation",
+      "topic": "Opportuniteitskosten",
+      "lessonBriefs": [
+        "Schaarse middelen inventariseren",
+        "Een alternatief rendement afwegen",
+        "Tijd en geld samen beoordelen"
+      ],
+      "mission": "Drie bestedingsopties voor een fictief budget vergelijken",
+      "sourceIds": [
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 35,
+      "academyId": "capital",
+      "phase": "Capital Allocation",
+      "topic": "Waarde van geld door de tijd",
+      "lessonBriefs": [
+        "Kasstromen in perioden structureren",
+        "Discontering met aannames uitleggen",
+        "NPV in eenvoudige situaties berekenen"
+      ],
+      "mission": "Een investeringscase met alternatieve discontovoeten maken",
+      "sourceIds": [
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 36,
+      "academyId": "capital",
+      "phase": "Capital Allocation",
+      "topic": "Herinvesteren in de onderneming",
+      "lessonBriefs": [
+        "Groei en rendement onderscheiden",
+        "Marginale opbrengst beoordelen",
+        "Herinvestering tegenover reserve afwegen"
+      ],
+      "mission": "Een herinvesteringsmemo schrijven",
+      "sourceIds": [
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 37,
+      "academyId": "capital",
+      "phase": "Capital Allocation",
+      "topic": "Waardering en scenario’s",
+      "lessonBriefs": [
+        "Prijs en waarde onderscheiden",
+        "Een waarderingsrange vormen",
+        "Terminalaannames kritisch onderzoeken"
+      ],
+      "mission": "Een fictieve waardering onder drie scenario’s tonen",
+      "sourceIds": [
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 38,
+      "academyId": "capital",
+      "phase": "Capital Allocation",
+      "topic": "Overnames en due diligence",
+      "lessonBriefs": [
+        "Een overnamethese afbakenen",
+        "Operationele en financiële vragen formuleren",
+        "Integratierisico beoordelen"
+      ],
+      "mission": "Een diligence-vragenlijst en stopcriteria maken",
+      "sourceIds": [
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 39,
+      "academyId": "capital",
+      "phase": "Capital Allocation",
+      "topic": "Financiering en risico",
+      "lessonBriefs": [
+        "Eigen en vreemd vermogen vergelijken",
+        "Looptijd en kasdruk beoordelen",
+        "Verliescapaciteit en buffers bespreken"
+      ],
+      "mission": "Een fictieve financieringsvergelijking schrijven",
+      "sourceIds": [
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 40,
+      "academyId": "capital",
+      "phase": "Capital Allocation",
+      "topic": "Portfolio en concentratie",
+      "lessonBriefs": [
+        "Samenhang tussen projecten beoordelen",
+        "Concentratie en diversificatie afwegen",
+        "Een allocatieregel vastleggen"
+      ],
+      "mission": "Een projectportfolio op middelen en risico vergelijken",
+      "sourceIds": [
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 41,
+      "academyId": "capital",
+      "phase": "Capital Allocation",
+      "topic": "Allocatiebesluit en review",
+      "lessonBriefs": [
+        "Alternatieven consequent vergelijken",
+        "Een premortem koppelen aan middelen",
+        "Een besluit opvolgbaar formuleren"
+      ],
+      "mission": "Een allocatiememo met scenario, grens en reviewdatum verdedigen",
+      "sourceIds": [
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 42,
+      "academyId": "integration",
+      "phase": "Integratie",
+      "topic": "B2B software met weinig tractie",
+      "lessonBriefs": [
+        "Koperbewijs beoordelen",
+        "Een aanbod en kanaal kiezen",
+        "Bouwtijd tegenover klantwerk afwegen"
+      ],
+      "mission": "Een onderbouwd vierwekenplan schrijven",
+      "sourceIds": [
+        "S03",
+        "S05",
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 43,
+      "academyId": "integration",
+      "phase": "Integratie",
+      "topic": "E-commerce met omzet maar weinig cash",
+      "lessonBriefs": [
+        "Conversie van marge onderscheiden",
+        "Voorraad en kasdruk onderzoeken",
+        "Groei tegenover liquiditeit afwegen"
+      ],
+      "mission": "Een fictief herstelplan met rekenbijlage maken",
+      "sourceIds": [
+        "S03",
+        "S05",
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 44,
+      "academyId": "integration",
+      "phase": "Integratie",
+      "topic": "Digitale producten op een marketplace",
+      "lessonBriefs": [
+        "Zoekintentie en aanbod vergelijken",
+        "Platformafhankelijkheid afwegen",
+        "Een gecontroleerde verbetering kiezen"
+      ],
+      "mission": "Een listingexperiment met noemers ontwerpen",
+      "sourceIds": [
+        "S03",
+        "S05",
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 45,
+      "academyId": "integration",
+      "phase": "Integratie",
+      "topic": "Product met gebruik maar weinig terugkeer",
+      "lessonBriefs": [
+        "Retentie meetbaar definiëren",
+        "Gebruikersbewijs interpreteren",
+        "Een verbeterhypothese kiezen"
+      ],
+      "mission": "Een retentiecase analyseren zonder causale sprong",
+      "sourceIds": [
+        "S03",
+        "S05",
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 46,
+      "academyId": "integration",
+      "phase": "Integratie",
+      "topic": "Servicebedrijf met capaciteitstekort",
+      "lessonBriefs": [
+        "Vraag en levercapaciteit verbinden",
+        "Procesverbetering en aanwerving afwegen",
+        "Kwaliteit en marge bewaken"
+      ],
+      "mission": "Een capaciteitsbesluit met kosten en risico maken",
+      "sourceIds": [
+        "S03",
+        "S05",
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 47,
+      "academyId": "integration",
+      "phase": "Integratie",
+      "topic": "AI-project met onbetrouwbare output",
+      "lessonBriefs": [
+        "Een foutpatroon analyseren",
+        "Evaluatie en fallback ontwerpen",
+        "Waarde tegenover beheerkosten toetsen"
+      ],
+      "mission": "Een go/no-go voor automatisering schrijven",
+      "sourceIds": [
+        "S03",
+        "S05",
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 48,
+      "academyId": "integration",
+      "phase": "Integratie",
+      "topic": "Bedrijf met meerdere investeringsopties",
+      "lessonBriefs": [
+        "Onvergelijkbare claims normaliseren",
+        "Onzekerheid en kasruimte beoordelen",
+        "Een allocatie verdedigen"
+      ],
+      "mission": "Een integratiememo met alternatieve verklaring opleveren",
+      "sourceIds": [
+        "S03",
+        "S05",
+        "S06"
+      ],
+      "sourceStatus": "starting-points-recheck-per-lesson",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 49,
+      "academyId": "graduation",
+      "phase": "Eindproject",
+      "topic": "Baseline en onderzoeksplan",
+      "lessonBriefs": [
+        "Een probleem en klantsegment afbakenen",
+        "Bestaand bewijs en leemten benoemen",
+        "Een realistisch proefplan maken"
+      ],
+      "mission": "Capstonevoorstel met baseline en besliscriteria",
+      "sourceIds": [],
+      "sourceStatus": "research-required",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 50,
+      "academyId": "graduation",
+      "phase": "Eindproject",
+      "topic": "Aanbod en praktijkproef",
+      "lessonBriefs": [
+        "Een aanbod koppelen aan bewijs",
+        "Een passende acquisitieproef uitvoeren",
+        "Werkelijke observaties bijhouden"
+      ],
+      "mission": "Experimentlog met uitkomsten en beperkingen",
+      "sourceIds": [],
+      "sourceStatus": "research-required",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 51,
+      "academyId": "graduation",
+      "phase": "Eindproject",
+      "topic": "Economie en uitvoerbaarheid",
+      "lessonBriefs": [
+        "Eenheidskosten en cash modeleren",
+        "Proces en risico documenteren",
+        "Alternatieven vergelijken"
+      ],
+      "mission": "Rekenbijlage, procesblad en besluitmemo",
+      "sourceIds": [],
+      "sourceStatus": "research-required",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    },
+    {
+      "week": 52,
+      "academyId": "graduation",
+      "phase": "Eindproject",
+      "topic": "Portfolio en verdediging",
+      "lessonBriefs": [
+        "Claims met bewijs verbinden",
+        "Tegenargumenten eerlijk behandelen",
+        "Een vervolgbesluit presenteren"
+      ],
+      "mission": "Capstoneportfolio en terugblik op de beginmeting",
+      "sourceIds": [],
+      "sourceStatus": "research-required",
+      "status": "planned",
+      "evidence": "Geanonimiseerd werkblad, redenering, onzekerheden en volgende beslissing"
+    }
+  ]
+}

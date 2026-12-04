@@ -1,0 +1,16 @@
+.firecrawl/
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+out/
+dist/
+coverage/
+playwright-report/
+test-results/
+.DS_Store
+private/
+*.log
+*.zip
+__pycache__/

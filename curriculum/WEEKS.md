@@ -1,0 +1,58 @@
+# Weekoverzicht
+
+**Plan, geen inventaris van afgewerkte lessen.** Elke week bevat drie lesbriefs en één missie. Bronnen zijn startpunten die per les opnieuw moeten worden getoetst.
+
+| Week | Domein | Thema en drie lesbriefs | Praktijkmissie |
+|---|---|---|---|
+| 1 | Queen — Sales | **Kopercontext en luisteren** — Een vraag over recent gedrag formuleren; Waarneming van interpretatie onderscheiden; Een passende vervolgstap bepalen | Eén discoverygesprek voorbereiden en geanonimiseerd samenvatten |
+| 2 | Queen — Sales | **Probleem, impact en kwalificatie** — Probleem en gevolg uitvragen; Prioriteit en koopproces onderzoeken; Een kans onderbouwd kwalificeren | Drie gesprekken vergelijken op probleem, impact en onbekenden |
+| 3 | Queen — Sales | **Aanbod, bezwaren en onderhandelen** — Een relevant aanbod formuleren; Bezwaren onderzoeken zonder druk; Concessies en alternatieven afwegen | Eén aanbod en drie bezwaarreacties herschrijven op basis van bewijs |
+| 4 | Queen — Sales | **Besluit, opvolging en relatie** — Een gezamenlijke volgende stap afspreken; Opvolging en afwijzing respecteren; Een gesprek kritisch terugkijken | Een onbekende salescase uitvoeren en een eigen gesprek evalueren |
+| 5 | King — Marketing | **Segment en positionering** — Een bruikbaar klantsegment kiezen; Alternatieven en onderscheid onderzoeken; Een positioneringshypothese formuleren | Een positioneringsblad voor één segment maken |
+| 6 | King — Marketing | **Belofte, copy en bewijs** — Een concrete belofte schrijven; Copy structureren rond kopercontext; Claims onderbouwen en begrenzen | Drie boodschappen schrijven en hun aannames benoemen |
+| 7 | King — Marketing | **Kanalen en distributie** — Kanalen selecteren op doelgroepgedrag; Content en zoekintentie verbinden; Een kleine acquisitieroute ontwerpen | Eén kanaalexperiment met meetperiode voorbereiden |
+| 8 | King — Marketing | **Funnel, conversie en experiment** — Funnelstappen met noemers definiëren; Conversie en attributie begrenzen; Een experiment beoordelen | Resultaatlog en vervolgkeuze opstellen zonder schijnzekerheid |
+| 9 | Emperor — Product | **Probleemonderzoek** — Een probleemhypothese formuleren; Gedrag en alternatieven onderzoeken; Een interviewpatroon kritisch beoordelen | Probleemkaart met drie concrete observaties maken |
+| 10 | Emperor — Product | **Waarde en doelgroepfit** — Een taak en gewenste uitkomst beschrijven; Kosten van verandering onderzoeken; Een waardepropositie afbakenen | Eén doelgroep en prioriteitsprobleem kiezen |
+| 11 | Emperor — Product | **Experimenten en MVP** — De riskantste aanname kiezen; Een minimale proef ontwerpen; Vooraf besliscriteria bepalen | Testplan met stop-, pas-aan- en doorgaancriteria schrijven |
+| 12 | Emperor — Product | **Pricing en betalingsbereidheid** — Prijs en waarde onderscheiden; Prijsopties economisch vergelijken; Interesse van betalingsgedrag scheiden | Een prijsproef voorbereiden met expliciete aannames |
+| 13 | Emperor — Product | **Gebruik, retentie en fit** — Activering en herhaalgebruik definiëren; Cohorten en kleine aantallen interpreteren; Een productbesluit onderbouwen | Validatiememo: doorgaan, aanpassen of stoppen |
+| 14 | Financial Intelligence | **Omzet, kosten en winst** — Resultatenrekening lezen; Vaste en variabele kosten onderscheiden; Marge met eenheden berekenen | Een fictieve resultatenrekening controleren |
+| 15 | Financial Intelligence | **Balans en werkkapitaal** — Bezittingen en financiering verbinden; Vorderingen en voorraad begrijpen; Werkkapitaal en liquiditeit afwegen | Een eenvoudige balans en kasconsequenties uitleggen |
+| 16 | Financial Intelligence | **Cashflow en runway** — Winst en kasstroom onderscheiden; Netto burn en runway berekenen; Betaalmomenten modelleren | Een dertienweken-kasplan met scenario maken |
+| 17 | Financial Intelligence | **Unit economics** — Bijdrage per product berekenen; CAC met consistente definities bepalen; LTV-aannames en terugverdientijd beoordelen | Eén venturemodel maken met onbekenden als null |
+| 18 | Financial Intelligence | **Break-even en scenarioanalyse** — Break-even onder voorwaarden bepalen; Gevoeligheid voor prijs en kosten onderzoeken; Een tegenvallerscenario modelleren | Drie scenario’s vergelijken op kasimpact |
+| 19 | Financial Intelligence | **Managementinformatie** — Een klein financieel dashboard kiezen; Misleidende ratio’s herkennen; Een zakelijk besluit onderbouwen | Een financieel memo schrijven met beperkingen |
+| 20 | AI & Business Systems | **Processen en knelpunten** — Een proces in stappen beschrijven; Een knelpunt observeren; Waarde van verbetering ramen | Eén bestaand proces tekenen met fout- en tijdmetingen |
+| 21 | AI & Business Systems | **SOP en kwaliteit** — Een uitvoerbare SOP schrijven; Invoer en uitvoercriteria vastleggen; Controle en escalatie ontwerpen | Een ander je werkinstructie laten volgen of een droge proef doen |
+| 22 | AI & Business Systems | **AI-keuze en evaluatie** — Een taak op AI-geschiktheid beoordelen; Regels en modelwerk onderscheiden; Een kleine evaluatieset ontwerpen | Tien voorbeelden met verwachte kwaliteitscriteria verzamelen |
+| 23 | AI & Business Systems | **Automatisering en herstel** — Een trigger en toestand definiëren; Dubbele acties en fouten afhandelen; Een terugvalprocedure ontwerpen | Een automatiseringsontwerp met stopknop en foutpad maken |
+| 24 | AI & Business Systems | **Delegeren en uitbesteden** — Een resultaatgerichte opdracht schrijven; Controlepunten en eigenaarschap kiezen; Totale kosten van delegatie afwegen | Een taakbrief met voorbeeld en acceptatiecriteria opstellen |
+| 25 | AI & Business Systems | **Schaalbaarheid en operatie** — Een capaciteitsgrens herkennen; Betrouwbaarheid en snelheid afwegen; Een systeemverbetering meten | Een proces vóór en na een kleine wijziging evalueren |
+| 26 | Strategic Leadership | **Doelen en focus** — Een uitkomst van activiteit onderscheiden; Beperkingen en prioriteiten kiezen; Een klein doelensysteem maken | Eén kwartaaldoel naar weekbesluiten vertalen |
+| 27 | Strategic Leadership | **Beslissen onder onzekerheid** — Feit en aanname scheiden; Reversibiliteit beoordelen; Een beslislogboek gebruiken | Een besluitmemo vóór de uitkomst schrijven |
+| 28 | Strategic Leadership | **Strategie en concurrentie** — Een keuze en trade-off formuleren; Concurrentie en substituten onderzoeken; Een strategie op samenhang toetsen | Een strategische keuze met uitgesloten alternatieven vastleggen |
+| 29 | Strategic Leadership | **Rollen en verantwoordelijkheid** — Een rol op resultaat beschrijven; Beslisrechten verduidelijken; Afhankelijkheden zichtbaar maken | Een rollen- en overdrachtsblad opstellen |
+| 30 | Strategic Leadership | **Feedback en communicatie** — Concreet gedrag bespreken; Een moeilijk gesprek voorbereiden; Feedback in een actie omzetten | Een fictief feedbackgesprek met rubric oefenen |
+| 31 | Strategic Leadership | **Onderhandelen en belangen** — Standpunten van belangen onderscheiden; Een alternatief en grens bepalen; Een wederzijds werkbare afspraak zoeken | Een onderhandelingsmemo met grenzen en opties schrijven |
+| 32 | Strategic Leadership | **Risico en premortem** — Een mislukking vooraf verkennen; Waarschuwingssignalen kiezen; Een reactie en eigenaar toewijzen | Een premortem met vijf concrete risico’s maken |
+| 33 | Strategic Leadership | **Cultuur en uitvoering** — Gedrag en prikkels verbinden; Een vergaderritme beoordelen; Een besluit achteraf eerlijk evalueren | Een operationele review en leerbesluit opleveren |
+| 34 | Capital Allocation | **Opportuniteitskosten** — Schaarse middelen inventariseren; Een alternatief rendement afwegen; Tijd en geld samen beoordelen | Drie bestedingsopties voor een fictief budget vergelijken |
+| 35 | Capital Allocation | **Waarde van geld door de tijd** — Kasstromen in perioden structureren; Discontering met aannames uitleggen; NPV in eenvoudige situaties berekenen | Een investeringscase met alternatieve discontovoeten maken |
+| 36 | Capital Allocation | **Herinvesteren in de onderneming** — Groei en rendement onderscheiden; Marginale opbrengst beoordelen; Herinvestering tegenover reserve afwegen | Een herinvesteringsmemo schrijven |
+| 37 | Capital Allocation | **Waardering en scenario’s** — Prijs en waarde onderscheiden; Een waarderingsrange vormen; Terminalaannames kritisch onderzoeken | Een fictieve waardering onder drie scenario’s tonen |
+| 38 | Capital Allocation | **Overnames en due diligence** — Een overnamethese afbakenen; Operationele en financiële vragen formuleren; Integratierisico beoordelen | Een diligence-vragenlijst en stopcriteria maken |
+| 39 | Capital Allocation | **Financiering en risico** — Eigen en vreemd vermogen vergelijken; Looptijd en kasdruk beoordelen; Verliescapaciteit en buffers bespreken | Een fictieve financieringsvergelijking schrijven |
+| 40 | Capital Allocation | **Portfolio en concentratie** — Samenhang tussen projecten beoordelen; Concentratie en diversificatie afwegen; Een allocatieregel vastleggen | Een projectportfolio op middelen en risico vergelijken |
+| 41 | Capital Allocation | **Allocatiebesluit en review** — Alternatieven consequent vergelijken; Een premortem koppelen aan middelen; Een besluit opvolgbaar formuleren | Een allocatiememo met scenario, grens en reviewdatum verdedigen |
+| 42 | Integratie | **B2B software met weinig tractie** — Koperbewijs beoordelen; Een aanbod en kanaal kiezen; Bouwtijd tegenover klantwerk afwegen | Een onderbouwd vierwekenplan schrijven |
+| 43 | Integratie | **E-commerce met omzet maar weinig cash** — Conversie van marge onderscheiden; Voorraad en kasdruk onderzoeken; Groei tegenover liquiditeit afwegen | Een fictief herstelplan met rekenbijlage maken |
+| 44 | Integratie | **Digitale producten op een marketplace** — Zoekintentie en aanbod vergelijken; Platformafhankelijkheid afwegen; Een gecontroleerde verbetering kiezen | Een listingexperiment met noemers ontwerpen |
+| 45 | Integratie | **Product met gebruik maar weinig terugkeer** — Retentie meetbaar definiëren; Gebruikersbewijs interpreteren; Een verbeterhypothese kiezen | Een retentiecase analyseren zonder causale sprong |
+| 46 | Integratie | **Servicebedrijf met capaciteitstekort** — Vraag en levercapaciteit verbinden; Procesverbetering en aanwerving afwegen; Kwaliteit en marge bewaken | Een capaciteitsbesluit met kosten en risico maken |
+| 47 | Integratie | **AI-project met onbetrouwbare output** — Een foutpatroon analyseren; Evaluatie en fallback ontwerpen; Waarde tegenover beheerkosten toetsen | Een go/no-go voor automatisering schrijven |
+| 48 | Integratie | **Bedrijf met meerdere investeringsopties** — Onvergelijkbare claims normaliseren; Onzekerheid en kasruimte beoordelen; Een allocatie verdedigen | Een integratiememo met alternatieve verklaring opleveren |
+| 49 | Eindproject | **Baseline en onderzoeksplan** — Een probleem en klantsegment afbakenen; Bestaand bewijs en leemten benoemen; Een realistisch proefplan maken | Capstonevoorstel met baseline en besliscriteria |
+| 50 | Eindproject | **Aanbod en praktijkproef** — Een aanbod koppelen aan bewijs; Een passende acquisitieproef uitvoeren; Werkelijke observaties bijhouden | Experimentlog met uitkomsten en beperkingen |
+| 51 | Eindproject | **Economie en uitvoerbaarheid** — Eenheidskosten en cash modeleren; Proces en risico documenteren; Alternatieven vergelijken | Rekenbijlage, procesblad en besluitmemo |
+| 52 | Eindproject | **Portfolio en verdediging** — Claims met bewijs verbinden; Tegenargumenten eerlijk behandelen; Een vervolgbesluit presenteren | Capstoneportfolio en terugblik op de beginmeting |

@@ -1,0 +1,59 @@
+# Gegevenscontracten
+
+**Specificatie v1; nog geen geïmplementeerde types.** MP01 implementeert de minimale subset, MP02 maakt het contract volledig. ID-verandering vereist migratie. JSON bevat data, nooit uitvoerbare code.
+
+## Content
+
+Academy-ID's: `queen`, `king`, `emperor`, `financial`, `leverage`, `leadership`, `capital`. `integration` en `graduation` zijn leerfasen, geen achtste en negende academy.
+
+| Entiteit | Vereiste velden |
+|---|---|
+| Academy | id, title, description, order, sourceIds, moduleIds |
+| Module | id, academyId, title, outcomes[], lessonIds[], missionId, status |
+| Lesson | id, moduleId, title, durationMinutes, objectives[], concepts[], prerequisiteIds[], sourceIds[], status, contentPath, quizId, scenarioId? |
+| Question | id, conceptId, prompt, options[{id,text}], correctOptionId, rationale, difficulty |
+| Mission | id, title, ventureRequired, instructions, evidenceFields[], rubricId |
+| Scenario | id, mode='scripted', initialNodeId, nodes[], rubricId |
+| Source | id, title, url, checkedAt, type, supportedClaim, limitation |
+| Case | id, title, kind='fictional'/'sourced', sourceIds, assumptions[], questions[], rubricId |
+
+Status is `planned`, `draft` of `published`. Alleen `published` doet mee als beschikbare leerinhoud. Een gepubliceerde les vereist volledige tekst, bronnen, quiz met uitleg en een concrete oefening/praktijkactie. Een titelkaart is geen les.
+
+Runtime-les-ID's: `queen-q01` tot `queen-q12`, `king-k01` enzovoort. Module-ID's: `queen-w01`, etc. Jaarplanning verwijst naar weeknummer, academyId en leerbriefs; implementatie koppelt expliciet lessen aan weeknummers, zodat een les verplaatsen geen voortgang verwijdert.
+
+## Lokale voortgang
+
+Storage-key: `royal-skills.progress.v1`. Eén versioned document; events als waarheid, afgeleide totalen opnieuw berekenen.
+
+```json
+{
+  "schemaVersion": 1,
+  "profile": {"locale": "nl-BE", "timezone": "Europe/Brussels", "activeVentureId": null},
+  "events": [],
+  "notes": [],
+  "ventures": [],
+  "evidence": []
+}
+```
+
+Een event heeft `id`, `type`, `entityId`, `occurredAt` (ISO UTC), `localDate` (YYYY-MM-DD volgens profielzone), `payload` en optioneel `awardKey`. Gebruik unieke event-ID's; XP hangt af van unieke inhoudsgebonden awardKey, niet van steeds nieuwe event-ID's.
+
+Eventtypes: `lesson-read`, `quiz-submitted`, `scenario-completed`, `evidence-submitted`, `reflection-saved`, `review-answered`, `weekly-review-submitted`, `exam-submitted`. Quizpayload bevat questionIds, gekozen optionIds, correctCount, totalCount en contentVersion. Bewaar eerdere pogingen; score kan naar eerste, laatste of beste verwijzen maar moet dat label tonen.
+
+Bewijs bevat `id`, `ventureId`, `missionId`, `kind` (practice/real), `observation`, `interpretation`, `nextStep`, `reviewStatus` (self-reported/reviewed), `createdAt`. Geen verplicht klantnaamveld. Fictieve oefening kan nooit automatisch real worden. Een beoordeeld praktijkbewijs is geen onafhankelijk geverifieerde omzet.
+
+Venture bevat `id`, `name`, `model`, `customerHypothesis`, `currentProblem`, `baselineMetrics` met null voor onbekend. Geen verzonnen omzet of bestaande klanten.
+
+## Import/export
+
+Export-envelope: `app='royal-skills-academy'`, `formatVersion=1`, `exportedAt`, `progress` volgens schema. Exporteer tekstdata en scores, geen API-sleutels. Import maximaal 1 MB, alleen verwachte velden, toegestane IDs/types, array- en tekstlengtelimieten. ISO-datums valideren; onbekende future version weigeren met uitleg.
+
+MVP ondersteunt **vervangen**, geen complexe merge. Eerst valideren zonder mutatie, preview aantallen, lokale backup aanbieden, expliciete bevestiging, daarna atomisch opslaan. Bij fout blijft oude data staan. Onbekende content-ID's uit oudere exports bewaren als orphaned data maar niet meetellen als huidige mastery; toon melding. Een latere merge krijgt eigen tests.
+
+## Migraties en herstel
+
+Lees de oude versie → valideer → migreer in geheugen → valideer → bewaar backup → schrijf nieuwe key. Geen automatisch wissen bij corrupte JSON. Toon herstel/export-optie; reset alleen na keuze. Een tweede tab veroorzaakt minimaal een zichtbare externe-wijzigingsmelding; MP02 voorkomt stille overschrijving.
+
+## Contentvalidator
+
+Controleer unieke IDs, verwijzingen, bestaande bestanden, niet-lege doelen, legale status, vraagantwoorden, bron-ID's en geldige scenario-overgangen. Detecteer prerequisitecycli. Publicatie moet falen bij ontbrekende gepubliceerde inhoud. Een lege academy mag gepland zichtbaar blijven.

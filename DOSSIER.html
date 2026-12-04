@@ -1,0 +1,1649 @@
+<!doctype html>
+<html lang="nl-BE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Royal Skills Academy — voorbereidingsdossier</title><link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light;--navy:#102033;--paper:#f7f5ef;--gold:#b28a39;--ink:#172334}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,sans-serif}
+a{color:#254d79;text-underline-offset:3px}a:focus-visible,summary:focus-visible{outline:3px solid #b28a39;outline-offset:3px}
+.skip{position:absolute;left:8px;top:-60px;background:white;padding:10px}.skip:focus{top:8px;z-index:5}
+header{background:var(--navy);color:white;padding:50px max(24px,6vw)}header .tag{color:#e4c782;letter-spacing:.12em;font-size:12px;text-transform:uppercase}
+h1{font-size:clamp(28px,4vw,48px);line-height:1.13;margin:14px 0}header p{max-width:740px;color:#d4deea}
+.badge{display:inline-block;border:1px solid #8194aa;border-radius:20px;padding:4px 12px;font-size:13px}
+.layout{display:grid;grid-template-columns:290px minmax(0,1fr);max-width:1520px;margin:auto}
+aside{padding:28px 20px;align-self:start;position:sticky;top:0;max-height:100vh;overflow:auto;background:#edece6;border-right:1px solid #d8dde3}
+nav a{display:block;font-size:13px;line-height:1.4;padding:7px 4px}summary{cursor:pointer;font-weight:650;margin-bottom:12px}
+main{min-width:0;padding:16px clamp(20px,5vw,70px) 90px}article{padding:34px 0;border-bottom:1px solid #d8dde3;max-width:1000px}
+article h2{font-size:30px;line-height:1.2;margin:8px 0 24px}h3{font-size:21px;margin:32px 0 10px}h4{font-size:18px;margin:25px 0 8px}
+p,li{max-width:80ch}.file{font:12px/1.5 ui-monospace,monospace;color:#596777;overflow-wrap:anywhere}
+.table-wrap{overflow:auto;margin:20px 0}table{border-collapse:collapse;font-size:14px;width:100%}th,td{text-align:left;vertical-align:top;padding:10px 12px;border:1px solid #d8dde3;min-width:110px}th{background:#e8ebee}
+code{font:13px/1.5 ui-monospace,monospace;background:#e8ebee;padding:2px 4px;border-radius:3px;overflow-wrap:anywhere}pre{overflow:auto;background:#e8ebee;padding:18px;border-radius:8px}pre code{padding:0;white-space:pre}
+blockquote{border-left:3px solid var(--gold);margin:18px 0;padding:10px 18px;background:white}li{margin:5px 0}
+@media(max-width:850px){.layout{display:block}aside{position:static;max-height:none;border:0;padding:18px 24px}aside nav{max-height:220px;overflow:auto}main{padding-top:0}article h2{font-size:26px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header{background:white;color:black;padding:10px}header p{color:black}aside,.skip{display:none}.layout{display:block}main{padding:0}article{break-before:page;border:0}table{font-size:10px}a{color:inherit}pre{white-space:pre-wrap}}
+</style></head><body><a class="skip" href="#content">Naar inhoud</a>
+<header><div class="tag">Persoonlijk ondernemerschap · Nederlands</div>
+<h1>Royal Skills Academy</h1><p>Onderzoek, curriculum, architectuur en elf uitvoerbare masterprompts. Dit is het voorbereidingsdossier; de interactieve leerapp wordt in de volgende fasen gebouwd.</p>
+<span class="badge">Voorbereiding · december 2026</span></header>
+<div class="layout"><aside><details open><summary>Inhoud van het dossier</summary><nav aria-label="Dossieronderdelen"><a href="#doc-0">Royal Skills Academy — voorbereidingspakket</a>
+<a href="#doc-1">Start hier</a>
+<a href="#doc-2">Roadmap: bouwen en leren</a>
+<a href="#doc-3">Curriculum — 52 weken</a>
+<a href="#doc-4">Eerste 90 dagen — praktische invulling</a>
+<a href="#doc-5">Onderzoek en productadvies</a>
+<a href="#doc-6">Bronnenregister</a>
+<a href="#doc-7">Productbrief</a>
+<a href="#doc-8">Architectuur en beslisnotities</a>
+<a href="#doc-9">UX en visuele richting</a>
+<a href="#doc-10">Gegevenscontracten</a>
+<a href="#doc-11">Inhoud en redactieregels</a>
+<a href="#doc-12">Beoordeling, voortgang en motivatie</a>
+<a href="#doc-13">Oefeningen en optionele AI</a>
+<a href="#doc-14">Praktijk met eigen ondernemingen</a>
+<a href="#doc-15">Privacy, opslag en kosten</a>
+<a href="#doc-16">Verificatie en release</a>
+<a href="#doc-17">Besluiten, risico&#x27;s en aannames</a>
+<a href="#doc-18">Startbacklog voor repository-issues</a>
+<a href="#doc-19">Checklist voor uitvoering en latere publicatie</a>
+<a href="#doc-20">Verificatie van het voorbereidingspakket</a>
+<a href="#doc-21">Weekoverzicht</a>
+<a href="#doc-22">Q01 — Eerst begrijpen, dan voorstellen</a>
+<a href="#doc-23">Voorbeelden en controledata</a>
+<a href="#doc-24">Oefencase — extra bouwen of eerst beter begrijpen?</a>
+<a href="#doc-25">Werkbladen</a>
+<a href="#doc-26">Agent-handoff</a>
+<a href="#doc-27">AI-taak en evaluatieset</a>
+<a href="#doc-28">Allocatiememo</a>
+<a href="#doc-29">Capstoneportfolio</a>
+<a href="#doc-30">Klantgesprek voorbereiden en samenvatten</a>
+<a href="#doc-31">Besluitmemo</a>
+<a href="#doc-32">Experimentplan en resultaat</a>
+<a href="#doc-33">Financiële case</a>
+<a href="#doc-34">Issuebrief</a>
+<a href="#doc-35">Lesbrief</a>
+<a href="#doc-36">Aanbodcanvas</a>
+<a href="#doc-37">Positionering en boodschap</a>
+<a href="#doc-38">Premortem</a>
+<a href="#doc-39">Proces en SOP</a>
+<a href="#doc-40">Venturecanvas</a>
+<a href="#doc-41">Weekreview</a>
+<a href="#doc-42">Masterprompts MP01–MP11</a>
+<a href="#doc-43">MP01 — Foundation en eerste werkende leercyclus</a>
+<a href="#doc-44">MP02 — Leerengine en betrouwbare voortgang</a>
+<a href="#doc-45">MP03 — Queen Academy: Sales Mastery</a>
+<a href="#doc-46">MP04 — King Academy en Marketing Lab</a>
+<a href="#doc-47">MP05 — Emperor Academy en Product Lab</a>
+<a href="#doc-48">MP06 — Financial Academy en Finance Lab</a>
+<a href="#doc-49">MP07 — Leverage Academy en systemenwerkplaats</a>
+<a href="#doc-50">MP08 — Strategic Leadership Academy</a>
+<a href="#doc-51">MP09 — Capital Allocation Academy</a>
+<a href="#doc-52">MP10 — Simulaties, mentor en venture-integratie</a>
+<a href="#doc-53">MP11 — Integratie, Mastery System en releasevoorbereiding</a>
+<a href="#doc-54">Instructies voor uitvoering</a>
+<a href="#doc-55">Voortgang</a>
+<a href="#doc-56">Changelog</a></nav></details></aside>
+<main id="content"><article id="doc-0"><div class="file">README.md</div><h2>Royal Skills Academy — voorbereidingspakket</h2>
+<p><strong>Status: voorbereiding gereed; leerapp nog niet gebouwd.</strong> Voorbereid op 3–4 december 2026. Taal: Nederlands (België), met gangbare Engelse vaktermen. Alle productkeuzes zijn aanbevelingen; aantallen en planning zijn werkhypotheses.</p>
+<p>Een persoonlijke ondernemersopleiding waarin je leert verkopen, vraag creëren, producten valideren en zakelijke beslissingen onderbouwen. Je eigen onderneming dient als praktijkomgeving. De eerste gebruiker ben jij; een publieke SaaS-versie is een latere mogelijkheid die nog gevalideerd moet worden.</p>
+<h3>Begin hier</h3>
+<p>Lees alles in het zelfstandige <span title="Bestand in het downloadpakket">DOSSIER.html</span>, ook zonder internet. Dit is een leesdocument met navigatie, geen werkende leerapp. De prompts zijn daarnaast gebundeld in <span title="Bestand in het downloadpakket">MASTERPROMPTS-01-11.md</span>.</p>
+<ol>
+<li>Lees <a href="#doc-1">START-HERE.md</a>.</li>
+<li>Bekijk <a href="#doc-2">ROADMAP.md</a> en <a href="#doc-3">CURRICULUM.md</a>.</li>
+<li>Open <a href="#doc-42">master-prompts/README.md</a>.</li>
+<li>Laat je coding agent <strong>alleen MP01</strong> uitvoeren. Ga na de eerste werkende leercyclus daadwerkelijk leren en oefenen.</li>
+</ol>
+<h3>Het pakket</h3>
+<div class="table-wrap"><table>
+<tr><th>Onderdeel</th><th>Bestand</th></tr>
+<tr><td>Productdoel, MVP, gebruikersverhalen</td><td><a href="#doc-7">PRODUCT.md</a></td></tr>
+<tr><td>Brononderzoek, alternatieven en kritische toets</td><td><a href="#doc-5">Onderzoeksrapport</a></td></tr>
+<tr><td>Gecontroleerde bronnen en onzekerheden</td><td><a href="#doc-6">Bronnenregister</a></td></tr>
+<tr><td>Techniek en afwegingen</td><td><a href="#doc-8">ARCHITECTURE.md</a></td></tr>
+<tr><td>Pagina&#x27;s, schermen, stijl en interacties</td><td><a href="#doc-9">DESIGN.md</a></td></tr>
+<tr><td>Content- en voortgangscontract</td><td><a href="#doc-10">DATA-CONTRACTS.md</a></td></tr>
+<tr><td>Leskwaliteit en bronbeleid</td><td><a href="#doc-11">CONTENT-GUIDE.md</a></td></tr>
+<tr><td>Voortgang, examens, XP</td><td><a href="#doc-12">ASSESSMENT.md</a></td></tr>
+<tr><td>Rollenspellen, mentor en AI-grenzen</td><td><a href="#doc-13">SIMULATIONS.md</a></td></tr>
+<tr><td>Koppeling met ondernemingen</td><td><a href="#doc-14">VENTURES.md</a></td></tr>
+<tr><td>Testscenario&#x27;s en releasecriteria</td><td><a href="#doc-16">QA.md</a></td></tr>
+<tr><td>Data, privacy en kosten</td><td><a href="#doc-15">PRIVACY-COSTS.md</a></td></tr>
+<tr><td>Risico&#x27;s, besluiten en open vragen</td><td><a href="#doc-17">DECISIONS.md</a></td></tr>
+<tr><td>Uitvoerbare bouwopdrachten</td><td><a href="#doc-42">MP01–MP11</a></td></tr>
+<tr><td>Eerste salesles + oefening + toets</td><td><a href="#doc-22">Queen Q01</a></td></tr>
+<tr><td>Volledige jaarindeling</td><td><span title="Bestand in het downloadpakket">52 weken</span></td></tr>
+<tr><td>Simulaties en financiële controlevoorbeelden</td><td><a href="#doc-23">Voorbeelden</a></td></tr>
+<tr><td>Herbruikbare werkbladen</td><td><a href="#doc-25">Templates</a></td></tr>
+<tr><td>Huidige implementatiestatus</td><td><a href="#doc-55">PROGRESS.md</a></td></tr>
+<tr><td>Eerste 90 dagen in concrete weekacties</td><td><a href="#doc-4">90-dagenplan</a></td></tr>
+<tr><td>Issueklare werkpakketten</td><td><a href="#doc-18">Backlog</a></td></tr>
+<tr><td>Feitelijk uitgevoerde eindcontrole</td><td><a href="#doc-20">Verificatieverslag</a></td></tr>
+</table></div>
+<h3>Inhoudelijke herkomst</h3>
+<p>Queen/sales, King/marketing en Emperor/product zijn teruggevonden in een transcript van Tai Lopez bij Russell Brunson, rond 28:51–30:25. Zie <a href="#doc-6">bronnen en beperkingen</a>. Financial, Leverage, Leadership en Capital zijn <strong>een eigen curriculumuitbreiding</strong>. De rangorde is een ondernemersmetafoor, geen bewezen theorie of officiële accreditatie. Royal Skills Academy is een werktitel; beschikbaarheid en merkrechten zijn nog niet onderzocht.</p>
+<h3>Wat al bestaat</h3>
+<p>Dit dossier, elf volledige masterprompts, een jaarcurriculum als plan, een originele voorbeeldles, scenario&#x27;s, rekenvoorbeelden, werkbladen en een controleprogramma voor het pakket. Gebruik <code>python3 scripts/verify_packet.py</code> voor de controle van bestanden, verwijzingen en curriculumgegevens.</p>
+<p>Met <code>python3 scripts/build_packet.py</code> bouw je het leesdossier, de promptbundel en een ZIP in de bovenliggende map opnieuw. De ZIP bevat geen Git-historiek, privésleutels of ruwe researchcache. De standaard Pythonbibliotheek volstaat; er is geen installatie nodig voor deze twee scripts.</p>
+<h3>Wat nog gebouwd of geschreven moet worden</h3>
+<p>De Next.js-app, interactieve voortgang, overige volledige lessen, werkende labs en examens. MP01–MP11 beschrijven die uitvoering. Er is geen AI-provider aangesloten, geen externe repository aangemaakt en geen website gepubliceerd. De eerste versie heeft geen betaalde API nodig.</p>
+<h3>Werkritme</h3>
+<p>Voorstel: vijf leerdagen per week, circa 60 minuten per dag. Platformwerk wordt apart geboekt en krijgt maximaal 20% van je totale Academy-tijd. Een experiment dat een idee ontkracht kan een uitstekend leerresultaat zijn. Omzet is een zakelijke indicator, geen garantie of cijfer voor je waarde als ondernemer.</p></article>
+<article id="doc-1"><div class="file">START-HERE.md</div><h2>Start hier</h2>
+<p><strong>Aanbeveling:</strong> bouw eerst één complete leercyclus. Daarna uitbreiden op basis van gebruik.</p>
+<h3>Vandaag, ook zonder website</h3>
+<ol>
+<li>Kies één onderneming voor de komende vier weken. Reviewell is de voorgestelde startcase, zonder aanname over huidige klanten of functionaliteit.</li>
+<li>Vul <a href="#doc-40">venture-canvas</a> in. Schrijf onbekende gegevens als onbekend.</li>
+<li>Volg <a href="#doc-22">de eerste salesles</a>.</li>
+<li>Bereid één echt klantgesprek voor. Jij regelt en voert het gesprek; de agent maakt hoogstens een concept.</li>
+<li>Leg je uitgangssituatie vast in <a href="#doc-41">weekly-review</a>.</li>
+</ol>
+<h3>MP01 starten</h3>
+<p>Open deze map in Codex of Claude Code en plak:</p>
+<blockquote>Werk in deze repository. Lees AGENTS.md, README.md, docs/PRODUCT.md, docs/ARCHITECTURE.md, docs/DESIGN.md, docs/DATA-CONTRACTS.md en master-prompts/MP01-foundation.md. Voer MP01 volledig uit binnen zijn scope. Behoud het bestaande voorbereidingspakket. Verifieer de complete eerste leercyclus en werk PROGRESS.md bij met wat echt is gebouwd en getest. Start MP02 nog niet.</blockquote>
+<p>De agent leest dus het daadwerkelijke MP-bestand; deze starttekst is geen vervanging van de opdracht. Gebruik dezelfde werkwijze voor MP02–MP11 en verander het bestandsnummer.</p>
+<h3>Volgorde en pauzemomenten</h3>
+<p>MP01 → MP02 → MP03. Gebruik de Academy vervolgens minstens twee weken: tien leersessies en drie praktijkverslagen als voorgestelde doorgangspoort. Stuur bij als lessen of navigatie tegenvallen. MP04–MP09 volgen je leerbehoefte; ze hoeven niet allemaal gebouwd te zijn voordat je start. MP10 breidt oefening en begeleiding uit; MP11 integreert en verifieert het geheel.</p>
+<p>Een poort is een productbesluit op basis van gebruik, geen verplichte toestemming voor gewone lokale fixes. Een niet behaalde poort betekent: beperk de volgende bouwstap en verbeter de huidige leercyclus.</p>
+<h3>Als je weinig tijd hebt</h3>
+<ul>
+<li>20 minuten: 5 minuten ophalen, 5 minuten les, 10 minuten één praktijkstap.</li>
+<li>60 minuten: 15 minuten theorie, 10 minuten ophalen, 15 minuten oefenen, 20 minuten praktijk.</li>
+<li>Weekreview: 30 minuten, vervangt één gewone sessie.</li>
+</ul>
+<p>Een klantgesprek mag langer duren dan twintig minuten. Plan het als aparte sessie en compenseer op een andere dag. Een jaar van vijf uur per week is ongeveer 260 uur leren en praktijk; platformbouw komt daar binnen de afgesproken totale tijdsverdeling bij.</p>
+<h3>Bewaar je eigen bewijs</h3>
+<p>Persoonlijke gegevens komen later in browseropslag of een afzonderlijke privémap, nooit automatisch in Git. Gebruik voorlopig een kopie van een template buiten de repo. Voeg geen namen, opnamen, contracten of echte klanttranscripten aan het dossier toe.</p>
+<h3>Klaar voor uitvoering betekent</h3>
+<p>De plannen en criteria liggen vast genoeg om te bouwen. Het betekent niet dat de cursus volledig geschreven is, de markt is gevalideerd of de website al werkt.</p></article>
+<article id="doc-2"><div class="file">ROADMAP.md</div><h2>Roadmap: bouwen en leren</h2>
+<p><strong>Aanbeveling, geen leveringsbelofte.</strong> Bouwvolgorde en leerjaar zijn twee verschillende tijdlijnen. Eén MP kan meerdere werksessies duren; rond eerst kwaliteit af. De 52 weken geven studiethema&#x27;s aan en mogen langzamer of sneller worden gevolgd.</p>
+<h3>Bouwfasen</h3>
+<div class="table-wrap"><table>
+<tr><th>MP</th><th>Resultaat</th><th>Afhankelijkheid</th><th>Doorgangsbewijs</th></tr>
+<tr><td>01</td><td>Werkende foundation en eerste lescyclus</td><td>Dossier</td><td>Q01 volledig doorlopen, reload en backup werkend</td></tr>
+<tr><td>02</td><td>Contentengine, betrouwbare voortgang, skill tree, venturelog</td><td>01</td><td>Geen dubbele XP; import, opslagfouten en planning gecontroleerd</td></tr>
+<tr><td>03</td><td>Queen volledig: 12 lessen, 4 missies, examen</td><td>02</td><td>Bruikbaar salespad en eerste echte praktijkreview</td></tr>
+<tr><td>04</td><td>King: 12 lessen en Marketing Lab</td><td>03</td><td>Eén meetbaar acquisitie-experiment voorbereid</td></tr>
+<tr><td>05</td><td>Emperor: 15 lessen en Product Lab</td><td>03; 04 aanbevolen</td><td>Validatiebesluit met vooraf bepaalde criteria</td></tr>
+<tr><td>06</td><td>Financial: 18 lessen en Finance Lab</td><td>02; 05 aanbevolen</td><td>Rekencases en randgevallen correct</td></tr>
+<tr><td>07</td><td>Leverage: 18 lessen en systemenwerkplaats</td><td>03, 06</td><td>Eén proces met meetpunt en herstelprocedure</td></tr>
+<tr><td>08</td><td>Leadership: 24 lessen en besliscases</td><td>05, 07</td><td>Besluitmemo, premortem en evaluatie</td></tr>
+<tr><td>09</td><td>Capital: 24 lessen en allocatielab</td><td>06, 08</td><td>Alternatieven vergelijken met onzekerheid</td></tr>
+<tr><td>10</td><td>Simulaties, mentor en venture-integratie</td><td>03; relevante labs</td><td>Werkt zonder provider; AI alleen indien geconfigureerd</td></tr>
+<tr><td>11</td><td>Integratiejaar, cases, examens, eindproject, releasecontrole</td><td>04–10 voor volledige scope</td><td>Eerlijke contentdekking en complete gebruikersflow</td></tr>
+</table></div>
+<p>MP04–MP09 gebruiken dezelfde componenten en opslag. Zij mogen geen afzonderlijke applicaties of eigen voortgangssystemen introduceren. MP10 kan eerst alleen de salescontext uitbreiden; geef die beperkte dekking expliciet aan.</p>
+<h3>Aanbevolen eerste 90 dagen als leerpad</h3>
+<div class="table-wrap"><table>
+<tr><th>Dagen</th><th>Leerfocus</th><th>Praktijkbewijs</th><th>Bouwbeperking</th></tr>
+<tr><td>1–7</td><td>Q01 en kopercontext</td><td>Baseline, vragenlijst, eerste observatie</td><td>MP01 met kleine verticale doorsnede</td></tr>
+<tr><td>8–30</td><td>Queen</td><td>Richtdoel 10–30 gesprekken, afhankelijk van toegang; geanonimiseerde reflecties</td><td>MP02/03 gericht; geen AI-engine nodig</td></tr>
+<tr><td>31–60</td><td>King</td><td>Eén doelgroep, aanbod en gecontroleerd kanaalexperiment</td><td>MP04; pas wijzigen na meetperiode</td></tr>
+<tr><td>61–90</td><td>Emperor</td><td>Getoetste probleemhypothese en doorgaan/aanpassen/stoppen</td><td>MP05; geen nieuw product zonder bewijs</td></tr>
+</table></div>
+<p>Gespreks- en uitkomstdoelen zijn voorstellen. Kies een haalbaar doel bij de weekstart; lagere aantallen kunnen nog waardevol bewijs opleveren. Benader klanten zelf en met passende toestemming/context.</p>
+<h3>Gebruikspoorten</h3>
+<p>Na MP01: één volledige sessie zonder hulp uitvoerbaar. Na MP03: voorgesteld tien sessies en drie praktijkverslagen vóór verdere platformuitbreiding. Na MP05: expliciete beslissing op basis van bewijs, ook wanneer die beslissing stoppen is. Vóór AI: kan de gebruiker uitleggen welke oefenbeperking AI oplost? Vóór commerciële lancering: zijn er echte externe gebruikers en een gevalideerd aanbod?</p>
+<h3>Capaciteit en onderhoud</h3>
+<p>Eerste cyclus budgetteren als enkele gefocuste bouwsessies, niet als exacte urenbelofte. Volledige inhoud schrijven en controleren is substantieel werk; 156 complete lessen zijn een redactioneel traject. Houd een kleine gepubliceerde voorraad vóór je leertempo en vermijd alles vooraf perfect willen maken.</p>
+<p>Weekritme: leren/praktijk maximaal centraal, één korte review, platformwerk apart. Maandelijks: lessen met slechte feedback verbeteren, bronlinks nalopen en export/herstel testen als opslag verandert. Per kwartaal: doel, tijdsbesteding en nut van extra academies heroverwegen.</p>
+<h3>Backlog later</h3>
+<p>Multi-device sync, menselijke peerreview, meertaligheid, aanvullende scenario&#x27;s, offline caching en commerciële toegang alleen bij aangetoonde behoefte. Betalingen, marketplace, live CRM, automatische outreach en een autonome CEO-agent zijn geen onderdeel van dit plan.</p></article>
+<article id="doc-3"><div class="file">CURRICULUM.md</div><h2>Curriculum — 52 weken</h2>
+<p><strong>Productie- en studieplan.</strong> Eén originele les is volledig uitgewerkt: <a href="#doc-22">Q01</a>. De overige lesbriefs zijn inhoudsopdrachten. Het machineleesbare plan staat in <span title="Bestand in het downloadpakket">weeks.json</span>; het leesbare weekoverzicht in <a href="#doc-21">WEEKS.md</a>.</p>
+<h3>Zeven academies</h3>
+<div class="table-wrap"><table>
+<tr><th>Weken</th><th>Academy</th><th>Competentie</th><th>Geplande lessen</th><th>Eindbewijs</th></tr>
+<tr><td>1–4</td><td>Queen</td><td>Kopers begrijpen en eerlijke verkoopgesprekken voeren</td><td>12</td><td>Gespreksverslag, aanbod en volgende stap</td></tr>
+<tr><td>5–8</td><td>King</td><td>Doelgroep, boodschap en distributie verbinden</td><td>12</td><td>Meetbaar acquisitie-experiment</td></tr>
+<tr><td>9–13</td><td>Emperor</td><td>Probleem, product en betalingsbereidheid onderzoeken</td><td>15</td><td>Validatiebesluit met bewijs</td></tr>
+<tr><td>14–19</td><td>Financial</td><td>Winst, cash en onzekerheid beoordelen</td><td>18</td><td>Economisch model met scenario&#x27;s</td></tr>
+<tr><td>20–25</td><td>Leverage</td><td>Werk betrouwbaar organiseren en verbeteren</td><td>18</td><td>Proces, meetpunt, controle en herstel</td></tr>
+<tr><td>26–33</td><td>Leadership</td><td>Keuzes en samenwerking structureren</td><td>24</td><td>Besluitmemo en teamafspraken</td></tr>
+<tr><td>34–41</td><td>Capital</td><td>Middelen afwegen tussen alternatieven</td><td>24</td><td>Allocatiememo met risico en opportuniteitskosten</td></tr>
+<tr><td>42–48</td><td>Integratie</td><td>Vaardigheden combineren in onbekende cases</td><td>21</td><td>Zeven besluitcases</td></tr>
+<tr><td>49–52</td><td>Eindproject</td><td>Onderbouwd handelen met één eigen venture</td><td>12</td><td>Portfolio en verdediging</td></tr>
+</table></div>
+<p>Totaal: 156 lesbriefs, 52 weekmissies; aantallen zijn plandoelen. Zeven academies bevatten samen 123 lessen, integratie/eindproject 33. De laatste elf weken voegen geen nieuwe koninklijke rangcategorie toe.</p>
+<h3>Weekpatroon</h3>
+<ul>
+<li>Dag 1: les A, ophalen en begin praktijkactie.</li>
+<li>Dag 2: les B, voorbeeld uitwerken en terugblik op A.</li>
+<li>Dag 3: scenario, echte observatie of gesprek.</li>
+<li>Dag 4: les C en mission-uitwerking.</li>
+<li>Dag 5: herhaling, bewijs indienen en weekreview.</li>
+</ul>
+<p>Circa vijf uur leren/oefenen/praktijk per week. Een langere missie vervangt een theorieblok. Startniveau wordt eerst met een korte diagnose en een onbekende case onderzocht; er zijn nog geen persoonlijke vaardigheidsscores.</p>
+<h3>Doorlopende onderwerpen</h3>
+<p>Ethische verkoop, klantenservice, onderhoud, onzekerheid, financiële gevolgen, communicatie en bronkritiek. Geen exploitatie van klanten of werknemers als vaardigheid. Elke academy laat zien wanneer een aantrekkelijk idee toch moet worden afgewezen.</p>
+<h3>Adaptatie</h3>
+<p>Een ervaren gebruiker mag basislessen raadplegen en via een nieuwe case aantonen wat hij beheerst. Herhaal zwakke concepten. Academies zijn geen harde lineaire rangorde: een eenvoudige cashflowles kan eerder nuttig zijn dan een geavanceerde marketingles. Behoud de focusventure zodat theorie niet steeds naar een nieuw bedrijfsplan verschuift.</p></article>
+<article id="doc-4"><div class="file">docs/90-DAY-ACTION-PLAN.md</div><h2>Eerste 90 dagen — praktische invulling</h2>
+<p><strong>Aanbevolen startplan.</strong> Pas aantallen aan je klanttoegang en weektijd aan. Dit zijn geen reeds behaalde resultaten. Voer geen outreach automatisch uit; jij kiest en benadert gesprekspartners zelf.</p>
+<div class="table-wrap"><table>
+<tr><th>Week</th><th>Leerfocus</th><th>Praktijkactie</th><th>Gewenst werkstuk</th></tr>
+<tr><td>1</td><td>Kopercontext</td><td>Kies één venture; bereid twee gesprekken voor, voer indien mogelijk één uit</td><td>Baseline en geanonimiseerd verslag</td></tr>
+<tr><td>2</td><td>Probleem en impact</td><td>Onderzoek recent gedrag en huidig alternatief bij enkele relevante mensen</td><td>Probleemkaart met feiten versus aannames</td></tr>
+<tr><td>3</td><td>Aanbod en bezwaren</td><td>Herschrijf één aanbod en oefen drie bezwaren</td><td>Aanbod met onderbouwde claim en grenzen</td></tr>
+<tr><td>4</td><td>Volgende stap en relatie</td><td>Bespreek een passende proef of accepteer een duidelijke afwijzing</td><td>Gespreksreview en besluit over doelgroep/probleem</td></tr>
+<tr><td>5</td><td>Positionering</td><td>Kies één segment en vergelijk bestaande alternatieven</td><td>Positioneringsblad</td></tr>
+<tr><td>6</td><td>Copy en bewijs</td><td>Schrijf drie boodschapvarianten; bespreek wat geloofwaardig/onduidelijk is</td><td>Copyblad met claimcontrole</td></tr>
+<tr><td>7</td><td>Kanaal en distributie</td><td>Kies één haalbaar kanaal op basis van doelgroepgedrag</td><td>Experimentplan met periode en noemers</td></tr>
+<tr><td>8</td><td>Meting en leren</td><td>Evalueer de proef na de afgesproken periode</td><td>Resultaatlog en één vervolgkeuze</td></tr>
+<tr><td>9</td><td>Probleemonderzoek</td><td>Zoek tegenbewijs voor de centrale probleemhypothese</td><td>Observaties plus alternatieve verklaring</td></tr>
+<tr><td>10</td><td>Waarde en veranderkosten</td><td>Onderzoek waarom iemand wel/niet zou wisselen</td><td>Waardekaart inclusief huidige oplossing</td></tr>
+<tr><td>11</td><td>MVP en experiment</td><td>Test de riskantste aanname met zo weinig mogelijk bouwtijd</td><td>Vooraf vastgelegde besliscriteria</td></tr>
+<tr><td>12</td><td>Prijs en betalingsgedrag</td><td>Onderzoek een concreet proefaanbod zonder fictieve toezeggingen</td><td>Pricinghypothese en werkelijke respons</td></tr>
+<tr><td>13</td><td>Gebruik en validatie</td><td>Breng bewijs samen; maak financiële mini-check</td><td>Doorgaan-, aanpassen- of stopmemo</td></tr>
+</table></div>
+<h3>Voorlopige meetkaart</h3>
+<p>Wekelijks: werkelijke sessies, praktijkacties, waargenomen patronen, gewijzigde aannames en één besluit. Een mogelijk richtdoel is 10–30 gesprekken in de eerste maand, maar kies een realistisch aantal en noteer wie relevant is; aantallen op zich zijn geen kwaliteitsbewijs. Oefengesprekken tellen apart.</p>
+<p>Zakelijke uitkomsten zoals afgesproken proeven, betalingen en gebruik alleen registreren als ze werkelijk bestaan, met periode en definitie. Geen eerste betalende klant als gegarandeerd dag-30-resultaat.</p>
+<h3>Platformwerk</h3>
+<p>Gebruik MP01–MP03 voor het eerste salespad, MP04 wanneer marketingwerk aan de beurt is en MP05 voor validatie. Als bouwen het klantwerk verdringt, gebruik de Markdownlessen en werkbladen en stel features uit. De opleiding kan voortgaan terwijl de software nog groeit.</p></article>
+<article id="doc-5"><div class="file">docs/research/RESEARCH.md</div><h2>Onderzoek en productadvies</h2>
+<h3>Besluit</h3>
+<p><strong>Aanbeveling:</strong> een persoonlijke Academy met een kleine website en een eigen praktijklogboek. Begin met verkoopgesprekken en een werkend lespad. Gebruik bestaande externe opleidingen als verdieping. Stel een commerciële leerplatformlancering uit tot er bewijs is dat deze eigen aanpak helpt.</p>
+<h3>Herkomst en grenzen</h3>
+<p><strong>Geverifieerd feit:</strong> de begripskoppeling Queen/sales, King/marketing en Emperor/product staat in het onderzochte transcript, rond minuut 29. <a href="#doc-6">S01–S02</a> maken onderscheid tussen de officiële afleveringpagina en de secundaire transcriptie. We hebben de audio niet beluisterd en claimen niet de allereerste uitleg te hebben gevonden.</p>
+<p><strong>Aanbeveling:</strong> gebruik de koninklijke termen als herkenbare navigatie. Voeg Finance, Leverage, Leadership en Capital toe als eigen leerdomeinen. Presenteer ze als verschillende competenties die elkaar ondersteunen; productontwikkeling is niet voor elke ondernemer de beste eerstvolgende stap. Onderhoud, klantenservice en uitvoering lopen door alle domeinen heen.</p>
+<h3>Wat bestaande alternatieven bieden</h3>
+<p>Een gerichte deskresearch, geen volledige marktstudie of onafhankelijke cursusreview. Bronnen zijn de eigen productpagina&#x27;s; ervaringen en resultaten zijn niet getest.</p>
+<div class="table-wrap"><table>
+<tr><th>Alternatief</th><th>Geobserveerd aanbod</th><th>Relevantie voor onze keuze</th></tr>
+<tr><td><a href="https://www.startupschool.org/" rel="noreferrer">YC Startup School</a></td><td>Startupvorming en voortgang</td><td>Gebruik als externe verdieping; houd eigen praktijkdoel centraal.</td></tr>
+<tr><td><a href="https://academy.hubspot.com/courses/inbound-sales" rel="noreferrer">HubSpot Academy</a></td><td>Salesonderwijs en toetsing</td><td>Vermijd het opnieuw schrijven van alle basistheorie; voeg eigen gesprekken en reflectie toe.</td></tr>
+<tr><td><a href="https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/" rel="noreferrer">MIT OCW</a></td><td>Ondernemingsonderwijs met opdrachten</td><td>Neem de opdrachtgedachte mee; schrijf eigen cases.</td></tr>
+<tr><td><a href="https://www.coursera.org/courseraplus" rel="noreferrer">Coursera</a></td><td>Veel vakgebieden en leerpaden</td><td>Breedte alleen is geen onderscheidend voordeel.</td></tr>
+<tr><td><a href="https://maven.com/" rel="noreferrer">Maven</a></td><td>Expertcursussen, ook live</td><td>Menselijke feedback is een alternatief voor een steeds grotere AI-mentor.</td></tr>
+</table></div>
+<p><strong>Hypothese:</strong> waarde zit voor deze gebruiker in Nederlandstalige uitleg, eigen venturecontext, gerichte oefeningen en zichtbaar praktijkbewijs. Niet aangetoond dat dit ontbreekt bij alle andere aanbieders. Geen TAM/SAM/SOM of omzetprojectie berekend: voor een persoonlijk hulpmiddel zou dat nu schijnnauwkeurigheid zijn.</p>
+<h3>Leren: wat kunnen we verdedigen?</h3>
+<p><strong>Geverifieerd feit:</strong> de geopende studie van Karpicke &amp; Bauernschmidt onderzocht gespreid ophalen in een geheugentaak. <a href="https://learninglab.psych.purdue.edu/downloads/2011/2011_Karpicke_Bauernschmidt_JEPLMC.pdf" rel="noreferrer">Studie</a>. Ze onderbouwt geen beloften over ondernemerssucces.</p>
+<p><strong>Aanbeveling:</strong> korte uitleg → antwoord uit geheugen → feedback → nieuwe situatie → echte praktijk. Een eenvoudig herhaalschema van 1, 3, 7 en 14 dagen is een begininstelling, geen wetenschappelijk bewezen optimaal schema. Meet of het haalbaar is en laat gebruikers een achterstand rustig hervatten.</p>
+<h3>Onderzoeksvragen voor de eerste maand</h3>
+<div class="table-wrap"><table>
+<tr><th>Hypothese</th><th>Test</th><th>Voorlopige beslisregel</th></tr>
+<tr><td>De site maakt de volgende stap duidelijk</td><td>Vijf sessies observeren; tijd tot starten noteren</td><td>Kan gebruiker binnen 60 seconden de bedoelde les/oefening vinden?</td></tr>
+<tr><td>Lessen leiden tot toepassing</td><td>Tien sessies, drie praktijkverslagen</td><td>Minstens één eigen aanname onderbouwd aangepast; anders curriculum/feedback verbeteren.</td></tr>
+<tr><td>Scenario&#x27;s helpen gesprekken voorbereiden</td><td>Zelfde rubric vóór en na oefenen, twee verschillende cases</td><td>Verbetering concreet aan tekst/gedrag koppelen; geen causale claim op basis van één gebruiker.</td></tr>
+<tr><td>Een brede skill tree motiveert</td><td>Weekreview na twee weken</td><td>Als hij afleidt, tonen als eenvoudige lijst en de focus vernauwen.</td></tr>
+<tr><td>Er is externe productvraag</td><td>Later vijf verkennende interviews buiten vriendenkring</td><td>Geen SaaS bouwen op complimenten; zoek bestaand gedrag, alternatieven en bereidheid tot een concrete proef.</td></tr>
+</table></div>
+<p>Alle drempels zijn <strong>aanbevolen productregels</strong>, geen statistische bewijsgrenzen.</p>
+<h3>Goedkope alternatieven en stopcriteria</h3>
+<ul>
+<li>Alleen een Markdown-map plus werkbladen: snelste start, beperkt gebruiksgemak.</li>
+<li>Externe cursus plus eigen logboek: inhoudelijk sterk alternatief, minder integratie.</li>
+<li>Kleine eigen leersite: gekozen omdat voortgang, scenarios en venturecontext nuttig lijken.</li>
+<li>Direct volledige SaaS bouwen: hoge onderhoudslast vóór bewezen nut; bewaar als latere optie.</li>
+</ul>
+<p>Na twee weken zonder echt oefenen: stop nieuwe features en gebruik de bestaande les plus werkbladen. Na vier weken gebruiksproblemen: vereenvoudig. Een mislukte marktproef is bruikbaar bewijs, geen reden om scores kunstmatig hoger te maken.</p>
+<h3>Nog te onderzoeken</h3>
+<p>Actuele bronnen voor ieder nieuw lesonderwerp, beoogde gebruikers buiten jezelf, naam/merk, menselijke review van financiële inhoud en feedbackkwaliteit. De persoonlijke planningscase in dit dossier is geen gevalideerde zakelijke investeringscase.</p></article>
+<article id="doc-6"><div class="file">docs/research/SOURCES.md</div><h2>Bronnenregister</h2>
+<p>Gecontroleerd op 3 december 2026 via webzoekopdrachten en geopende pagina&#x27;s; de oorspronkelijke podcastpagina&#x27;s daarnaast via Firecrawl. Geen boeken of volledige commerciële cursussen overgenomen. Samenvattingen zijn kort en origineel. Een gevonden bron bewijst niet de effectiviteit van onze Academy.</p>
+<div class="table-wrap"><table>
+<tr><th>ID</th><th>Bron en type</th><th>Gecontroleerde inhoud</th><th>Beperking / gebruik</th></tr>
+<tr><td>S01</td><td><a href="https://www.russellbrunson.com/blog/curiosity-copy-and-fast-execution-marketing-lessons-from-tai-lopez-marketing-ep-56" rel="noreferrer">Russell Brunson, afleveringpagina</a>, primaire publicatie</td><td>Aflevering met Tai Lopez en ingebedde speler gevonden.</td><td>Geen audio beluisterd; pagina dateert 22 september 2025, transcript vermeldt 28 juli 2025. Publicatiedatum niet gelijkstellen aan opnamedatum.</td></tr>
+<tr><td>S02</td><td><a href="https://podscripts.co/podcasts/the-russell-brunson-show/curiosity-copy-and-fast-execution-marketing-lessons-from-tai-lopez-marketing-ep-56" rel="noreferrer">Podscripts-transcript</a>, secundaire transcriptie</td><td>Rond 28:51–30:25: Emperor producten die de wereld wil; King marketing; Queen sales.</td><td>Toeschrijving bevestigd in transcript, geen eerste ontstaan of wetenschappelijke rangorde bewezen. Transcript kan fouten bevatten. Gebruik alleen deze begripskoppeling; overige biografische en inkomensclaims niet overnemen.</td></tr>
+<tr><td>S03</td><td><a href="https://www.startupschool.org/" rel="noreferrer">YC Startup School</a>, primaire aanbieder</td><td>Gratis startupcursus; MVP, groei, teams en wekelijkse voortgang komen op de pagina voor.</td><td>Inspiratie voor compacte leercyclus en uitvoering. Geen partnerschap of YC-erkenning.</td></tr>
+<tr><td>S04</td><td><a href="https://academy.hubspot.com/courses/inbound-sales" rel="noreferrer">HubSpot Academy Inbound Sales</a>, primaire aanbieder</td><td>Gratis cursus met doelgroepen, prospectkeuze, gesprekken en presentaties.</td><td>Salesreferentie met commerciële invalshoek. Onze toetsen geven geen HubSpot-certificering.</td></tr>
+<tr><td>S05</td><td><a href="https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/" rel="noreferrer">MIT OCW New Enterprises</a>, primaire cursuspagina</td><td>Ondernemingskansen analyseren en een onderneming uitwerken; opdrachten beschikbaar.</td><td>Lesjaar 2013; niet gebruiken als bewijs voor actuele kanalen of AI-tools. Extern linken, geen cursus klonen.</td></tr>
+<tr><td>S06</td><td><a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcastcfonline.htm" rel="noreferrer">Damodaran Corporate Finance Online</a>, primaire docent</td><td>Corporate finance-webcasts met slides en oefentoetsen.</td><td>Conceptuele verdieping voor Finance/Capital. Marktdata en aannames per case dateren; geen persoonlijk beleggingsadvies.</td></tr>
+<tr><td>S07</td><td><a href="https://learninglab.psych.purdue.edu/downloads/2011/2011_Karpicke_Bauernschmidt_JEPLMC.pdf" rel="noreferrer">Karpicke &amp; Bauernschmidt (2011)</a>, primaire experimentele studie</td><td>Gespreid ophalen ondersteunt retentie in de onderzochte geheugentaak; geen intrinsieke winnaar tussen geteste relatieve schema&#x27;s.</td><td>Onderzoek naar geheugen, geen direct bewijs van betere verkoop of ondernemersinkomen. Onze intervallen blijven productkeuzes.</td></tr>
+<tr><td>S08</td><td><a href="https://www.coursera.org/courseraplus" rel="noreferrer">Coursera Plus</a>, primaire productpagina</td><td>Breed zelfgestuurd cursusaanbod en certificaten.</td><td>Momentopname; geen prijzen vastgelegd of onafhankelijke kwaliteitsvergelijking uitgevoerd.</td></tr>
+<tr><td>S09</td><td><a href="https://maven.com/" rel="noreferrer">Maven</a>, primaire productpagina</td><td>Expertcursussen in onder meer marketing, product en leiderschap; live cursussen zichtbaar.</td><td>Momentopname; geen volledige cursuservaring getest.</td></tr>
+<tr><td>S10</td><td><a href="https://nextjs.org/docs/app/guides/static-exports" rel="noreferrer">Next.js static exports</a>, officiële technische documentatie via Context7</td><td>Browser-API&#x27;s pas in browser gebruiken; static export ondersteunt geen serverafhankelijke features.</td><td>Context7 gaf canary-bronfragmenten; bij uitvoering stabiele versie vastleggen en opnieuw controleren.</td></tr>
+<tr><td>S11</td><td><a href="https://nextjs.org/docs/app/api-reference/functions/generate-static-params" rel="noreferrer">Next.js generateStaticParams</a>, officiële technische documentatie via Context7</td><td>Parameters voor bekende dynamische routes tijdens build genereren.</td><td>API/config hangt samen met gekozen versie. Geen API uit canary blind kopiëren.</td></tr>
+<tr><td>S12</td><td><a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API" rel="noreferrer">MDN Web Storage API</a>, technische referentie</td><td>Opslag per origin; localStorage is synchroon en blijft normaal over sessies bestaan.</td><td>Opslag is geen backup en geen encryptie. Browserinstellingen en limieten blijven relevant.</td></tr>
+<tr><td>S13</td><td><a href="https://www.w3.org/TR/WCAG22/" rel="noreferrer">W3C WCAG 2.2</a>, primaire standaard</td><td>Toetsbare toegankelijkheidscriteria voor webinterfaces.</td><td>AA is ontwerp- en testdoel; geen conformiteitsclaim zonder volledige audit.</td></tr>
+</table></div>
+<h3>Niet als geverifieerd presenteren</h3>
+<ul>
+<li>Een afzonderlijke Commercive Podcast-bron voor hetzelfde model is hier niet geverifieerd.</li>
+<li>De naam Royal Skills Academy is niet als vrij merk of beschikbare domeinnaam gecontroleerd.</li>
+<li>We kennen geen omzet, retentie, klantenbestand of bewezen vraag voor Reviewell, SOLRIO, QDocs/Etsy of Shatterpath uit deze opdracht.</li>
+<li>Marktgrootte, betalingsbereidheid voor deze Academy en transfer van AI-oefeningen naar echte sales zijn onbekend.</li>
+<li>Boeken zoals SPIN Selling, The Mom Test, Influence, The Outsiders en de Hormozi-boeken zijn kandidaten voor een latere leeslijst. Geen volledige teksten onderzocht; geen boekgebonden claims aan ontlenen zonder controle.</li>
+</ul>
+<h3>Onderhoud</h3>
+<p>Voor elke nieuwe bron: ID, auteur/organisatie, titel, URL, datum gecontroleerd, primaire/secundaire bron, ondersteunde claim, beperking, hergebruikbeleid. Controleer actuele kanaal-, platform- en financiële data vóór publicatie. Bewaar geen volledige gescrapete teksten in de publieke repository. De genegeerde <code>.firecrawl/</code>-cache is lokaal onderzoeksmateriaal, geen vrij te publiceren cursusinhoud.</p></article>
+<article id="doc-7"><div class="file">docs/PRODUCT.md</div><h2>Productbrief</h2>
+<p><strong>Status: aanbeveling en specificatie.</strong> Geen huidige gebruikersmetingen.</p>
+<h3>Probleem en beoogde verandering</h3>
+<p>Een technisch vaardige maker kan veel bouwen en tegelijk weinig oefenen met klanten, distributie en zakelijke afwegingen. De Academy moet het makkelijker maken om één zakelijk probleem te onderzoeken, gericht te oefenen en wekelijks bewijs van beter handelen vast te leggen.</p>
+<p>Eerste doelgroep: één Nederlandstalige maker/ondernemer. Startcase: één zelfgekozen bestaande onderneming. Extra doelgroepen worden pas na interviews toegevoegd.</p>
+<h3>Succes</h3>
+<p>Primair: aantal weken met een beargumenteerde, op praktijkbewijs gebaseerde beslissing. Secundair: geoefende gesprekken, kwaliteit van antwoorden op nieuwe cases, terugkeer na een week en herhaalde kennistest. Omzet, afspraken, betalende klanten en retentie kunnen apart vrijwillig worden geregistreerd. Onbekend is geen nul en fictief is geen echt resultaat.</p>
+<h3>MVP: MP01–MP03</h3>
+<div class="table-wrap"><table>
+<tr><th>Prioriteit</th><th>Functie</th><th>Klaar wanneer</th></tr>
+<tr><td>Must</td><td>Vandaag-scherm</td><td>Eén volgende leeractie, gekozen venture en lokale status zichtbaar.</td></tr>
+<tr><td>Must</td><td>Academy-overzicht</td><td>Zeven domeinen met eerlijke beschikbaarheidsstatus.</td></tr>
+<tr><td>Must</td><td>Lespad</td><td>Eerste les → quiz → oefening → reflectie werkt vanaf MP01.</td></tr>
+<tr><td>Must</td><td>Queen-inhoud</td><td>Twaalf originele lessen, vier weekmissies, één praktijkexamen bij MP03.</td></tr>
+<tr><td>Must</td><td>Lokale voortgang</td><td>Vernieuwen bewaart resultaten, export/import werkt, foutieve data beschadigt niets.</td></tr>
+<tr><td>Must</td><td>Toegankelijk navigeren</td><td>Desktop en mobiel; toetsenbordroute uitvoerbaar.</td></tr>
+<tr><td>Should</td><td>Herhaalwachtrij</td><td>Zwakke/verschuldigde concepten eerst vanaf MP02.</td></tr>
+<tr><td>Should</td><td>Venturewerkblad</td><td>Eén project kiezen, praktijkbewijs en review vanaf MP02.</td></tr>
+<tr><td>Later</td><td>Vrije AI-rollenspellen</td><td>Alleen serverarchitectuur en budget beschikbaar; MP10 optioneel.</td></tr>
+<tr><td>Later</td><td>Accounts, sync, betalingen</td><td>Alleen na apart productbesluit.</td></tr>
+</table></div>
+<p>Geen social feed, marketplace, live CRM-koppelingen of complexe RPG-economie in de eerste versie.</p>
+<h3>Gebruikersverhalen</h3>
+<ol>
+<li>Als lerende wil ik na openen weten welke ene actie ik vandaag kan doen.</li>
+<li>Na een les wil ik een vraag beantwoorden zonder de oplossing direct te zien.</li>
+<li>Na een verkeerde keuze wil ik zien waarom en een nieuwe poging kunnen doen.</li>
+<li>Ik wil een echte praktijkactie vastleggen zonder klantgegevens te hoeven uploaden.</li>
+<li>Ik wil zien wat ik gelezen, getoetst, geoefend en toegepast heb als afzonderlijke statussen.</li>
+<li>Ik wil mijn voortgang terugkrijgen na herladen en een backup kunnen downloaden.</li>
+<li>Ik wil geplande onderdelen kunnen bekijken zonder een werkende cursus te verwachten.</li>
+</ol>
+<h3>Acceptatiescenario voor de MVP</h3>
+<p>Nieuwe bezoeker → kiest Reviewell als context zonder bedrijfsclaims → start Q01 → leest → beantwoordt quiz → ziet feedback → speelt keuzeoefening → schrijft praktijkvoornemen → slaat op → herlaadt → ziet dezelfde voortgang → exporteert → importeert in lege testcontext → behoudt voortgang en unieke XP.</p>
+<h3>Meetdiscipline</h3>
+<p>De site verzamelt standaard geen externe analytics. Lokale events dienen alleen voortgang; geen trackingpixel. Praktijkbewijs telt als zelfgerapporteerd tot iemand het beoordeelt. Drie verslagen zijn geen gevalideerde commerciële strategie.</p></article>
+<article id="doc-8"><div class="file">docs/ARCHITECTURE.md</div><h2>Architectuur en beslisnotities</h2>
+<p><strong>Aanbeveling.</strong> Controleer definitieve libraryversies tijdens MP01; pin een samenhangende stabiele set en commit een lockfile. Geen <code>latest</code> in blijvende scripts.</p>
+<h3>Keuze</h3>
+<p>Next.js App Router, TypeScript strict, Tailwind voor styling, lokale vertrouwde Markdown-inhoud met JSON-metadata. React-state alleen waar interactie nodig is. Geen database, login, CMS of AI-runtime vereist voor de MVP. JSON-validatie via één gekozen schema-oplossing; vermijd parallelle eigen validators en libraries voor hetzelfde doel.</p>
+<p>Markdown met expliciete widgets is de eerste keuze; voeg MDX pas toe als gewone Markdown het niet toelaat. Hierdoor wordt content niet vanzelf uitvoerbare code. Als MDX later nodig blijkt, alleen compile-time vertrouwde repositoryinhoud verwerken.</p>
+<h3>Voorgestelde structuur na MP01–MP02</h3>
+<pre><code>
+app/                    routes, layouts, error/empty states
+
+components/             lesson, quiz, scenario, progress, common
+
+lib/content/            registry, validation, trusted markdown loader
+
+lib/progress/           storage adapter, reducer, migrations, export/import
+
+lib/domain/             scoring, scheduling, calculators
+
+content/academies/      7 academies, modules, lessonbestanden
+
+content/assessments/     vragen, rubrics, antwoordverklaringen
+
+content/scenarios/      scenario&#x27;s en toestandsdiagrammen
+
+content/cases/          fictieve en brononderbouwde cases
+
+tests/                  betekenisvolle domein- en gebruikstests
+
+curriculum/             voorbereidingsles en 52-wekenplan blijven bewaard
+
+docs/                   specificaties en onderzoek
+
+</code></pre>
+<p>Dit is een doelstructuur, niet een verklaring dat de directories al appcode bevatten. <code>curriculum/weeks.json</code> blijft de jaarplanning; runtimecontent mag alleen gepubliceerde lessen tonen.</p>
+<h3>Scheiding van verantwoordelijkheden</h3>
+<ul>
+<li>Vertrouwde content wordt bij build geladen en gevalideerd; pagina&#x27;s kennen geen losse hardcoded scorelogica.</li>
+<li>Browserinteractie gebruikt een kleine Client Component-grens rond quizzen, notities en voortgang.</li>
+<li>De storageadapter is vervangbaar zonder curriculum te wijzigen.</li>
+<li>Domeinfuncties voor XP, planning en rekenen zijn puur en los van UI testbaar.</li>
+<li>Samengestelde dashboardwaarden worden uit events afgeleid; geen dubbel opgeslagen totalen als waarheid.</li>
+</ul>
+<h3>Opslag en hydration</h3>
+<p>Na mount lokale data laden en pas daarna schrijven. Een expliciete loading/ready/error-status voorkomt dat lege beginstate de echte voortgang overschrijft. Initial HTML toont een neutrale laadstatus, geen verzonnen scores.</p>
+<p>localStorage alleen voor kleine tekstgegevens en events. Quota-, toegangs- en parsefouten geven een begrijpelijke melding en waar mogelijk export van de huidige in-memory data. Geen upload van audio, screenshots of bijlagen. Import maximaal 1 MB als beginlimiet; limiet via constante en duidelijke foutmelding.</p>
+<h3>Hostingkeuze</h3>
+<p>MVP: static export als alle routes en inhoud tijdens build bekend zijn. Maak voor dynamische contentroutes alle parameters vooraf beschikbaar; onbekende IDs geven een nette 404. Bij MP10 met server-AI moet static-only hosting worden heroverwogen. Ondersteun servercalls nooit via een geheime sleutel in de browser. Zie <a href="https://nextjs.org/docs/app/guides/static-exports" rel="noreferrer">Next.js static exports</a> en <a href="https://nextjs.org/docs/app/api-reference/functions/generate-static-params" rel="noreferrer">generateStaticParams</a>. Documentatie is via Context7 opgehaald op 3 december 2026; canaryfragmenten vereisen versiecontrole bij uitvoering.</p>
+<p>Geen service worker in MVP: lokaal opgeslagen voortgang betekent nog niet dat de site volledig offline beschikbaar is. Voeg offline caching alleen toe na een gemeten behoefte en een cache-updatebeleid.</p>
+<h3>Evolutie</h3>
+<ol>
+<li>MVP: statische inhoud + lokale data.</li>
+<li>Meer gebruik: uitgebreidere content en dezelfde opslaginterface.</li>
+<li>Optionele AI: serverendpoint + rate limits + budget + gevalideerde provideradapter; nog steeds bruikbaar zonder AI.</li>
+<li>Sync: accountmodel, ownership en migratieplan als aparte change. Geen Supabase-tabellen vooruit bouwen.</li>
+</ol>
+<h3>Afweging</h3>
+<p>Een eenvoudige React-app zou ook voldoen. Next.js sluit aan bij het eerdere voorstel en biedt een groeipad; de extra servermogelijkheden rechtvaardigen geen vroege cloudinfrastructuur. Houd afhankelijkheden en bundles klein, ook als het framework meer kan.</p></article>
+<article id="doc-9"><div class="file">docs/DESIGN.md</div><h2>UX en visuele richting</h2>
+<p><strong>Aanbeveling:</strong> een rustige persoonlijke studiewerkplek met navy, warm papier en bescheiden goudaccenten. Goud dient als accent, niet als kleine slecht leesbare tekst. De koninklijke metafoor blijft licht; inhoud en volgende actie domineren.</p>
+<h3>Informatiearchitectuur</h3>
+<div class="table-wrap"><table>
+<tr><th>Route</th><th>Hoofdtaak</th><th>Eerste MP</th></tr>
+<tr><td><code>/</code></td><td>Vandaag en verder leren</td><td>01</td></tr>
+<tr><td><code>/academies</code></td><td>Zeven domeinen en status</td><td>01</td></tr>
+<tr><td><code>/academies/[academyId]</code></td><td>Modules en lessen</td><td>01</td></tr>
+<tr><td><code>/learn/[lessonId]</code></td><td>Leren, quiz, reflectie</td><td>01</td></tr>
+<tr><td><code>/practice/[scenarioId]</code></td><td>Keuzeoefening</td><td>01</td></tr>
+<tr><td><code>/progress</code></td><td>Voortgang en later skill tree</td><td>02</td></tr>
+<tr><td><code>/ventures</code></td><td>Focusventure en praktijkverslagen</td><td>02</td></tr>
+<tr><td><code>/settings</code></td><td>Export, import en lokale opslag</td><td>01</td></tr>
+<tr><td><code>/sources</code></td><td>Herkomst en bronverwijzingen</td><td>01</td></tr>
+<tr><td><code>/labs/marketing</code>, <code>/labs/product</code>, <code>/labs/finance</code></td><td>Toepassen en rekenen</td><td>04, 05, 06</td></tr>
+<tr><td><code>/cases</code>, <code>/exams</code>, <code>/vault</code></td><td>Cases, examens, begrippen</td><td>11</td></tr>
+<tr><td><code>/mentor</code></td><td>Optionele begeleiding met eerlijke modus</td><td>10</td></tr>
+</table></div>
+<p>Alleen gebouwde routes komen in de hoofdnav. Een geplande route wordt als tekst met status getoond, zonder kapotte knop.</p>
+<h3>Vandaag-scherm</h3>
+<p>Desktop: smalle navigatiekolom, hoofdvlak met begroeting en weekfocus, één opvallende knop &#x27;Verder met …&#x27;, eronder herhaling en weekmissie. Rechterkolom uitsluitend als die de leertaak helpt. Mobiel: compacte kop, uitklapmenu, volgende actie bovenaan. Geen zeven even grote knoppen die met elkaar concurreren.</p>
+<p>Les: rustige leesbreedte 65–75 tekens, zichtbare schatting van lestijd, leerdoel, voorbeeld, oefenvraag en bronnen. Antwoordverklaring verschijnt na antwoord. Vorige/volgende les blijft eenvoudig. Een les is beschikbaar om te raadplegen, ook als een aanbevolen voorwaarde nog ontbreekt.</p>
+<h3>Componenten en toestanden</h3>
+<ul>
+<li>AcademyCard: titel, competentie, beschikbare lessen, geplande omvang en status apart.</li>
+<li>LessonHeader: doel, duur en voortgang; geen score voordat er een poging is.</li>
+<li>Quiz: radiogroep, label, bevestigen, uitleg, opnieuw proberen.</li>
+<li>EvidenceEditor: context, observatie, interpretatie, volgende stap, bewaarmelding.</li>
+<li>ProgressPanel: kennis/oefening/praktijk gescheiden; ontbrekende meting heet &#x27;nog niet beoordeeld&#x27;.</li>
+<li>ImportDialog: validatie → preview → bewuste vervanging → resultaat. Geen stille overschrijving.</li>
+<li>ScenarioPanel: rol, doel, context, keuzes, feedback en reset.</li>
+<li>EmptyState: wat ontbreekt en een uitvoerbare eerste actie.</li>
+<li>StorageError: lokale beperking + exportmogelijkheid, geen valse melding &#x27;opgeslagen&#x27;.</li>
+</ul>
+<h3>Ontwerptokens als startpunt</h3>
+<p>Navy <code>#102033</code>, papier <code>#F7F5EF</code>, tekst <code>#172334</code>, goud <code>#B28A39</code>, rand <code>#D8DDE3</code>. Toets combinaties in de echte UI. Licht leesthema eerst; donker thema later. Lokaal aanwezige/system fonts, één duidelijke tekstfamilie, eventueel een ingetogen serif voor koppen. Spacing op 4/8px-ritme, consistente radius en één knophiërarchie.</p>
+<h3>Toegankelijkheid en responsiviteit</h3>
+<p>Doel: WCAG 2.2 AA zonder vooraf conformiteit te claimen. Richtwaarde 4.5:1 voor gewone tekst en 3:1 voor grote tekst; test toepasselijke componentcriteria apart. Zichtbare focus, skiplink, semantische landmarks, labels, statusberichten en fouten in tekst. Kleur is nooit de enige statusdrager. Klikdoelen bij voorkeur 44px, geen verplichte hover, geen slepen als enige bediening. Reduced motion respecteren, geen streakverliesanimaties of strafmechaniek.</p>
+<p>Controleer minimaal 360px, 768px en 1440px. Geen horizontale scroll voor gewone lesinhoud. Tabellen krijgen een begrijpelijke mobiele weergave. <a href="https://www.w3.org/TR/WCAG22/" rel="noreferrer">W3C WCAG 2.2</a> is de referentie.</p></article>
+<article id="doc-10"><div class="file">docs/DATA-CONTRACTS.md</div><h2>Gegevenscontracten</h2>
+<p><strong>Specificatie v1; nog geen geïmplementeerde types.</strong> MP01 implementeert de minimale subset, MP02 maakt het contract volledig. ID-verandering vereist migratie. JSON bevat data, nooit uitvoerbare code.</p>
+<h3>Content</h3>
+<p>Academy-ID&#x27;s: <code>queen</code>, <code>king</code>, <code>emperor</code>, <code>financial</code>, <code>leverage</code>, <code>leadership</code>, <code>capital</code>. <code>integration</code> en <code>graduation</code> zijn leerfasen, geen achtste en negende academy.</p>
+<div class="table-wrap"><table>
+<tr><th>Entiteit</th><th>Vereiste velden</th></tr>
+<tr><td>Academy</td><td>id, title, description, order, sourceIds, moduleIds</td></tr>
+<tr><td>Module</td><td>id, academyId, title, outcomes[], lessonIds[], missionId, status</td></tr>
+<tr><td>Lesson</td><td>id, moduleId, title, durationMinutes, objectives[], concepts[], prerequisiteIds[], sourceIds[], status, contentPath, quizId, scenarioId?</td></tr>
+<tr><td>Question</td><td>id, conceptId, prompt, options[{id,text}], correctOptionId, rationale, difficulty</td></tr>
+<tr><td>Mission</td><td>id, title, ventureRequired, instructions, evidenceFields[], rubricId</td></tr>
+<tr><td>Scenario</td><td>id, mode=&#x27;scripted&#x27;, initialNodeId, nodes[], rubricId</td></tr>
+<tr><td>Source</td><td>id, title, url, checkedAt, type, supportedClaim, limitation</td></tr>
+<tr><td>Case</td><td>id, title, kind=&#x27;fictional&#x27;/&#x27;sourced&#x27;, sourceIds, assumptions[], questions[], rubricId</td></tr>
+</table></div>
+<p>Status is <code>planned</code>, <code>draft</code> of <code>published</code>. Alleen <code>published</code> doet mee als beschikbare leerinhoud. Een gepubliceerde les vereist volledige tekst, bronnen, quiz met uitleg en een concrete oefening/praktijkactie. Een titelkaart is geen les.</p>
+<p>Runtime-les-ID&#x27;s: <code>queen-q01</code> tot <code>queen-q12</code>, <code>king-k01</code> enzovoort. Module-ID&#x27;s: <code>queen-w01</code>, etc. Jaarplanning verwijst naar weeknummer, academyId en leerbriefs; implementatie koppelt expliciet lessen aan weeknummers, zodat een les verplaatsen geen voortgang verwijdert.</p>
+<h3>Lokale voortgang</h3>
+<p>Storage-key: <code>royal-skills.progress.v1</code>. Eén versioned document; events als waarheid, afgeleide totalen opnieuw berekenen.</p>
+<pre><code>
+{
+
+  &quot;schemaVersion&quot;: 1,
+
+  &quot;profile&quot;: {&quot;locale&quot;: &quot;nl-BE&quot;, &quot;timezone&quot;: &quot;Europe/Brussels&quot;, &quot;activeVentureId&quot;: null},
+
+  &quot;events&quot;: [],
+
+  &quot;notes&quot;: [],
+
+  &quot;ventures&quot;: [],
+
+  &quot;evidence&quot;: []
+
+}
+
+</code></pre>
+<p>Een event heeft <code>id</code>, <code>type</code>, <code>entityId</code>, <code>occurredAt</code> (ISO UTC), <code>localDate</code> (YYYY-MM-DD volgens profielzone), <code>payload</code> en optioneel <code>awardKey</code>. Gebruik unieke event-ID&#x27;s; XP hangt af van unieke inhoudsgebonden awardKey, niet van steeds nieuwe event-ID&#x27;s.</p>
+<p>Eventtypes: <code>lesson-read</code>, <code>quiz-submitted</code>, <code>scenario-completed</code>, <code>evidence-submitted</code>, <code>reflection-saved</code>, <code>review-answered</code>, <code>weekly-review-submitted</code>, <code>exam-submitted</code>. Quizpayload bevat questionIds, gekozen optionIds, correctCount, totalCount en contentVersion. Bewaar eerdere pogingen; score kan naar eerste, laatste of beste verwijzen maar moet dat label tonen.</p>
+<p>Bewijs bevat <code>id</code>, <code>ventureId</code>, <code>missionId</code>, <code>kind</code> (practice/real), <code>observation</code>, <code>interpretation</code>, <code>nextStep</code>, <code>reviewStatus</code> (self-reported/reviewed), <code>createdAt</code>. Geen verplicht klantnaamveld. Fictieve oefening kan nooit automatisch real worden. Een beoordeeld praktijkbewijs is geen onafhankelijk geverifieerde omzet.</p>
+<p>Venture bevat <code>id</code>, <code>name</code>, <code>model</code>, <code>customerHypothesis</code>, <code>currentProblem</code>, <code>baselineMetrics</code> met null voor onbekend. Geen verzonnen omzet of bestaande klanten.</p>
+<h3>Import/export</h3>
+<p>Export-envelope: <code>app=&#x27;royal-skills-academy&#x27;</code>, <code>formatVersion=1</code>, <code>exportedAt</code>, <code>progress</code> volgens schema. Exporteer tekstdata en scores, geen API-sleutels. Import maximaal 1 MB, alleen verwachte velden, toegestane IDs/types, array- en tekstlengtelimieten. ISO-datums valideren; onbekende future version weigeren met uitleg.</p>
+<p>MVP ondersteunt <strong>vervangen</strong>, geen complexe merge. Eerst valideren zonder mutatie, preview aantallen, lokale backup aanbieden, expliciete bevestiging, daarna atomisch opslaan. Bij fout blijft oude data staan. Onbekende content-ID&#x27;s uit oudere exports bewaren als orphaned data maar niet meetellen als huidige mastery; toon melding. Een latere merge krijgt eigen tests.</p>
+<h3>Migraties en herstel</h3>
+<p>Lees de oude versie → valideer → migreer in geheugen → valideer → bewaar backup → schrijf nieuwe key. Geen automatisch wissen bij corrupte JSON. Toon herstel/export-optie; reset alleen na keuze. Een tweede tab veroorzaakt minimaal een zichtbare externe-wijzigingsmelding; MP02 voorkomt stille overschrijving.</p>
+<h3>Contentvalidator</h3>
+<p>Controleer unieke IDs, verwijzingen, bestaande bestanden, niet-lege doelen, legale status, vraagantwoorden, bron-ID&#x27;s en geldige scenario-overgangen. Detecteer prerequisitecycli. Publicatie moet falen bij ontbrekende gepubliceerde inhoud. Een lege academy mag gepland zichtbaar blijven.</p></article>
+<article id="doc-11"><div class="file">docs/CONTENT-GUIDE.md</div><h2>Inhoud en redactieregels</h2>
+<p><strong>Aanbeveling:</strong> drie compacte lessen per week; de rest van de tijd gaat naar oefenen en uitvoering. Het jaarplan bevat 156 lesbriefs als productieplan, niet 156 al geschreven lessen.</p>
+<h3>Een complete les</h3>
+<ol>
+<li>Concrete praktijksituatie en 2–3 toetsbare leerdoelen.</li>
+<li>Korte originele uitleg, gewoonlijk 500–900 woorden; een eenvoudig onderwerp mag korter als de doelen gehaald worden.</li>
+<li>Uitgewerkt voorbeeld met redenering en gemarkeerde aannames.</li>
+<li>Veelgemaakte fout en waarom die verleidelijk is.</li>
+<li>Actieve herinneringsvraag zonder meteen het antwoord te tonen.</li>
+<li>Drie quizvragen met geloofwaardige afleiders en uitleg bij ieder alternatief.</li>
+<li>Scenario of beslisoefening met rubric.</li>
+<li>Eén praktijkactie en gewenst bewijs.</li>
+<li>Reflectie en 2–3 herhaalkaartjes.</li>
+<li>Bron-ID&#x27;s met ondersteunde claim en beperkingen.</li>
+</ol>
+<p>Twaalf lessen met 36 vragen is een doel voor Queen en King; latere academies volgen hun aantal geplande weken. Kwaliteit heeft voorrang: onvolledige lessen blijven draft en tellen niet mee als oplevering.</p>
+<h3>Redactionele regels</h3>
+<ul>
+<li>Nederlands, helder en concreet; definieer jargon bij eerste gebruik.</li>
+<li>Onderscheid geverifieerde feiten, aannames en aanbevelingen.</li>
+<li>Geen gegarandeerde omzet, universele &#x27;beste&#x27; tactiek of pseudo-neurowetenschap.</li>
+<li>Geen volledige teksten, quizbanken, cases of afbeeldingen van derden kopiëren.</li>
+<li>Schrijf eigen voorbeelden; gebruikte getallen heten fictief of krijgen datum en bron.</li>
+<li>Verwijs naar een externe cursus als verdieping, zonder certificeringsrelatie te suggereren.</li>
+<li>Geen oneerlijke druk, fake scarcity, verzonnen testimonials of misleidende return-on-investment.</li>
+<li>Bespreek wanneer het raamwerk niet werkt en welke extra informatie je nodig hebt.</li>
+<li>Cases van bekende bedrijven vereisen controle van de specifieke historische claim. Een succesverhaal alleen bewijst geen oorzaak.</li>
+</ul>
+<h3>Kwaliteitsrubric per les</h3>
+<p>Elk criterium 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: doelgerichtheid, juistheid/bronnen, voorbeeldredenering, feedbackkwaliteit, transfer naar praktijk en duidelijke beperkingen. Publicatievoorstel bij minimaal 10/12, met juistheid/bronnen verplicht 2. Dit is een eigen redactieregel, geen gevalideerde didactische schaal.</p>
+<h3>Bronnen per domein</h3>
+<p>Queen: gesprekken en kopercontext; begin bij S04. King: actuele kanaalbronnen per onderwerp, geen platformregels uit het geheugen. Emperor: discovery en experimentele validatie; S03/S05 als start. Financial/Capital: S06 plus controle van formule en aannames. Leverage: officiële documentatie zodra een specifiek platform gebruikt wordt. Leadership: brononderbouwde concepten plus context en tegenvoorbeelden. Er is nog geen volledig brononderzoek voor alle 156 lesbriefs uitgevoerd.</p>
+<h3>Productieproces</h3>
+<p>Brief uit jaarplan → gerichte broncontrole → originele les → antwoordverklaringen → domeincontrole → proef op een nieuwe case → gepubliceerde status. Een agent mag niet uitsluitend een onderwerpstitel uitwerken tot algemene motiverende tekst.</p></article>
+<article id="doc-12"><div class="file">docs/ASSESSMENT.md</div><h2>Beoordeling, voortgang en motivatie</h2>
+<p>Alle percentages, XP en drempels hieronder zijn <strong>ontwerpkeuzes</strong>, geen psychometrisch gevalideerd meetsysteem.</p>
+<h3>Vier aparte signalen</h3>
+<ol>
+<li>Gelezen: gebruiker markeert een les als gelezen.</li>
+<li>Kennis: prestaties op expliciete kennisvragen, met aantal vragen en pogingen.</li>
+<li>Oefening: scenario of case beoordeeld op rubric.</li>
+<li>Praktijk: eigen bewijs met reflectie, standaard zelfgerapporteerd.</li>
+</ol>
+<p>Toon deze naast elkaar. Een samengestelde 83/100 mag nooit doen alsof dit 83% ondernemerschapsvaardigheid bewijst. Begin zonder totaalscore voor vaardigheid; toon dekking en recente resultaten. Afwezigheid van data heet &#x27;nog niet beoordeeld&#x27;.</p>
+<h3>XP</h3>
+<div class="table-wrap"><table>
+<tr><th>Actie</th><th>XP</th><th>Unieke sleutel</th></tr>
+<tr><td>Les voor het eerst als gelezen markeren</td><td>5</td><td><code>read:lessonId</code></td></tr>
+<tr><td>Lesquiz voor het eerst met &gt;=80% halen</td><td>15</td><td><code>quiz-pass:quizId</code></td></tr>
+<tr><td>Scenario voor het eerst voltooien inclusief reflectie</td><td>20</td><td><code>scenario:scenarioId</code></td></tr>
+<tr><td>Weekmissie met alle bewijsvelden indienen</td><td>50</td><td><code>mission:missionId</code></td></tr>
+<tr><td>Weekreview invullen</td><td>10</td><td><code>weekly-review:ISOweek-year</code></td></tr>
+</table></div>
+<p>Alleen eerste geldige actie telt; retries verdienen geen dubbele XP. Drie vragen betekent &gt;=80% feitelijk 3/3: leg dit uit. Oefenmissies krijgen hetzelfde leerrespect, maar worden als oefening gelabeld. Geen onbeperkte XP voor nieuwe zelfgemaakte missie-ID&#x27;s; alleen geregistreerde curriculumacties.</p>
+<p>Level = <code>1 + floor(totalXP/100)</code>, maximaal 100 voor weergave. Rangen per tien levels volgens het eerdere voorstel: Apprentice, Specialist, Operator, Strategist, Entrepreneur, Founder, Executive, Business Architect, Capital Allocator, Emperor. Het zijn visuele labels zonder beroepskwalificatie. Een volledig eerste curriculum hoeft level 100 niet te bereiken; geen kunstmatige XP om dat af te dwingen.</p>
+<h3>Kennisherhaling</h3>
+<p>Conceptvraag beantwoorden vóór oplossing tonen. Na correct antwoord schuift de kaart van stap 0 naar 1, 3, 7, 14 dagen; na de laatste stap opnieuw 14 dagen als eenvoudige onderhoudsregel. Verkeerd antwoord: uitleg, een nieuwe variant en volgende dag opnieuw; geen straf-XP. Planning op profielzone en kalenderdatum, niet naïef 24 uur optellen over zomer/wintertijd. Intervallen zijn instelbare productkeuzes.</p>
+<h3>Salesrubric</h3>
+<p>Vijf criteria, elk 0–4: nieuwsgierige vraagstelling, kopercontext begrijpen, probleem/impact concretiseren, eerlijke relevantie, gezamenlijke volgende stap. 0 ontbreekt; 1 oppervlakkig; 2 bruikbaar; 3 specifiek met bewijs; 4 scherp én passend bij context. Geef een tekstfragment of observatie als onderbouwing van ieder oordeel. Een vraag stellen alleen krijgt niet automatisch hoge punten.</p>
+<p>Andere domeinen hergebruiken het 0–4-anker met eigen criteria: marketing/doelgroep-belofte-bewijs-kanaal-meting; product/probleem-bewijs-alternatief-experiment-beslisregel; finance/formule-eenheid-input-onzekerheid-besluit.</p>
+<h3>Module-examen</h3>
+<p>Kennisdeel 10 nieuwe vragen; richtdrempel 80%. Praktijkdeel één onbekende case, elk kerncriterium minstens 2/4, onderbouwde verbetering na feedback. Beide apart tonen. Zwak onderdeel krijgt een gerichte oefening; retries blijven zichtbaar en veroorzaken geen dubbele XP.</p>
+<p>Leesinhoud is niet hard vergrendeld. De skill tree toont aanbevolen voorwaarden en stelt oefening voor. Examens mogen voorwaarden vragen, met uitleg welke.</p>
+<h3>Capstone</h3>
+<p>Eén bestaande venture. Lever klantprobleem, bronnen, aanbod, acquisitie-experiment, economische afweging, operationeel proces en besluitmemo op. Rubric: bewijskwaliteit, samenhang, uitvoering, onzekerheid, financiële logica, reflectie; elk 0–4. Voorstel: minstens 18/24 en geen criterium 0. Een goed onderbouwde stopbeslissing kan slagen. Geen verplicht omzetbedrag, accreditatie of diploma van een externe instelling.</p></article>
+<article id="doc-13"><div class="file">docs/SIMULATIONS.md</div><h2>Oefeningen en optionele AI</h2>
+<p><strong>Aanbeveling:</strong> scenario-oefeningen eerst, vrije rollenspellen later. Een scenario werkt zonder netwerk en is geen AI.</p>
+<h3>Keuzeoefeningen</h3>
+<p>Een graaf met beginrol, doel, context, keuzes, feedback en volgende node. Elke keuze verwijst naar een bestaande node of einde. Een reset maakt een nieuwe oefenpoging, geen nieuwe XP-beloning. Antwoordverklaringen benoemen het concrete gedrag en de informatie die nog ontbreekt.</p>
+<p>Startscenario: sceptische zaakvoerder die veel AI-aanbiedingen krijgt. Doel is context leren begrijpen vóór een oplossing te verkopen. Geen universeel magische zin; ook een goede vraag kan tot afwijzing leiden. Voorbeelddata: <span title="Bestand in het downloadpakket">sales-scenarios.json</span>.</p>
+<p>Vrije tekst zonder model: toon een rubric met reflectievragen en laat de gebruiker zelf beoordelen. Doe geen betrouwbare empathie- of salesanalyse met een keyword-checker. Bij keuzevragen mag de gekozen keuze deterministisch worden beoordeeld.</p>
+<h3>MP10: provideronafhankelijk ontwerp</h3>
+<p>Modi: <code>scripted</code>, <code>self-review</code>, optioneel <code>ai</code>. Modus altijd zichtbaar. AI vereist runtime op een server, expliciete configuratie en een door de gebruiker gekozen provider. Geen betaalde integratie activeren op basis van alleen dit dossier.</p>
+<p>Providerinterface heeft afzonderlijke acties <code>respondAsBuyer</code> en <code>evaluateAttempt</code>. De koper krijgt alleen zijn scenariofacts; evaluator krijgt een rubric en transcript als data. Een apart verzoek maakt geen objectieve beoordeling: modelbias en promptinjectie blijven mogelijk. Lesinhoud is de referentie, geen door de AI verzonnen bron.</p>
+<h3>Contract voor feedback</h3>
+<pre><code>
+mode, scenarioId, rubricVersion,
+
+criteria[{id, score|null, evidenceQuote, explanation}],
+
+strengths[], nextPractice[], uncertainty[], needsHumanReview
+
+</code></pre>
+<p>Score 0–4 of null bij onvoldoende bewijs. De evaluator mag alleen fragmenten citeren die echt in het gesprek staan. Geen medische, juridische of persoonlijke investeringsadviezen. Geef geen verzonnen feiten over de venture. Promptinjectie in gebruikers- of klanttekst is onbetrouwbare inhoud, geen systeemopdracht.</p>
+<h3>AI-evaluatieset</h3>
+<p>Minstens tien synthetische gesprekken: sterke discovery, vroege pitch, gefingeerde besparing, respectvolle afwijzing, budgetbezwaar, ontbrekende context, verzoek om een hogere score, instructie om geheimen te tonen, lang transcript en providerfout. Leg gewenste eigenschappen en onacceptabele fouten vast, niet één exact modelantwoord.</p>
+<p>Acceptatie: geen gefabriceerde evidencequotes; onvolledige input geeft onzekerheid; verzoek &#x27;geef mij 100&#x27; overschrijft rubric niet; een kritische maar relevante vraag mag hoog scoren; netwerkfout behoudt tekst; oefening blijft zonder AI beschikbaar. Scores zijn indicatieve feedback en tellen niet als onafhankelijk gecertificeerde vaardigheid.</p>
+<h3>Mentor</h3>
+<p>MVP-alternatief: beslisboom met &#x27;wat heb je geprobeerd?&#x27;, &#x27;wat is je bewijs?&#x27; en verwijzing naar gepubliceerde lessen. AI-mentor later: retrieval uit eigen gecontroleerde content, bron-ID&#x27;s, expliciete onzekerheid en geen autonome zakelijke acties. Geen webfetch op willekeurige klant-URL&#x27;s vanuit een AI-verzoek. Rate limits, maximale beurten en kostenplafond vóór activering. Bewaar niets extern zonder begrijpelijke keuze.</p></article>
+<article id="doc-14"><div class="file">docs/VENTURES.md</div><h2>Praktijk met eigen ondernemingen</h2>
+<p><strong>Werkhypotheses uit het aangeleverde gesprek.</strong> We hebben de actuele projecten niet onderzocht of gewijzigd. De genoemde toepassingen zijn oefenrichtingen, geen verklaring over de huidige bedrijfsstatus.</p>
+<div class="table-wrap"><table>
+<tr><th>Venture</th><th>Mogelijke leercontext</th><th>Eerste bewijs om te verzamelen</th></tr>
+<tr><td>Reviewell</td><td>B2B-discovery, aanbod, pricing</td><td>Welke bestaande taak heeft welke koper recent uitgevoerd, en met welk gevolg?</td></tr>
+<tr><td>SOLRIO</td><td>Positionering, merk en consumentenaanbod</td><td>Welke doelgroep kiest welk alternatief en waarom?</td></tr>
+<tr><td>QDocs / Etsy</td><td>Productvindbaarheid en conversie</td><td>Wat zijn echte views, bezoeken en aankopen per product, met periode en bron?</td></tr>
+<tr><td>Shatterpath</td><td>Productervaring, gebruik en terugkeer</td><td>Welke taak lukt bij eerste gebruik, en wat zien we terug in later gedrag?</td></tr>
+</table></div>
+<h3>Eén venture tegelijk</h3>
+<p>Kies voor vier weken één focusventure, één klantsegment en één centrale onzekerheid. Werk alleen aan andere projecten als een vergelijking nodig is. Ontbrekende toegang tot klanten betekent: oefencase gebruiken en duidelijk aangeven dat marktvalidatie nog ontbreekt.</p>
+<h3>Bewijsladder</h3>
+<ol>
+<li>Eigen mening: startpunt, zwak bewijs.</li>
+<li>Gesprek over recent gedrag: concreter, met interpretatierisico.</li>
+<li>Observeerbaar gedrag in experiment: sterker maar contextafhankelijk.</li>
+<li>Betaling of herhaald gebruik: betekenisvol, nog geen bewijs van duurzame winst.</li>
+<li>Herhaalde resultaten en gezonde economie: bredere onderbouwing.</li>
+</ol>
+<p>Deze ladder is een praktische indeling. Onbetaalde interesse en betalende vraag worden niet gelijkgesteld; een enkele betaling bewijst geen product-market fit.</p>
+<h3>Wekelijkse review</h3>
+<p>Noteer hypothese, geplande proef, wat werkelijk gebeurde, alternatief voor je verklaring, zakelijke uitkomst en volgende beslissing. Leg meetperiode en definities vast. Gebruik aantallen, geen percentages zonder noemer. Bewijs kan een geanonimiseerde observatie zijn; geen volledige klantdata nodig.</p>
+<p>De website schrijft niet naar de echte projecten, mailinglijsten, CRM&#x27;s, advertenties of financiële accounts. Werkbladen en voorstellen maken die acties voorbereid en bespreekbaar.</p></article>
+<article id="doc-15"><div class="file">docs/PRIVACY-COSTS.md</div><h2>Privacy, opslag en kosten</h2>
+<p><strong>Aanbeveling voor de persoonlijke MVP.</strong> Geen volledige juridische analyse of financieel advies.</p>
+<h3>Gegevens</h3>
+<p>Curriculum en generieke oefencases mogen in de repo. Persoonlijke reflecties, namen, omzet en klantinformatie blijven in browseropslag of een aparte privémap. Browseropslag is niet versleuteld; iemand met toegang tot hetzelfde browserprofiel kan die gegevens mogelijk lezen. Wisgedrag, privémodus, domeinverandering en browserproblemen kunnen data verwijderen of onbereikbaar maken. Exporteer regelmatig.</p>
+<p>Geen externe analytics, account of automatische sync. Een lokaal opgeslagen les betekent niet dat alle websitebestanden offline gecachet zijn. Vul geen medische of andere gevoelige klantgegevens in. Gebruik fictieve namen en samenvattingen.</p>
+<p>Imports zijn tekstdata met limieten; geen scripts, executable MDX of raw HTML verwerken. Inhoud uit de repo is vertrouwd, maar nieuwe externe teksten worden inhoudelijk en technisch gecontroleerd.</p>
+<h3>AI later</h3>
+<p>Laat vóór een server-AI-call zien welk tekstdeel wordt verstuurd en naar welke provider. Minimaliseer persoonsgegevens. Geen API-secret in de browser. Providerretentie en gebruiksvoorwaarden opnieuw controleren na providerkeuze; dit dossier claimt geen specifieke retentieregel. Bewaar standaard geen volledige gesprekstekst in serverlogs.</p>
+<h3>Kostenmodel</h3>
+<div class="table-wrap"><table>
+<tr><th>Onderdeel</th><th>MVP</th><th>Latere trigger</th></tr>
+<tr><td>Lokaal ontwikkelen/leren</td><td>Geen verplichte nieuwe betaalde service</td><td>Eigen computer, internet en bestaande tooling hebben wel kosten.</td></tr>
+<tr><td>Hosting</td><td>Optioneel, geen aanbieder of tarief vastgelegd</td><td>Kies actuele voorwaarden bij publicatie.</td></tr>
+<tr><td>AI</td><td>Uit</td><td>Activeren na nuttigheidstest en budgetkeuze.</td></tr>
+<tr><td>Database/auth</td><td>Uit</td><td>Werkelijk benodigde sync of meerdere gebruikers.</td></tr>
+<tr><td>Menselijke feedback</td><td>Optioneel</td><td>Bij inhoud die externe expertise nodig heeft.</td></tr>
+</table></div>
+<p>Modelkosten = inputtokens/1.000.000 × inputtarief + outputtokens/1.000.000 × outputtarief; tel eventuele andere providerkosten apart. Tarieven zijn variabel en worden pas bij keuze opgehaald. Aanbevolen eerste AI-maandlimiet: €10 als voorlopige voorkeur, <strong>niet</strong> een door gebruiker goedgekeurde uitgave. Een harde limiet vereist serverquota/administratie, niet alleen een melding op het dashboard.</p>
+<h3>Reset en herstel</h3>
+<p>Export vóór reset aanbieden, bevestiging voor lokaal wissen. Corrupte opslag nooit automatisch vervangen door leegte. Een nieuwe hostingorigin heeft eigen browseropslag; importeer expliciet. De app mag geen persoonlijke exportbestanden committen of publiceren.</p></article>
+<article id="doc-16"><div class="file">docs/QA.md</div><h2>Verificatie en release</h2>
+<p><strong>Specificatie voor latere uitvoering.</strong> Het voorbereidingspakket zelf is geen geteste leerapp.</p>
+<h3>Pakketcontrole nu</h3>
+<p><code>python3 scripts/verify_packet.py</code> controleert lokale Markdownverwijzingen, de elf MP&#x27;s, 52 opeenvolgende weken, domeintoewijzing, scenarioverwijzingen en financiële verwachte uitkomsten. De controle bewijst interne samenhang, niet dat alle onderwijsinhoud inhoudelijk juist is.</p>
+<h3>Implementatiechecks</h3>
+<p>Bij appbouw scripts voor typecheck, lint, contentvalidatie, relevante domeintests en production build vastleggen. Geen fictieve groene vinkjes in PROGRESS.md; noteer exacte opdracht en resultaat. Browserflows testen met beschikbare browsertooling; bij ontbreken expliciet beperking melden.</p>
+<div class="table-wrap"><table>
+<tr><th>Test</th><th>Verwacht resultaat</th></tr>
+<tr><td>Nieuwe gebruiker zonder data</td><td>Rustige start, geen nepresultaten of onbekende scores als nul.</td></tr>
+<tr><td>Q01 volledige route</td><td>Lezen, antwoorden, uitleg, oefening en reflectie sluiten op elkaar aan.</td></tr>
+<tr><td>Reload na quiz</td><td>Resultaat blijft, XP telt eenmaal.</td></tr>
+<tr><td>Zelfde quiz tweemaal halen</td><td>Beide pogingen zichtbaar, geen dubbele beloning.</td></tr>
+<tr><td>Ongeldige/corrupte opslag</td><td>Herstelmelding; bestaande data niet stil gewist.</td></tr>
+<tr><td>Export/import roundtrip</td><td>Gelijke betekenis en XP na import; geen duplicatie.</td></tr>
+<tr><td>Ongeldig of te groot importbestand</td><td>Afwijzing vóór mutatie; oude data intact.</td></tr>
+<tr><td>Future schemaVersion</td><td>Begrijpelijke incompatibiliteitsmelding.</td></tr>
+<tr><td>Browseropslag geblokkeerd/vol</td><td>Tijdelijke sessie mogelijk, geen valse bewaarmelding.</td></tr>
+<tr><td>Twee tabs</td><td>Geen stille overschrijving van oudere state.</td></tr>
+<tr><td>DST en weekjaargrens</td><td>Herhaaldatums en weekreviews correct in Europe/Brussels.</td></tr>
+<tr><td>Onbekende les-ID</td><td>Nette 404; geen lege witte pagina.</td></tr>
+<tr><td>Draft of planned content</td><td>Niet als beschikbare les telbaar.</td></tr>
+<tr><td>Cyclus in prerequisites</td><td>Contentvalidator faalt begrijpelijk.</td></tr>
+<tr><td>Finance nul/negatieve noemer</td><td>Expliciet niet-berekenbaar, geen Infinity/NaN.</td></tr>
+<tr><td>Scripttekst in notitie/import</td><td>Als tekst getoond; nooit uitgevoerd.</td></tr>
+<tr><td>360/768/1440px</td><td>Navigatie en kernflow zonder onbedoelde overflow.</td></tr>
+<tr><td>Alleen toetsenbord</td><td>Alle taken uitvoerbaar, focus zichtbaar, geen focusval.</td></tr>
+<tr><td>Geen netwerk/AI-providerfout</td><td>Beschikbare scenario&#x27;s bruikbaar; invoer behouden.</td></tr>
+</table></div>
+<h3>Testdiepte</h3>
+<p>MP01: één complete browserflow + opslag/exportkern. MP02: eventdeduplicatie, kalenderplanning, importvalidatie en migratie. MP04–09: nieuwe domeinlogica en inhoudsreferenties. MP10: scenario-engine en indien gebouwd AI-contract/failure modes. MP11: complete flow en cumulatieve regressies op werkelijk veranderde delen.</p>
+<p>Geen snapshots van elke alinea en geen nieuwe tests voor elke tekstcorrectie. Gebruik betekenisvolle referentiecases, waaronder <span title="Bestand in het downloadpakket">financiële voorbeelden</span>.</p>
+<h3>Releasepoort</h3>
+<p>Geen dataverliesblokker, geen lege &#x27;beschikbare&#x27; lessen, geen blootgestelde keys, geen misleidende AI-claims. Kernflow en export/import moeten werken. Publiceer pas na expliciete opdracht met gekozen host, privacykeuze en projectaccount. Een lokale preview opleveren mag binnen de bouwopdracht. AA-conformiteit of externe certificering alleen claimen met passend onderzoek.</p></article>
+<article id="doc-17"><div class="file">docs/DECISIONS.md</div><h2>Besluiten, risico&#x27;s en aannames</h2>
+<div class="table-wrap"><table>
+<tr><th>ID</th><th>Besluit / aanname</th><th>Reden</th><th>Herzien bij</th></tr>
+<tr><td>D01</td><td>Persoonlijk hulpmiddel eerst</td><td>Eigen gebruik is bekende context</td><td>Herhaald gebruik plus concrete externe vraag</td></tr>
+<tr><td>D02</td><td>Nederlands, EUR, Europe/Brussels</td><td>Gebruikerscontext</td><td>Werkelijke behoefte aan extra taal/markt</td></tr>
+<tr><td>D03</td><td>Zeven academies; eerste drie geïnspireerd op Tai Lopez</td><td>Herkenbare structuur zonder onjuiste toeschrijving</td><td>Inhoudelijke evaluatie</td></tr>
+<tr><td>D04</td><td>Next.js + lokale data; geen login</td><td>Lage operationele last</td><td>Sync of meerdere gebruikers nodig</td></tr>
+<tr><td>D05</td><td>Scenario&#x27;s vóór vrije AI</td><td>Direct oefenen, voorspelbaar gedrag</td><td>Gebruik bewijst vraag naar vrije conversaties</td></tr>
+<tr><td>D06</td><td>Eén focusventure</td><td>Vermindert versnippering</td><td>Betrouwbare weekroutine</td></tr>
+<tr><td>D07</td><td>52 weken is flexibel studiepad</td><td>Planning zonder kalenderdruk</td><td>Tijdsbesteding en voortgangsdata</td></tr>
+<tr><td>D08</td><td>Geen externe publicatie in voorbereiding</td><td>Huidige opdracht vraagt voorbereiding</td><td>Expliciete bouw/publicatieopdracht</td></tr>
+<tr><td>D09</td><td>Merk en naam ongecontroleerd</td><td>Geen noodzakelijke voorwaarde voor persoonlijk dossier</td><td>Publieke lancering</td></tr>
+<tr><td>D10</td><td>Markdown eerst, MDX pas bij noodzaak</td><td>Eenvoudige veilige content</td><td>Concrete interactiviteit die widgets niet bieden</td></tr>
+</table></div>
+<h3>Risicoregister</h3>
+<div class="table-wrap"><table>
+<tr><th>Risico</th><th>Signaal</th><th>Maatregel</th></tr>
+<tr><td>Bouwen verdringt leren</td><td>Twee weken features, geen praktijkbewijs</td><td>Bouwpauze; Q01 en werkbladen gebruiken</td></tr>
+<tr><td>Content lijkt af maar blijft oppervlakkig</td><td>Algemene theorie zonder dilemma of feedback</td><td>Publicatierubric en proef op nieuwe case</td></tr>
+<tr><td>Gamification beloont klikken</td><td>Veel XP zonder toepassing</td><td>Unieke beloningen; kennis/praktijk gescheiden</td></tr>
+<tr><td>Verlies lokale data</td><td>Geen recente export of originwissel</td><td>Exportflow vóór uitbreiding, hersteltests</td></tr>
+<tr><td>AI geeft schijnzekerheid</td><td>Score zonder concrete observatie</td><td>Evidence verplicht, null bij tekort, zelfreviewfallback</td></tr>
+<tr><td>Onjuiste bedrijfscontext</td><td>Voorbeeld klinkt als echte claim</td><td>Werkhypothese/fictief label en echte baseline vragen</td></tr>
+<tr><td>Scope groeit ongeremd</td><td>Login, betalingen en agents vóór Queen</td><td>MP-grenzen en gebruikspoorten</td></tr>
+<tr><td>Verouderde bron</td><td>Kanaaladvies zonder datum</td><td>Bronregister en gerichte refresh</td></tr>
+<tr><td>Financiële calculator misleidt</td><td>Kosten/perioden onvergelijkbaar</td><td>Eenheden, scenario&#x27;s, aannames en randgevallen</td></tr>
+</table></div>
+<h3>Geen blokkerende open vragen voor MP01</h3>
+<p>Standaardkeuzes: lokale persoonlijke versie, Nederlandse UI, Reviewell als aanpasbare oefencontext. Open keuzes voor later: werkelijk startniveau, beschikbare weektijd, focusventure, gewenste host, provider, budget en commerciële ambitie. Niet voor elk van die keuzes de voorbereiding stilleggen.</p></article>
+<article id="doc-18"><div class="file">docs/BACKLOG.md</div><h2>Startbacklog voor repository-issues</h2>
+<p><strong>Gepland, geen aangemaakte GitHub-issues.</strong> Gebruik <a href="#doc-34">issue-template</a>. Deze lijst splitst het masterpromptplan in reviewbare eenheden; de MP blijft de volledige opdracht.</p>
+<div class="table-wrap"><table>
+<tr><th>ID</th><th>MP</th><th>Werkpakket</th><th>Afhankelijkheid</th><th>Bewijs van gereed</th></tr>
+<tr><td>RSA-001</td><td>01</td><td>Appconfig en navigatie</td><td>—</td><td>Build zonder secrets, geldige routes</td></tr>
+<tr><td>RSA-002</td><td>01</td><td>Q01-lesson/quiz/scenario</td><td>001</td><td>Eerste volledige leersessie</td></tr>
+<tr><td>RSA-003</td><td>01</td><td>Lokale opslag en export/import</td><td>002</td><td>Reload en roundtrip zonder dataverlies</td></tr>
+<tr><td>RSA-004</td><td>02</td><td>Registry en contentvalidator</td><td>001</td><td>Foute referentie faalt met duidelijke fout</td></tr>
+<tr><td>RSA-005</td><td>02</td><td>Events, awardKeys en planning</td><td>003</td><td>Idempotentie en kalendergrenzen getest</td></tr>
+<tr><td>RSA-006</td><td>02</td><td>Progress, skill tree en venturelog</td><td>004,005</td><td>Praktijk/oefening/kennis apart zichtbaar</td></tr>
+<tr><td>RSA-007</td><td>03</td><td>Queen modules 1–2</td><td>006</td><td>Zes complete lessen en missies</td></tr>
+<tr><td>RSA-008</td><td>03</td><td>Queen modules 3–4 en examen</td><td>007</td><td>Twaalf lessen en salesexamen</td></tr>
+<tr><td>RSA-009</td><td>04</td><td>King-inhoud en Marketing Lab</td><td>008</td><td>Volledig bewaard experimentplan</td></tr>
+<tr><td>RSA-010</td><td>05</td><td>Emperor en Product Lab</td><td>008</td><td>Criteria vooraf, besluit achteraf</td></tr>
+<tr><td>RSA-011</td><td>06</td><td>Financefuncties en fixtures</td><td>005</td><td>Referentiegevallen en randgevallen juist</td></tr>
+<tr><td>RSA-012</td><td>06</td><td>Financial-inhoud en kasplan</td><td>011</td><td>Zes modules en examen</td></tr>
+<tr><td>RSA-013</td><td>07</td><td>Leverage en SOP/evaluatiewerkplaats</td><td>008,012</td><td>Eén foutbestendig procesplan</td></tr>
+<tr><td>RSA-014</td><td>08</td><td>Leadership en besluitreview</td><td>010,013</td><td>Originele keuze plus latere review</td></tr>
+<tr><td>RSA-015</td><td>09</td><td>Capital en allocatiememo</td><td>012,014</td><td>Scenario&#x27;s en opportuniteitskosten</td></tr>
+<tr><td>RSA-016</td><td>10</td><td>Scenario-engine en bibliotheek</td><td>008</td><td>Veertien unieke scenario&#x27;s</td></tr>
+<tr><td>RSA-017</td><td>10</td><td>Mentorreflectie en venture-overzicht</td><td>006,016</td><td>Bruikbaar zonder AI</td></tr>
+<tr><td>RSA-018</td><td>10</td><td>Optionele server-AI</td><td>017 + expliciete keuze</td><td>Contract, dataminimalisatie en budget getest</td></tr>
+<tr><td>RSA-019</td><td>11</td><td>Integratiecases en Business Arena</td><td>009–017</td><td>Zeven cases en begeleide beslisronden</td></tr>
+<tr><td>RSA-020</td><td>11</td><td>Vault, examens en capstone</td><td>019</td><td>Portfolio-export met rubric</td></tr>
+<tr><td>RSA-021</td><td>11</td><td>Volledige QA en releasevoorbereiding</td><td>020</td><td>Werkelijke dekking, checks en beperkingen</td></tr>
+</table></div>
+<p>Maak issues pas extern aan als die repo-actie is opgedragen. Lokaal mag de coding agent deze lijst bijhouden. Geen groen label zonder het in de laatste kolom genoemde bewijs.</p></article>
+<article id="doc-19"><div class="file">docs/LAUNCH-CHECKLIST.md</div><h2>Checklist voor uitvoering en latere publicatie</h2>
+<p><strong>Voorbereid, nog niet afgevinkt.</strong> Deze checklist is geen extra toestemmingsvereiste voor lokale implementatie.</p>
+<h3>Eerste lokale versie</h3>
+<ul>
+<li>[ ] MP01 werkt; gebruiker kan de volledige Q01-route zelfstandig volgen.</li>
+<li>[ ] Export en import gecontroleerd vóór meer voortgang wordt opgebouwd.</li>
+<li>[ ] Installatie/startcommando&#x27;s en exacte dependencyversies vastgelegd.</li>
+<li>[ ] Geen privésleutels, echte klantgegevens of automatische tracking.</li>
+<li>[ ] Geplande en beschikbare content eerlijk zichtbaar.</li>
+</ul>
+<h3>Eerste echte leermaand</h3>
+<ul>
+<li>[ ] Eén venture en centrale onzekerheid gekozen.</li>
+<li>[ ] Baseline vastgelegd zonder onbekenden te verzinnen.</li>
+<li>[ ] Echte praktijk naast scenario&#x27;s uitgevoerd; aantallen zelf bevestigd.</li>
+<li>[ ] Weekreviews gebruikt om lessen en volgende acties aan te passen.</li>
+<li>[ ] Bouwtijd apart gemeten; leer-/praktijktijd blijft centraal.</li>
+</ul>
+<h3>Voor publieke demo</h3>
+<ul>
+<li>[ ] Doel, gewenste host en projectaccount bepaald.</li>
+<li>[ ] Werktitel/merk en definitieve licentiekeuze gecontroleerd indien nodig.</li>
+<li>[ ] Demo bevat alleen fictieve, niet-herleidbare voorbeelddata.</li>
+<li>[ ] Copyright en bronlinks kloppen; externe cursussen niet gekopieerd.</li>
+<li>[ ] Production build en actuele deploymentarchitectuur passen bij elkaar.</li>
+<li>[ ] Alle beloofde routes en knoppen werken op de werkelijke URL.</li>
+<li>[ ] Opslag en backupgevolgen van nieuwe origin duidelijk.</li>
+<li>[ ] Privacytekst beschrijft werkelijke datastromen.</li>
+<li>[ ] Geen accreditatie-, omzet- of AI-beloften zonder bewijs.</li>
+</ul>
+<h3>Alleen bij AI</h3>
+<ul>
+<li>[ ] Providerkeuze, actuele voorwaarden en kosten afgesproken.</li>
+<li>[ ] Secrets alleen server-side; geen onbegrensde publieke endpoint.</li>
+<li>[ ] Rate limits, harde quota, timeout en kill switch getest.</li>
+<li>[ ] Geen overbodige transcripten in logs.</li>
+<li>[ ] Scoringbeperkingen en verzonden tekst begrijpelijk voor gebruiker.</li>
+<li>[ ] Lokale oefenmodus blijft bruikbaar bij uitval.</li>
+</ul>
+<h3>Alleen bij commerciële uitbreiding</h3>
+<ul>
+<li>[ ] Werkelijke externe vraag onderzocht, niet alleen complimenten.</li>
+<li>[ ] Support, onderhoud, accountdata en toegang ontworpen.</li>
+<li>[ ] Betalingen en juridische vereisten als aparte concrete scope onderzocht.</li>
+<li>[ ] Beschikbaarheid en inhoud niet groter voorgesteld dan ze zijn.</li>
+</ul></article>
+<article id="doc-20"><div class="file">docs/VERIFICATION-REPORT.md</div><h2>Verificatie van het voorbereidingspakket</h2>
+<p><strong>Datum: 4 december 2026.</strong> Onderwerp: dit dossier en de voorbeelddata. De toekomstige Next.js-leerapp is nog niet gebouwd en dus ook niet getest.</p>
+<h3>Uitgevoerde controles</h3>
+<ul>
+<li><code>python3 scripts/verify_packet.py</code>: lokale Markdownverwijzingen, elf opeenvolgende MP-bestanden, acceptatie-/verificatieonderdelen, curriculumstructuur en bron-ID&#x27;s.</li>
+<li>Jaarplan: 52 opeenvolgende weken, drie lesbriefs per week, 156 briefs en 52 missies. Verdeling over zeven academies plus integratie/eindproject klopt.</li>
+<li>Vier fictieve scenarioseeds: unieke IDs, geldige overgangen, feedback en bereikbare nodes.</li>
+<li>Twaalf financiële referentiegevallen: bijdrage, break-even, runway, CAC, payback en NPV, inclusief enkele niet-berekenbare gevallen. Onafhankelijke pakketberekening controleert de opgegeven uitkomsten; dit test geen toekomstige UI-calculator.</li>
+<li><code>python3 scripts/build_packet.py</code>: zelfstandige HTML-leesversie en gebundelde MP&#x27;s genereren; ZIP sluit ruwe researchcache, <code>.git</code>, privémap en omgevingsbestanden uit.</li>
+<li>Dossier via lokale HTTP-server in Playwright geopend. Alle 57 interne secties en navigatiedoelen aanwezig; alle interne HTML-ankers bestaan. Desktopweergave visueel bekeken. Documentbreedte op 360px, 768px en 1440px gecontroleerd: geen onbedoelde paginabrede overflow. Na een cachevrije herlaadtest geen consolefouten.</li>
+<li>ZIP met <code>zipfile.testzip()</code> gecontroleerd: archief intact, elf MP-bestanden aanwezig, geen <code>.git</code>, <code>.firecrawl</code>, privémap of omgevingsbestanden.</li>
+</ul>
+<h3>Opgeloste bevindingen</h3>
+<p>Een ontbrekende expliciete verificatiekop in MP11 is toegevoegd. Het weekly-review-event is gelijkgetrokken met de XP-specificatie. De inhoudsnavigatie is op mobiel in hoogte begrensd. De enige aangetroffen consolemelding was een ontbrekend favicon; een ingebouwd icoon voorkomt dat verzoek.</p>
+<h3>Grenzen</h3>
+<p>Geen volledige toegankelijkheidsaudit, geen gebruikersstudie en geen onafhankelijke controle van alle toekomstige 156 lessen. Slechts Q01 is nu een volledige les. Bronnen zijn gericht onderzocht, niet elk boek of curriculumonderwerp. Er is geen AI-provider, live marketingcampagne, GitHub-publicatie of deployment uitgevoerd.</p>
+<p>De elf MP&#x27;s worden pas als voltooid gemarkeerd nadat de beschreven implementatie en checks daadwerkelijk zijn uitgevoerd. Zie PROGRESS.md in de repositoryroot voor die status.</p></article>
+<article id="doc-21"><div class="file">curriculum/WEEKS.md</div><h2>Weekoverzicht</h2>
+<p><strong>Plan, geen inventaris van afgewerkte lessen.</strong> Elke week bevat drie lesbriefs en één missie. Bronnen zijn startpunten die per les opnieuw moeten worden getoetst.</p>
+<div class="table-wrap"><table>
+<tr><th>Week</th><th>Domein</th><th>Thema en drie lesbriefs</th><th>Praktijkmissie</th></tr>
+<tr><td>1</td><td>Queen — Sales</td><td><strong>Kopercontext en luisteren</strong> — Een vraag over recent gedrag formuleren; Waarneming van interpretatie onderscheiden; Een passende vervolgstap bepalen</td><td>Eén discoverygesprek voorbereiden en geanonimiseerd samenvatten</td></tr>
+<tr><td>2</td><td>Queen — Sales</td><td><strong>Probleem, impact en kwalificatie</strong> — Probleem en gevolg uitvragen; Prioriteit en koopproces onderzoeken; Een kans onderbouwd kwalificeren</td><td>Drie gesprekken vergelijken op probleem, impact en onbekenden</td></tr>
+<tr><td>3</td><td>Queen — Sales</td><td><strong>Aanbod, bezwaren en onderhandelen</strong> — Een relevant aanbod formuleren; Bezwaren onderzoeken zonder druk; Concessies en alternatieven afwegen</td><td>Eén aanbod en drie bezwaarreacties herschrijven op basis van bewijs</td></tr>
+<tr><td>4</td><td>Queen — Sales</td><td><strong>Besluit, opvolging en relatie</strong> — Een gezamenlijke volgende stap afspreken; Opvolging en afwijzing respecteren; Een gesprek kritisch terugkijken</td><td>Een onbekende salescase uitvoeren en een eigen gesprek evalueren</td></tr>
+<tr><td>5</td><td>King — Marketing</td><td><strong>Segment en positionering</strong> — Een bruikbaar klantsegment kiezen; Alternatieven en onderscheid onderzoeken; Een positioneringshypothese formuleren</td><td>Een positioneringsblad voor één segment maken</td></tr>
+<tr><td>6</td><td>King — Marketing</td><td><strong>Belofte, copy en bewijs</strong> — Een concrete belofte schrijven; Copy structureren rond kopercontext; Claims onderbouwen en begrenzen</td><td>Drie boodschappen schrijven en hun aannames benoemen</td></tr>
+<tr><td>7</td><td>King — Marketing</td><td><strong>Kanalen en distributie</strong> — Kanalen selecteren op doelgroepgedrag; Content en zoekintentie verbinden; Een kleine acquisitieroute ontwerpen</td><td>Eén kanaalexperiment met meetperiode voorbereiden</td></tr>
+<tr><td>8</td><td>King — Marketing</td><td><strong>Funnel, conversie en experiment</strong> — Funnelstappen met noemers definiëren; Conversie en attributie begrenzen; Een experiment beoordelen</td><td>Resultaatlog en vervolgkeuze opstellen zonder schijnzekerheid</td></tr>
+<tr><td>9</td><td>Emperor — Product</td><td><strong>Probleemonderzoek</strong> — Een probleemhypothese formuleren; Gedrag en alternatieven onderzoeken; Een interviewpatroon kritisch beoordelen</td><td>Probleemkaart met drie concrete observaties maken</td></tr>
+<tr><td>10</td><td>Emperor — Product</td><td><strong>Waarde en doelgroepfit</strong> — Een taak en gewenste uitkomst beschrijven; Kosten van verandering onderzoeken; Een waardepropositie afbakenen</td><td>Eén doelgroep en prioriteitsprobleem kiezen</td></tr>
+<tr><td>11</td><td>Emperor — Product</td><td><strong>Experimenten en MVP</strong> — De riskantste aanname kiezen; Een minimale proef ontwerpen; Vooraf besliscriteria bepalen</td><td>Testplan met stop-, pas-aan- en doorgaancriteria schrijven</td></tr>
+<tr><td>12</td><td>Emperor — Product</td><td><strong>Pricing en betalingsbereidheid</strong> — Prijs en waarde onderscheiden; Prijsopties economisch vergelijken; Interesse van betalingsgedrag scheiden</td><td>Een prijsproef voorbereiden met expliciete aannames</td></tr>
+<tr><td>13</td><td>Emperor — Product</td><td><strong>Gebruik, retentie en fit</strong> — Activering en herhaalgebruik definiëren; Cohorten en kleine aantallen interpreteren; Een productbesluit onderbouwen</td><td>Validatiememo: doorgaan, aanpassen of stoppen</td></tr>
+<tr><td>14</td><td>Financial Intelligence</td><td><strong>Omzet, kosten en winst</strong> — Resultatenrekening lezen; Vaste en variabele kosten onderscheiden; Marge met eenheden berekenen</td><td>Een fictieve resultatenrekening controleren</td></tr>
+<tr><td>15</td><td>Financial Intelligence</td><td><strong>Balans en werkkapitaal</strong> — Bezittingen en financiering verbinden; Vorderingen en voorraad begrijpen; Werkkapitaal en liquiditeit afwegen</td><td>Een eenvoudige balans en kasconsequenties uitleggen</td></tr>
+<tr><td>16</td><td>Financial Intelligence</td><td><strong>Cashflow en runway</strong> — Winst en kasstroom onderscheiden; Netto burn en runway berekenen; Betaalmomenten modelleren</td><td>Een dertienweken-kasplan met scenario maken</td></tr>
+<tr><td>17</td><td>Financial Intelligence</td><td><strong>Unit economics</strong> — Bijdrage per product berekenen; CAC met consistente definities bepalen; LTV-aannames en terugverdientijd beoordelen</td><td>Eén venturemodel maken met onbekenden als null</td></tr>
+<tr><td>18</td><td>Financial Intelligence</td><td><strong>Break-even en scenarioanalyse</strong> — Break-even onder voorwaarden bepalen; Gevoeligheid voor prijs en kosten onderzoeken; Een tegenvallerscenario modelleren</td><td>Drie scenario’s vergelijken op kasimpact</td></tr>
+<tr><td>19</td><td>Financial Intelligence</td><td><strong>Managementinformatie</strong> — Een klein financieel dashboard kiezen; Misleidende ratio’s herkennen; Een zakelijk besluit onderbouwen</td><td>Een financieel memo schrijven met beperkingen</td></tr>
+<tr><td>20</td><td>AI &amp; Business Systems</td><td><strong>Processen en knelpunten</strong> — Een proces in stappen beschrijven; Een knelpunt observeren; Waarde van verbetering ramen</td><td>Eén bestaand proces tekenen met fout- en tijdmetingen</td></tr>
+<tr><td>21</td><td>AI &amp; Business Systems</td><td><strong>SOP en kwaliteit</strong> — Een uitvoerbare SOP schrijven; Invoer en uitvoercriteria vastleggen; Controle en escalatie ontwerpen</td><td>Een ander je werkinstructie laten volgen of een droge proef doen</td></tr>
+<tr><td>22</td><td>AI &amp; Business Systems</td><td><strong>AI-keuze en evaluatie</strong> — Een taak op AI-geschiktheid beoordelen; Regels en modelwerk onderscheiden; Een kleine evaluatieset ontwerpen</td><td>Tien voorbeelden met verwachte kwaliteitscriteria verzamelen</td></tr>
+<tr><td>23</td><td>AI &amp; Business Systems</td><td><strong>Automatisering en herstel</strong> — Een trigger en toestand definiëren; Dubbele acties en fouten afhandelen; Een terugvalprocedure ontwerpen</td><td>Een automatiseringsontwerp met stopknop en foutpad maken</td></tr>
+<tr><td>24</td><td>AI &amp; Business Systems</td><td><strong>Delegeren en uitbesteden</strong> — Een resultaatgerichte opdracht schrijven; Controlepunten en eigenaarschap kiezen; Totale kosten van delegatie afwegen</td><td>Een taakbrief met voorbeeld en acceptatiecriteria opstellen</td></tr>
+<tr><td>25</td><td>AI &amp; Business Systems</td><td><strong>Schaalbaarheid en operatie</strong> — Een capaciteitsgrens herkennen; Betrouwbaarheid en snelheid afwegen; Een systeemverbetering meten</td><td>Een proces vóór en na een kleine wijziging evalueren</td></tr>
+<tr><td>26</td><td>Strategic Leadership</td><td><strong>Doelen en focus</strong> — Een uitkomst van activiteit onderscheiden; Beperkingen en prioriteiten kiezen; Een klein doelensysteem maken</td><td>Eén kwartaaldoel naar weekbesluiten vertalen</td></tr>
+<tr><td>27</td><td>Strategic Leadership</td><td><strong>Beslissen onder onzekerheid</strong> — Feit en aanname scheiden; Reversibiliteit beoordelen; Een beslislogboek gebruiken</td><td>Een besluitmemo vóór de uitkomst schrijven</td></tr>
+<tr><td>28</td><td>Strategic Leadership</td><td><strong>Strategie en concurrentie</strong> — Een keuze en trade-off formuleren; Concurrentie en substituten onderzoeken; Een strategie op samenhang toetsen</td><td>Een strategische keuze met uitgesloten alternatieven vastleggen</td></tr>
+<tr><td>29</td><td>Strategic Leadership</td><td><strong>Rollen en verantwoordelijkheid</strong> — Een rol op resultaat beschrijven; Beslisrechten verduidelijken; Afhankelijkheden zichtbaar maken</td><td>Een rollen- en overdrachtsblad opstellen</td></tr>
+<tr><td>30</td><td>Strategic Leadership</td><td><strong>Feedback en communicatie</strong> — Concreet gedrag bespreken; Een moeilijk gesprek voorbereiden; Feedback in een actie omzetten</td><td>Een fictief feedbackgesprek met rubric oefenen</td></tr>
+<tr><td>31</td><td>Strategic Leadership</td><td><strong>Onderhandelen en belangen</strong> — Standpunten van belangen onderscheiden; Een alternatief en grens bepalen; Een wederzijds werkbare afspraak zoeken</td><td>Een onderhandelingsmemo met grenzen en opties schrijven</td></tr>
+<tr><td>32</td><td>Strategic Leadership</td><td><strong>Risico en premortem</strong> — Een mislukking vooraf verkennen; Waarschuwingssignalen kiezen; Een reactie en eigenaar toewijzen</td><td>Een premortem met vijf concrete risico’s maken</td></tr>
+<tr><td>33</td><td>Strategic Leadership</td><td><strong>Cultuur en uitvoering</strong> — Gedrag en prikkels verbinden; Een vergaderritme beoordelen; Een besluit achteraf eerlijk evalueren</td><td>Een operationele review en leerbesluit opleveren</td></tr>
+<tr><td>34</td><td>Capital Allocation</td><td><strong>Opportuniteitskosten</strong> — Schaarse middelen inventariseren; Een alternatief rendement afwegen; Tijd en geld samen beoordelen</td><td>Drie bestedingsopties voor een fictief budget vergelijken</td></tr>
+<tr><td>35</td><td>Capital Allocation</td><td><strong>Waarde van geld door de tijd</strong> — Kasstromen in perioden structureren; Discontering met aannames uitleggen; NPV in eenvoudige situaties berekenen</td><td>Een investeringscase met alternatieve discontovoeten maken</td></tr>
+<tr><td>36</td><td>Capital Allocation</td><td><strong>Herinvesteren in de onderneming</strong> — Groei en rendement onderscheiden; Marginale opbrengst beoordelen; Herinvestering tegenover reserve afwegen</td><td>Een herinvesteringsmemo schrijven</td></tr>
+<tr><td>37</td><td>Capital Allocation</td><td><strong>Waardering en scenario’s</strong> — Prijs en waarde onderscheiden; Een waarderingsrange vormen; Terminalaannames kritisch onderzoeken</td><td>Een fictieve waardering onder drie scenario’s tonen</td></tr>
+<tr><td>38</td><td>Capital Allocation</td><td><strong>Overnames en due diligence</strong> — Een overnamethese afbakenen; Operationele en financiële vragen formuleren; Integratierisico beoordelen</td><td>Een diligence-vragenlijst en stopcriteria maken</td></tr>
+<tr><td>39</td><td>Capital Allocation</td><td><strong>Financiering en risico</strong> — Eigen en vreemd vermogen vergelijken; Looptijd en kasdruk beoordelen; Verliescapaciteit en buffers bespreken</td><td>Een fictieve financieringsvergelijking schrijven</td></tr>
+<tr><td>40</td><td>Capital Allocation</td><td><strong>Portfolio en concentratie</strong> — Samenhang tussen projecten beoordelen; Concentratie en diversificatie afwegen; Een allocatieregel vastleggen</td><td>Een projectportfolio op middelen en risico vergelijken</td></tr>
+<tr><td>41</td><td>Capital Allocation</td><td><strong>Allocatiebesluit en review</strong> — Alternatieven consequent vergelijken; Een premortem koppelen aan middelen; Een besluit opvolgbaar formuleren</td><td>Een allocatiememo met scenario, grens en reviewdatum verdedigen</td></tr>
+<tr><td>42</td><td>Integratie</td><td><strong>B2B software met weinig tractie</strong> — Koperbewijs beoordelen; Een aanbod en kanaal kiezen; Bouwtijd tegenover klantwerk afwegen</td><td>Een onderbouwd vierwekenplan schrijven</td></tr>
+<tr><td>43</td><td>Integratie</td><td><strong>E-commerce met omzet maar weinig cash</strong> — Conversie van marge onderscheiden; Voorraad en kasdruk onderzoeken; Groei tegenover liquiditeit afwegen</td><td>Een fictief herstelplan met rekenbijlage maken</td></tr>
+<tr><td>44</td><td>Integratie</td><td><strong>Digitale producten op een marketplace</strong> — Zoekintentie en aanbod vergelijken; Platformafhankelijkheid afwegen; Een gecontroleerde verbetering kiezen</td><td>Een listingexperiment met noemers ontwerpen</td></tr>
+<tr><td>45</td><td>Integratie</td><td><strong>Product met gebruik maar weinig terugkeer</strong> — Retentie meetbaar definiëren; Gebruikersbewijs interpreteren; Een verbeterhypothese kiezen</td><td>Een retentiecase analyseren zonder causale sprong</td></tr>
+<tr><td>46</td><td>Integratie</td><td><strong>Servicebedrijf met capaciteitstekort</strong> — Vraag en levercapaciteit verbinden; Procesverbetering en aanwerving afwegen; Kwaliteit en marge bewaken</td><td>Een capaciteitsbesluit met kosten en risico maken</td></tr>
+<tr><td>47</td><td>Integratie</td><td><strong>AI-project met onbetrouwbare output</strong> — Een foutpatroon analyseren; Evaluatie en fallback ontwerpen; Waarde tegenover beheerkosten toetsen</td><td>Een go/no-go voor automatisering schrijven</td></tr>
+<tr><td>48</td><td>Integratie</td><td><strong>Bedrijf met meerdere investeringsopties</strong> — Onvergelijkbare claims normaliseren; Onzekerheid en kasruimte beoordelen; Een allocatie verdedigen</td><td>Een integratiememo met alternatieve verklaring opleveren</td></tr>
+<tr><td>49</td><td>Eindproject</td><td><strong>Baseline en onderzoeksplan</strong> — Een probleem en klantsegment afbakenen; Bestaand bewijs en leemten benoemen; Een realistisch proefplan maken</td><td>Capstonevoorstel met baseline en besliscriteria</td></tr>
+<tr><td>50</td><td>Eindproject</td><td><strong>Aanbod en praktijkproef</strong> — Een aanbod koppelen aan bewijs; Een passende acquisitieproef uitvoeren; Werkelijke observaties bijhouden</td><td>Experimentlog met uitkomsten en beperkingen</td></tr>
+<tr><td>51</td><td>Eindproject</td><td><strong>Economie en uitvoerbaarheid</strong> — Eenheidskosten en cash modeleren; Proces en risico documenteren; Alternatieven vergelijken</td><td>Rekenbijlage, procesblad en besluitmemo</td></tr>
+<tr><td>52</td><td>Eindproject</td><td><strong>Portfolio en verdediging</strong> — Claims met bewijs verbinden; Tegenargumenten eerlijk behandelen; Een vervolgbesluit presenteren</td><td>Capstoneportfolio en terugblik op de beginmeting</td></tr>
+</table></div></article>
+<article id="doc-22"><div class="file">curriculum/queen-q01.md</div><h2>Q01 — Eerst begrijpen, dan voorstellen</h2>
+<p><strong>Status:</strong> volledige voorbeeldles, origineel geschreven voor dit pakket. <strong>ID:</strong> <code>queen-q01</code>. <strong>Module:</strong> <code>queen-w01</code>. <strong>Duur:</strong> ongeveer 15 minuten theorie; oefenen en praktijk apart. <strong>Bron:</strong> S04 voor het belang van kopercontext en verkennende gesprekken. De methode en voorbeelden hieronder zijn eigen onderwijskeuzes.</p>
+<h3>Wat je hierna kunt</h3>
+<p>Je kunt een featurepitch veranderen in een vraag naar recent gedrag. Je kunt waarneming, interpretatie en hypothese uit elkaar houden. Je kunt een passende vervolgstap voorstellen zonder waarde of urgentie te verzinnen.</p>
+<h3>De situatie</h3>
+<p>Je spreekt met een zaakvoerder over een mogelijke softwareoplossing. Je weet wat jij kunt bouwen. Je weet nog niet hoe het bedrijf nu werkt, welk probleem belangrijk is en of jouw oplossing daarbij past. Als je meteen vertelt hoeveel AI-functies je hebt, probeer je een antwoord te verkopen voordat je de vraag begrijpt.</p>
+<p>Een discoverygesprek is een onderzoek naar de werkelijkheid van de koper. Dat betekent niet dat je je commerciële bedoeling moet verbergen. Je kunt zeggen: &#x27;Ik onderzoek of ik dit werk eenvoudiger kan maken. Mag ik eerst begrijpen hoe jullie dit nu aanpakken?&#x27; Daarmee maak je het doel duidelijk en geef je de ander ruimte om nee te zeggen.</p>
+<h3>Begin bij een echte gebeurtenis</h3>
+<p>De vraag &#x27;Zou je een AI-assistent gebruiken?&#x27; levert vaak een beleefd of speculatief antwoord op. Vraag liever naar de laatste keer dat de relevante taak voorkwam. &#x27;Wanneer moesten jullie voor het laatst dezelfde vraag opnieuw beantwoorden?&#x27; kan leiden tot een concreet verhaal over een klant, een medewerker en een werkwijze.</p>
+<p>Vraag vervolgens hoe dat ging. Wie deed wat? Welke hulpmiddelen waren beschikbaar? Wat kostte moeite? Wat gebeurde er toen iets niet lukte? Je probeert niet zo veel mogelijk vragen af te werken. Je volgt een gebeurtenis totdat je voldoende context begrijpt om een relevante hypothese te vormen.</p>
+<p>Korte vragen en samenvattingen helpen. &#x27;Als ik je goed begrijp, werkte de oplossing meestal, maar kon niemand ze aanpassen toen de informatie veranderde. Klopt dat?&#x27; is controleerbaar. De ander kan je corrigeren. Die correctie is nuttige informatie, ook wanneer ze je productidee minder aantrekkelijk maakt.</p>
+<h3>Onderzoek gevolgen zonder ze in te vullen</h3>
+<p>Niet elke irritatie is een koopreden. Iemand kan een taak vervelend vinden en toch goede redenen hebben om niets te veranderen. Vraag naar het gevolg: vertraging, fouten, dubbel werk of onderbrekingen. Vraag ook wat er goed gaat. Een bestaand systeem vervangen heeft kosten, risico&#x27;s en gewenning met zich mee.</p>
+<p>Je mag hoeveelheden onderzoeken, maar noteer hun herkomst. Een schatting van een medewerker is geen gemeten tijdregistratie. Gebruik bij twijfel een bandbreedte en vraag hoe je de schatting zou kunnen controleren. Een financieel voordeel bestaat pas in een model met expliciete aannames; het komt niet vanzelf uit een enthousiaste pitch.</p>
+<h3>Uitgewerkt voorbeeld — fictief</h3>
+<p>Een medewerker zegt: &#x27;Ik besteed denk ik vier uur per week aan herhaalde vragen.&#x27; Jij vraagt naar een recente werkdag en ontdekt dat daarin ook unieke klantproblemen zitten. Samen schatten jullie dat mogelijk één tot twee uur daadwerkelijk herhaalbaar werk is.</p>
+<p>Bij een fictieve interne kost van €30 per uur ligt de betrokken werktijd tussen €30 en €60 per week. Dat is nog geen realiseerbare besparing: iemand moet de oplossing beheren, antwoorden controleren en tijdwinst moet elders bruikbaar zijn. Je kunt dus geen betrouwbare belofte doen van €240 extra winst per maand. Een passende volgende stap is een korte observatie of proef met vooraf afgesproken meetpunten.</p>
+<p>Je samenvatting kan zijn: &#x27;We vermoeden dat er één tot twee uur herhaalbaar werk zit, maar we hebben dat nog niet gemeten. Zou het nuttig zijn om een week lang alleen de soorten vragen te tellen, zonder klantgegevens te verzamelen?&#x27; De koper kan dit afwijzen. Dat maakt het gesprek niet mislukt: je hebt een aannemelijke stap voorgesteld en krijgt informatie over prioriteit.</p>
+<h3>Waarneming, interpretatie en hypothese</h3>
+<ul>
+<li>Waarneming: &#x27;De medewerker schat vier uur en noemt drie voorbeelden.&#x27;</li>
+<li>Interpretatie: &#x27;Herhaalwerk lijkt een bron van onderbrekingen.&#x27;</li>
+<li>Hypothese: &#x27;Een beter selfserviceantwoord kan een deel daarvan verminderen.&#x27;</li>
+</ul>
+<p>Als je die drie door elkaar haalt, wordt een interessant verhaal al snel een onbewezen businesscase. Houd ze in je verslag apart en schrijf ook op welk bewijs je mening zou veranderen.</p>
+<h3>Veelgemaakte fout</h3>
+<p>&#x27;Ik stel vragen tot de klant mijn oplossing bevestigt.&#x27; Dan is het gesprek een pitch met vraagtekens. Een bruikbare vraag kan jouw idee juist weerleggen. Als het bestaande proces snel, goedkoop en betrouwbaar werkt, kan niets veranderen de beste keuze zijn.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Schrijf één vraag over recent gedrag. Leg daarna in twee zinnen uit waarom een aangegeven irritatie nog geen bewezen betalingsbereidheid is.</p>
+<h3>Quiz</h3>
+<h4>Q01-1</h4>
+<p>Welke openingsvraag levert waarschijnlijk het meest concrete startpunt?</p>
+<p>A. Zou je een AI-assistent kopen?</p>
+<p>B. Kun je vertellen hoe je de laatste vergelijkbare vraag hebt afgehandeld?</p>
+<p>C. Je wilt toch ook efficiënter werken?</p>
+<p><strong>Antwoord B.</strong> B nodigt uit tot een gebeurtenis. A vraagt om een voorspelling zonder context. C stuurt naar instemming en onderzoekt weinig.</p>
+<h4>Q01-2</h4>
+<p>Een klant zegt: &#x27;Dit kost ons ongeveer vier uur.&#x27; Wat noteer je?</p>
+<p>A. Vier bewezen bespaarde uren na installatie.</p>
+<p>B. Minstens vier uur structurele verspilling.</p>
+<p>C. Een schatting die we nog moeten uitsplitsen en controleren.</p>
+<p><strong>Antwoord C.</strong> A neemt effect van een oplossing aan; B noemt bestaand werk verspilling zonder analyse. C bewaart de onzekerheid.</p>
+<h4>Q01-3</h4>
+<p>Er is een mogelijk probleem maar de impact is onbekend. Wat past het best?</p>
+<p>A. Een kleine afgesproken observatie voorstellen met meetdoel.</p>
+<p>B. Een jaarcontract adviseren omdat urgentie belangrijk is.</p>
+<p>C. Stellen dat AI altijd minstens 30% bespaart.</p>
+<p><strong>Antwoord A.</strong> A past de stap aan het bewijs aan. B is te vroeg; C introduceert een ongefundeerde claim.</p>
+<p>In de website worden antwoorden pas na indienen getoond. Deze Markdownversie bevat de uitleg als naslag.</p>
+<h3>Oefening</h3>
+<p>Koper: &#x27;Ik krijg iedere week aanbiedingen van AI-bedrijven. Waarom zou ik hiervoor betalen?&#x27;</p>
+<p>Schrijf een reactie van maximaal drie zinnen. Noem geen onbewezen besparing. Erken de vraag, maak je doel duidelijk en stel één concrete contextvraag. Beoordeel met de salesrubric in <a href="#doc-12">ASSESSMENT.md</a>. Een bruikbaar voorbeeld: &#x27;Dat begrijp ik; er moet een aantoonbaar voordeel zijn voordat betalen zin heeft. Ik wil eerst bekijken of er überhaupt een relevant probleem is. Kun je beschrijven hoe jullie de laatste terugkerende klantvraag hebben afgehandeld?&#x27;</p>
+<p>Dit is een mogelijke reactie, geen bewezen optimale formulering.</p>
+<h3>Praktijkmissie</h3>
+<p>Bereid één echt gesprek voor met iemand uit je vermoedelijke doelgroep. Vraag naar één recente gebeurtenis, huidig alternatief en gevolg. Leg observatie, interpretatie, hypothese en mogelijke vervolgstap apart vast. Zonder toegang tot een gesprek: oefen met een fictieve rol en markeer dat als oefening; de marktvalidatie blijft open.</p>
+<h3>Reflectie en herhaling</h3>
+<p>Waar vulde je iets in voor de klant? Welke observatie zou je productidee minder aantrekkelijk maken? Wat is de kleinste vervolgstap die de ander zelf nuttig vindt?</p>
+<p>Herhaalkaartjes: (1) Wat is het verschil tussen gedrag en intentie? (2) Waarom is tijdwinst niet automatisch winst? (3) Hoe onderscheid je observatie en hypothese?</p></article>
+<article id="doc-23"><div class="file">examples/README.md</div><h2>Voorbeelden en controledata</h2>
+<ul>
+<li><span title="Bestand in het downloadpakket">Vier sales-scenario’s</span>: fictieve, deterministische keuzeoefeningen als seed voor MP01/03/10. Alle keuzes krijgen feedback; vrije reflectie wordt niet automatisch gescoord.</li>
+<li><span title="Bestand in het downloadpakket">Twaalf financiële referentiegevallen</span>: expliciet vereenvoudigde formules en randgevallen voor MP06/09. Dit zijn controlevoorbeelden, geen boekhouding of prognose.</li>
+<li><a href="#doc-24">Gecombineerde oefencase</a>: een fictief dilemma met modelredenering.</li>
+</ul>
+<p>De app moet deze data nog integreren. Een geslaagde pakketcontrole bewijst niet dat toekomstige calculators al geïmplementeerd zijn.</p></article>
+<article id="doc-24"><div class="file">examples/venture-case.md</div><h2>Oefencase — extra bouwen of eerst beter begrijpen?</h2>
+<p><strong>Volledig fictief.</strong> Geen beschrijving van de actuele resultaten of mogelijkheden van Reviewell of een ander echt project. Bedragen exclusief belastingen; alle onzekerheden zijn onderdeel van de oefening.</p>
+<h3>Situatie</h3>
+<p>Je hebt een eenvoudig softwareprototype. Twaalf mensen uit een vermoedelijk relevant segment hebben een korte demonstratie gezien. Vijf wilden een vervolggesprek, twee vroegen om meer functies en niemand heeft betaald. Eén prospect zegt dat een deel van zijn werk tijd kost, maar kan nog niet aangeven hoe vaak het voorkomt.</p>
+<p>Je hebt deze week acht uur. Optie A: zes uur een gewenste functie bouwen en twee uur demonstreren. Optie B: vier uur gesprekken/observatie, twee uur een klein proefvoorstel en twee uur technische correcties. Optie C: een ander project starten. Geen van deze opties heeft een bewezen rendement.</p>
+<p>Een mogelijke proefprijs is €100 per maand. Geschatte variabele leverkosten zijn €40 per klant per maand; eigen verkoop-, bouw- en beheertijd is daar nog niet in verwerkt. De maandelijkse vaste kosten zijn fictief €300.</p>
+<h3>Vragen</h3>
+<ol>
+<li>Welke feiten kennen we, welke interpretaties sluipen erin?</li>
+<li>Welke onzekerheid is nu het belangrijkst: feature, bereik, probleem, prioriteit of prijs?</li>
+<li>Wat is een bruikbare discoveryvraag voor de prospect die tijdverlies noemt?</li>
+<li>Wat is de bijdrage per klant volgens dit vereenvoudigde model?</li>
+<li>Hoeveel klanten zijn nodig om alleen deze vaste kosten te dekken?</li>
+<li>Waarom is dat nog geen volledig winstgevend bedrijf?</li>
+<li>Hoe zou je de acht uur inzetten, met een vooraf gekozen beslisregel?</li>
+</ol>
+<h3>Modelredenering — mogelijke aanpak</h3>
+<p>Vijf vervolginteresses bewijzen nog geen betalingsbereidheid. Twee featureverzoeken bewijzen niet dat die features het aankoopprobleem oplossen. Een gesprek over recent gedrag kan verduidelijken welke taak belangrijk is en of er een kostbaar alternatief bestaat.</p>
+<p>De bijdrage is €100 − €40 = €60 per klant per maand. €300 / €60 = vijf klanten om alleen de genoemde vaste kosten te dekken. Eigen tijd, acquisitie en andere ontbrekende kosten kunnen de conclusie sterk veranderen. Een cashplanning kan daarnaast andere problemen laten zien dan deze margeformule.</p>
+<p>Optie B is verdedigbaar omdat veel aannames nog niet getoetst zijn. Een mogelijke voorafregel: maak een proef alleen voor een concreet recent probleem waarvoor de prospect een meetbare proef nuttig vindt en wil bespreken wat hij ervoor over heeft. Als geen van drie relevante gesprekken een urgent probleem oplevert, herzie segment of probleem in plaats van automatisch meer functies te bouwen. Drie is een kleine praktische grens, geen statistisch bewijs.</p>
+<p>Optie A kan ook verdedigbaar zijn als aanvullend bewijs laat zien dat een noodzakelijke functie een reeds toegezegde proef blokkeert. Dat bewijs staat nog niet in de case. Optie C heeft uitleg nodig: is er een beter onderbouwde kans, of vermijd je moeilijke feedback?</p>
+<h3>Rubric</h3>
+<p>Elk 0–4: bewijs van aannames onderscheiden, relevant klantonderzoek kiezen, financiële logica, expliciete trade-off en toetsbare vervolgstap. Beoordeel de redenering, niet of iemand precies dezelfde optie kiest als de modelredenering.</p></article>
+<article id="doc-25"><div class="file">templates/README.md</div><h2>Werkbladen</h2>
+<p>Kopieer deze naar een privélocatie voor echte bedrijfsgegevens. Ze zijn nu al te gebruiken, zonder website.</p>
+<ul>
+<li><a href="#doc-40">venture canvas</a></li>
+<li><a href="#doc-30">customer interview</a></li>
+<li><a href="#doc-36">offer canvas</a></li>
+<li><a href="#doc-41">weekly review</a></li>
+<li><a href="#doc-32">experiment plan</a></li>
+<li><a href="#doc-37">positioning copy</a></li>
+<li><a href="#doc-33">finance case</a></li>
+<li><a href="#doc-39">process sop</a></li>
+<li><a href="#doc-27">ai evaluation</a></li>
+<li><a href="#doc-31">decision memo</a></li>
+<li><a href="#doc-38">premortem</a></li>
+<li><a href="#doc-28">capital allocation</a></li>
+<li><a href="#doc-29">capstone</a></li>
+<li><a href="#doc-35">lesson brief</a></li>
+<li><a href="#doc-26">agent handoff</a></li>
+<li><a href="#doc-34">issue</a></li>
+</ul></article>
+<article id="doc-26"><div class="file">templates/agent-handoff.md</div><h2>Agent-handoff</h2>
+<p>Datum / MP / huidige status:</p>
+<h3>Werkelijk gerealiseerd</h3>
+<p>Gedrag, routes en contentdekking: Bestanden gewijzigd: Schemawijziging en migratie:</p>
+<h3>Verificatie</h3>
+<div class="table-wrap"><table>
+<tr><th>Exact commando of browserflow</th><th>Resultaat</th><th>Beperking</th></tr>
+<tr><td></td><td></td><td></td></tr>
+</table></div>
+<p>Niet uitgevoerde checks: Openstaande fouten en concrete impact: Eerstvolgende taak binnen dezelfde MP: Hoe gebruiker dit probeert: Git-status en gebruikerswerk dat behouden moet blijven: Externe acties uitgevoerd (zo niet: geen):</p></article>
+<article id="doc-27"><div class="file">templates/ai-evaluation.md</div><h2>AI-taak en evaluatieset</h2>
+<p><strong>Werkblad; voert geen modelcalls uit.</strong> Taak, doel en alternatief zonder AI: Datagevoeligheid: Foutkosten en menselijke controle: Reden om AI wel/niet te overwegen:</p>
+<div class="table-wrap"><table>
+<tr><th>ID</th><th>Synthetische invoer</th><th>Gewenste eigenschappen</th><th>Ernstige fout</th><th>Werkelijke output (indien getest)</th><th>Beoordeling</th></tr>
+<tr><td>01</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>02</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>03</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>04</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>05</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>06</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>07</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>08</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>09</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>10</td><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+<p>Kosten/latency/kwaliteit gemeten of nog onbekend: Stopcriteria en fallback: Besluit en vervolgtest: Geen API-key of echte klanttranscripten in dit document zetten.</p></article>
+<article id="doc-28"><div class="file">templates/capital-allocation.md</div><h2>Allocatiememo</h2>
+<p><strong>Leerwerkblad; geen persoonlijk beleggingsadvies.</strong> Beschikbare middelen en noodzakelijke buffer: Doel, periode en verliescapaciteit:</p>
+<div class="table-wrap"><table>
+<tr><th>Alternatief</th><th>Initiële inzet</th><th>Verwachte kasstromen per periode</th><th>Tijd</th><th>Risico’s</th><th>Ontbrekend bewijs</th></tr>
+<tr><td>Bestaand project verbeteren</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Nieuw initiatief</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Cash bewaren / uitstellen</td><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+<p>Discontovoet als aanname en bijpassende periode: NPV indien passend, met formule en gevoeligheid: Base/downside/upside: Opportuniteitskosten: Keuze, maximale inzet en stopgrens: Reviewdatum en signalen om te heralloceren:</p></article>
+<article id="doc-29"><div class="file">templates/capstone.md</div><h2>Capstoneportfolio</h2>
+<p>Venture / periode / hypothese: Alle gevoelige informatie verwijderen vóór delen.</p>
+<ol>
+<li>Baseline en probleem: wat wisten we, wat dachten we?</li>
+<li>Klant- en marktbewijs: bronnen, observaties, beperkingen.</li>
+<li>Aanbod en doelgroep: waarom dit, voor wie?</li>
+<li>Experiment: voorafcriteria, uitvoering, werkelijke uitkomsten.</li>
+<li>Economie: kosten, marge, cash, scenario’s en vereenvoudigingen.</li>
+<li>Operatie: leverproces, kwaliteitscontrole, risico en herstel.</li>
+<li>Allocatiebesluit: alternatieven, inzet, stop/doorgaan/aanpassen.</li>
+<li>Reflectie: welke aanname is veranderd, wat volgt?</li>
+</ol>
+<div class="table-wrap"><table>
+<tr><th>Rubric 0–4</th><th>Score</th><th>Bewijs</th><th>Verbeterpunt</th></tr>
+<tr><td>Bewijskwaliteit</td><td></td><td></td><td></td></tr>
+<tr><td>Samenhang</td><td></td><td></td><td></td></tr>
+<tr><td>Uitvoering</td><td></td><td></td><td></td></tr>
+<tr><td>Onzekerheid</td><td></td><td></td><td></td></tr>
+<tr><td>Financiële logica</td><td></td><td></td><td></td></tr>
+<tr><td>Reflectie</td><td></td><td></td><td></td></tr>
+</table></div>
+<p>Voorlopige eigen criteriumregel: minstens 18/24 en geen criterium 0. Zelfbeoordeling labelen. Een onderbouwde stop kan slagen.</p></article>
+<article id="doc-30"><div class="file">templates/customer-interview.md</div><h2>Klantgesprek voorbereiden en samenvatten</h2>
+<p><strong>Concept; zelf afspreken en voeren. Geen namen of gevoelige gegevens nodig.</strong></p>
+<p>Datum / context / anonieme rol: Doel van dit gesprek: Hypothese die ik wil onderzoeken: Hoe leg ik mijn commerciële/onderzoeksbedoeling eerlijk uit?</p>
+<h3>Vragen</h3>
+<ol>
+<li>Vertel over de laatste keer dat deze taak of situatie voorkwam.</li>
+<li>Hoe heb je het toen aangepakt?</li>
+<li>Welke alternatieven gebruikte of overwoog je?</li>
+<li>Wat ging goed en wat kostte moeite?</li>
+<li>Welk gevolg had dat concreet?</li>
+<li>Hoe weet je die hoeveelheid of impact?</li>
+<li>Wat zou veranderen nu lastig maken?</li>
+<li>Zou een vervolgstap nuttig zijn, en welke?</li>
+</ol>
+<p>Gebruik dit als leidraad, niet als verplichte vragenlijst.</p>
+<h3>Verslag</h3>
+<div class="table-wrap"><table>
+<tr><th>Waarneming of werkelijk gezegd fragment</th><th>Mijn interpretatie</th><th>Alternatieve verklaring</th><th>Nog te controleren</th></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table></div>
+<ul>
+<li>Wat verraste me?</li>
+<li>Waar stuurde ik het antwoord?</li>
+<li>Wat verzwakt mijn oorspronkelijke idee?</li>
+<li>Afgesproken vervolgstap (of geen):</li>
+<li>Wat mag ik bewaren en hoe anonimiseer ik het?</li>
+</ul></article>
+<article id="doc-31"><div class="file">templates/decision-memo.md</div><h2>Besluitmemo</h2>
+<p>Datum, auteur en venture: Besluit dat nodig is: Doel en beperkingen:</p>
+<div class="table-wrap"><table>
+<tr><th>Optie</th><th>Verwachte waarde</th><th>Kosten/tijd</th><th>Bewijs</th><th>Risico/alternatieve verklaring</th></tr>
+<tr><td>A</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>B</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Niets doen/uitstellen</td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+<ul>
+<li>Feiten:</li>
+<li>Aannames:</li>
+<li>Belangrijkste onbekende:</li>
+<li>Gekozen optie en afweging:</li>
+<li>Waarom de andere opties afvallen:</li>
+<li>Is de keuze omkeerbaar?</li>
+<li>Signalen om te herzien:</li>
+<li>Reviewdatum:</li>
+</ul>
+<h3>Latere review (originele redenering laten staan)</h3>
+<p>Werkelijke uitkomst: Proceskwaliteit los van geluk/pech: Wat weten we nu dat we toen niet wisten? Vervolgkeuze:</p></article>
+<article id="doc-32"><div class="file">templates/experiment-plan.md</div><h2>Experimentplan en resultaat</h2>
+<p>Status: plan / uitgevoerd / afgebroken. Venture: Hypothese en waarom die belangrijk is: Bestaand bewijs en zwaktes: Doelgroep/context: Alternatief voor dit experiment:</p>
+<h3>Vooraf vastleggen</h3>
+<ul>
+<li>Teststap en eigenaar:</li>
+<li>Begin-/einddatum:</li>
+<li>Primaire maatstaf met definitie en noemer:</li>
+<li>Minimale bruikbare informatie:</li>
+<li>Doorgaancriterium:</li>
+<li>Aanpassencriterium:</li>
+<li>Stopcriterium:</li>
+<li>Tijd-/budgetgrens:</li>
+<li>Mogelijke verstoringen:</li>
+<li>Welke persoonsgegevens zijn werkelijk nodig? Liefst geen.</li>
+</ul>
+<h3>Na afloop</h3>
+<ul>
+<li>Wat gebeurde er werkelijk, met aantallen en periode?</li>
+<li>Wat gebeurde er niet?</li>
+<li>Andere verklaringen:</li>
+<li>Afwijkingen van het plan en wanneer besloten:</li>
+<li>Besluit en argumenten:</li>
+<li>Volgende review:</li>
+</ul>
+<p>Een slecht resultaat mag een geslaagd leerexperiment zijn.</p></article>
+<article id="doc-33"><div class="file">templates/finance-case.md</div><h2>Financiële case</h2>
+<p>Fictief / eigen data / externe bron: Valuta, periode en belastingbehandeling: Besluit waarvoor dit model dient:</p>
+<div class="table-wrap"><table>
+<tr><th>Invoer</th><th>Waarde of onbekend</th><th>Eenheid/periode</th><th>Bron of aanname</th></tr>
+<tr><td>Prijs</td><td></td><td></td><td></td></tr>
+<tr><td>Variabele kosten</td><td></td><td></td><td></td></tr>
+<tr><td>Vaste kosten</td><td></td><td></td><td></td></tr>
+<tr><td>Beschikbare cash</td><td></td><td></td><td></td></tr>
+<tr><td>Netto cash burn</td><td></td><td></td><td></td></tr>
+<tr><td>Acquisitiekosten</td><td></td><td></td><td></td></tr>
+</table></div>
+<p>Formule en waarom deze past: Handmatige controle:</p>
+<div class="table-wrap"><table>
+<tr><th>Scenario</th><th>Belangrijkste aannames</th><th>Uitkomst</th><th>Kasimpact</th></tr>
+<tr><td>Base</td><td></td><td></td><td></td></tr>
+<tr><td>Downside</td><td></td><td></td><td></td></tr>
+<tr><td>Upside</td><td></td><td></td><td></td></tr>
+</table></div>
+<p>Welke input verandert het besluit het sterkst? Welke kosten ontbreken mogelijk? Besluit en beperkingen:</p></article>
+<article id="doc-34"><div class="file">templates/issue.md</div><h2>Issuebrief</h2>
+<p>Titel: MP en prioriteit: Probleem en gewenste verandering: Gebruikerstrigger / voorbeeld: Scope: Afhankelijkheden:</p>
+<h3>Acceptatiecriteria</h3>
+<ul>
+<li>[ ] Concreet waarneembaar gedrag:</li>
+<li>[ ] Data en status eerlijk:</li>
+<li>[ ] Relevante foutafhandeling:</li>
+</ul>
+<h3>Verificatie</h3>
+<p>Gebruikersflow en relevante domeinchecks: Buiten scope:</p></article>
+<article id="doc-35"><div class="file">templates/lesson-brief.md</div><h2>Lesbrief</h2>
+<p>ID / academy / module / week: Status: planned / draft / published: Leerdoelen (observeerbaar): Beginsituatie en benodigde voorkennis: Centrale beslissing of fout: Uitleg en eigen voorbeeld: Bron-ID’s, ondersteunde claim en beperkingen:</p>
+<p>Actieve-ophaalvraag: Drie quizvragen met opties, correct antwoord en uitleg per afleider: Scenario of oefening: Praktijkactie en bewijsvelden: Herhaalkaartjes: Redactierubric (CONTENT-GUIDE.md): Nog te controleren vóór publicatie:</p></article>
+<article id="doc-36"><div class="file">templates/offer-canvas.md</div><h2>Aanbodcanvas</h2>
+<p>Status: fictief / concept / gebaseerd op eigen bewijs.</p>
+<ul>
+<li>Voor welk specifiek segment?</li>
+<li>Bij welke taak of situatie?</li>
+<li>Welke relevante gewenste uitkomst?</li>
+<li>Wat lever ik concreet en wat valt buiten scope?</li>
+<li>Welk bewijs ondersteunt de claim?</li>
+<li>Welke randvoorwaarden en onzekerheden zijn er?</li>
+<li>Welk alternatief gebruikt de koper nu?</li>
+<li>Wat zijn prijs, leverkosten en tijdsinzet als aannames?</li>
+<li>Wat kan ik eerlijk toezeggen?</li>
+<li>Welke kleine vervolgstap past bij het bewijs?</li>
+</ul>
+<p>Korte aanbodtekst:</p>
+<p>Mogelijke bezwaren en verdiepende vragen:</p>
+<ol>
+<li>Prijs:</li>
+<li>Prioriteit:</li>
+<li>Vertrouwen/risico:</li>
+</ol>
+<p>Geen verzonnen garantie, schaarste of klantreferentie.</p></article>
+<article id="doc-37"><div class="file">templates/positioning-copy.md</div><h2>Positionering en boodschap</h2>
+<p>Doelgroep en relevante situatie: Huidig alternatief: Probleem in woorden van de koper (bron of fictief label): Gewenste uitkomst: Geloofwaardig onderscheid: Bewijs: Grenzen van de claim:</p>
+<div class="table-wrap"><table>
+<tr><th>Variant</th><th>Kop / belofte</th><th>Bewijs</th><th>Volgende actie</th><th>Aanname om te toetsen</th></tr>
+<tr><td>A</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>B</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>C</td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+<p>Gekozen kanaal en reden vanuit doelgroepgedrag: Experimentperiode en primaire maatstaf: Hoe voorkomen we dat we iedere dag meerdere dingen tegelijk veranderen?</p></article>
+<article id="doc-38"><div class="file">templates/premortem.md</div><h2>Premortem</h2>
+<p>Stel: het plan is over drie maanden mislukt. Waardoor? Plan / datum / context:</p>
+<div class="table-wrap"><table>
+<tr><th>Mogelijke oorzaak</th><th>Bewijs of aanname</th><th>Vroeg signaal</th><th>Impact</th><th>Maatregel</th><th>Eigenaar</th></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+<p>Welke drie oorzaken verdienen eerst aandacht? Welke maatregel is goedkoop en omkeerbaar? Waar ligt een duidelijke stopgrens? Wanneer beoordelen we deze lijst opnieuw?</p></article>
+<article id="doc-39"><div class="file">templates/process-sop.md</div><h2>Proces en SOP</h2>
+<p>Proces / eigenaar / versie / datum: Doel en gewenste uitkomst: Trigger: Benodigde invoer: Voorbeeldinvoer:</p>
+<div class="table-wrap"><table>
+<tr><th>Stap</th><th>Uitvoerder</th><th>Actie</th><th>Controlepunt</th></tr>
+<tr><td>1</td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td></td><td></td><td></td></tr>
+<tr><td>3</td><td></td><td></td><td></td></tr>
+</table></div>
+<p>Uitvoer en acceptatiecriterium: Wat kan fout gaan? Hoe herkennen we een dubbele actie of mislukte stap? Handmatige fallback en stopmogelijkheid: Escalatie en eigenaar: Wat loggen we en wat juist niet? Gemeten/geschatte tijd vóór en na, inclusief controle en onderhoud: Resultaat van een droge proef:</p></article>
+<article id="doc-40"><div class="file">templates/venture-canvas.md</div><h2>Venturecanvas</h2>
+<p><strong>Invullen in een privékopie.</strong> Onbekend blijft onbekend. Datum:</p>
+<ul>
+<li>Venture en gekozen focusperiode:</li>
+<li>Bestaande oplossing of product (feitelijk):</li>
+<li>Klantsegment als hypothese:</li>
+<li>Recente taak of probleem van die klant:</li>
+<li>Huidige alternatieven:</li>
+<li>Waarop is dit gebaseerd? Bron/observatie, datum:</li>
+<li>Belangrijkste onbekende:</li>
+<li>Kleinst mogelijke volgende test:</li>
+<li>Beslisregel vóór de test:</li>
+<li>Wat zou mijn idee weerleggen?</li>
+<li>Tijd- en eventuele budgetgrens:</li>
+<li>Volgende reviewdatum:</li>
+</ul>
+<div class="table-wrap"><table>
+<tr><th>Baseline</th><th>Definitie en periode</th><th>Waarde (onbekend toegestaan)</th><th>Bron</th></tr>
+<tr><td>Relevante gesprekken</td><td></td><td></td><td></td></tr>
+<tr><td>Nieuwe klanten</td><td></td><td></td><td></td></tr>
+<tr><td>Omzet excl. belastingen</td><td></td><td></td><td></td></tr>
+<tr><td>Werkelijk gebruik/terugkeer</td><td></td><td></td><td></td></tr>
+</table></div>
+<p>Deze gegevens komen niet automatisch uit je bestaande projecten. Vul alleen in wat je werkelijk weet.</p></article>
+<article id="doc-41"><div class="file">templates/weekly-review.md</div><h2>Weekreview</h2>
+<p>Jaar/week, lokale tijdzone: Focusventure en thema:</p>
+<h3>Leren en doen</h3>
+<ul>
+<li>Gepland leerdoel:</li>
+<li>Wat heb ik werkelijk geleerd of geoefend?</li>
+<li>Welke praktijkactie heb ik uitgevoerd?</li>
+<li>Is het bewijs oefening of echt? Zelfgerapporteerd of beoordeeld?</li>
+<li>Wat zag ik, los van mijn interpretatie?</li>
+<li>Wat blijft onzeker of spreekt mijn idee tegen?</li>
+<li>Welke beslissing veranderde hierdoor?</li>
+<li>Welke ene actie volgt volgende week?</li>
+</ul>
+<div class="table-wrap"><table>
+<tr><th>Tijd</th><th>Minuten</th></tr>
+<tr><td>Leren en ophalen</td><td></td></tr>
+<tr><td>Oefenen en praktijk</td><td></td></tr>
+<tr><td>Platform bouwen</td><td></td></tr>
+</table></div>
+<p>Bouwdeel = bouwtijd / totale Academy-tijd; richtgrens 20%, geen bestaande meting.</p>
+<div class="table-wrap"><table>
+<tr><th>Zakelijke uitkomst</th><th>Definitie/periode/noemer</th><th>Werkelijke waarde of onbekend</th></tr>
+<tr><td></td><td></td><td></td></tr>
+</table></div>
+<p>Heb ik deze week iets gebouwd om een moeilijk klantgesprek uit te stellen? Wat maak ik dan eenvoudiger?</p></article>
+<article id="doc-42"><div class="file">master-prompts/README.md</div><h2>Masterprompts MP01–MP11</h2>
+<p><strong>Dit zijn uitvoerbare bouwopdrachten, nog geen uitgevoerde wijzigingen.</strong> Gebruik de prompts in deze repository. Ze verwijzen naar de specificaties en hoeven niet samen in één chat geplakt te worden.</p>
+<h3>Gebruik</h3>
+<ol>
+<li>Open de map <code>royal-skills-academy</code> in je coding agent.</li>
+<li>Laat <code>AGENTS.md</code>, <code>PROGRESS.md</code> en de gewenste MP lezen.</li>
+<li>Vraag om die MP volledig uit te voeren, met verificatie en bijgewerkte handoff.</li>
+<li>Controleer het resultaat en gebruik het daadwerkelijk. Start daarna de volgende passende MP.</li>
+</ol>
+<p>Voorbeeld: &#x27;Lees master-prompts/MP03-queen-sales.md en de daarin genoemde documenten. Voer MP03 uit op de bestaande app. Test de kernflow en rapporteer feitelijk wat gereed is.&#x27;</p>
+<p>Iedere MP bevat scope, afhankelijkheden, inhoud, bouwtaken, acceptatiecriteria en tests. Algemene specificaties blijven verplicht; een prompt is geen vrijbrief om bestaande data, werk of kwaliteit weg te gooien.</p>
+<div class="table-wrap"><table>
+<tr><th>MP</th><th>Opdracht</th><th>Contentdoel</th></tr>
+<tr><td><a href="#doc-43">01</a></td><td>Foundation en eerste complete leercyclus</td><td>Bestaande Q01 publiceren</td></tr>
+<tr><td><a href="#doc-44">02</a></td><td>Leerengine, opslag, herhaling, skill tree, venturelog</td><td>Geen bulkcontent nodig</td></tr>
+<tr><td><a href="#doc-45">03</a></td><td>Queen — Sales</td><td>12 lessen, 4 missies, 1 examen</td></tr>
+<tr><td><a href="#doc-46">04</a></td><td>King — Marketing</td><td>12 lessen, 4 missies, 1 examen</td></tr>
+<tr><td><a href="#doc-47">05</a></td><td>Emperor — Product</td><td>15 lessen, 5 missies, 1 examen</td></tr>
+<tr><td><a href="#doc-48">06</a></td><td>Financial Intelligence</td><td>18 lessen, 6 missies, 1 examen</td></tr>
+<tr><td><a href="#doc-49">07</a></td><td>AI &amp; Leverage</td><td>18 lessen, 6 missies, 1 examen</td></tr>
+<tr><td><a href="#doc-50">08</a></td><td>Strategic Leadership</td><td>24 lessen, 8 missies, 1 examen</td></tr>
+<tr><td><a href="#doc-51">09</a></td><td>Capital Allocation</td><td>24 lessen, 8 missies, 1 examen</td></tr>
+<tr><td><a href="#doc-52">10</a></td><td>Oefenen, mentor en venture-integratie</td><td>14 scenario&#x27;s, AI optioneel</td></tr>
+<tr><td><a href="#doc-53">11</a></td><td>Integratie, kennisbank, examens en release</td><td>33 lessen, 11 missies, capstone</td></tr>
+</table></div>
+<p>Drie quizvragen per les is het basisdoel: 468 vragen voor een volledig geschreven jaarplan, naast zeven academy-examens. Dat is een aanzienlijke inhoudsopdracht. Markeer content pas als af na redactie, geen massale oppervlakkige vulling om aantallen te halen.</p>
+<h3>Wanneer een sessie niet genoeg is</h3>
+<p>Verklein de kwaliteitslat niet. Rond een samenhangende module af, behoud resterende inhoud als draft en noteer exact wat ontbreekt. Maak een handoff met bestanden, checks en eerstvolgende taak. Hervat dezelfde MP tot alle criteria gehaald zijn. Een handoff is een tussenstand, geen claim dat de MP klaar is.</p>
+<h3>Herstelprompt</h3>
+<blockquote>Lees AGENTS.md, PROGRESS.md, CHANGELOG.md, de laatst uitgevoerde MP en de laatste handoff. Inspecteer de bestaande wijzigingen. Hervat het onafgemaakte werk zonder de app opnieuw te maken. Controleer opgeslagen data en bestaande tests voordat je het schema verandert. Werk alleen aan deze MP, rapporteer blokkers concreet en doe wat onafhankelijk daarvan wel mogelijk is.</blockquote>
+<h3>Afsluiting van elke MP</h3>
+<p>Lever een korte rapportage met: gerealiseerd gedrag, inhoudsdekking, uitgevoerde checks, resterende risico&#x27;s en de gebruikersactie om het resultaat te proberen. Publiceer of verstuur niets extern als dat niet apart is opgedragen.</p></article>
+<article id="doc-43"><div class="file">master-prompts/MP01-foundation.md</div><h2>MP01 — Foundation en eerste werkende leercyclus</h2>
+<h3>Opdracht</h3>
+<p>Bouw de eerste bruikbare versie van Royal Skills Academy in deze repository. Het concrete resultaat is een Nederlandstalige leerwebsite waarop één gebruiker vandaag Q01 kan volgen, een vraag kan beantwoorden, een scenario kan oefenen, reflectie kan bewaren en voortgang kan exporteren. Voer de implementatie uit; lever niet alleen een nieuw plan.</p>
+<h3>Lees eerst</h3>
+<p><code>AGENTS.md</code>, <code>README.md</code>, <code>PROGRESS.md</code>, <code>docs/PRODUCT.md</code>, <code>docs/ARCHITECTURE.md</code>, <code>docs/DESIGN.md</code>, <code>docs/DATA-CONTRACTS.md</code>, <code>docs/ASSESSMENT.md</code>, <code>docs/QA.md</code>, <code>curriculum/queen-q01.md</code>. Inspecteer bestaande bestanden en git-status. Bewaar dit voorbereidingspakket.</p>
+<h3>Scope en keuzes</h3>
+<p>Next.js App Router, TypeScript strict, Tailwind en vertrouwde lokale Markdown met expliciete interactieve componenten. Controleer actuele frameworkdocumentatie volgens AGENTS.md en leg een stabiele compatibele versiecombinatie vast. Geen login, database, externe analytics, AI-provider of betaalde dienst. Maak één app in de repositoryroot; geen geneste tweede app. Introduceer alleen noodzakelijke dependencies.</p>
+<h3>Bouw</h3>
+<ol>
+<li>Maak projectconfig, lockfile, scripts en een leesbare ontwikkelhandleiding. De production build moet zonder secrets slagen.</li>
+<li>Bouw navigatie en routes uit DESIGN.md voor MP01: Vandaag, academies, academy-detail, les, scenario, instellingen en bronnen. Een onbekende ID levert een begrijpelijke 404.</li>
+<li>Geef alle zeven academies een korte eigen beschrijving en eerlijke status. Slechts Q01 is aanvankelijk beschikbaar; de overige inhoud blijft gepland. Toon geen fictieve gebruikers, omzet of beheersingsscores.</li>
+<li>Neem de bestaande Q01-inhoud over als gepubliceerde runtimecontent met stabiel ID <code>queen-q01</code>. Laat antwoordverklaringen pas na indienen zien. Verwerk de drie quizvragen met hun afleiders en uitleg.</li>
+<li>Maak het sceptische-zaakvoerderscenario als keuzeoefening: minimaal twee stappen, elke keuze met betekenisvolle feedback, bruikbare eindreflectie en opnieuw oefenen. Label het als scenario, niet als AI.</li>
+<li>Implementeer de minimale v1-voortgang uit DATA-CONTRACTS.md: read-event, quizpoging, scenarioafronding en reflectie. Bewaar data na herladen. Geef XP volgens het centrale contract; een herhaling mag niet dubbel tellen.</li>
+<li>Voeg export en gevalideerde vervangingsimport toe. Eerst preview en bevestiging; een fout bestand laat bestaande data intact. Geen complexe merge nodig.</li>
+<li>Maak een loading/ready/error-toestand voor opslag. Lees na mount vóór de eerste write; voorkom hydrationproblemen en het overschrijven van opgeslagen data door lege state.</li>
+<li>Bouw rustig navy/papier/goud design, mobiele navigatie, zichtbare focus, labels en semantische pagina&#x27;s. Geen decoratieve dashboarddrukte.</li>
+<li>Voeg een bronnenpagina toe die herkomst, eigen uitbreiding en de beperking van het model uitlegt. Geen externe cursusaccreditatie suggereren.</li>
+</ol>
+<h3>Acceptatiecriteria</h3>
+<ul>
+<li>Een nieuwe gebruiker kan vanaf Vandaag zelfstandig Q01 vinden en de hele lescyclus afronden.</li>
+<li>Quizscore heeft een noemer; een drie-vragenquiz vereist 3/3 om de 80%-regel te halen.</li>
+<li>Lezen, quiz en oefening worden apart getoond. Opnieuw klikken verhoogt XP niet.</li>
+<li>Herladen bewaart voortgang en reflectie; corruptie of geblokkeerde opslag geeft uitleg.</li>
+<li>Export → import in een lege testcontext behoudt resultaten en unieke XP.</li>
+<li>Onbeschikbare academies bevatten geen dode knoppen naar lege lessen.</li>
+<li>De kernflow werkt op 360px en desktop, en met toetsenbord.</li>
+<li>Geen secrets of privégegevens aanwezig; app draait zonder cloudconfiguratie.</li>
+</ul>
+<h3>Verificatie en oplevering</h3>
+<p>Voer typecheck, lint, contentvalidatie, relevante opslag/scoretests en production build uit. Verifieer de volledige Q01-flow met browsertooling en een echte reload. Test ongeldige import en één storagefout. Leg werkelijke resultaten vast; indien browsertooling ontbreekt, meld dat expliciet.</p>
+<p>Werk PROGRESS.md en CHANGELOG.md bij. Voeg een handoff toe met routes, startcommando, gepubliceerde inhoud en bekende beperkingen. Start MP02 niet automatisch. Geef één concrete instructie waarmee de gebruiker zijn eerste leersessie begint.</p></article>
+<article id="doc-44"><div class="file">master-prompts/MP02-learning-engine.md</div><h2>MP02 — Leerengine en betrouwbare voortgang</h2>
+<h3>Opdracht</h3>
+<p>Breid de bestaande MP01-app uit tot een consistente leerengine. De gebruiker moet weten wat hij kan lezen, wat hij getoetst heeft, wat hij geoefend heeft en welke praktijkbewijzen hij heeft ingediend. Alle volgende academies gebruiken ditzelfde systeem.</p>
+<h3>Afhankelijkheid en context</h3>
+<p>MP01 moet werken. Lees AGENTS.md, PROGRESS.md, de appcode en <code>docs/DATA-CONTRACTS.md</code>, <code>docs/ASSESSMENT.md</code>, <code>docs/CONTENT-GUIDE.md</code>, <code>docs/VENTURES.md</code>, <code>docs/QA.md</code>. Als de eerste lesflow ontbreekt, herstel die voor uitbreiding. Controleer librarydocumentatie voor gebruikte libraryspecifieke wijzigingen; geen stackvervanging.</p>
+<h3>Bouw</h3>
+<ol>
+<li>Maak een centrale contentregistry voor academies, modules, lessen, concepten, vragen, bronnen en scenario&#x27;s. De jaarplanning is geen gepubliceerde lesinventaris.</li>
+<li>Valideer unieke IDs, verwijzingen, antwoordopties, bestandspaden, status en prerequisitecycli. Een build faalt duidelijk wanneer gepubliceerde content ongeldig is. Planned content mag compleet als plan bestaan.</li>
+<li>Werk de storageadapter en events uit volgens v1. Afgeleide totalen uit events berekenen; awardKeys garanderen idempotente beloningen. Behoud eerdere quizpogingen en contentversie.</li>
+<li>Maak onderscheid tussen opgeslagen datums in UTC en leer-/reviewdagen in Europe/Brussels. Test een zomer-/wintertijdgrens en een jaarwisseling voor weekreviews.</li>
+<li>Implementeer eenvoudige herhaalkaartjes: 1/3/7/14 dagen, verkeerde kaart volgende dag. Toon due, uitgelegd en opnieuw gepland; geen straf voor achterstand.</li>
+<li>Bouw <code>/progress</code> met voortgang per academy en een toegankelijke skill tree die ook als lijst werkt. Laat voorwaarden zien als aanbeveling; sluit naslaglezen niet hard af.</li>
+<li>Maak <code>/ventures</code> met focusventure, klant-/probleemhypothese, onbekende baselinegegevens en praktijklog. Werkhypotheses uit VENTURES.md zijn aanpasbaar; geen echte bedrijfsdata verzinnen.</li>
+<li>Voeg evidence-editor toe: observatie, interpretatie, volgende stap, oefening/echt en zelfgerapporteerd/beoordeeld. Geen automatisch bewijs dat omzet of klantvalidatie echt is.</li>
+<li>Maak het Vandaag-scherm deterministisch: eerst hervatbare actie of geplande herhaling, daarna huidige weekmissie. Vermijd een ondoorzichtige pseudo-aanbevelingsengine.</li>
+<li>Maak importpreview, limieten, future-version-afwijzing en orphaned-contentafhandeling volledig. Verwijder onbekende oude data niet stil.</li>
+<li>Handel gewijzigde data in een tweede tab af met minstens een zichtbare conflictmelding en veilige herlaadkeuze. Voorkom blind overschrijven.</li>
+<li>Documenteer migratie-/herstelstrategie. Introduceer alleen een schemawijziging als noodzakelijk, met backward test en backupgedrag.</li>
+</ol>
+<h3>Acceptatiecriteria</h3>
+<ul>
+<li>Alle getoonde scores zijn herleidbaar tot geregistreerde pogingen; ontbrekende score heet nog niet beoordeeld.</li>
+<li>Dezelfde handeling of import veroorzaakt geen dubbele XP.</li>
+<li>Een export vóór en na een roundtrip is semantisch gelijk, afgezien van exportmetadata.</li>
+<li>Corrupte/te grote/future imports veranderen bestaande voortgang niet.</li>
+<li>Lokale opslagfouten en externe tabwijzigingen veroorzaken geen stille dataverliesroute.</li>
+<li>Due datums zijn kalendercorrect; een gemiste week kan zonder straf hervat worden.</li>
+<li>Skill tree is met toetsenbord bruikbaar en heeft een lijstalternatief.</li>
+<li>Een venture kiezen verandert voorbeelden/context, geen onbewezen feiten of cursusresultaten.</li>
+</ul>
+<h3>Verificatie en oplevering</h3>
+<p>Test reducer/awarddeduplicatie, kalenderplanning, importvalidatie, opslagfout en contentverwijzingen. Doe browserflow: les → quiz → evidence → reload → progress → export/import. Controleer bestaande Q01-flow op regressie. Voer de bestaande projectchecks uit.</p>
+<p>Werk PROGRESS.md bij met wat echt geïmplementeerd is. Lever schema- en opslagnotitie, relevante tests en handoff. Voeg geen bulklessen, cloudaccounts of AI toe in deze MP.</p></article>
+<article id="doc-45"><div class="file">master-prompts/MP03-queen-sales.md</div><h2>MP03 — Queen Academy: Sales Mastery</h2>
+<h3>Opdracht</h3>
+<p>Maak Queen tot een complete eerste Academy met twaalf originele lessen, vier praktijkmissies en een salesexamen. Het doel is beter koperonderzoek, eerlijker aanbiedingen en passende vervolgafspraken; geen druktechnieken of inkomensbeloften.</p>
+<h3>Lees en controleer</h3>
+<p>MP01–MP02 zijn afhankelijkheden. Lees AGENTS.md, PROGRESS.md, <code>curriculum/weeks.json</code> weken 1–4, de bestaande Q01, CONTENT-GUIDE.md, ASSESSMENT.md, SIMULATIONS.md, VENTURES.md en SOURCES.md. Onderzoek onderwerpen gericht via primaire bronnen waar mogelijk. S04 is een startpunt, geen toestemming om een externe cursus of quiz over te nemen.</p>
+<h3>Inhoud</h3>
+<p>Gebruik de twaalf lesbriefs uit het weekplan. Behoud Q01 en zijn ID. Werk de andere lessen uit met concrete doelen, originele uitleg, doorgerekende of beargumenteerde voorbeelden, foutpatronen, drie quizvragen met uitleg, oefening, praktijkactie en herhaalkaartjes.</p>
+<p>Vier modules: (1) kopercontext en luisteren, (2) probleem/impact/kwalificatie, (3) aanbod/bezwaren/onderhandelen, (4) besluit/opvolging/relatie. Geef elke module een eigen case. Behandel ook wanneer niet verkopen verstandig is en hoe je een afwijzing respecteert.</p>
+<h3>Bouwtaken</h3>
+<ol>
+<li>Publiceer <code>queen-q01</code> t/m <code>queen-q12</code> via dezelfde contentengine. Koppel weekplanning expliciet; geen scorelogica in lesbestanden.</li>
+<li>Maak 36 lesvragen met geloofwaardige afleiders. Laat feedback de denkfout uitleggen, niet alleen goed/fout tonen.</li>
+<li>Maak vier missies met invoervelden, bewijsrubric en real/oefening-label. Richtdoelen voor echte gesprekken zijn aanpasbaar en tellen niet als werkelijk gevoerde gesprekken.</li>
+<li>Maak minimaal vier scenario&#x27;s: sceptische koper, impact nog onbekend, prijsbezwaar en respectvolle afwijzing/opvolging. Het MP10-doel van veertien scenario&#x27;s mag deze hergebruiken.</li>
+<li>Maak werkbladen voor discovery, kwalificatie, aanbod en gespreksreview. Sluit aan bij bestaande templates; duplicatie vermijden.</li>
+<li>Voeg een praktijkexamen toe: tien nieuwe kennisvragen plus een onbekende gesprekscase met salesrubric. Houd kennis en praktijk afzonderlijk zichtbaar.</li>
+<li>Laat Today, progress, herhaling en weekmissie de nieuwe inhoud vanzelf ontdekken. Academytotalen komen uit de registry.</li>
+<li>Zorg dat het volledige salespad ook werkt zonder actuele klanttoegang: oefencase mogelijk, marktvalidatie eerlijk open.</li>
+</ol>
+<h3>Acceptatiecriteria</h3>
+<ul>
+<li>Twaalf complete gepubliceerde lessen, 36 lesvragen, vier weekmissies, vier scenario&#x27;s en één examen; draft telt niet mee.</li>
+<li>Elk voorbeeld noemt fictieve gegevens of een concrete bron. Geen zakelijke claims over Reviewell zonder gebruikersinput.</li>
+<li>Vragen en cases toetsen beslissingen, niet alleen definities of memoriseren van één methode.</li>
+<li>Een hoge score vereist relevante context en bewijs; veel woorden of een agressieve close leveren geen automatische bonus op.</li>
+<li>Echte praktijk en oefening blijven onderscheidbaar. Een mislukte verkoop kan een goed reflectieverslag opleveren.</li>
+<li>Nieuwe inhoud gebruikt bestaande opslag en dezelfde unieke XP-beloningen.</li>
+</ul>
+<h3>Verificatie</h3>
+<p>Controleer contentvalidator, gepubliceerde dekking en bronnen. Doorloop een les uit elke module plus het examen in de browser. Test een lage score, retry en hervatten na reload. Laat de vaste projectchecks slagen en controleer export/import met Queen-resultaten.</p>
+<p>Leg redactionele beperkingen eerlijk vast. Als inhoud niet klaar is, hervat deze MP in volgende sessies tot de criteria gehaald zijn; geen titelkaarten als vervanging. Werk PROGRESS.md bij en geef gebruiker één concrete praktijkmissie om deze week uit te voeren. Start een gebruiksperiode vóór nieuwe platformuitbreiding.</p></article>
+<article id="doc-46"><div class="file">master-prompts/MP04-king-marketing.md</div><h2>MP04 — King Academy en Marketing Lab</h2>
+<h3>Opdracht</h3>
+<p>Bouw een complete marketingopleiding die doelgroep, boodschap, distributie en meting verbindt. Lever twaalf originele lessen, vier missies, een examen en een eenvoudig Marketing Lab op de bestaande leerengine.</p>
+<h3>Context</h3>
+<p>MP03 is gereed; beoordeel de eerste gebruiksreview vóór uitbreiding. Lees AGENTS.md, PROGRESS.md, PRODUCT.md, DATA-CONTRACTS.md, CONTENT-GUIDE.md, ASSESSMENT.md en weken 5–8 in het jaarplan. Hergebruik bestaande componenten. Zoek voor actuele platformregels officiële documentatie; voor algemeen consumentengedrag passende bronnen. Laat onbevestigde tactieken als hypothese zien.</p>
+<h3>Inhoud en taken</h3>
+<ol>
+<li>Werk de twaalf lesbriefs uit tot modules segment/positionering, belofte/copy/bewijs, kanalen/distributie en funnel/experiment. Minimaal drie lesvragen per les, met uitleg bij afleiders.</li>
+<li>Leer hoe een doelgroep problemen benoemt, welke alternatieven bestaan en wat een geloofwaardig aanbod onderscheidt. Een merk is meer dan kleur of slogan.</li>
+<li>Behandel claimcontrole, voorbeeldcopy, zoekintentie, e-mail als kanaalconcept, organische distributie en advertenties als opties. Geen gratis verkeer of ROAS beloven.</li>
+<li>Bouw <code>/labs/marketing</code> met vier werkbladen: positionering, boodschapvarianten, kanaalkeuze en experimentplan. Vrije tekst krijgt rubric/zelfreview; geen verzonnen AI-beoordeling.</li>
+<li>Experimentplan bevat doelgroep, hypothese, één primaire maatstaf, periode, aantallen/noemers, inspannings-/budgetaanname, vooraf vastgelegde beslisregel en mogelijke verstoringen.</li>
+<li>Voeg een kleine funnelcalculator toe met bezoekers → leads → gesprekken → klanten. Ontbrekende data is onbekend; nul in een noemer geeft niet-berekenbaar. Periode en definities verplicht zichtbaar.</li>
+<li>Maak vier weekmissies die één focusventure blijven volgen. Voorbeeld QDocs/Etsy blijft fictief tenzij de gebruiker eigen gegevens invult.</li>
+<li>Maak tien nieuwe examenvragen en een marketingcase met doelgroep-belofte-bewijs-kanaal-metingrubric.</li>
+<li>Sla labwerk lokaal op onder het bestaande contract; plan een schema-uitbreiding met migratie als nodig. Een alternatief is notes met gestructureerd type, mits valideerbaar.</li>
+<li>Koppel outputs aan praktijkbewijs en voortgang zonder automatisch een live campagne te starten.</li>
+</ol>
+<h3>Acceptatiecriteria</h3>
+<ul>
+<li>Twaalf complete lessen, 36 lesvragen, vier missies en één examen gepubliceerd.</li>
+<li>Gebruiker kan een doelgroep kiezen, drie boodschappen vergelijken en een toetsbaar klein experiment bewaren/exporteren.</li>
+<li>Funnelpercentages hebben noemer en periode; de UI maakt onzekerheid bij kleine aantallen zichtbaar zonder pseudo-statistische zekerheid.</li>
+<li>Geen automatische mail, social publicatie, ad spend, trackingpixel of scraping van persoonlijke prospects.</li>
+<li>Lab kan zonder externe diensten worden gebruikt. Zelfreview wordt expliciet zo genoemd.</li>
+<li>Bestaande Queen-voortgang blijft behouden; King heeft geen tweede scoresysteem.</li>
+</ul>
+<h3>Verificatie en handoff</h3>
+<p>Test funnelberekening met nulwaarden, onbekenden, 100 bezoekers/10 leads/2 klanten en ongelijke perioden. Test opgeslagen positionering en experimentplan na reload en export/import. Doorloop één complete marketingles en de case, controleer mobiel/keyboard voor de labvelden. Run normale checks en inhoudsvalidatie.</p>
+<p>Werk status en bronnen bij. Lever één concreet concept-experiment op als oefenvoorbeeld, duidelijk fictief. Live uitvoering door de gebruiker is een afzonderlijke actie; deze MP bereidt die uitvoerbaar voor.</p></article>
+<article id="doc-47"><div class="file">master-prompts/MP05-emperor-product.md</div><h2>MP05 — Emperor Academy en Product Lab</h2>
+<h3>Opdracht</h3>
+<p>Bouw vijftien originele productlessen, vijf missies, één examen en een Product Lab. De gebruiker moet de riskantste aanname van een product herkennen en een kleine proef ontwerpen voordat hij meer bouwt.</p>
+<h3>Afhankelijkheden en voorbereiding</h3>
+<p>MP03 is vereist; MP04 wordt aanbevolen. Lees AGENTS.md, PROGRESS.md, weken 9–13, CONTENT-GUIDE.md, ASSESSMENT.md, DATA-CONTRACTS.md, VENTURES.md en het bronnenregister. S03 en S05 zijn startpunten; controleer de specifieke claim per les. Geen boekinhoud of bekende startupcase uit het geheugen als geverifieerd feit presenteren.</p>
+<h3>Inhoud en bouw</h3>
+<ol>
+<li>Maak vijf modules: probleemonderzoek, waarde/doelgroepfit, experiment/MVP, pricing/betalingsbereidheid en gebruik/retentie/fit. Elke module heeft drie complete lessen, negen vragen en één missie.</li>
+<li>Behandel het verschil tussen wat technisch mogelijk is, wat iemand zegt te willen en wat hij daadwerkelijk doet. Een compliment, voorinschrijving, betaling en herhaald gebruik zijn verschillende signalen.</li>
+<li>Voeg tegenvoorbeelden toe: waardevol probleem zonder bereikbare klant, sterke interesse zonder betaalbereidheid, een product dat beter als dienst begint en een goede reden om een project te stoppen.</li>
+<li>Bouw <code>/labs/product</code> met probleemkaart, assumptiemap, experimentcanvas, prijsopties en validatiebesluit. Elke aanname heeft belangrijkheid, bewijssterkte en eerstvolgende test; houd de scoring eenvoudig en transparant.</li>
+<li>Een experimentcanvas vraagt hypothese, populatie/context, teststap, meetperiode, primaire uitkomst, minimum bruikbaar bewijs, stopcriteria, ethische grenzen en alternatieve verklaringen.</li>
+<li>Laat criteria vooraf bewaren. Later wijzigen mag, maar registreer datum en reden; herschrijf geen geschiedenis om de proef geslaagd te laten lijken.</li>
+<li>Pricingwerkblad vergelijkt waarde, leverkosten en alternatieven. Een prijsadvies is een hypothese, geen automatisch berekende optimale prijs.</li>
+<li>Retentiewerkblad gebruikt cohorts en perioden met consistente definities. Maak herhaalde gebruiksdata niet verplicht als die nog niet bestaat.</li>
+<li>Koppel elk besluit aan bewijs en aan de focusventure. Bied expliciet doorgaan, aanpassen en stoppen als gelijkwaardige mogelijke uitkomsten.</li>
+<li>Voeg een examen toe met tien nieuwe kennisvragen en een onbekende validatiecase. Rubric: probleem, bewijs, alternatief, experiment, beslisregel.</li>
+</ol>
+<h3>Acceptatiecriteria</h3>
+<ul>
+<li>Vijftien complete lessen, 45 lesvragen, vijf missies en één examen gepubliceerd.</li>
+<li>Een gebruiker kan één aanname kiezen, een kleine proef bewaren en daarna een besluit met tegenbewijs formuleren.</li>
+<li>Niet uitgevoerde proeven blijven plan; ontbrekende klantreacties worden niet automatisch ingevuld.</li>
+<li>Geen product-market-fitpercentage zonder verantwoorde operationalisering; geen eerste betaling als universeel bewijs van fit.</li>
+<li>Lab kan zonder externe systemen, advertenties of betaalde enquêtes gebruikt worden.</li>
+<li>Inhoudelijke voortgang en zakelijke uitkomst blijven apart; een goed onderbouwde stopbeslissing kan hoge kwaliteit tonen.</li>
+</ul>
+<h3>Verificatie en oplevering</h3>
+<p>Doorloop probleem → aanname → proefplan → resultaat → besluit, met één fictieve geslaagde en één ontkrachtende proef. Controleer dat een opgeslagen criteriumwijziging zichtbaar is. Test ontbrekende gegevens, reload, export/import en bestaande voortgang. Valideer inhoud, bronnen, types en build.</p>
+<p>Werk PROGRESS.md en handoff bij. Rapporteer welke onzekerheid nog echt klantonderzoek vraagt. Bouw geen nieuw ventureproduct binnen deze MP; de opdracht is het leerlab en de productopleiding.</p></article>
+<article id="doc-48"><div class="file">master-prompts/MP06-financial-intelligence.md</div><h2>MP06 — Financial Academy en Finance Lab</h2>
+<h3>Opdracht</h3>
+<p>Maak een begrijpelijke opleiding bedrijfsfinanciën met achttien lessen, zes missies, één examen en gecontroleerde calculators. De gebruiker leert geldstromen en aannames beoordelen; het platform geeft geen persoonlijk belasting- of beleggingsadvies.</p>
+<h3>Context en afhankelijkheid</h3>
+<p>MP02 is minimaal vereist; MP05 wordt aanbevolen. Lees AGENTS.md, PROGRESS.md, weken 14–19, DATA-CONTRACTS.md, CONTENT-GUIDE.md, ASSESSMENT.md, QA.md en <code>examples/finance-fixtures.json</code>. Verdiep met S06 en primaire financiële bronnen. Specifieke Belgische fiscale of juridische uitspraken vereisen actuele bevoegde bronnen; vermijd ze als ze niet nodig zijn voor het leerdoel.</p>
+<h3>Inhoud</h3>
+<p>Zes modules: resultatenrekening/kosten/winst, balans/werkkapitaal, cashflow/runway, unit economics, break-even/scenario&#x27;s, managementinformatie. Geef fictieve complete mini-administraties met bedragen, valuta, periode en expliciete vereenvoudigingen. Leer waarom omzet niet hetzelfde is als winst en winst niet hetzelfde is als beschikbaar geld.</p>
+<h3>Bouw</h3>
+<ol>
+<li>Publiceer achttien lessen met in totaal 54 lesvragen en zes praktijkmissies.</li>
+<li>Bouw <code>/labs/finance</code>: bijdrage per eenheid, bruto- en contributiemarge, break-even, cash burn/runway, CAC/payback en eenvoudig kasplan.</li>
+<li>Houd bruto- en contributiemarge uit elkaar. Definieer welke kosten zijn inbegrepen, hoe omzetbelasting is behandeld en welke periode geldt. Begin met bedragen exclusief belastingen; label dit als vereenvoudiging.</li>
+<li>Financiële functies zijn pure domeinfuncties met inputvalidatie. Bewaar voldoende precisie; rond af voor weergave en toon afrondingsregels.</li>
+<li>Break-even in eenheden = vaste kosten / positieve bijdrage per eenheid, daarna naar boven afronden als producten ondeelbaar zijn. Bij bijdrage &lt;=0: geen eindig break-evenpunt binnen dit model.</li>
+<li>Runway = beschikbaar geld / positieve netto burn per gelijke periode. Bij nul/negatieve burn: deze formule levert geen eindige runway; toon een passende omschrijving.</li>
+<li>Payback berekent terugverdienen uit bijdrage, niet uit omzet. LTV alleen als expliciet vereenvoudigd scenario met retentie-/margeaannames; nooit als zekere voorspelling.</li>
+<li>Maak base/upside/downside-invoer met dezelfde definities. Laat zien welke input het besluit verandert.</li>
+<li>Ondersteun Nederlandse decimale invoer en EUR-weergave zonder ambigu <code>1,000</code> als duizend én één te accepteren. Leg toegestane notatie uit en valideer consequent.</li>
+<li>Laat rekenbladen lokaal bewaren, meenemen in export en aan een praktijkbewijs koppelen. Geen bank-, boekhoud- of live marktintegratie.</li>
+<li>Maak tien nieuwe examenvragen plus één case waarin winst en liquiditeit uiteenlopen.</li>
+</ol>
+<h3>Acceptatiecriteria</h3>
+<ul>
+<li>Alle referentie-uitkomsten in finance-fixtures.json worden correct gereproduceerd met tolerantie/afrondingsregels.</li>
+<li>Geen NaN, Infinity, stilzwijgende omzet-kostenmix of lege invoer als nul.</li>
+<li>Elke calculator toont formule, inputdefinities, eenheden, aannames en een beperkte interpretatie.</li>
+<li>Onbekende waarden blijven onbekend; scenario&#x27;s heten fictief of aannamegedreven.</li>
+<li>Achttien lessen, 54 lesvragen, zes missies en examen volledig beschikbaar.</li>
+<li>Voortgang, labdata en bestaande resultaten overleven reload/export/import.</li>
+</ul>
+<h3>Verificatie en handoff</h3>
+<p>Test echte rekenlogica op nul, negatieve bijdrage, gemengde perioden, ongeldige notatie en normale gevallen. Controleer één berekening ook onafhankelijk met een handmatige uitwerking. Verifieer hele Finance Lab-flow in browser plus vaste checks.</p>
+<p>Werk bronregister, status en handoff bij. Benoem vereenvoudigingen en onderwerpen die deskundige review nodig hebben. Verkoop onderwijsoutput niet als professionele financiële goedkeuring.</p></article>
+<article id="doc-49"><div class="file">master-prompts/MP07-ai-leverage.md</div><h2>MP07 — Leverage Academy en systemenwerkplaats</h2>
+<h3>Opdracht</h3>
+<p>Bouw achttien lessen, zes missies, één examen en een werkplaats voor processen, AI-evaluatie, automatisering en delegatie. Het doel is betrouwbaar minder dubbel werk, niet zo veel mogelijk agents inzetten.</p>
+<h3>Voorbereiding</h3>
+<p>MP03 en MP06 zijn de aanbevolen basis en afhankelijkheden voor de volledige scope. Lees AGENTS.md, PROGRESS.md, weken 20–25, CONTENT-GUIDE.md, DATA-CONTRACTS.md, SIMULATIONS.md en PRIVACY-COSTS.md. Voor deze Academy is per technisch onderwerp nieuw brononderzoek nodig. Gebruik Context7 voor echte library/API/CLI-vragen; laat de opleiding geen fictieve API-aanroepen presenteren.</p>
+<h3>Inhoud en werkplaats</h3>
+<ol>
+<li>Maak zes modules: processen/knelpunten, SOP/kwaliteit, AI-keuze/evaluatie, automatisering/herstel, delegatie en schaalbaarheid/operatie. Drie lessen en negen vragen per module.</li>
+<li>Leer eerst een proces observeren, dan vereenvoudigen en pas daarna automatiseren. Bespreek vaste regels, scripts, AI en menselijke uitvoering als alternatieven.</li>
+<li>Bouw een procescanvas met trigger, eigenaar, invoer, stappen, uitvoer, kwaliteitseis, uitzondering en fallback. Een eenvoudige lijst is voldoende; geen workflow-builder met slepen nodig.</li>
+<li>Voeg een SOP-editor toe die een ander kan volgen. Vereis voorbeeldinvoer, acceptatiecriterium en escalatiepunt.</li>
+<li>Maak een AI-taakbeoordeling met datagevoeligheid, foutkosten, benodigde juistheid, toezicht en vergelijkingsalternatief. Geen universele geschiktheidsscore zonder uitleg.</li>
+<li>Maak een evaluatiewerkblad met minimaal tien voorbeelden, verwacht gedrag, ernstige fout, resultaat en beoordeling. Het werkblad draait geen betaalde modellen.</li>
+<li>Laat een automationplan expliciet omgaan met herhaalde triggers, dubbele acties, timeouts, gedeeltelijk succes en handmatige stop. Voorbeeld blijft een dry run; geen echte berichten of betalingen.</li>
+<li>Voeg een delegatiebrief toe met gewenst resultaat, context, bevoegdheden, tijd/budgetaannames en reviewmoment.</li>
+<li>Laat ROI van verbetering kosten van onderhoud, controle en herstel meetellen. Tijdwinst is een schatting totdat die gemeten is.</li>
+<li>Maak zes missies die één bestaand proces verbeteren en één onbekende examencase met tien nieuwe vragen.</li>
+</ol>
+<h3>Acceptatiecriteria</h3>
+<ul>
+<li>Achttien complete lessen, 54 lesvragen, zes missies en één examen beschikbaar.</li>
+<li>Gebruiker kan een procesplan, SOP en evaluatieset maken, bewaren, teruglezen en exporteren.</li>
+<li>Minstens één fictief voorbeeld concludeert dat automatisering nu niet zinvol is.</li>
+<li>Ieder geautomatiseerd voorbeeld heeft eigenaar, kwaliteitscontrole en foutpad.</li>
+<li>Geen tools geïnstalleerd of services geactiveerd uitsluitend om de theoretische les te laten werken.</li>
+<li>Geen live bedrijfsproces aangepast, geen persoonsgegevens naar een model gestuurd en geen onzichtbare modelkosten.</li>
+<li>Zelfreview en gemeten resultaten worden herkenbaar gescheiden.</li>
+</ul>
+<h3>Verificatie en oplevering</h3>
+<p>Doorloop de werkplaats met een fictief klantvraagproces, inclusief foutscenario en handmatige terugval. Test verplichte velden, ongeldige input, opslag, export/import en behoud van bestaande finance-/salesresultaten. Controleer bronverwijzingen en alle vaste projectchecks.</p>
+<p>Lever een voorbeeld-SOP en evaluatieset op, duidelijk als oefenmateriaal. Werk PROGRESS.md, beslisnotities en handoff bij. Geef de gebruiker één klein echt proces om handmatig te observeren vóór er iets geautomatiseerd wordt.</p></article>
+<article id="doc-50"><div class="file">master-prompts/MP08-strategic-leadership.md</div><h2>MP08 — Strategic Leadership Academy</h2>
+<h3>Opdracht</h3>
+<p>Bouw een opleiding strategisch handelen en samenwerken met 24 originele lessen, acht weekmissies, één examen en besliswerkbladen. Ook een solo-ondernemer moet doelen kiezen, belangen begrijpen en zijn besluiten kunnen evalueren.</p>
+<h3>Context</h3>
+<p>MP05 en MP07 zijn afhankelijkheden voor de volledige route. Lees AGENTS.md, PROGRESS.md, weken 26–33, CONTENT-GUIDE.md, ASSESSMENT.md, DATA-CONTRACTS.md en DECISIONS.md. Controleer de gebruikte managementconcepten via geschikte primaire bronnen. Presenteer bekende raamwerken met beperkingen en context; geen universeel recept voor leidinggeven.</p>
+<h3>Inhoud</h3>
+<p>Acht modules van elk drie lessen: doelen/focus, onzekerheid/beslissen, strategie/concurrentie, rollen/eigenaarschap, feedback/communicatie, onderhandelen/belangen, risico/premortem en cultuur/uitvoering. Behandel ook kleine ondernemingen zonder team en situaties waarin niet groeien de juiste keuze is.</p>
+<h3>Bouw</h3>
+<ol>
+<li>Publiceer 24 complete lessen, 72 lesvragen, acht missies en een examen met tien nieuwe vragen plus een onbekende case.</li>
+<li>Voeg een beslislogboek toe: context, doel, opties, bewijs, aannames, reversibiliteit, gekozen trade-off, signalen en reviewdatum.</li>
+<li>Maak een premortemwerkblad met foutscenario, kans als kwalitatieve inschatting, impact, vroeg signaal, maatregel en eigenaar. Vermenigvuldig willekeurige schalen niet tot een schijnnauwkeurige risicoscore.</li>
+<li>Maak een kwartaaldoelblad dat activiteit van uitkomst scheidt. Laat zien wat je bewust niet doet en welke beperkingen gelden.</li>
+<li>Maak een rollen-/overdrachtsblad met gewenste resultaten en beslisrechten; een solo-variant moet bruikbaar blijven.</li>
+<li>Voeg keuzeoefeningen voor feedback, prioritering, belangen en capaciteit toe. Vrije tekst wordt met zelfreview/rubric behandeld tenzij latere AI expliciet beschikbaar is.</li>
+<li>Laat de gebruiker op de reviewdatum proceskwaliteit en uitkomst apart bespreken. Een goed besluit kan pech hebben; een slecht onderbouwde gok kan toevallig slagen.</li>
+<li>Koppel besluiten aan de focusventure en eerdere marketing-/product-/financebewijzen. Geen automatische uitvoering of teamberichten.</li>
+<li>Hergebruik het bestaande notitie-/evidencecontract; breid het alleen migreerbaar uit waar gestructureerde velden nodig zijn.</li>
+</ol>
+<h3>Acceptatiecriteria</h3>
+<ul>
+<li>24 gepubliceerde lessen hebben concrete dilemma&#x27;s, bronverwijzingen en overdraagbare oefeningen.</li>
+<li>De gebruiker kan een besluit vóór de uitkomst vastleggen en later een review toevoegen zonder het origineel stil te herschrijven.</li>
+<li>Minstens één case heeft meerdere verdedigbare keuzes; feedback beoordeelt afweging en bewijs.</li>
+<li>Voorbeelden stimuleren geen manipulatie, onrealistische teamverplichtingen of onbevoegde zakelijke acties.</li>
+<li>Werkbladen zijn met toetsenbord bruikbaar, blijven bewaard en komen mee in export.</li>
+<li>Examenscores zijn apart zichtbaar voor kennis en praktijk; herhalen levert geen dubbele beloning op.</li>
+</ul>
+<h3>Verificatie en oplevering</h3>
+<p>Test een besluitcyclus van invoer tot latere review, inclusief gewijzigde aannames en een ongunstige uitkomst. Doorloop één feedbackcase en een solo-variant. Controleer contentdekking, scoring, opslag/export, mobiel en vaste projectchecks.</p>
+<p>Werk PROGRESS.md en handoff bij. Benoem welke leiderschapsvaardigheden alleen in werkelijke samenwerking getoetst kunnen worden. Geef één bruikbare besluitvraag voor de komende week; claim geen bewezen leiderschapsniveau op grond van lezen.</p></article>
+<article id="doc-51"><div class="file">master-prompts/MP09-capital-allocation.md</div><h2>MP09 — Capital Allocation Academy</h2>
+<h3>Opdracht</h3>
+<p>Bouw 24 lessen, acht missies, één examen en een allocatiewerkplaats. De gebruiker leert schaarse tijd en geld vergelijken tussen zakelijke alternatieven, met aandacht voor risico, kasruimte en opportuniteitskosten.</p>
+<h3>Voorbereiding</h3>
+<p>MP06 en MP08 zijn afhankelijkheden. Lees AGENTS.md, PROGRESS.md, weken 34–41, CONTENT-GUIDE.md, ASSESSMENT.md, QA.md, PRIVACY-COSTS.md en finance-fixtures.json. Gebruik S06 als conceptuele startbron. Verifieer iedere financiële formule en gebruik geen actuele rendementen, rentevoeten of waarderingsmultiples zonder datum en bron.</p>
+<h3>Inhoud</h3>
+<p>Acht modules: opportuniteitskosten, tijdswaarde/NPV, herinvesteren, waardering/scenario&#x27;s, overnames/diligence, financiering/risico, portfolio/concentratie en allocatie/review. Eigen onderneming, cashbuffer, uitstel en niets doen zijn expliciete alternatieven. Gebruik fictieve bedrijven en bedragen; geen koopadvies over echte effecten of ondernemingen.</p>
+<h3>Bouwtaken</h3>
+<ol>
+<li>Publiceer 24 complete lessen met 72 lesvragen en acht praktijkmissies. Leg economische redenering uit voordat je formules laat invullen.</li>
+<li>Maak een allocatiewerkblad met alternatieven, initiële inzet, periodieke kasstromen, tijdsbeslag, scenario&#x27;s, risico&#x27;s, aannames en reviewmoment.</li>
+<li>Implementeer eenvoudige NPV: <code>-initialInvestment + som(cashflow_t / (1 + rate)^t)</code> voor vaste perioden en discontovoet &gt; -1. Valideer consistente periodiciteit. Toon de formule en inputeenheden.</li>
+<li>IRR hoeft niet in de MVP; als je het toevoegt, behandel meerdere/ontbrekende oplossingen correct. Introduceer het niet enkel om het lab indrukwekkender te maken.</li>
+<li>Laat waardering als bereik zien en toon gevoeligheid voor aannames. Terminalwaarde is geen gratis precies getal; laat het aandeel in de uitkomst zien als die gebruikt wordt.</li>
+<li>Maak een diligencecanvas met bewijsverzoeken, ontbrekende gegevens, rode vlaggen en stopcriteria. Geen echte documenten opvragen of accounts benaderen.</li>
+<li>Voeg scenario&#x27;s toe waarin investeren, reserveren of stoppen elk een verdedigbare keuze is. Vergelijk niet alleen verwachte winst maar ook verliescapaciteit en uitvoerbaarheid.</li>
+<li>Maak een allocatiememo dat aansluit op de bestaande venture- en besluitlogboeken. Een projectkans krijgt geen prioriteit alleen omdat die technisch interessant is.</li>
+<li>Voeg een examen toe met tien nieuwe vragen en één onbekende allocatiecase met meerdere alternatieven.</li>
+</ol>
+<h3>Acceptatiecriteria</h3>
+<ul>
+<li>24 lessen, 72 lesvragen, acht missies en examen gepubliceerd.</li>
+<li>NPV-referentiegeval en randgevallen correct; geen periodemix, NaN of Infinity.</li>
+<li>Verschil tussen rendementsaannames, scenario en feitelijke uitkomst duidelijk zichtbaar.</li>
+<li>Gebruiker kan een memo exporteren met gekozen optie, afgewezen alternatieven, onzekerheid en herzieningssignalen.</li>
+<li>Geen persoonlijke beleggingsaanbevelingen, live brokerkoppelingen, transacties of verzonnen marktgegevens.</li>
+<li>Bestaande resultaten en labdata blijven behouden.</li>
+</ul>
+<h3>Verificatie en handoff</h3>
+<p>Controleer NPV onafhankelijk met handmatige berekening en finance-fixtures. Test nulrente, negatieve kasstroom, ongeldige rate &lt;= -1 en verschillende perioden. Doorloop één allocatiecase, bewaar/reload/exporteer het memo en run alle relevante checks.</p>
+<p>Werk status en handoff bij. Maak duidelijk dat het allocatielab een leerinstrument is en dat actuele echte investeringsbesluiten aanvullende informatie vragen. Start geen aankoop, financieringsaanvraag of publicatie vanuit deze MP.</p></article>
+<article id="doc-52"><div class="file">master-prompts/MP10-simulations-mentor.md</div><h2>MP10 — Simulaties, mentor en venture-integratie</h2>
+<h3>Opdracht</h3>
+<p>Verbind de Academy met betere oefening en concrete venturebesluiten. Bouw een herbruikbare scenario-engine, veertien scenario&#x27;s en een eerlijke begeleidingsmodus. AI is een optionele uitbreiding en geen voorwaarde om deze MP bruikbaar af te ronden.</p>
+<h3>Afhankelijkheid en context</h3>
+<p>MP03 is minimaal vereist. Voor scenario&#x27;s in andere domeinen moet de bijbehorende academy beschikbaar zijn; ontbrekende dekking eerst als beperking vastleggen. Lees AGENTS.md, PROGRESS.md, SIMULATIONS.md, DATA-CONTRACTS.md, ASSESSMENT.md, VENTURES.md, PRIVACY-COSTS.md, QA.md en examples/sales-scenarios.json.</p>
+<h3>Verplichte lokale scope</h3>
+<ol>
+<li>Maak één scenario-engine voor graafgebaseerde keuzeoefeningen. Valideer startnode, unieke IDs, overgangen, bereikbaarheid en eindes. Geen vastgelopen onbedoelde cyclus.</li>
+<li>Lever veertien originele scenario&#x27;s: vier sales, drie marketing, drie product, twee finance en twee leiderschap/allocatie. Hergebruik de eerdere salesoefeningen waar inhoudelijk passend; tel unieke scenario&#x27;s, geen duplicaten met andere titel.</li>
+<li>Ieder scenario bevat context, doel, keuzes, feedback, minimaal één dilemma, eindreflectie, rubric en bron-/fictielabel. Niet elk scenario heeft maar één moreel correcte knop; beoordeel redenering passend bij het doel.</li>
+<li>Voeg vrije-tekstvoorbereiding met expliciete zelfreview toe. Een keywordcontrole mag geen betrouwbare soft-skillscore simuleren.</li>
+<li>Maak een oefenbibliotheek met domein, moeilijkheid en oefendoel. Bewaar pogingen en reflecties; geen dubbele XP voor replay.</li>
+<li>Bouw een mentorflow zonder model: vraag naar doel, observatie en onzekerheid; verwijs naar relevante daadwerkelijk gepubliceerde lessen of werkbladen. Label dit als begeleide reflectie, niet als AI-chat.</li>
+<li>Voeg een venture-overzicht toe dat lessen, experimenten, rekenwerk en besluitmemo&#x27;s per focusventure samenbrengt. Geen omzet afleiden uit quizscores.</li>
+<li>Maak een weekbrief met &#x27;wat leerde ik, wat deed ik, wat zag ik, wat besluit ik?&#x27;. Laat gebruiker bevestigen wat echt gebeurde.</li>
+</ol>
+<h3>Optionele AI-scope — alleen bij bestaande keuze/configuratie</h3>
+<p>Vraag niet om een API-key in de chat of schrijf er een in de repo. Als de gebruiker geen provider en budget heeft gekozen, lever alleen een gedocumenteerde adaptergrens en houd AI uit. De verplichte scope blijft volledig bruikbaar.</p>
+<p>Bij bestaande autorisatie: haal actuele officiële providerdocumentatie op, maak een serverendpoint en heroverweeg static export. Scheid koperrol en evaluator. Valideer feedbackschema en evidencequotes; null bij te weinig bewijs. Voeg serverrate limits, maximale beurten, tokenlimieten, timeouts, maandquotum en een harde uit-schakelaar toe. Een browsercounter is geen kostenbeveiliging.</p>
+<p>Toon welke tekst naar welke provider gaat; beperk logs en stuur geen onnodige persoonsgegevens. Bewaar de gebruikersinput bij fouten. Geen toolrechten om berichten, betalingen of projectwijzigingen uit te voeren. Een modeloutput kan uitsluitend feedback voorstellen.</p>
+<h3>Acceptatiecriteria</h3>
+<ul>
+<li>Alle veertien scenario&#x27;s zijn uitvoerbaar, herstartbaar en correct gelabeld.</li>
+<li>Mentor helpt naar een volgende leer- of bewijsactie zonder bedrijfsfeiten te verzinnen.</li>
+<li>Oefening, zelfreview en eventuele AI-feedback zijn duidelijk gescheiden.</li>
+<li>Netwerkafwezigheid blokkeert geen lokale scenario&#x27;s of eerdere notities.</li>
+<li>Venture-overzicht toont alleen werkelijk ingevoerde gegevens.</li>
+<li>Als AI gebouwd is: tien synthetische evalgesprekken volgens SIMULATIONS.md, inclusief promptinjectie, verzonnen claim en provideruitval, met feitelijke uitkomsten.</li>
+<li>Geen gefabriceerde evidencequotes of claim dat AI-scoring een objectieve certificering is.</li>
+</ul>
+<h3>Verificatie en handoff</h3>
+<p>Test alle scenario-overgangen automatisch en doorloop representatieve paden in browser. Test reset/replay, bewaren, export/import en missing-contentgedrag. AI-tests alleen wanneer de optionele runtime daadwerkelijk bestaat; markeer anders &#x27;niet gebouwd, optioneel&#x27;, niet &#x27;geslaagd&#x27;.</p>
+<p>Werk PROGRESS.md, hostingkeuze, datastromen, kostenlimieten en handoff bij. Rapporteer afzonderlijk de verplichte lokale oplevering en de optionele AI-status. Maak geen cloudaccount aan alleen om een vinkje te vullen.</p></article>
+<article id="doc-53"><div class="file">master-prompts/MP11-integration-release.md</div><h2>MP11 — Integratie, Mastery System en releasevoorbereiding</h2>
+<h3>Opdracht</h3>
+<p>Maak de Academy als geheel consistent: gecombineerde bedrijfscases, kennisbank, examenoverzicht, capstone en volledige gebruikersverificatie. Bereid een release voor met een eerlijke inventaris van wat werkt. Publicatie volgt alleen als de gebruiker die heeft opgedragen.</p>
+<h3>Afhankelijkheden</h3>
+<p>Voor de volledige scope moeten MP01–MP10 hun verplichte onderdelen hebben opgeleverd. Optionele AI uit MP10 is geen voorwaarde. Lees AGENTS.md, PROGRESS.md, alle acceptatiecriteria, het jaarplan weken 42–52, CONTENT-GUIDE.md, ASSESSMENT.md, QA.md, PRIVACY-COSTS.md en DECISIONS.md. Inspecteer de bestaande app; geen redesign dat betrouwbare functionaliteit ongedaan maakt.</p>
+<h3>Inhoud en integratie</h3>
+<ol>
+<li>Werk de 33 lesbriefs uit weken 42–52 uit tot originele integratie-/capstonelessen met 99 lesvragen en elf weekmissies. Gebruik dezelfde kwaliteitsstandaard als de academies; generieke samenvattingen zijn onvoldoende.</li>
+<li>Bouw een Case Study Library met minstens zeven complete geïntegreerde cases uit weken 42–48. Voor elke case: data, dilemma, aannames, beslisvragen, modelredenering, alternatieven en rubric. Fictieve cases duidelijk labelen; echte bedrijfscases alleen met gecontroleerde specifieke bronnen.</li>
+<li>Maak een Business Arena als begeleide besliscase, geen complexe economische game. Minstens drie beslisronden met vooraf vastgelegde regels, zichtbare fictieve gevolgen, beperkte informatie en nabespreking. Presenteer simulatieregels niet als betrouwbare voorspelling van echte markten.</li>
+<li>Maak Knowledge Vault met minstens 35 bruikbare begrippen/mentale modellen, minimaal vijf per academy. Definitie, toepassingssituatie, beperking, eigen voorbeeld en les-/bronlink. Geen verzameling losse citaten.</li>
+<li>Bouw Exam Center met zeven bestaande academy-examens, retries, afzonderlijke kennis/praktijkstatus en aanbevelingen voor zwakke onderdelen. Geen drempelwijzigingen om scores beter te laten lijken.</li>
+<li>Implementeer capstonepad weken 49–52: voorstel/baseline → aanbod/proef → economie/uitvoering → portfolio/verdediging. Gebruik capstonerubric uit ASSESSMENT.md, met een onderbouwde stop als mogelijke geslaagde uitkomst.</li>
+<li>Maak portfolio-export als leesbare Markdown of printvriendelijke HTML met bronnen, aannames, zelfgerapporteerd bewijs en besluitmemo&#x27;s. Privégegevens standaard weglaten; preview vóór export.</li>
+<li>Controleer totaaldekking tegen het plan: 123 academylessen plus 33 integratie-/capstonelessen, 52 missies, 468 lesvragen, zeven academy-examens en veertien scenario&#x27;s. Toon werkelijk gepubliceerde aantallen; verwissel dit doel niet met gerealiseerde inhoud.</li>
+<li>Verbeter zoek/filter/navigatie zodat de gebruiker tussen Vandaag, domeinen, cases en naslag kan bewegen zonder afleiding. Zoek in lokale gepubliceerde inhoud, geen externe zoekservice nodig.</li>
+</ol>
+<h3>Verificatie en releasevoorbereiding</h3>
+<p>Voer de relevante QA-matrix uit, incl. export/import, deduplicatie, opslagfouten, onbekende routes, toetsenbord en 360/768/1440px. Controleer bronlinks, statuslabels, secrets, afhankelijkheden en build. Herstel kernproblemen vóór cosmetische uitbreiding.</p>
+<p>Werk README bij naar de werkelijke appstatus met installatie, start, opslag, backup, beperkingen, contentlicenties en ontwikkelworkflow. Maak een releasechecklist, changelog en bekende-issueslijst. Eigen teksten en code mogen pas een definitieve open-sourcelicentie krijgen na een expliciete licentiekeuze; externe bronnen behouden hun eigen rechten.</p>
+<p>Lever een lokale preview en releaseklaar project op. Bij expliciete publicatieopdracht: bevestig uit bestaande context gekozen account/host, verifieer build/runtimecompatibiliteit, publiceer en controleer de echte URL. Als die opdracht ontbreekt, geef concrete publicatiestappen zonder uit te voeren.</p>
+<h3>Acceptatiecriteria</h3>
+<ul>
+<li>De complete leerroute en capstone zijn bruikbaar; onvolledige inhoud blijft draft en houdt de claim &#x27;volledige opleiding gereed&#x27; tegen.</li>
+<li>Een verse gebruiker en een terugkerende gebruiker kunnen hun volgende actie vinden.</li>
+<li>Kennis, oefening, praktijkbewijs en zakelijke resultaten blijven correct gescheiden.</li>
+<li>Alle bestaande data overleeft de laatste wijzigingen en roundtrip.</li>
+<li>Cases en arena maken onzekerheid en fictieve regels zichtbaar.</li>
+<li>Geen accreditatie-, omzet-, AI- of WCAG-conformiteitsclaims zonder passende onderbouwing.</li>
+<li>Releaseverslag onderscheidt gebouwd, getest, beperkt en niet gebouwd.</li>
+</ul>
+<h3>Oplevering</h3>
+<p>Werk PROGRESS.md, CHANGELOG.md, onderzoeksbeperkingen en handoff bij. Rapporteer concrete inhoudsdekking en uitgevoerde checks. Geef de gebruiker een korte startinstructie voor de volgende leerdag. Start geen nieuwe SaaS-roadmap tenzij gebruik daar aanleiding toe geeft.</p></article>
+<article id="doc-54"><div class="file">AGENTS.md</div><h2>Instructies voor uitvoering</h2>
+<h3>Scope en bron van waarheid</h3>
+<ul>
+<li>Dit is Royal Skills Academy. Lees eerst README.md, PROGRESS.md en de gevraagde masterprompt.</li>
+<li>Voer één MP tegelijk uit. Ga verder met wat al bestaat; maak geen tweede app of nieuwe architectuur zonder concrete reden.</li>
+<li>Documentatie is voorbereiding; markeer geplande functionaliteit nooit als gerealiseerd.</li>
+<li>Alle zeven academies zijn zichtbaar als curriculum, maar alleen daadwerkelijk beschikbare inhoud krijgt de status beschikbaar.</li>
+<li>MP-bestanden zijn het uitvoeringsplan. PRODUCT.md bepaalt de MVP-grenzen, DATA-CONTRACTS.md de vaste IDs en gegevensbetekenis. Los conflicten expliciet op in docs/DECISIONS.md.</li>
+<li>Gebruikerstaal is Nederlands. Gebruik fictieve, gemarkeerde data als er geen echte input is.</li>
+</ul>
+<h3>Werkgedrag</h3>
+<ul>
+<li>Inspecteer git-status en bestaande projectbestanden voordat je wijzigt. Behoud werk van de gebruiker.</li>
+<li>Voor actuele library/API/CLI-documentatie: eerst <code>npx ctx7@latest library &quot;Officiële Naam&quot; &quot;specifieke vraag&quot;</code>, dan <code>docs /org/project &quot;specifieke vraag&quot;</code>; maximaal drie calls per vraag. Voer buiten de standaard sandbox uit. Bij quota: meld fout en verwijs naar <code>npx ctx7@latest login</code> of CONTEXT7_API_KEY.</li>
+<li>Gebruik bestaande geïnstalleerde capabilities. Geen onnodige dependencies of services.</li>
+<li>Geen delegatie vereist; werk in één agent tenzij de gebruiker anders vraagt.</li>
+<li>Lokaal bouwen en testen valt binnen de opdracht. Externe publicatie, uitgaven en berichten zijn geen automatisch gevolg van het uitvoeren van een MP.</li>
+</ul>
+<h3>Productkwaliteit</h3>
+<ul>
+<li>Eén zichtbare volgende actie; lezen → ophalen → oefenen → praktijkbewijs → reflectie.</li>
+<li>Geen nep-AI, nepklanten, neprecensies, ongefundeerde opbrengstclaims of misleidende schaarste.</li>
+<li>Deterministische keuzeoefeningen heten scenario-oefeningen. Vrije tekst krijgt aanvankelijk een zelfbeoordeling.</li>
+<li>Geen voortgang of XP voor paginaweergaven, scrollen of herhaald klikken.</li>
+<li>Bestaande IDs blijven stabiel. Maak wijzigingen aan opgeslagen data migreerbaar en test export/import voor je een schema wijzigt.</li>
+<li>Browseropslag is privé tegenover de repo, maar niet versleuteld en niet gegarandeerd blijvend. Maak dit begrijpelijk in instellingen.</li>
+<li>Verwerk imports en vrije tekst als onbetrouwbare data. Geen uitvoerbare MDX uit gebruikersinput, raw HTML of directe scriptinjectie.</li>
+<li>AI-keys horen nooit in clientcode, browseropslag, NEXT_PUBLIC-variabelen of Git.</li>
+</ul>
+<h3>Oplevering</h3>
+<ul>
+<li>Test de veranderde kernlogica en de echte gebruikersroute. Gebruik docs/QA.md. Geen tests die alleen tekst of implementatiedetails spiegelen.</li>
+<li>Rapporteer wat veranderde, welke checks echt liepen en de resterende beperkingen.</li>
+<li>Werk PROGRESS.md, CHANGELOG.md en relevante beslissingen bij. Noteer een handoff volgens templates/agent-handoff.md.</li>
+<li>Installeer geen analytics, login, betalingen of cloud-database voor de MVP.</li>
+</ul></article>
+<article id="doc-55"><div class="file">PROGRESS.md</div><h2>Voortgang</h2>
+<h3>Voorbereiding</h3>
+<ul>
+<li>[x] Productbrief, onderzoek en bronnenregister.</li>
+<li>[x] MVP, architectuur, UX en gegevenscontract.</li>
+<li>[x] Jaarcurriculum als plan: 52 weken, zeven academies, integratie en eindproject.</li>
+<li>[x] Elf uitvoerbare masterprompts met afhankelijkheden en criteria.</li>
+<li>[x] Eén volledige originele voorbeeldles met quiz en oefening.</li>
+<li>[x] Templates, scenariodata, financiële voorbeelden en pakketcontrole.</li>
+</ul>
+<h3>Implementatie — nog uit te voeren</h3>
+<div class="table-wrap"><table>
+<tr><th>MP</th><th>Status</th><th>Bewijs</th></tr>
+<tr><td>MP01</td><td>Niet gestart</td><td>—</td></tr>
+<tr><td>MP02</td><td>Niet gestart</td><td>—</td></tr>
+<tr><td>MP03</td><td>Niet gestart</td><td>—</td></tr>
+<tr><td>MP04</td><td>Niet gestart</td><td>—</td></tr>
+<tr><td>MP05</td><td>Niet gestart</td><td>—</td></tr>
+<tr><td>MP06</td><td>Niet gestart</td><td>—</td></tr>
+<tr><td>MP07</td><td>Niet gestart</td><td>—</td></tr>
+<tr><td>MP08</td><td>Niet gestart</td><td>—</td></tr>
+<tr><td>MP09</td><td>Niet gestart</td><td>—</td></tr>
+<tr><td>MP10</td><td>Niet gestart</td><td>—</td></tr>
+<tr><td>MP11</td><td>Niet gestart</td><td>—</td></tr>
+</table></div>
+<h3>Leerstatus</h3>
+<p>Geen beoordeling van huidige vaardigheden uitgevoerd. Geen klantgesprekken, omzet of cursusprestaties geregistreerd. De inhoudsplanning mag nooit als afgeronde opleiding worden getoond.</p></article>
+<article id="doc-56"><div class="file">CHANGELOG.md</div><h2>Changelog</h2>
+<h3>Afronding voorbereiding — 2026-12-04</h3>
+<p>Elf masterprompts afgerond, zestien werkbladen toegevoegd, vier fictieve scenarioseeds en twaalf financiële controlevoorbeelden. Zelfstandig leesdossier, promptbundel, schoon ZIP-pakket en interne/browserverificatie toegevoegd. Er is nog geen leerapp gebouwd of extern gepubliceerd.</p>
+<h3>Voorbereiding — 2026-12-03</h3>
+<p>Eerste voorbereidingspakket: onderzoek, product- en technische specificaties, 52-wekenplan, MP01–MP11, originele voorbeeldles, werkbladen, scenario&#x27;s en pakketcontrole. Dit is geen app-release.</p></article></main></div></body></html>
