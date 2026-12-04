@@ -1,0 +1,243 @@
+"use client";
+
+import Link from "next/link";
+import { academies, LESSON_ID, SCENARIO_ID } from "@/lib/content/catalog";
+import { lessonStatus } from "@/lib/progress/model";
+import { useProgress } from "./progress-provider";
+import { Icon } from "./icon";
+
+export function Today() {
+  const { progress, status, store } = useProgress();
+  const state = lessonStatus(progress);
+  const ready = status !== "loading";
+  const active = progress.ventures.find(
+    (venture) => venture.id === progress.profile.activeVentureId,
+  );
+  const action = state.practiced
+    ? "Bekijk je praktijkactie"
+    : state.quizPassed
+      ? "Oefen het gesprek"
+      : state.read
+        ? "Ga verder met de quiz"
+        : "Begin met deze les";
+  const target = state.practiced
+    ? `/learn/${LESSON_ID}/#mission`
+    : state.quizPassed
+      ? `/practice/${SCENARIO_ID}/`
+      : `/learn/${LESSON_ID}/${state.read ? "#quiz" : ""}`;
+
+  return (
+    <div className="page-content">
+      <div className="page-intro flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
+        <div>
+          <h1>
+            Een goed bedrijf
+            <br />
+            begint bij de klant.
+          </h1>
+          <p>Maak vandaag van een nieuw inzicht een concrete stap.</p>
+        </div>
+        <div className="venture-select">
+          <label htmlFor="venture">Jouw praktijkcontext</label>
+          <select
+            id="venture"
+            value={progress.profile.activeVentureId ?? ""}
+            disabled={!ready || status === "blocked"}
+            onChange={(event) => store.chooseVenture(event.target.value)}
+          >
+            <option value="">Kies een onderneming</option>
+            {["Reviewell", "SOLRIO", "QDocs", "Shatterpath"].map((name) => (
+              <option value={name.toLowerCase()} key={name}>
+                {name}
+              </option>
+            ))}
+          </select>
+        </div>
+      </div>
+      <div className="today-grid">
+        <section className="lesson-feature" aria-labelledby="next-lesson">
+          <div className="feature-top">
+            <span className="feature-label">
+              <Icon name="queen" size={20} />
+              Queen Academy
+            </span>
+            <span className="feature-time">
+              <Icon name="clock" size={16} />
+              15 min theorie
+            </span>
+          </div>
+          <div>
+            <p className="lesson-number">Les 1 · Salesfundamenten</p>
+            <h2 id="next-lesson">
+              Eerst begrijpen,
+              <br />
+              dan voorstellen.
+            </h2>
+            <p className="feature-description">
+              Ontdek wat je koper werkelijk nodig heeft, voordat je vertelt wat
+              je kunt bouwen.
+            </p>
+            <Link className="button button-gold" href={target}>
+              {ready ? action : "Je volgende stap laden…"}
+            </Link>
+          </div>
+          <div className="feature-bottom">
+            <span>Lezen</span>
+            <i />
+            <span>Ophalen</span>
+            <i />
+            <span>Oefenen</span>
+            <i />
+            <span>Toepassen</span>
+          </div>
+        </section>
+        <section className="session-plan" aria-labelledby="session-plan">
+          <h2 id="session-plan">Jouw leersessie</h2>
+          <p className="muted">Eén onderwerp. Een stap verder.</p>
+          <ol className="session-steps">
+            <li>
+              <span className={state.read ? "step done" : "step"}>
+                {state.read ? <Icon name="check" size={16} /> : "1"}
+              </span>
+              <div>
+                <strong>Begrijp het principe</strong>
+                <small>Lees de eerste salesles</small>
+              </div>
+              <span className="duration">15 min</span>
+            </li>
+            <li>
+              <span className={state.quizPassed ? "step done" : "step"}>
+                {state.quizPassed ? <Icon name="check" size={16} /> : "2"}
+              </span>
+              <div>
+                <strong>Haal actief op</strong>
+                <small>Drie vragen, met feedback</small>
+              </div>
+              <span className="duration">10 min</span>
+            </li>
+            <li>
+              <span className={state.practiced ? "step done" : "step"}>
+                {state.practiced ? <Icon name="check" size={16} /> : "3"}
+              </span>
+              <div>
+                <strong>Oefen het gesprek</strong>
+                <small>Een sceptische zaakvoerder</small>
+              </div>
+              <span className="duration">15 min</span>
+            </li>
+            <li>
+              <span className="step">4</span>
+              <div>
+                <strong>Zet een praktijkstap</strong>
+                <small>Bereid een echt gesprek voor</small>
+              </div>
+              <span className="duration">20 min</span>
+            </li>
+          </ol>
+          <p className="session-note">
+            De tijden zijn een richtlijn. Een goed gesprek mag langer duren.
+          </p>
+        </section>
+      </div>
+      <section className="progress-section" aria-labelledby="progress-title">
+        <div className="section-heading">
+          <h2 id="progress-title">Je eerste leercyclus</h2>
+          <span>
+            {ready ? "Op basis van jouw acties" : "Lokale voortgang laden…"}
+          </span>
+        </div>
+        <div className="progress-strip">
+          <div>
+            <span className="metric-label">Gelezen</span>
+            <strong>
+              {!ready
+                ? "—"
+                : state.read
+                  ? "1 van 1 les"
+                  : "Nog niet gemarkeerd"}
+            </strong>
+          </div>
+          <div>
+            <span className="metric-label">Kennis</span>
+            <strong>
+              {!ready
+                ? "—"
+                : state.latestScore
+                  ? `${state.latestScore} · laatste poging`
+                  : "Nog niet getoetst"}
+            </strong>
+          </div>
+          <div>
+            <span className="metric-label">Oefening</span>
+            <strong>
+              {!ready
+                ? "—"
+                : state.practiced
+                  ? "Scenario afgerond"
+                  : "Nog niet geoefend"}
+            </strong>
+          </div>
+          <div>
+            <span className="metric-label">Praktijk</span>
+            <strong>Nog niet beoordeeld</strong>
+          </div>
+        </div>
+      </section>
+      <div className="bottom-grid">
+        <section className="practice-mission">
+          <span className="small-icon">
+            <Icon name="chat" />
+          </span>
+          <h2>Neem het mee naar buiten.</h2>
+          <p>
+            Vraag iemand uit je doelgroep naar de laatste keer dat het probleem
+            voorkwam. Luister naar wat er echt gebeurde.
+          </p>
+          <Link href={`/learn/${LESSON_ID}/#mission`} className="text-link">
+            Bekijk je eerste praktijkactie
+          </Link>
+          <p className="small muted">
+            {active
+              ? `${active.name} is je gekozen oefencontext. Er zijn geen bedrijfsresultaten ingeladen.`
+              : "Kies hierboven een onderneming als oefencontext."}
+          </p>
+        </section>
+        <section className="curriculum-preview">
+          <div className="section-heading">
+            <h2>
+              Zeven vaardigheden,
+              <br />
+              één ondernemerspraktijk.
+            </h2>
+            <Link href="/academies/" className="text-link">
+              Bekijk het leerpad
+            </Link>
+          </div>
+          {academies.slice(0, 3).map((academy) => (
+            <Link
+              key={academy.id}
+              href={`/academies/${academy.id}/`}
+              className="academy-preview-row"
+            >
+              <Icon name={academy.symbol} />
+              <strong>
+                {academy.title}
+                <span>{academy.skill}</span>
+              </strong>
+              <span
+                className={
+                  academy.id === "queen" ? "status available" : "status"
+                }
+              >
+                {academy.id === "queen" ? "1 les beschikbaar" : "Gepland"}
+              </span>
+            </Link>
+          ))}
+          <p className="small muted">
+            Ook in het leerpad: Finance, Leverage, Leadership en Capital.
+          </p>
+        </section>
+      </div>
+    </div>
+  );
+}

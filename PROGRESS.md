@@ -9,11 +9,11 @@
 - [x] Eén volledige originele voorbeeldles met quiz en oefening.
 - [x] Templates, scenariodata, financiële voorbeelden en pakketcontrole.
 
-## Implementatie — nog uit te voeren
+## Implementatie
 
 | MP | Status | Bewijs |
 |---|---|---|
-| MP01 | Niet gestart | — |
+| MP01 | Gereed | [Implementatie- en browserverslag](docs/MP01-VERIFICATION.md) |
 | MP02 | Niet gestart | — |
 | MP03 | Niet gestart | — |
 | MP04 | Niet gestart | — |

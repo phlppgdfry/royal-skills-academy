@@ -1,0 +1,116 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useState, type ReactNode } from "react";
+import { Icon } from "./icon";
+import { useProgress } from "./progress-provider";
+import { totalXP } from "@/lib/progress/model";
+
+const links = [
+  { href: "/", label: "Vandaag", icon: "today" },
+  { href: "/academies/", label: "Academies", icon: "book" },
+  { href: "/sources/", label: "Bronnen", icon: "sources" },
+  { href: "/settings/", label: "Instellingen", icon: "settings" },
+];
+
+export function Shell({ children }: { children: ReactNode }) {
+  const path = usePathname();
+  const [menu, setMenu] = useState(false);
+  const { status, progress, message } = useProgress();
+  const xp = totalXP(progress);
+  return (
+    <div className="app-shell">
+      <a className="skip-link" href="#main">
+        Naar de inhoud
+      </a>
+      <aside className="sidebar">
+        <Link
+          href="/"
+          className="brand"
+          aria-label="Royal Skills Academy, vandaag"
+        >
+          <Icon name="crown" size={34} />
+          <span>
+            Royal Skills<small>Academy</small>
+          </span>
+        </Link>
+        <button
+          className="menu-toggle"
+          aria-expanded={menu}
+          aria-controls="main-nav"
+          onClick={() => setMenu(!menu)}
+        >
+          {menu ? "Menu sluiten" : "Menu openen"}
+        </button>
+        <nav
+          id="main-nav"
+          aria-label="Hoofdnavigatie"
+          className={menu ? "nav-open" : ""}
+        >
+          {links.map((link) => {
+            const active =
+              link.href === "/"
+                ? path === "/"
+                : path.startsWith(link.href.replace(/\/$/, ""));
+            return (
+              <Link
+                key={link.href}
+                href={link.href}
+                aria-current={active ? "page" : undefined}
+                onClick={() => setMenu(false)}
+              >
+                <Icon name={link.icon} />
+                {link.label}
+              </Link>
+            );
+          })}
+        </nav>
+        <div className="sidebar-foot">
+          <p>
+            Van inzicht
+            <br />
+            <span>naar toepassing.</span>
+          </p>
+          <span className="sidebar-caption">
+            Je persoonlijke ondernemersopleiding
+          </span>
+        </div>
+      </aside>
+      <div className="workspace">
+        <header className="topbar">
+          <span className="topbar-title">Jouw leerwerkplek</span>
+          <div className="profile-chip">
+            <span className="profile-avatar">J</span>
+            <span>
+              {status === "loading"
+                ? "Voortgang laden…"
+                : `Level ${Math.min(100, 1 + Math.floor(xp / 100))} · Apprentice`}
+              <small>
+                {status === "loading"
+                  ? ""
+                  : `${xp} XP · alleen in deze browser`}
+              </small>
+            </span>
+          </div>
+        </header>
+        {message && (
+          <div className="storage-banner" role="status">
+            <Icon name="shield" />
+            <p>
+              {message} <Link href="/settings/">Naar backup en herstel</Link>
+            </p>
+          </div>
+        )}
+        <main id="main" tabIndex={-1}>
+          {children}
+        </main>
+        <footer className="app-footer">
+          <span>Royal Skills Academy</span>
+          <span>Leren. Oefenen. Toepassen.</span>
+          <Link href="/settings/">Je gegevens blijven van jou</Link>
+        </footer>
+      </div>
+    </div>
+  );
+}

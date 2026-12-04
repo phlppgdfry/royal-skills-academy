@@ -1,6 +1,6 @@
 # Verificatie van het voorbereidingspakket
 
-**Datum: 4 december 2026.** Onderwerp: dit dossier en de voorbeelddata. De toekomstige Next.js-leerapp is nog niet gebouwd en dus ook niet getest.
+**Datum: 4 december 2026.** Onderwerp: de oorspronkelijke controle van het voorbereidingsdossier en de voorbeelddata. De app is daarna als MP01 gebouwd en getest; zie [het actuele MP01-verslag](MP01-VERIFICATION.md).
 
 ## Uitgevoerde controles
 
@@ -20,4 +20,4 @@ Een ontbrekende expliciete verificatiekop in MP11 is toegevoegd. Het weekly-revi
 
 Geen volledige toegankelijkheidsaudit, geen gebruikersstudie en geen onafhankelijke controle van alle toekomstige 156 lessen. Slechts Q01 is nu een volledige les. Bronnen zijn gericht onderzocht, niet elk boek of curriculumonderwerp. Er is geen AI-provider, live marketingcampagne, GitHub-publicatie of deployment uitgevoerd.
 
-De elf MP's worden pas als voltooid gemarkeerd nadat de beschreven implementatie en checks daadwerkelijk zijn uitgevoerd. Zie PROGRESS.md in de repositoryroot voor die status.
+MP01 is inmiddels voltooid; MP02–MP11 nog niet. Zie PROGRESS.md in de repositoryroot voor de actuele status. De oorspronkelijke controles hierboven blijven als historiek bewaard.

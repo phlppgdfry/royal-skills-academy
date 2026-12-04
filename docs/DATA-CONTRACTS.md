@@ -1,6 +1,6 @@
 # Gegevenscontracten
 
-**Specificatie v1; nog geen geïmplementeerde types.** MP01 implementeert de minimale subset, MP02 maakt het contract volledig. ID-verandering vereist migratie. JSON bevat data, nooit uitvoerbare code.
+**Specificatie v1.** MP01 implementeert de minimale subset in `lib/progress/`: lesson-read, quiz-submitted, scenario-completed en reflection-saved, met expliciete notities. MP02 maakt het contract volledig. Import accepteert alleen de daadwerkelijk ondersteunde eventtypes; onbekende content-ID's bij ondersteunde events blijven bewaard. ID-verandering vereist migratie. JSON bevat data, nooit uitvoerbare code.
 
 ## Content
 

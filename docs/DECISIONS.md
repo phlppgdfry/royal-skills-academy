@@ -12,6 +12,10 @@
 | D08 | Geen externe publicatie in voorbereiding | Huidige opdracht vraagt voorbereiding | Expliciete bouw/publicatieopdracht |
 | D09 | Merk en naam ongecontroleerd | Geen noodzakelijke voorwaarde voor persoonlijk dossier | Publieke lancering |
 | D10 | Markdown eerst, MDX pas bij noodzaak | Eenvoudige veilige content | Concrete interactiviteit die widgets niet bieden |
+| D11 | MP01 is een statische Next.js-export met Node-previewserver | Geen runtimebackend nodig; eigen 404 afhandelen | Server-AI of accounts |
+| D12 | MP01 gebruikt een Zod-contract en externe React-store | Valideerbare import en uitlezen vóór schrijven, zonder hydrationoverschrijving | MP02-uitbreiding met migratiebeleid |
+| D13 | Alleen de eerste scenarioseed publiceren | Kleinste volledige leercyclus; drie overige seeds blijven research/voorbereiding | MP03/MP10 |
+| D14 | ESLint 10 met directe TypeScript-, Hooks- en Next-plugins | De samengestelde Next-lintconfig trok oudere plugins met incompatibele peer-ranges binnen; directe plugins geven een consistente dependencyboom | Nieuwe lintbehoeften |
 
 ## Risicoregister
 

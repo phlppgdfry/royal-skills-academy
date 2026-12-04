@@ -1,6 +1,6 @@
 # Masterprompts MP01–MP11
 
-**Dit zijn uitvoerbare bouwopdrachten, nog geen uitgevoerde wijzigingen.** Gebruik de prompts in deze repository. Ze verwijzen naar de specificaties en hoeven niet samen in één chat geplakt te worden.
+**Dit zijn uitvoerbare bouwopdrachten. MP01 is uitgevoerd; MP02–MP11 nog niet.** Gebruik de prompts in deze repository. Ze verwijzen naar de specificaties en hoeven niet samen in één chat geplakt te worden. De actuele implementatiestatus staat in PROGRESS.md.
 
 ## Gebruik
 

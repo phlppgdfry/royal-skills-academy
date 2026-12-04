@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.0 — MP01 — 2026-12-04
+
+Next.js-leerwebsite met Vandaag, zeven academydetailpagina's, Q01, drie quizvragen met feedback, deterministisch sales-scenario, reflecties en lokale voortgang. Backup met gecontroleerde vervangingsimport; corrupte opslag blijft intact en schrijffouten geven een sessiemodus. Productie-export, eigen lokale previewserver, contentvalidatie en dertien betekenisvolle tests. MP02 en overige volledige academy-inhoud zijn nog niet gebouwd.
+
 ## Afronding voorbereiding — 2026-12-04
 
 Elf masterprompts afgerond, zestien werkbladen toegevoegd, vier fictieve scenarioseeds en twaalf financiële controlevoorbeelden. Zelfstandig leesdossier, promptbundel, schoon ZIP-pakket en interne/browserverificatie toegevoegd. Er is nog geen leerapp gebouwd of extern gepubliceerd.

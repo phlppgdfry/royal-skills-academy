@@ -2,6 +2,10 @@
 
 **Aanbeveling:** bouw eerst één complete leercyclus. Daarna uitbreiden op basis van gebruik.
 
+## MP01 is nu beschikbaar
+
+Start lokaal met `npm run build` en daarna `npm start` (eenmalig `npm ci` bij een nieuwe checkout). Open `http://127.0.0.1:3017`. Volg Q01, quiz en scenario en download daarna je eerste backup via Instellingen. De volgende bouwstap is MP02; de oorspronkelijke MP01-startopdracht hieronder blijft bewaard als referentie.
+
 ## Vandaag, ook zonder website
 
 1. Kies één onderneming voor de komende vier weken. Reviewell is de voorgestelde startcase, zonder aanname over huidige klanten of functionaliteit.
