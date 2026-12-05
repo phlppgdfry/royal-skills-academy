@@ -1,6 +1,6 @@
 # Royal Skills Academy
 
-**Status: MP01 gebouwd en gecontroleerd.** De eerste werkende leerwebsite bevat Q01, een quiz, een scenario-oefening, reflecties en lokale voortgang met backup/herstel. De andere academies zijn zichtbaar als plan. Taal: Nederlands (België), met gangbare Engelse vaktermen.
+**Status: MP01 en MP02 gebouwd en gecontroleerd.** De website bevat Q01, quiz, scenario, reflecties, herhaalkaarten, skill tree, venturelogboek en lokale voortgang met backup/herstel. De andere academies zijn zichtbaar als plan. Taal: Nederlands (België), met gangbare Engelse vaktermen.
 
 ## De leerwebsite starten
 
@@ -13,13 +13,20 @@ npm start
 
 Open `http://127.0.0.1:3017`. Voor ontwikkelen met live herladen: `npm run dev`. `npm start` serveert de statische productiebuild uit `out/`, inclusief een eigen 404-pagina. Geen account, sleutels of cloudconfiguratie nodig. Node.js 24 is gebruikt voor de controles.
 
-Begin vanaf Vandaag met **Eerst begrijpen, dan voorstellen**. Markeer de les bewust als gelezen, beantwoord drie quizvragen, oefen het gesprek en bewaar een reflectie. De eerste leercyclus kan maximaal 40 unieke XP opleveren. Dit meet leeracties, geen bewezen ondernemerschapsniveau.
+Begin vanaf Vandaag met **Eerst begrijpen, dan voorstellen**. Markeer de les bewust als gelezen, beantwoord drie quizvragen, oefen het gesprek en bewaar een reflectie. De eerste leercyclus kan maximaal 40 unieke XP opleveren. Een eerste volledige weekmissie voegt eenmaal 50 XP toe; een weekreview maximaal eenmaal 10 XP per ISO-week. Herhalen levert geen extra XP op. Dit meet leeracties, geen bewezen ondernemerschapsniveau.
 
 Voortgang blijft alleen in het huidige browserprofiel en op hetzelfde adres. Gebruik Instellingen om een backup te downloaden. Gebruik steeds hetzelfde adres (`127.0.0.1:3017`); `localhost` is een andere opslagorigin. Beschadigde data worden niet automatisch gewist. De volledige site is niet als offline app gecachet.
 
+## Voortgang en praktijk
+
+- `/progress/`: afzonderlijke kennis-, oefen- en praktijkstatus, skill tree en lijstalternatief.
+- `/review/`: herhaalkaarten met feedback en kalenderplanning.
+- `/ventures/`: focusventure, hypotheses, onbekende baselinegegevens, praktijkbewijs en weekreview.
+- Oude MP01-backups blijven bruikbaar. De opslagkey en versie zijn behouden; zie [opslagcontract](docs/MP02-STORAGE.md).
+
 ## Controles
 
-`npm run check` voert contentvalidatie, TypeScript, lint en dertien domein-/opslagtests uit. `npm run build` valideert en bouwt zonder secrets. Zie [MP01-verslag](docs/MP01-VERIFICATION.md) voor de uitgevoerde browserflows en beperkingen.
+`npm run check` voert contentvalidatie, TypeScript, lint en 29 domein-/opslagtests uit. `npm run build` valideert en bouwt zonder secrets. Zie [MP02-verslag](docs/MP02-VERIFICATION.md) en [MP01-verslag](docs/MP01-VERIFICATION.md) voor de uitgevoerde browserflows en beperkingen.
 
 Gepinde stack: Next.js 16.5.0, React 19.3.1, Tailwind 4.3.5, Zod 4.6.7 en TypeScript 5.9.3; de lockfile bevat de volledige reproduceerbare dependencyset. Vertrouwde Markdown blijft in de repo; interactieve quiz- en scenarioonderdelen gebruiken expliciete componenten.
 
@@ -32,7 +39,7 @@ Lees alles in het zelfstandige [DOSSIER.html](DOSSIER.html), ook zonder internet
 1. Lees [START-HERE.md](START-HERE.md).
 2. Bekijk [ROADMAP.md](ROADMAP.md) en [CURRICULUM.md](CURRICULUM.md).
 3. Open [master-prompts/README.md](master-prompts/README.md).
-4. Gebruik eerst de werkende leercyclus. De volgende bouwstap is MP02; laat de agent de bestaande implementatie behouden.
+4. Gebruik eerst de werkende leercyclus. De volgende bouwstap is MP03; laat de agent de bestaande implementatie behouden.
 
 ## Het pakket
 
@@ -67,13 +74,13 @@ Queen/sales, King/marketing en Emperor/product zijn teruggevonden in een transcr
 
 ## Wat al bestaat
 
-De MP01-app en het voorbereidingsdossier: elf volledige masterprompts, een jaarcurriculum als plan, een originele voorbeeldles, scenario's, rekenvoorbeelden, werkbladen en een controleprogramma voor het pakket. Gebruik `python3 scripts/verify_packet.py` voor de controle van bestanden, verwijzingen en curriculumgegevens.
+De MP02-app en het voorbereidingsdossier: elf volledige masterprompts, een jaarcurriculum als plan, een originele voorbeeldles, scenario's, rekenvoorbeelden, werkbladen en een controleprogramma voor het pakket. Gebruik `python3 scripts/verify_packet.py` voor de controle van bestanden, verwijzingen en curriculumgegevens.
 
 Met `python3 scripts/build_packet.py` bouw je het leesdossier, de promptbundel en een ZIP in de bovenliggende map opnieuw. De ZIP bevat geen Git-historiek, privésleutels of ruwe researchcache. De standaard Pythonbibliotheek volstaat; er is geen installatie nodig voor deze twee scripts.
 
 ## Wat nog gebouwd of geschreven moet worden
 
-De uitgebreide leerengine uit MP02, overige volledige lessen, labs en examens. MP02–MP11 beschrijven die uitvoering. Er is geen AI-provider aangesloten, geen externe repository aangemaakt en geen website gepubliceerd. De eerste versie heeft geen betaalde API nodig.
+De overige volledige lessen, labs, uitgebreide simulaties en examens. MP03–MP11 beschrijven die uitvoering. Er is geen AI-provider aangesloten, geen externe repository aangemaakt en geen website gepubliceerd. De eerste versie heeft geen betaalde API nodig.
 
 ## Werkritme
 

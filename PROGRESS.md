@@ -14,7 +14,7 @@
 | MP | Status | Bewijs |
 |---|---|---|
 | MP01 | Gereed | [Implementatie- en browserverslag](docs/MP01-VERIFICATION.md) |
-| MP02 | Niet gestart | — |
+| MP02 | Gereed | [Implementatie- en browserverslag](docs/MP02-VERIFICATION.md) |
 | MP03 | Niet gestart | — |
 | MP04 | Niet gestart | — |
 | MP05 | Niet gestart | — |

@@ -2,6 +2,7 @@
 """Build a self-contained reading dossier, combined prompts and a clean ZIP."""
 
 import html
+import json
 import re
 import zipfile
 from pathlib import Path
@@ -21,7 +22,7 @@ order = [
     "docs/PRODUCT.md", "docs/ARCHITECTURE.md", "docs/DESIGN.md", "docs/DATA-CONTRACTS.md",
     "docs/CONTENT-GUIDE.md", "docs/ASSESSMENT.md", "docs/SIMULATIONS.md", "docs/VENTURES.md",
     "docs/PRIVACY-COSTS.md", "docs/QA.md", "docs/DECISIONS.md", "docs/BACKLOG.md",
-    "docs/LAUNCH-CHECKLIST.md", "docs/VERIFICATION-REPORT.md", "docs/MP01-VERIFICATION.md", "curriculum/WEEKS.md", "curriculum/queen-q01.md",
+    "docs/LAUNCH-CHECKLIST.md", "docs/VERIFICATION-REPORT.md", "docs/MP01-VERIFICATION.md", "docs/MP02-VERIFICATION.md", "docs/MP02-STORAGE.md", "curriculum/WEEKS.md", "curriculum/queen-q01.md",
     "examples/README.md", "examples/venture-case.md", "templates/README.md",
 ]
 order.extend(str(p.relative_to(ROOT)) for p in sorted((ROOT / "templates").glob("*.md"))
@@ -165,14 +166,16 @@ blockquote{border-left:3px solid var(--gold);margin:18px 0;padding:10px 18px;bac
 @media print{header{background:white;color:black;padding:10px}header p{color:black}aside,.skip{display:none}.layout{display:block}main{padding:0}article{break-before:page;border:0}table{font-size:10px}a{color:inherit}pre{white-space:pre-wrap}}
 </style></head><body><a class="skip" href="#content">Naar inhoud</a>
 <header><div class="tag">Persoonlijk ondernemerschap · Nederlands</div>
-<h1>Royal Skills Academy</h1><p>Onderzoek, curriculum, architectuur en elf uitvoerbare masterprompts. Dit is het leesdossier. De eerste interactieve leercyclus uit MP01 is nu ook gebouwd; de README legt uit hoe je die lokaal start.</p>
-<span class="badge">MP01 beschikbaar · december 2026</span></header>
+<h1>Royal Skills Academy</h1><p>Onderzoek, curriculum, architectuur en elf uitvoerbare masterprompts. Dit is het leesdossier. MP01 en MP02 zijn gebouwd, met lessen, voortgang, herhaling en venturelogboek; de README legt uit hoe je die lokaal start.</p>
+<span class="badge">MP02 beschikbaar · december 2026</span></header>
 <div class="layout"><aside><details open><summary>Inhoud van het dossier</summary><nav aria-label="Dossieronderdelen">NAVIGATION</nav></details></aside>
 <main id="content">ARTICLES</main></div></body></html>'''
 page = page.replace("NAVIGATION", "\n".join(nav)).replace("ARTICLES", "\n".join(articles))
 (ROOT / "DOSSIER.html").write_text(page)
 
-archive = ROOT.parent / ("royal-skills-academy-mp01.zip" if (ROOT / "package.json").exists() else "royal-skills-academy-voorbereiding.zip")
+package = json.loads((ROOT / "package.json").read_text()) if (ROOT / "package.json").exists() else None
+phase = int(package["version"].split(".")[1]) if package else 0
+archive = ROOT.parent / (f"royal-skills-academy-mp{phase:02}.zip" if package else "royal-skills-academy-voorbereiding.zip")
 exclude = {".git", ".firecrawl", "private", "node_modules", ".next", "out", "__pycache__", ".playwright-mcp"}
 with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as z:
     for path in sorted(ROOT.rglob("*")):

@@ -1,14 +1,15 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { LESSON_ID, SCENARIO_ID } from "@/lib/content/catalog";
+import { SCENARIO_ID } from "@/lib/content/catalog";
 import { getLesson } from "@/lib/content/lesson";
+import { publishedLessons } from "@/lib/content/registry";
 import { Markdown } from "@/components/markdown";
 import { Quiz, ReadAction, Reflection } from "@/components/lesson-interactions";
 import { Icon } from "@/components/icon";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
-  return [{ lessonId: LESSON_ID }];
+  return publishedLessons().map((lesson) => ({ lessonId: lesson.id }));
 }
 export const metadata = { title: "Eerst begrijpen, dan voorstellen" };
 
@@ -18,8 +19,8 @@ export default async function LessonPage({
   params: Promise<{ lessonId: string }>;
 }) {
   const { lessonId } = await params;
-  if (lessonId !== LESSON_ID) notFound();
-  const lesson = getLesson();
+  if (!publishedLessons().some((lesson) => lesson.id === lessonId)) notFound();
+  const lesson = getLesson(lessonId);
   return (
     <div className="page-content lesson-page">
       <Link className="breadcrumb" href="/academies/queen/">
@@ -53,9 +54,12 @@ export default async function LessonPage({
             <Markdown text={section.markdown} />
           </section>
         ))}
-        <ReadAction />
+        <ReadAction lessonId={lesson.id} />
       </article>
-      <Quiz />
+      <Quiz
+        quizId={lesson.quizId!}
+        scenarioId={lesson.scenarioId ?? SCENARIO_ID}
+      />
       <section className="mission-panel" id="mission">
         <div className="section-heading">
           <div>
@@ -69,7 +73,7 @@ export default async function LessonPage({
           Dit is een voorgenomen actie. De website registreert geen automatisch
           gevoerde gesprekken of behaalde omzet.
         </p>
-        <Reflection />
+        <Reflection lessonId={lesson.id} />
         <details className="lesson-reference">
           <summary>Vragen voor je terugblik en herhaling</summary>
           <Markdown text={lesson.review.markdown} />

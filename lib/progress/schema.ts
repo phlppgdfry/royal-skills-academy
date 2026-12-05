@@ -1,12 +1,23 @@
 import { z } from "zod";
-import { LESSON_ID, QUIZ_ID, SCENARIO_ID, questions } from "../content/catalog";
+import { SCENARIO_ID } from "../content/catalog";
 import { validScenarioPath } from "../content/scenario";
+import {
+  registry,
+  getQuestion,
+  getQuiz,
+  contentEntityIds,
+} from "../content/registry";
+import { isoWeek } from "./calendar";
 
 export const STORAGE_KEY = "royal-skills.progress.v1";
 export const MAX_IMPORT_BYTES = 1_000_000;
 const id = z.string().regex(/^[a-zA-Z0-9][a-zA-Z0-9._:-]{0,99}$/);
 const timestamp = z.iso.datetime();
 const text = z.string().max(4000);
+const requiredText = text.refine(
+  (value) => value.trim().length > 0,
+  "Vul dit veld in.",
+);
 const base = {
   id,
   entityId: id,
@@ -59,10 +70,66 @@ const reflection = z
   })
   .strict();
 
+const reviewed = z
+  .object({
+    ...base,
+    type: z.literal("review-answered"),
+    payload: z
+      .object({ questionId: id, chosenOptionId: id, correct: z.boolean() })
+      .strict(),
+  })
+  .strict();
+const submitted = z
+  .object({
+    ...base,
+    type: z.literal("evidence-submitted"),
+    payload: z.object({ evidenceId: id }).strict(),
+  })
+  .strict();
+const weekly = z
+  .object({
+    ...base,
+    type: z.literal("weekly-review-submitted"),
+    payload: z
+      .object({
+        ventureId: id,
+        week: z.string().regex(/^\d{4}-W\d{2}$/),
+        observation: requiredText,
+        decision: requiredText,
+        nextStep: requiredText,
+      })
+      .strict(),
+  })
+  .strict();
+const examined = z
+  .object({
+    ...base,
+    type: z.literal("exam-submitted"),
+    payload: z
+      .object({
+        questionIds: z.array(id).min(1).max(100),
+        chosenOptionIds: z.array(id).min(1).max(100),
+        correctCount: z.number().int().min(0).max(100),
+        totalCount: z.number().int().min(1).max(100),
+        contentVersion: z.number().int().positive(),
+      })
+      .strict(),
+  })
+  .strict();
+
 export const eventSchema = z
-  .discriminatedUnion("type", [read, quiz, completed, reflection])
+  .discriminatedUnion("type", [
+    read,
+    quiz,
+    completed,
+    reflection,
+    reviewed,
+    submitted,
+    weekly,
+    examined,
+  ])
   .superRefine((event, ctx) => {
-    if (event.type === "quiz-submitted") {
+    if (event.type === "quiz-submitted" || event.type === "exam-submitted") {
       const p = event.payload;
       if (
         p.questionIds.length !== p.chosenOptionIds.length ||
@@ -74,26 +141,59 @@ export const eventSchema = z
           message: "De quizgegevens zijn inconsistent.",
         });
       }
-      if (event.entityId === QUIZ_ID) {
-        const actual = questions.filter(
-          (question, i) => question.correctOptionId === p.chosenOptionIds[i],
+      const entry = getQuiz(event.entityId);
+      if (
+        entry &&
+        event.type === "quiz-submitted" &&
+        p.contentVersion === entry.contentVersion
+      ) {
+        const valid =
+          entry.questionIds.length === p.totalCount &&
+          entry.questionIds.every(
+            (qid, i) =>
+              qid === p.questionIds[i] &&
+              getQuestion(qid)?.options.some(
+                (o) => o.id === p.chosenOptionIds[i],
+              ),
+          );
+        const actual = entry.questionIds.filter(
+          (qid, i) =>
+            getQuestion(qid)?.correctOptionId === p.chosenOptionIds[i],
         ).length;
-        if (
-          p.totalCount !== questions.length ||
-          p.correctCount !== actual ||
-          !questions.every(
-            (q, i) =>
-              q.id === p.questionIds[i] &&
-              q.options.some((option) => option.id === p.chosenOptionIds[i]),
-          )
-        ) {
+        if (!valid || actual !== p.correctCount)
           ctx.addIssue({
             code: "custom",
-            message: "De antwoorden of score van Q01 zijn ongeldig.",
+            message: "De antwoorden of score zijn ongeldig.",
           });
-        }
       }
     }
+    if (event.type === "review-answered") {
+      const concept = registry.concepts.find((c) => c.id === event.entityId);
+      if (concept) {
+        const question = getQuestion(event.payload.questionId);
+        if (
+          !concept.reviewQuestionIds.includes(event.payload.questionId) ||
+          !question?.options.some(
+            (o) => o.id === event.payload.chosenOptionId,
+          ) ||
+          event.payload.correct !==
+            (question?.correctOptionId === event.payload.chosenOptionId)
+        )
+          ctx.addIssue({
+            code: "custom",
+            message: "De herhaalvraag of uitkomst klopt niet.",
+          });
+      }
+    }
+    if (
+      event.type === "weekly-review-submitted" &&
+      event.payload.week !== isoWeek(event.localDate)
+    )
+      ctx.addIssue({
+        code: "custom",
+        message: "De weekreview hoort niet bij deze kalenderweek.",
+      });
+
     if (
       event.type === "scenario-completed" &&
       event.entityId === SCENARIO_ID &&
@@ -109,7 +209,7 @@ export const eventSchema = z
 const noteSchema = z
   .object({ id, entityId: id, text, updatedAt: timestamp })
   .strict();
-const ventureSchema = z
+export const ventureSchema = z
   .object({
     id,
     name: z.string().min(1).max(100),
@@ -122,7 +222,7 @@ const ventureSchema = z
     ),
   })
   .strict();
-const evidenceSchema = z
+export const evidenceSchema = z
   .object({
     id,
     ventureId: id,
@@ -156,6 +256,33 @@ export const progressSchema = z
     for (const key of ["events", "notes", "ventures", "evidence"] as const) {
       if (new Set(data[key].map((item) => item.id)).size !== data[key].length)
         ctx.addIssue({ code: "custom", message: `Dubbele IDs in ${key}.` });
+    }
+    for (const event of data.events) {
+      if (event.type === "evidence-submitted") {
+        const record = data.evidence.find(
+          (e) => e.id === event.payload.evidenceId,
+        );
+        if (
+          !record ||
+          record.missionId !== event.entityId ||
+          !data.ventures.some((v) => v.id === record.ventureId) ||
+          ![record.observation, record.interpretation, record.nextStep].every(
+            (v) => v.trim(),
+          )
+        )
+          ctx.addIssue({
+            code: "custom",
+            message: "Praktijkbewijs ontbreekt of is onvolledig.",
+          });
+      }
+      if (
+        event.type === "weekly-review-submitted" &&
+        !data.ventures.some((v) => v.id === event.payload.ventureId)
+      )
+        ctx.addIssue({
+          code: "custom",
+          message: "Venture van de weekreview ontbreekt.",
+        });
     }
   });
 
@@ -214,12 +341,15 @@ export function createExport(progress: Progress) {
 }
 
 export function orphanedIds(progress: Progress) {
-  const known = new Set([LESSON_ID, QUIZ_ID, SCENARIO_ID]);
+  const known = contentEntityIds();
   return [
     ...new Set(
-      progress.events
-        .map((event) => event.entityId)
-        .filter((value) => !known.has(value)),
+      [
+        ...progress.events
+          .filter((e) => e.type !== "weekly-review-submitted")
+          .map((e) => e.entityId),
+        ...progress.evidence.map((e) => e.missionId),
+      ].filter((value) => !known.has(value)),
     ),
   ];
 }

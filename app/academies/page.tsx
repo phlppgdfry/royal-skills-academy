@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { academies } from "@/lib/content/catalog";
 import { Icon } from "@/components/icon";
+import { availableLessonCount } from "@/lib/content/registry";
 
 export const metadata = { title: "Het leerpad" };
 
@@ -47,10 +48,14 @@ export default function AcademiesPage() {
               <p>{academy.description}</p>
             </div>
             <span
-              className={academy.id === "queen" ? "status available" : "status"}
+              className={
+                availableLessonCount(academy.id) > 0
+                  ? "status available"
+                  : "status"
+              }
             >
-              {academy.id === "queen"
-                ? "1 les beschikbaar"
+              {availableLessonCount(academy.id)
+                ? `${availableLessonCount(academy.id)} ${availableLessonCount(academy.id) === 1 ? "les" : "lessen"} beschikbaar`
                 : "Curriculum gepland"}
             </span>
           </Link>

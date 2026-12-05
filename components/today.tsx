@@ -1,8 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { academies, LESSON_ID, SCENARIO_ID } from "@/lib/content/catalog";
+import { academies } from "@/lib/content/catalog";
 import { lessonStatus } from "@/lib/progress/model";
+import { nextAction } from "@/lib/progress/next-action";
+import { reviewQueue } from "@/lib/progress/reviews";
 import { useProgress } from "./progress-provider";
 import { Icon } from "./icon";
 
@@ -13,18 +15,8 @@ export function Today() {
   const active = progress.ventures.find(
     (venture) => venture.id === progress.profile.activeVentureId,
   );
-  const action = state.practiced
-    ? "Bekijk je praktijkactie"
-    : state.quizPassed
-      ? "Oefen het gesprek"
-      : state.read
-        ? "Ga verder met de quiz"
-        : "Begin met deze les";
-  const target = state.practiced
-    ? `/learn/${LESSON_ID}/#mission`
-    : state.quizPassed
-      ? `/practice/${SCENARIO_ID}/`
-      : `/learn/${LESSON_ID}/${state.read ? "#quiz" : ""}`;
+  const next = nextAction(progress);
+  const dueCount = reviewQueue(progress).filter((card) => card.isDue).length;
 
   return (
     <div className="page-content">
@@ -43,9 +35,25 @@ export function Today() {
             id="venture"
             value={progress.profile.activeVentureId ?? ""}
             disabled={!ready || status === "blocked"}
-            onChange={(event) => store.chooseVenture(event.target.value)}
+            onChange={(event) => {
+              if (progress.ventures.some((v) => v.id === event.target.value))
+                store.activateVenture(event.target.value);
+              else store.chooseVenture(event.target.value);
+            }}
           >
             <option value="">Kies een onderneming</option>
+            {progress.ventures
+              .filter(
+                (v) =>
+                  !["reviewell", "solrio", "qdocs", "shatterpath"].includes(
+                    v.id,
+                  ),
+              )
+              .map((v) => (
+                <option value={v.id} key={v.id}>
+                  {v.name}
+                </option>
+              ))}
             {["Reviewell", "SOLRIO", "QDocs", "Shatterpath"].map((name) => (
               <option value={name.toLowerCase()} key={name}>
                 {name}
@@ -77,8 +85,8 @@ export function Today() {
               Ontdek wat je koper werkelijk nodig heeft, voordat je vertelt wat
               je kunt bouwen.
             </p>
-            <Link className="button button-gold" href={target}>
-              {ready ? action : "Je volgende stap laden…"}
+            <Link className="button button-gold" href={next.href}>
+              {ready ? next.label : "Je volgende stap laden…"}
             </Link>
           </div>
           <div className="feature-bottom">
@@ -179,10 +187,28 @@ export function Today() {
           </div>
           <div>
             <span className="metric-label">Praktijk</span>
-            <strong>Nog niet beoordeeld</strong>
+            <strong>
+              {progress.evidence.length
+                ? `${progress.evidence.filter((e) => e.kind === "real").length} echt · ${progress.evidence.filter((e) => e.kind === "practice").length} oefening`
+                : "Nog niet beoordeeld"}
+            </strong>
           </div>
         </div>
       </section>
+      <div className="today-follow-up">
+        <p>
+          {next.reason}{" "}
+          {dueCount
+            ? `${dueCount} concepten staan open voor herhaling.`
+            : "Je herhaalplanning verschijnt na je eerste les."}
+        </p>
+        <Link className="text-link" href="/progress/">
+          Bekijk je voortgang
+        </Link>
+        <Link className="text-link" href="/review/">
+          Naar herhalen
+        </Link>
+      </div>
       <div className="bottom-grid">
         <section className="practice-mission">
           <span className="small-icon">
@@ -193,8 +219,8 @@ export function Today() {
             Vraag iemand uit je doelgroep naar de laatste keer dat het probleem
             voorkwam. Luister naar wat er echt gebeurde.
           </p>
-          <Link href={`/learn/${LESSON_ID}/#mission`} className="text-link">
-            Bekijk je eerste praktijkactie
+          <Link href="/ventures/" className="text-link">
+            Bekijk je weekmissie en logboek
           </Link>
           <p className="small muted">
             {active

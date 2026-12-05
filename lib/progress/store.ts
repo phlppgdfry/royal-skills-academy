@@ -1,7 +1,13 @@
-import { appendEvent } from "./model";
+import { appendEvent, eventBase } from "./model";
+import { z } from "zod";
+import { isoWeek } from "./calendar";
 import {
   emptyProgress,
+  createExport,
+  MAX_IMPORT_BYTES,
   eventSchema,
+  ventureSchema,
+  evidenceSchema,
   progressSchema,
   STORAGE_KEY,
   type Progress,
@@ -83,6 +89,17 @@ export class ProgressStore {
   private commit(progress: Progress) {
     if (this.current.status === "loading" || this.current.status === "blocked")
       return false;
+    if (
+      new TextEncoder().encode(JSON.stringify(createExport(progress)))
+        .byteLength > MAX_IMPORT_BYTES
+    ) {
+      this.update({
+        ...this.current,
+        message:
+          "Deze wijziging past niet meer in een herstelbare backup van 1 MB. Je huidige gegevens zijn behouden. Exporteer eerst je voortgang; de nieuwe invoer is nog niet bewaard.",
+      });
+      return false;
+    }
     if (this.current.status === "session") {
       this.update({ ...this.current, progress });
       return true;
@@ -139,6 +156,9 @@ export class ProgressStore {
       customerHypothesis: "",
       currentProblem: "",
       baselineMetrics: {},
+      ...this.current.progress.ventures.find(
+        (item) => item.id === displayName.toLowerCase(),
+      ),
     };
     return this.commit(
       progressSchema.parse({
@@ -157,8 +177,104 @@ export class ProgressStore {
     );
   };
 
+  observeExternalChange = (raw: string | null) => {
+    if (!this.loaded || raw === this.baseline) return;
+    this.update({
+      ...this.current,
+      status: "session",
+      message:
+        "Een ander tabblad heeft je voortgang gewijzigd. Dit tabblad houdt zijn eigen werk vast en schrijft niets meer naar opslag. Exporteer eerst je werk en laad daarna de bewaarde versie.",
+    });
+  };
+
+  reloadFromStorage = () => {
+    if (!this.storage)
+      throw new Error(
+        "Browseropslag is niet toegankelijk. Bewaar een export en controleer je browserinstellingen.",
+      );
+    try {
+      const raw = this.storage.getItem(STORAGE_KEY);
+      const progress =
+        raw === null ? emptyProgress() : progressSchema.parse(JSON.parse(raw));
+      this.baseline = raw;
+      this.update({ status: "ready", progress, message: null });
+      return true;
+    } catch {
+      throw new Error(
+        "De bewaarde versie kon niet worden geladen. Je werk in dit tabblad blijft behouden.",
+      );
+    }
+  };
+
+  saveVenture = (input: z.infer<typeof ventureSchema>) => {
+    const venture = ventureSchema.parse(input);
+    return this.commit(
+      progressSchema.parse({
+        ...this.current.progress,
+        profile: {
+          ...this.current.progress.profile,
+          activeVentureId: venture.id,
+        },
+        ventures: [
+          ...this.current.progress.ventures.filter((v) => v.id !== venture.id),
+          venture,
+        ],
+      }),
+    );
+  };
+
+  activateVenture = (id: string) => {
+    if (!this.current.progress.ventures.some((v) => v.id === id)) return false;
+    return this.commit({
+      ...this.current.progress,
+      profile: { ...this.current.progress.profile, activeVentureId: id },
+    });
+  };
+
+  submitEvidence = (input: z.infer<typeof evidenceSchema>) => {
+    const evidence = evidenceSchema.parse(input);
+    if (this.current.progress.evidence.some((e) => e.id === evidence.id))
+      throw new Error(
+        "Dit bewijs-ID bestaat al. Bestaand bewijs wordt niet overschreven.",
+      );
+    const progress = {
+      ...this.current.progress,
+      evidence: [...this.current.progress.evidence, evidence],
+    };
+    const event = eventSchema.parse({
+      ...eventBase(evidence.missionId),
+      type: "evidence-submitted",
+      payload: { evidenceId: evidence.id },
+      awardKey: `mission:${evidence.missionId}`,
+    });
+    return this.commit(progressSchema.parse(appendEvent(progress, event)));
+  };
+
+  submitWeeklyReview = (input: {
+    ventureId: string;
+    observation: string;
+    decision: string;
+    nextStep: string;
+  }) => {
+    const base = eventBase("weekly-review");
+    const week = isoWeek(base.localDate);
+    return this.dispatch({
+      ...base,
+      type: "weekly-review-submitted",
+      payload: { ...input, week },
+      awardKey: `weekly-review:${week}`,
+    });
+  };
+
   replace = (progress: Progress) => {
     const validated = progressSchema.parse(progress);
+    if (
+      new TextEncoder().encode(JSON.stringify(createExport(validated)))
+        .byteLength > MAX_IMPORT_BYTES
+    )
+      throw new Error(
+        "Deze gegevens zijn te groot voor een herstelbare backup van 1 MB. Je huidige voortgang blijft behouden.",
+      );
     if (this.current.status === "loading") return false;
     try {
       const storage = this.storage;

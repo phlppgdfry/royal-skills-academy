@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0 — MP02 — 2026-12-05
+
+Centrale contentregistry en relationele validatie, skill tree met lijstalternatief, herhaalkaarten, venturelogboek en praktijkbewijzen. Kalenderrekenen voor Europe/Brussels en ISO-weekreviews. Oude MP01-backups blijven bruikbaar; tabconflicten krijgen directe melding en veilige herstelkeuze. Nieuwe writes blijven binnen de herstelbare backupgrens. 29 tests en uitgebreide browsercontrole toegevoegd. Eén volledige les blijft gepubliceerd; MP03 is nog niet gestart.
+
 ## 0.1.0 — MP01 — 2026-12-04
 
 Next.js-leerwebsite met Vandaag, zeven academydetailpagina's, Q01, drie quizvragen met feedback, deterministisch sales-scenario, reflecties en lokale voortgang. Backup met gecontroleerde vervangingsimport; corrupte opslag blijft intact en schrijffouten geven een sessiemodus. Productie-export, eigen lokale previewserver, contentvalidatie en dertien betekenisvolle tests. MP02 en overige volledige academy-inhoud zijn nog niet gebouwd.

@@ -11,6 +11,7 @@ import {
 import { totalXP } from "@/lib/progress/model";
 import { useProgress } from "./progress-provider";
 import { Icon } from "./icon";
+import { StorageReload } from "./storage-reload";
 
 function download(content: string, name: string) {
   const url = URL.createObjectURL(
@@ -47,13 +48,15 @@ export function SettingsPanel() {
             <span>{progress.events.length} acties</span>
             <span>{progress.notes.length} reflecties</span>
             <span>{totalXP(progress)} XP</span>
+            <span>{progress.evidence.length} bewijsstukken</span>
+            <span>{progress.ventures.length} ventures</span>
           </div>
           <button
             className="button button-primary"
             disabled={!ready || status === "blocked"}
             onClick={() => {
               download(
-                JSON.stringify(createExport(progress), null, 2),
+                JSON.stringify(createExport(progress)),
                 `royal-skills-backup-${new Date().toISOString().slice(0, 10)}.json`,
               );
               setMessage("Je backup is aangeboden als download.");
@@ -120,6 +123,14 @@ export function SettingsPanel() {
                   <dd>{pending.notes.length}</dd>
                 </div>
                 <div>
+                  <dt>Praktijkbewijzen</dt>
+                  <dd>{pending.evidence.length}</dd>
+                </div>
+                <div>
+                  <dt>Ventures</dt>
+                  <dd>{pending.ventures.length}</dd>
+                </div>
+                <div>
                   <dt>XP voor beschikbare inhoud</dt>
                   <dd>{totalXP(pending)}</dd>
                 </div>
@@ -183,6 +194,7 @@ export function SettingsPanel() {
             </p>
           )}
         </section>
+        <StorageReload />
         {status === "blocked" && (
           <section className="settings-section recovery-section">
             <h2>Herstel zonder overschrijven</h2>

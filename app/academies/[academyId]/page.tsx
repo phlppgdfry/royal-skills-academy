@@ -2,6 +2,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { academies, LESSON_ID } from "@/lib/content/catalog";
 import { Icon } from "@/components/icon";
+import {
+  registry,
+  publishedLessons,
+  availableLessonCount,
+} from "@/lib/content/registry";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -16,7 +21,13 @@ export default async function AcademyPage({
   const { academyId } = await params;
   const academy = academies.find((item) => item.id === academyId);
   if (!academy) notFound();
-  const available = academy.id === "queen";
+  const count = availableLessonCount(academy.id);
+  const available = count > 0;
+  const modules = registry.modules.filter(
+    (entry) =>
+      entry.academyId === academy.id &&
+      publishedLessons().some((lesson) => lesson.moduleId === entry.id),
+  );
   return (
     <div className="page-content">
       <Link href="/academies/" className="breadcrumb">
@@ -36,31 +47,44 @@ export default async function AcademyPage({
         <span>Voorstel: weken {academy.weeks}</span>
         <span>{academy.lessons} lessen gepland</span>
         <span>
-          {available ? "1 les beschikbaar" : "Nog geen lessen beschikbaar"}
+          {available
+            ? `${count} ${count === 1 ? "les" : "lessen"} beschikbaar`
+            : "Nog geen lessen beschikbaar"}
         </span>
       </div>
       {available ? (
-        <section className="module-panel">
-          <div className="section-heading">
-            <div>
-              <p className="section-label">Module 1</p>
-              <h2>Kopercontext en luisteren</h2>
-            </div>
-            <span className="status available">Start hier</span>
-          </div>
-          <Link href={`/learn/${LESSON_ID}/`} className="lesson-list-item">
-            <span className="lesson-index">1</span>
-            <div>
-              <h3>Eerst begrijpen, dan voorstellen</h3>
-              <p>Recent gedrag, echte impact en een passende vervolgstap.</p>
-            </div>
-            <span className="small muted">15 min theorie</span>
-          </Link>
-          <p className="small muted">
-            De andere elf saleslessen zijn gepland. Ze tellen nog niet mee als
-            beschikbare inhoud.
-          </p>
-        </section>
+        <>
+          {modules.map((entry) => (
+            <section className="module-panel" key={entry.id}>
+              <div className="section-heading">
+                <h2>{entry.title}</h2>
+                <span className="status available">Beschikbaar</span>
+              </div>
+              {publishedLessons()
+                .filter((lesson) => lesson.moduleId === entry.id)
+                .map((lesson, i) => (
+                  <Link
+                    href={`/learn/${lesson.id}/`}
+                    className="lesson-list-item"
+                    key={lesson.id}
+                  >
+                    <span className="lesson-index">{i + 1}</span>
+                    <div>
+                      <h3>{lesson.title}</h3>
+                      <p>{lesson.objectives.join(". ")}.</p>
+                    </div>
+                    <span className="small muted">
+                      {lesson.durationMinutes} min theorie
+                    </span>
+                  </Link>
+                ))}
+              <p className="small muted">
+                Alleen volledig gepubliceerde lessen tellen als beschikbaar. De
+                verdere opleiding blijft gepland.
+              </p>
+            </section>
+          ))}
+        </>
       ) : (
         <section className="empty-panel">
           <Icon name="book" size={36} />

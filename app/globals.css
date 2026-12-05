@@ -1659,3 +1659,279 @@ input[type="file"] {
   outline: 3px solid #aa7927;
   outline-offset: 3px;
 }
+
+/* MP02: progression, review and venture workspace share the existing study surface. */
+.today-follow-up {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  padding: 0 0 28px;
+}
+.today-follow-up p {
+  flex: 1 1 350px;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+.view-toggle {
+  display: flex;
+  border: 1px solid #c3cbc0;
+  border-radius: 5px;
+  padding: 3px;
+  gap: 3px;
+}
+.view-toggle button {
+  padding: 8px 13px;
+  font-size: 0.875rem;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  min-height: 40px;
+}
+.view-toggle button[aria-pressed="true"] {
+  background: var(--navy);
+  color: white;
+}
+.skill-tree,
+.skill-list {
+  margin: 28px 0 36px;
+  padding: 0;
+  list-style: none;
+}
+.skill-tree {
+  margin-left: 13px;
+  border-left: 2px solid #d5dacb;
+  padding-left: 25px;
+}
+.skill-tree > li,
+.skill-list > li {
+  position: relative;
+  padding: 25px;
+  background: #fffefa;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  margin-bottom: 18px;
+}
+.skill-tree > li::before {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border: 2px solid #aeb99b;
+  border-radius: 50%;
+  background: var(--paper);
+  left: -33px;
+  top: 31px;
+}
+.skill-tree h3 a,
+.skill-list h3 a {
+  text-decoration: underline;
+  text-decoration-color: #c5b07a;
+}
+.learning-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin: 22px 0;
+}
+.learning-metrics dt {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.learning-metrics dd {
+  font-size: 0.9rem;
+  margin-top: 5px;
+}
+.skill-lessons {
+  list-style: disc;
+  padding-left: 20px;
+  font-size: 0.9rem;
+}
+.skill-lessons li {
+  margin: 13px 0;
+}
+.skill-lessons small {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 6px;
+}
+.skill-lessons a {
+  text-decoration: underline;
+}
+.history-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+.history-list li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.875rem;
+}
+.history-list time {
+  margin-left: auto;
+  color: var(--muted);
+}
+.review-panel {
+  padding: 30px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fffefa;
+}
+.review-panel > p {
+  margin: 14px 0;
+  color: var(--muted);
+}
+.review-list {
+  margin-top: 25px;
+}
+.review-list > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  border-top: 1px solid var(--line);
+  padding: 22px 0;
+}
+.review-list small {
+  display: block;
+  color: var(--muted);
+  margin-top: 6px;
+}
+.venture-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+.venture-toolbar label {
+  font-size: 0.875rem;
+}
+.venture-toolbar select {
+  max-width: 280px;
+}
+.venture-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 30px;
+  align-items: start;
+}
+.venture-columns > div,
+.venture-log {
+  min-width: 0;
+}
+.workspace-form h2 {
+  margin-bottom: 15px;
+}
+.workspace-form fieldset {
+  margin-bottom: 0;
+}
+.workspace-form label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin: 18px 0;
+}
+.workspace-form input,
+.workspace-form textarea,
+.workspace-form select {
+  margin-top: 8px;
+}
+.workspace-form input:not([type="checkbox"]) {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  background: #fffefa;
+  border: 1px solid #c9cfc8;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+.workspace-form .button {
+  margin-top: 15px;
+}
+.workspace-form h3 {
+  margin-top: 25px;
+}
+.baseline-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+.workspace-form .note-box {
+  margin-top: 16px;
+}
+.venture-log > h2 {
+  margin-bottom: 12px;
+}
+.venture-log > .note-box {
+  margin-top: 24px;
+}
+.evidence-record {
+  padding: 24px;
+  margin: 22px 0;
+  background: #fffefa;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  overflow-wrap: anywhere;
+}
+.evidence-record .section-heading {
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.evidence-record dt {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 18px;
+}
+.evidence-record dd {
+  white-space: pre-wrap;
+  font-size: 0.94rem;
+  margin-top: 5px;
+}
+@media (max-width: 1000px) {
+  .venture-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .learning-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .skill-tree {
+    padding-left: 17px;
+    margin-left: 6px;
+  }
+  .skill-tree > li {
+    padding: 20px 16px;
+  }
+  .skill-tree > li::before {
+    left: -25px;
+  }
+  .skill-tree .section-heading,
+  .skill-list .section-heading {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .skill-tree h3,
+  .skill-list h3 {
+    font-size: 1.05rem;
+  }
+  .review-panel {
+    padding: 22px 18px;
+  }
+  .review-list > div {
+    flex-wrap: wrap;
+  }
+  .history-list time {
+    margin-left: 0;
+  }
+  .venture-toolbar select {
+    max-width: none;
+  }
+  .evidence-record {
+    padding: 21px 18px;
+  }
+}

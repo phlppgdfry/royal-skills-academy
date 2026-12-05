@@ -2,19 +2,15 @@
 
 import Link from "next/link";
 import { useState, type FormEvent } from "react";
-import {
-  LESSON_ID,
-  QUIZ_ID,
-  SCENARIO_ID,
-  questions,
-} from "@/lib/content/catalog";
+import { LESSON_ID, QUIZ_ID, SCENARIO_ID } from "@/lib/content/catalog";
 import { eventBase, lessonStatus, quizPayload } from "@/lib/progress/model";
 import { useProgress } from "./progress-provider";
 import { Icon } from "./icon";
+import { getQuiz, getQuestion } from "@/lib/content/registry";
 
-export function ReadAction() {
+export function ReadAction({ lessonId = LESSON_ID }: { lessonId?: string }) {
   const { status, progress, store } = useProgress();
-  const read = lessonStatus(progress).read;
+  const read = lessonStatus(progress, lessonId).read;
   return (
     <div className="read-action">
       <p>Kun je het verschil tussen een waarneming en een aanname uitleggen?</p>
@@ -23,10 +19,10 @@ export function ReadAction() {
         disabled={status === "loading" || status === "blocked" || read}
         onClick={() =>
           store.dispatch({
-            ...eventBase(LESSON_ID),
+            ...eventBase(lessonId),
             type: "lesson-read",
             payload: {},
-            awardKey: `read:${LESSON_ID}`,
+            awardKey: `read:${lessonId}`,
           })
         }
       >
@@ -48,7 +44,15 @@ export function ReadAction() {
   );
 }
 
-export function Quiz() {
+export function Quiz({
+  quizId = QUIZ_ID,
+  scenarioId = SCENARIO_ID,
+}: {
+  quizId?: string;
+  scenarioId?: string;
+}) {
+  const entry = getQuiz(quizId)!;
+  const questions = entry.questionIds.map((id) => getQuestion(id)!);
   const { store, status, progress } = useProgress();
   const [answers, setAnswers] = useState<string[]>([]);
   const [result, setResult] = useState<ReturnType<typeof quizPayload> | null>(
@@ -58,10 +62,10 @@ export function Quiz() {
   function submit(event: FormEvent) {
     event.preventDefault();
     try {
-      const payload = quizPayload(answers);
+      const payload = quizPayload(answers, quizId);
       if (
         !store.dispatch({
-          ...eventBase(QUIZ_ID),
+          ...eventBase(quizId),
           type: "quiz-submitted",
           payload,
         })
@@ -79,7 +83,7 @@ export function Quiz() {
       );
     }
   }
-  const previous = lessonStatus(progress);
+  const previous = lessonStatus(progress, entry.lessonId);
   return (
     <section id="quiz" className="quiz-panel" aria-labelledby="quiz-title">
       <div className="section-heading">
@@ -182,7 +186,7 @@ export function Quiz() {
           <div className="button-row">
             <Link
               className="button button-primary"
-              href={`/practice/${SCENARIO_ID}/`}
+              href={`/practice/${scenarioId}/`}
             >
               Oefen het gesprek
             </Link>
@@ -202,9 +206,9 @@ export function Quiz() {
   );
 }
 
-function ReflectionForm() {
+function ReflectionForm({ lessonId }: { lessonId: string }) {
   const { progress, store, status } = useProgress();
-  const note = progress.notes.find((item) => item.entityId === LESSON_ID);
+  const note = progress.notes.find((item) => item.entityId === lessonId);
   const [text, setText] = useState(note?.text ?? "");
   const [saved, setSaved] = useState(false);
   return (
@@ -214,7 +218,7 @@ function ReflectionForm() {
         event.preventDefault();
         if (
           store.dispatch({
-            ...eventBase(LESSON_ID),
+            ...eventBase(lessonId),
             type: "reflection-saved",
             payload: { text: text.trim() },
           })
@@ -256,7 +260,11 @@ function ReflectionForm() {
   );
 }
 
-export function Reflection() {
+export function Reflection({ lessonId = LESSON_ID }: { lessonId?: string }) {
   const { status } = useProgress();
-  return status === "loading" ? <p>Je reflectie laden…</p> : <ReflectionForm />;
+  return status === "loading" ? (
+    <p>Je reflectie laden…</p>
+  ) : (
+    <ReflectionForm key={lessonId} lessonId={lessonId} />
+  );
 }

@@ -16,6 +16,10 @@
 | D12 | MP01 gebruikt een Zod-contract en externe React-store | Valideerbare import en uitlezen vóór schrijven, zonder hydrationoverschrijving | MP02-uitbreiding met migratiebeleid |
 | D13 | Alleen de eerste scenarioseed publiceren | Kleinste volledige leercyclus; drie overige seeds blijven research/voorbereiding | MP03/MP10 |
 | D14 | ESLint 10 met directe TypeScript-, Hooks- en Next-plugins | De samengestelde Next-lintconfig trok oudere plugins met incompatibele peer-ranges binnen; directe plugins geven een consistente dependencyboom | Nieuwe lintbehoeften |
+| D15 | MP02 breidt v1 additief uit, zonder herschrijvende migratie | Geen nieuwe verplichte top-levelvelden; oude exports moeten identiek blijven | Een incompatibele volgende opslagversie |
+| D16 | Eén gepubliceerde weekmissie en drie concepten als basis voor de engine | Geen bulkcontent vóór MP03; jaarplan blijft een plan | MP03-inhoudsproductie |
+| D17 | Tabwijzigingen geven een tijdelijke werkversie en expliciete herstelkeuze | Geen stil overschrijven of oncontroleerbare automatische merge | Werkelijk benodigde synchronisatie |
+| D18 | Compacte backups en een gelijkwaardige schrijflimiet | Nieuwe appdata moeten binnen de importlimiet herstelbaar blijven | Uitbreiding naar andere opslagvorm |
 
 ## Risicoregister
 

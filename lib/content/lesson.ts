@@ -1,12 +1,21 @@
 import fs from "node:fs";
 import path from "node:path";
-import { LESSON_ID, questions } from "./catalog";
+import { LESSON_ID } from "./catalog";
+import { registry, getQuiz, getQuestion } from "./registry";
 
 export type Section = { title: string; markdown: string };
 
-export function getLesson() {
+export function getLesson(id = LESSON_ID) {
+  const entry = registry.lessons.find(
+    (lesson) => lesson.id === id && lesson.status === "published",
+  );
+  if (!entry?.contentPath || !entry.quizId)
+    throw new Error("Deze les is niet beschikbaar.");
+  const questions = getQuiz(entry.quizId)!.questionIds.map((id) =>
+    getQuestion(id)!,
+  );
   const markdown = fs.readFileSync(
-    path.join(process.cwd(), "curriculum/queen-q01.md"),
+    path.join(process.cwd(), entry.contentPath),
     "utf8",
   );
   const sections: Section[] = [
@@ -25,9 +34,7 @@ export function getLesson() {
   if (!mission || !exercise || !review || !theory.length)
     throw new Error("Q01: praktijkactie, oefening of reflectie ontbreekt.");
   return {
-    id: LESSON_ID,
-    title: "Eerst begrijpen, dan voorstellen",
-    durationMinutes: 15,
+    ...entry,
     theory,
     mission,
     exercise,
