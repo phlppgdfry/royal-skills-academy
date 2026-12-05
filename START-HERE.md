@@ -2,9 +2,9 @@
 
 **Aanbeveling:** bouw eerst één complete leercyclus. Daarna uitbreiden op basis van gebruik.
 
-## MP01 en MP02 zijn beschikbaar
+## MP01–MP03 zijn beschikbaar
 
-Start lokaal met `npm run build` en daarna `npm start` (eenmalig `npm ci` bij een nieuwe checkout). Open `http://127.0.0.1:3017`. Volg Q01, quiz en scenario en download daarna je eerste backup via Instellingen. De volgende bouwstap is MP03; de oorspronkelijke MP01-startopdracht hieronder blijft bewaard als referentie.
+Start lokaal met `npm run build` en daarna `npm start` (eenmalig `npm ci` bij een nieuwe checkout). Open `http://127.0.0.1:3017`. Volg Q01, quiz en scenario en download daarna je eerste backup via Instellingen. Gebruik Queen nu twee weken; MP04 is de volgende geplande bouwstap; de oorspronkelijke MP01-startopdracht hieronder blijft bewaard als referentie.
 
 ## Vandaag, ook zonder website
 

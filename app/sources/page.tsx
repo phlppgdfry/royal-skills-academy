@@ -1,4 +1,4 @@
-import { sourceLinks } from "@/lib/content/catalog";
+import { registry } from "@/lib/content/registry";
 export const metadata = { title: "Bronnen en herkomst" };
 export default function SourcesPage() {
   return (
@@ -29,14 +29,14 @@ export default function SourcesPage() {
         </p>
         <h2>Originele lessen, open over beperkingen</h2>
         <p>
-          De beschikbare salesles, quiz en scenariofeedback zijn voor deze
+          De beschikbare saleslessen, quizzen en scenariofeedback zijn voor deze
           Academy geschreven. Externe opleidingen dienen als verdieping; er is
           geen samenwerking, accreditatie of externe certificering. XP geeft je
           leeracties weer en meet geen bewezen ondernemersniveau.
         </p>
       </section>
       <div className="source-list">
-        {sourceLinks.map((source) => (
+        {registry.sources.map((source) => (
           <section key={source.id}>
             <span className="source-id">{source.id}</span>
             <div>
@@ -45,8 +45,10 @@ export default function SourcesPage() {
                   {source.title}
                 </a>
               </h2>
-              <p>{source.description}</p>
-              <span className="small muted">Broncontrole: 3 december 2026</span>
+              <p>{source.supportedClaim}</p>
+              <span className="small muted">
+                Broncontrole: {source.checkedAt}. {source.limitation}
+              </span>
             </div>
           </section>
         ))}

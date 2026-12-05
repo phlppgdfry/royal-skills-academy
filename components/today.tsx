@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { academies } from "@/lib/content/catalog";
-import { lessonStatus } from "@/lib/progress/model";
+import { registry, availableLessonCount } from "@/lib/content/registry";
+import { lessonStatus, academyProgress } from "@/lib/progress/model";
 import { nextAction } from "@/lib/progress/next-action";
 import { reviewQueue } from "@/lib/progress/reviews";
 import { useProgress } from "./progress-provider";
@@ -10,12 +11,15 @@ import { Icon } from "./icon";
 
 export function Today() {
   const { progress, status, store } = useProgress();
-  const state = lessonStatus(progress);
+
   const ready = status !== "loading";
   const active = progress.ventures.find(
     (venture) => venture.id === progress.profile.activeVentureId,
   );
   const next = nextAction(progress);
+  const lesson = registry.lessons.find((l) => l.id === next.lessonId);
+  const state = lessonStatus(progress, lesson?.id);
+  const academyState = academyProgress(progress, "queen");
   const dueCount = reviewQueue(progress).filter((card) => card.isDue).length;
 
   return (
@@ -71,20 +75,19 @@ export function Today() {
             </span>
             <span className="feature-time">
               <Icon name="clock" size={16} />
-              15 min theorie
+              {lesson
+                ? `${lesson.durationMinutes} min theorie`
+                : "Ophalen en toepassen"}
             </span>
           </div>
           <div>
-            <p className="lesson-number">Les 1 · Salesfundamenten</p>
-            <h2 id="next-lesson">
-              Eerst begrijpen,
-              <br />
-              dan voorstellen.
-            </h2>
-            <p className="feature-description">
-              Ontdek wat je koper werkelijk nodig heeft, voordat je vertelt wat
-              je kunt bouwen.
+            <p className="lesson-number">
+              {lesson
+                ? `Les ${registry.lessons.indexOf(lesson) + 1} · Week ${Number(lesson.moduleId.slice(-2))}`
+                : "Je volgende leeractie"}
             </p>
+            <h2 id="next-lesson">{next.title}</h2>
+            <p className="feature-description">{next.reason}</p>
             <Link className="button button-gold" href={next.href}>
               {ready ? next.label : "Je volgende stap laden…"}
             </Link>
@@ -109,7 +112,9 @@ export function Today() {
               </span>
               <div>
                 <strong>Begrijp het principe</strong>
-                <small>Lees de eerste salesles</small>
+                <small>
+                  {lesson ? lesson.title : "Koppel kennis aan een besluit"}
+                </small>
               </div>
               <span className="duration">15 min</span>
             </li>
@@ -129,7 +134,12 @@ export function Today() {
               </span>
               <div>
                 <strong>Oefen het gesprek</strong>
-                <small>Een sceptische zaakvoerder</small>
+                <small>
+                  {lesson?.scenarioId
+                    ? registry.scenarios.find((s) => s.id === lesson.scenarioId)
+                        ?.title
+                    : "Gebruik de beslisoefening bij je les"}
+                </small>
               </div>
               <span className="duration">15 min</span>
             </li>
@@ -137,7 +147,7 @@ export function Today() {
               <span className="step">4</span>
               <div>
                 <strong>Zet een praktijkstap</strong>
-                <small>Bereid een echt gesprek voor</small>
+                <small>Leg bewijs vast als echt of oefening</small>
               </div>
               <span className="duration">20 min</span>
             </li>
@@ -149,7 +159,7 @@ export function Today() {
       </div>
       <section className="progress-section" aria-labelledby="progress-title">
         <div className="section-heading">
-          <h2 id="progress-title">Je eerste leercyclus</h2>
+          <h2 id="progress-title">Je Queen-leerpad</h2>
           <span>
             {ready ? "Op basis van jouw acties" : "Lokale voortgang laden…"}
           </span>
@@ -160,9 +170,7 @@ export function Today() {
             <strong>
               {!ready
                 ? "—"
-                : state.read
-                  ? "1 van 1 les"
-                  : "Nog niet gemarkeerd"}
+                : `${academyState.read} van ${academyState.available} lessen`}
             </strong>
           </div>
           <div>
@@ -170,8 +178,8 @@ export function Today() {
             <strong>
               {!ready
                 ? "—"
-                : state.latestScore
-                  ? `${state.latestScore} · laatste poging`
+                : academyState.latestQuiz?.type === "quiz-submitted"
+                  ? `${academyState.latestQuiz.payload.correctCount}/${academyState.latestQuiz.payload.totalCount} · laatste poging`
                   : "Nog niet getoetst"}
             </strong>
           </div>
@@ -180,8 +188,8 @@ export function Today() {
             <strong>
               {!ready
                 ? "—"
-                : state.practiced
-                  ? "Scenario afgerond"
+                : academyState.practiced
+                  ? `${academyState.practiced} scenario’s afgerond`
                   : "Nog niet geoefend"}
             </strong>
           </div>
@@ -255,7 +263,9 @@ export function Today() {
                   academy.id === "queen" ? "status available" : "status"
                 }
               >
-                {academy.id === "queen" ? "1 les beschikbaar" : "Gepland"}
+                {academy.id === "queen"
+                  ? `${availableLessonCount(academy.id)} lessen beschikbaar`
+                  : "Gepland"}
               </span>
             </Link>
           ))}

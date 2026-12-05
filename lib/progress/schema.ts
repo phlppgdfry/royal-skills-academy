@@ -1,10 +1,10 @@
 import { z } from "zod";
-import { SCENARIO_ID } from "../content/catalog";
 import { validScenarioPath } from "../content/scenario";
 import {
   registry,
   getQuestion,
   getQuiz,
+  getExam,
   contentEntityIds,
 } from "../content/registry";
 import { isoWeek } from "./calendar";
@@ -112,6 +112,26 @@ const examined = z
         correctCount: z.number().int().min(0).max(100),
         totalCount: z.number().int().min(1).max(100),
         contentVersion: z.number().int().positive(),
+        practical: z
+          .object({
+            caseId: id,
+            reviewMode: z.literal("self-review"),
+            response: requiredText,
+            revision: requiredText,
+            criteria: z
+              .array(
+                z
+                  .object({
+                    id,
+                    score: z.number().int().min(0).max(4),
+                    evidence: requiredText,
+                  })
+                  .strict(),
+              )
+              .length(5),
+          })
+          .strict()
+          .optional(),
       })
       .strict(),
   })
@@ -141,12 +161,11 @@ export const eventSchema = z
           message: "De quizgegevens zijn inconsistent.",
         });
       }
-      const entry = getQuiz(event.entityId);
-      if (
-        entry &&
-        event.type === "quiz-submitted" &&
-        p.contentVersion === entry.contentVersion
-      ) {
+      const entry =
+        event.type === "quiz-submitted"
+          ? getQuiz(event.entityId)
+          : getExam(event.entityId);
+      if (entry && p.contentVersion === entry.contentVersion) {
         const valid =
           entry.questionIds.length === p.totalCount &&
           entry.questionIds.every(
@@ -166,6 +185,20 @@ export const eventSchema = z
             message: "De antwoorden of score zijn ongeldig.",
           });
       }
+    }
+    if (event.type === "exam-submitted" && event.payload.practical) {
+      const exam = getExam(event.entityId),
+        p = event.payload.practical;
+      if (
+        exam &&
+        (p.caseId !== exam.caseId ||
+          new Set(p.criteria.map((c) => c.id)).size !== exam.rubric.length ||
+          !exam.rubric.every((c) => p.criteria.some((r) => r.id === c.id)))
+      )
+        ctx.addIssue({
+          code: "custom",
+          message: "De examencase of rubric klopt niet.",
+        });
     }
     if (event.type === "review-answered") {
       const concept = registry.concepts.find((c) => c.id === event.entityId);
@@ -196,8 +229,8 @@ export const eventSchema = z
 
     if (
       event.type === "scenario-completed" &&
-      event.entityId === SCENARIO_ID &&
-      !validScenarioPath(event.payload.path)
+      registry.scenarios.some((s) => s.id === event.entityId) &&
+      !validScenarioPath(event.payload.path, event.entityId)
     ) {
       ctx.addIssue({
         code: "custom",

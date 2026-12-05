@@ -2,19 +2,20 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { scenario, type ScenarioStep } from "@/lib/content/scenario";
+import { getScenario, type ScenarioStep } from "@/lib/content/scenario";
 import { eventBase } from "@/lib/progress/model";
 import { SCENARIO_ID } from "@/lib/content/catalog";
 import { useProgress } from "./progress-provider";
 import { Icon } from "./icon";
 
-function Runner() {
+function Runner({ scenarioId }: { scenarioId: string }) {
+  const scenario = getScenario(scenarioId)!;
   const { progress, store, status } = useProgress();
   const [nodeId, setNodeId] = useState(scenario.initialNodeId);
   const [selected, setSelected] = useState<string | null>(null);
   const [path, setPath] = useState<ScenarioStep[]>([]);
   const [reflection, setReflection] = useState(
-    progress.notes.find((note) => note.entityId === SCENARIO_ID)?.text ?? "",
+    progress.notes.find((note) => note.entityId === scenarioId)?.text ?? "",
   );
   const [saved, setSaved] = useState(false);
   const node = scenario.nodes.find((item) => item.id === nodeId)!;
@@ -82,10 +83,10 @@ function Runner() {
               event.preventDefault();
               if (
                 store.dispatch({
-                  ...eventBase(SCENARIO_ID),
+                  ...eventBase(scenarioId),
                   type: "scenario-completed",
                   payload: { reflection: reflection.trim(), path },
-                  awardKey: `scenario:${SCENARIO_ID}`,
+                  awardKey: `scenario:${scenarioId}`,
                 })
               )
                 setSaved(true);
@@ -147,10 +148,7 @@ function Runner() {
       </section>
       <aside className="scenario-guide">
         <h2>Je oefendoel</h2>
-        <p>
-          Eerst begrijpen of er een relevant probleem is. Je hoeft nog niets te
-          verkopen.
-        </p>
+        <p>{scenario.goal}</p>
         <h3>Let op deze drie dingen</h3>
         <ul>
           <li>Vraag naar recent gedrag.</li>
@@ -169,7 +167,15 @@ function Runner() {
   );
 }
 
-export function ScenarioRunner() {
+export function ScenarioRunner({
+  scenarioId = SCENARIO_ID,
+}: {
+  scenarioId?: string;
+}) {
   const { status } = useProgress();
-  return status === "loading" ? <p>Je oefening laden…</p> : <Runner />;
+  return status === "loading" ? (
+    <p>Je oefening laden…</p>
+  ) : (
+    <Runner key={scenarioId} scenarioId={scenarioId} />
+  );
 }

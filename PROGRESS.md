@@ -15,7 +15,7 @@
 |---|---|---|
 | MP01 | Gereed | [Implementatie- en browserverslag](docs/MP01-VERIFICATION.md) |
 | MP02 | Gereed | [Implementatie- en browserverslag](docs/MP02-VERIFICATION.md) |
-| MP03 | Niet gestart | — |
+| MP03 | Gereed | [Implementatie, inhoud en browsercontrole](docs/MP03-VERIFICATION.md) |
 | MP04 | Niet gestart | — |
 | MP05 | Niet gestart | — |
 | MP06 | Niet gestart | — |
@@ -28,3 +28,7 @@
 ## Leerstatus
 
 Geen beoordeling van huidige vaardigheden uitgevoerd. Geen klantgesprekken, omzet of cursusprestaties geregistreerd. De inhoudsplanning mag nooit als afgeronde opleiding worden getoond.
+
+## Huidige leerwebsite
+
+MP01–MP03 zijn beschikbaar. Queen bevat twaalf gepubliceerde lessen, 36 lesvragen, vier modulecases, vier missies, vier scenario’s en één examen met tien nieuwe kennisvragen plus praktijkzelfreview. De andere academies blijven gepland. Begin nu een gebruiksperiode; MP04 is nog niet gestart. De synthetische tests zijn geen persoonlijke leerresultaten.

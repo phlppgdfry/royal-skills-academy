@@ -1,6 +1,6 @@
 import { LESSON_ID, QUIZ_ID } from "../content/catalog";
 import type { Progress, ProgressEvent } from "./schema";
-import { registry, getQuiz, getQuestion } from "../content/registry";
+import { registry, getQuiz, getExam, getQuestion } from "../content/registry";
 import { localDate } from "./calendar";
 
 export function totalXP(progress: Progress) {
@@ -99,7 +99,7 @@ export function eventBase(entityId: string) {
 }
 
 export function quizPayload(answers: string[], quizId = QUIZ_ID) {
-  const quiz = getQuiz(quizId);
+  const quiz = getQuiz(quizId) ?? getExam(quizId);
   if (!quiz) throw new Error("Deze quiz is niet beschikbaar.");
   const questions = quiz.questionIds.map((id) => getQuestion(id)!);
   if (

@@ -38,3 +38,11 @@
 ## Geen blokkerende open vragen voor MP01
 
 Standaardkeuzes: lokale persoonlijke versie, Nederlandse UI, Reviewell als aanpasbare oefencontext. Open keuzes voor later: werkelijk startniveau, beschikbare weektijd, focusventure, gewenste host, provider, budget en commerciële ambitie. Niet voor elk van die keuzes de voorbereiding stilleggen.
+
+## MP03 — Queen-uitwerking
+
+- D13/D16 zijn voor Queen opgevolgd: twaalf gepubliceerde lessen, vier modules, vier missies en alle vier oorspronkelijke scenario-ID's. Q01, quizversie en oorspronkelijke eerste scenariopaden blijven stabiel. Het jaarplan blijft een plan; de registry is de bron voor gepubliceerde beschikbaarheid.
+- Examens worden een geregistreerd contenttype. De bestaande v1-eventvariant `exam-submitted` krijgt een optioneel `practical`-veld. Oude events zonder dat veld blijven identiek inleesbaar. Dezelfde opslagkey en exportversie blijven gelden; de oudere MP02-app kan de nieuwe praktijkpayload niet lezen. Gebruik de huidige app voor zulke backups.
+- Praktijk is expliciete zelfreview: vijf 0–4-scores met tekstbewijs/observatie, oorspronkelijke reactie en verbetering. Richtdrempels zijn een hulpmiddel. Geen model dat vrije tekst objectief beoordeelt, geen certificaat en geen examen-XP. Elke opgeslagen versie blijft zichtbaar; alleen bewaarde invoer herstelt na herladen.
+- Werkbladen worden bij de statische build uit dezelfde Markdowntemplates gerenderd en als download aangeboden. Geen tweede kopie van het werkblad onderhouden.
+- Vandaag hervat een onafgemaakte les, biedt verschuldigde herhaling aan, daarna een weekmissie bij afgeronde modulelessen en vervolgens de volgende les. Leesroutes zijn niet vergrendeld. De examenlink blijft altijd bereikbaar vanuit Queen.

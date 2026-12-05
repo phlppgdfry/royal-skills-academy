@@ -54,6 +54,16 @@ export default async function AcademyPage({
       </div>
       {available ? (
         <>
+          {academyId === "queen" && (
+            <p className="button-row">
+              <Link className="button button-secondary" href="/worksheets/">
+                Vier werkbladen
+              </Link>
+              <Link className="button button-primary" href="/exam/queen/">
+                Queen-examen
+              </Link>
+            </p>
+          )}
           {modules.map((entry) => (
             <section className="module-panel" key={entry.id}>
               <div className="section-heading">
@@ -78,9 +88,28 @@ export default async function AcademyPage({
                     </span>
                   </Link>
                 ))}
+              {entry.caseStudy && (
+                <details className="lesson-reference">
+                  <summary>Modulecase · {entry.caseStudy.title}</summary>
+                  <p>{entry.caseStudy.context}</p>
+                  <ul>
+                    {entry.caseStudy.questions.map((q) => (
+                      <li key={q}>{q}</li>
+                    ))}
+                  </ul>
+                  <details>
+                    <summary>Vergelijk je redenering</summary>
+                    <p>{entry.caseStudy.reasoning}</p>
+                  </details>
+                </details>
+              )}
+              <Link className="text-link" href="/ventures/">
+                Weekmissie:{" "}
+                {registry.missions.find((m) => m.id === entry.missionId)?.title}
+              </Link>
               <p className="small muted">
-                Alleen volledig gepubliceerde lessen tellen als beschikbaar. De
-                verdere opleiding blijft gepland.
+                Week {Number(entry.id.slice(-2))} · Drie lessen, oefening en
+                praktijkbewijs. Kies een haalbaar eigen tempo.
               </p>
             </section>
           ))}

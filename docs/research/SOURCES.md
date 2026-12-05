@@ -29,3 +29,15 @@ Gecontroleerd op 3 december 2026 via webzoekopdrachten en geopende pagina's; de 
 ## Onderhoud
 
 Voor elke nieuwe bron: ID, auteur/organisatie, titel, URL, datum gecontroleerd, primaire/secundaire bron, ondersteunde claim, beperking, hergebruikbeleid. Controleer actuele kanaal-, platform- en financiële data vóór publicatie. Bewaar geen volledige gescrapete teksten in de publieke repository. De genegeerde `.firecrawl/`-cache is lokaal onderzoeksmateriaal, geen vrij te publiceren cursusinhoud.
+
+## Gerichte Queen-controle — 5 december 2026
+
+| ID | Bron en organisatie | Ondersteunde claim | Beperking en hergebruik |
+|---|---|---|---|
+| S14 | [What is BATNA? — Program on Negotiation, Harvard Law School](https://www.pon.harvard.edu/daily/batna/translate-your-batna-to-the-current-deal/), primaire conceptuitleg | BATNA is het beste alternatief zonder deze overeenkomst; vergelijk het met een mogelijk akkoord. | Begrip via zoekindex gecontroleerd; rechtstreeks openen gaf een fout. Geen volledige paginacontrole, effectclaim of overgenomen onderhandelingscase. Q09 schrijft eigen rekenvoorbeelden. |
+| S15 | [Learn About the Sales Process — Salesforce Trailhead](https://trailhead.salesforce.com/it/content/learn/modules/build-a-sales-process/learn-about-the-sales-process), primaire aanbieder | Kwalificatie onderzoekt behoefte, budget, tijdpad en bevoegdheid. | Zoekindex van de primaire pagina gecontroleerd. Commerciële praktijkbron, geen gevalideerde koopkansscore. Q05–Q06 voegen eigen bewijs- en stopafwegingen toe. |
+| S16 | [Objection handling — HubSpot](https://blog.hubspot.com/sales/handling-common-sales-objections), primaire aanbieder | Een bezwaar kan een onderliggende aankoopzorg uitdrukken; onderzoek de zorg vóór een antwoord. | Commerciële praktijkbron. Geen quizbank, scripts, statistieken of volledige methode gekopieerd. Q08 laat een definitieve afwijzing uitdrukkelijk staan. |
+
+S04 is opnieuw gericht bekeken als salesreferentie. De lessen Q02–Q12, Spaken, Lichtloods, Koren & Kom, Werkveer en Veldatelier zijn origineel geschreven; het zijn geen samenvattingen van externe cursussen. Fictieve bedragen, uren, bedrijven en gesprekken mogen niet als klantbewijs worden gebruikt. De korte bronclaims hierboven begrenzen wat werkelijk onderzocht is. Verdiepende aanbevelingen in de lessen zijn eigen onderwijskeuzes.
+
+Firecrawl was geauthenticeerd maar meldde uitgeputte credits. Daarom is beperkt via de gewone webkoppeling gezocht; geen credits aangekocht. Context7: Next.js eerst geresolveerd als `/vercel/next.js`, daarna actuele documentatie voor statische routes, `generateStaticParams` en asynchrone routeparameters bij metadata opgehaald. Geen nieuwe dependencies toegevoegd.

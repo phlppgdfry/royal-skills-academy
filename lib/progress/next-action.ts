@@ -1,73 +1,86 @@
-import { registry, getQuiz } from "../content/registry";
+import { registry } from "../content/registry";
+import { lessonStatus } from "./model";
 import { reviewQueue } from "./reviews";
 import type { Progress } from "./schema";
 import { localDate } from "./calendar";
 
 export function nextAction(progress: Progress, today = localDate()) {
-  const lessons = registry.lessons.filter(
-    (lesson) => lesson.status === "published",
-  );
-  const started = lessons.find((lesson) =>
-    progress.events.some(
-      (event) =>
-        event.entityId === lesson.id || event.entityId === lesson.quizId,
-    ),
-  );
-  const read =
-    started &&
-    progress.events.some(
-      (event) => event.type === "lesson-read" && event.entityId === started.id,
+  const lessons = registry.lessons.filter((l) => l.status === "published");
+  const started = lessons.find((l) => {
+    const state = lessonStatus(progress, l.id);
+    const touched = progress.events.some(
+      (e) =>
+        e.entityId === l.id ||
+        e.entityId === l.quizId ||
+        e.entityId === l.scenarioId,
     );
-  const passed =
-    started &&
-    progress.events.some(
-      (event) =>
-        event.type === "quiz-submitted" &&
-        event.entityId === started.quizId &&
-        event.payload.correctCount / event.payload.totalCount >= 0.8 &&
-        event.payload.contentVersion ===
-          getQuiz(started.quizId ?? "")?.contentVersion,
+    return (
+      touched &&
+      (!state.read || !state.quizPassed || (l.scenarioId && !state.practiced))
     );
-  const practiced =
-    started &&
-    progress.events.some(
-      (event) =>
-        event.type === "scenario-completed" &&
-        event.entityId === started.scenarioId,
-    );
-  if (started && !passed)
+  });
+  if (started) {
+    const state = lessonStatus(progress, started.id);
+    if (!state.read || !state.quizPassed)
+      return {
+        lessonId: started.id,
+        title: started.title,
+        label: state.read ? "Ga verder met de quiz" : "Ga verder met je les",
+        href: `/learn/${started.id}/${state.read ? "#quiz" : ""}`,
+        reason: "Rond je begonnen leercyclus af.",
+      };
     return {
-      label: read ? "Ga verder met de quiz" : "Ga verder met je les",
-      href: `/learn/${started.id}/${read ? "#quiz" : ""}`,
-      reason: "Je hervatbare leercyclus komt eerst.",
-    };
-  if (started && started.scenarioId && !practiced)
-    return {
+      lessonId: started.id,
+      title: started.title,
       label: "Oefen het gesprek",
       href: `/practice/${started.scenarioId}/`,
-      reason: "Rond je begonnen leercyclus af.",
+      reason: "Oefen de keuze en bewaar je reflectie.",
     };
-  if (reviewQueue(progress, today).some((card) => card.isDue))
+  }
+  if (reviewQueue(progress, today).some((c) => c.isDue))
     return {
+      lessonId: undefined,
+      title: "Haal je concepten weer op",
       label: "Herhaal je concepten",
       href: "/review/",
-      reason: "Je leercyclus is afgerond; er staan herhalingen open.",
+      reason: "Er staan herhalingen open na je afgeronde leercyclus.",
     };
-  const unread = lessons.find(
-    (lesson) =>
+  const mission = registry.modules.find(
+    (m) =>
+      m.status === "published" &&
+      m.lessonIds.length &&
+      m.lessonIds.every((id) => {
+        const s = lessonStatus(progress, id);
+        return s.read && s.quizPassed;
+      }) &&
+      m.missionId &&
       !progress.events.some(
-        (e) => e.type === "lesson-read" && e.entityId === lesson.id,
+        (e) => e.type === "evidence-submitted" && e.entityId === m.missionId,
       ),
   );
+  if (mission)
+    return {
+      lessonId: undefined,
+      title: registry.missions.find((m) => m.id === mission.missionId)!.title,
+      label: "Werk aan je weekmissie",
+      href: "/ventures/",
+      reason: `Je lessen uit ${mission.title} zijn afgerond. Leg toepassing apart vast als oefening of echte observatie.`,
+    };
+  const unread = lessons.find((l) => !lessonStatus(progress, l.id).read);
   if (unread)
     return {
+      lessonId: unread.id,
+      title: unread.title,
       label: "Begin met deze les",
       href: `/learn/${unread.id}/`,
-      reason: "Begin met een beschikbare les.",
+      reason: "Lees, haal op en pas toe op een concrete situatie.",
     };
   return {
-    label: "Werk aan je weekmissie",
-    href: "/ventures/",
-    reason: "Pas toe wat je geleerd hebt en leg je bewijs vast.",
+    lessonId: undefined,
+    title: "Queen — kennis en praktijk",
+    label: "Werk aan je examen",
+    href: "/exam/queen/",
+    reason:
+      "Toets kennis en beoordeel een nieuwe fictieve case afzonderlijk. Houd daarna een gebruiksperiode aan.",
   };
 }

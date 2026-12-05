@@ -18,3 +18,5 @@ Kopieer deze naar een privélocatie voor echte bedrijfsgegevens. Ze zijn nu al t
 - [lesson brief](lesson-brief.md)
 - [agent handoff](agent-handoff.md)
 - [issue](issue.md)
+
+Queen gebruikt [discovery](customer-interview.md), [kwalificatie](qualification.md), [aanbod](offer-canvas.md) en [gespreksreview](conversation-review.md). In de app staan dezelfde bronnen op `/worksheets/`, met Markdowndownload. Richtaantallen zijn aanpasbare plannen; vermeld werkelijk uitgevoerd werk afzonderlijk.

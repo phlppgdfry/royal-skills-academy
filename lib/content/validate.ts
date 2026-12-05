@@ -146,6 +146,36 @@ export function validateRegistry(
       assert(has("questions", id), `${quiz.id}: onbekende vraag ${id}.`),
     );
   }
+  for (const exam of data.exams) {
+    status(exam.status);
+    sources([], exam.id);
+    assert(has("academies", exam.academyId), `${exam.id}: onbekende academy.`);
+    assert(
+      exam.questionIds.length === 10 && new Set(exam.questionIds).size === 10,
+      `${exam.id}: tien unieke examenvragen vereist.`,
+    );
+    assert(
+      exam.questionIds.every(
+        (id) =>
+          has("questions", id) &&
+          !data.quizzes.some((q) => q.questionIds.includes(id)),
+      ),
+      `${exam.id}: examenvragen moeten nieuw en bekend zijn.`,
+    );
+    assert(
+      exam.caseText &&
+        exam.task &&
+        exam.rubric.length === 5 &&
+        new Set(exam.rubric.map((c) => c.id)).size === 5,
+      `${exam.id}: case of rubric onvolledig.`,
+    );
+    exam.rubric.forEach((c) =>
+      assert(
+        has("lessons", c.practiceLessonId),
+        `${exam.id}: onbekende oefenles.`,
+      ),
+    );
+  }
   for (const question of data.questions) {
     assert(
       has("concepts", question.conceptId),

@@ -1,0 +1,1234 @@
+[
+  {
+    "id": "queen-q02",
+    "moduleId": "queen-w01",
+    "title": "Luisteren en doorvragen",
+    "status": "published",
+    "contentPath": "curriculum/queen-q02.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Waarneming en interpretatie apart opschrijven",
+      "Een samenvatting laten corrigeren"
+    ],
+    "concepts": [
+      "listening"
+    ],
+    "prerequisiteIds": [
+      "queen-q01"
+    ],
+    "sourceIds": [
+      "S04"
+    ],
+    "quizId": "queen-q02-quiz",
+    "scenarioId": null,
+    "review": [
+      [
+        "Een klant zegt “het loopt altijd mis”. Wat wil je eerst horen?",
+        [
+          "Een recent voorval en de stappen daarin.",
+          "Een bevestiging dat je product nodig is."
+        ],
+        "a",
+        "Een voorbeeld maakt de uitspraak onderzoekbaar; bevestiging zoeken bouwt je oplossing al in de vraag."
+      ],
+      [
+        "Je samenvatting wordt gecorrigeerd. Wat betekent dat voor je verslag?",
+        [
+          "De eerste versie behouden om consistent te blijven.",
+          "Het verslag aanpassen en de eerdere aanname markeren."
+        ],
+        "b",
+        "Een correctie verbetert de informatie. Consistent blijven met een onjuiste aanname is geen kwaliteit."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "queen-q02-1",
+        "conceptId": "listening",
+        "prompt": "Noor meldt drie telefoontjes; je noteert “drie verloren klanten”. Wat gaat mis?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Je gebruikt een te korte samenvatting."
+          },
+          {
+            "id": "b",
+            "text": "Je verwart een handeling met een onbewezen gevolg."
+          },
+          {
+            "id": "c",
+            "text": "Je had de klantnamen moeten vragen."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B is juist: bellen bewijst geen klantverlies. A lost de inhoudelijke sprong niet op. C voegt gevoelige gegevens toe zonder de conclusie te staven.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q02-2",
+        "conceptId": "listening",
+        "prompt": "Welke vervolgzin laat een correctie toe?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dus jouw planning werkt niet."
+          },
+          {
+            "id": "b",
+            "text": "Onze meldingen gaan dat oplossen."
+          },
+          {
+            "id": "c",
+            "text": "Ik hoor dat het bellen onderbrak; klopt dat, of zat het probleem ergens anders?"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C legt een interpretatie ter controle voor. A maakt haar definitief; B slaat onderzoek over en belooft effect.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q02-3",
+        "conceptId": "listening",
+        "prompt": "Noor vertelt over onderdelen én telefoontjes. Wat doe je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Eén gebeurtenis stap voor stap verdiepen en daarna het andere spoor onderzoeken."
+          },
+          {
+            "id": "b",
+            "text": "Meteen beide problemen in je offerte zetten."
+          },
+          {
+            "id": "c",
+            "text": "Alleen doorvragen naar telefoontjes omdat jouw product dat doet."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A houdt de reconstructie helder. B stelt al een aanbod samen; C selecteert alleen bevestigend bewijs.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Waarneming en interpretatie apart opschrijven"
+  },
+  {
+    "id": "queen-q03",
+    "moduleId": "queen-w01",
+    "title": "Een kleine stap die iets leert",
+    "status": "published",
+    "contentPath": "curriculum/queen-q03.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een onzekerheid vertalen naar een kleine toets",
+      "Vooraf een beslisregel en stopgrens afspreken"
+    ],
+    "concepts": [
+      "test-step"
+    ],
+    "prerequisiteIds": [
+      "queen-q02"
+    ],
+    "sourceIds": [
+      "S04"
+    ],
+    "quizId": "queen-q03-quiz",
+    "scenarioId": null,
+    "review": [
+      [
+        "Een proef leert weinig maar vereist volledige installatie. Wat pas je aan?",
+        [
+          "Verklein de stap tot de relevante onzekerheid onderzocht wordt.",
+          "Verleng automatisch de proef zodat stoppen minder aantrekkelijk wordt."
+        ],
+        "a",
+        "Een proef moet informatie opleveren in verhouding tot de inspanning; sunk costs zijn geen reden om door te gaan."
+      ],
+      [
+        "De koper stemt in met tellen. Mag je een bestelling registreren?",
+        [
+          "Ja, een proef is een koopintentie.",
+          "Nee, toestemming geldt voor de afgesproken toets."
+        ],
+        "b",
+        "Een beperkte toestemming is geen contract en geen bewezen vraag."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "queen-q03-1",
+        "conceptId": "test-step",
+        "prompt": "Van 34 minuten bellen betreft 6 minuten statusvragen. Welke claim past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "We besparen 34 minuten per twee dagen."
+          },
+          {
+            "id": "b",
+            "text": "Er is gegarandeerd 6 minuten winst."
+          },
+          {
+            "id": "c",
+            "text": "In deze fictieve observatie valt maximaal 6 minuten in de beoogde categorie; netto effect is onbekend."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C begrenst de conclusie. A rekent andere categorieën mee. B negeert uitvoerbaarheid en nieuwe werklast.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q03-2",
+        "conceptId": "test-step",
+        "prompt": "Welke toetsafspraak is het meest beslisbaar?",
+        "options": [
+          {
+            "id": "a",
+            "text": "We proberen iets en zien wel."
+          },
+          {
+            "id": "b",
+            "text": "Noor telt twee dagen categorieën; vrijdag vergelijken we de last met het nut en beslissen we over vervolg."
+          },
+          {
+            "id": "c",
+            "text": "We doen een demo omdat dat de volgende funnelstap is."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B noemt eigenaar, grens en beslissing. A mist afspraken. C volgt een verkoopschema zonder informatievraag.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q03-3",
+        "conceptId": "test-step",
+        "prompt": "De telling toont weinig hinder. Wat is een passende uitkomst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Stoppen of een andere prioriteit onderzoeken met toestemming."
+          },
+          {
+            "id": "b",
+            "text": "De meetperiode verlengen tot de cijfers gunstig zijn."
+          },
+          {
+            "id": "c",
+            "text": "De totaaltijd van alle gesprekken als voordeel opvoeren."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A gebruikt de toets voor een besluit. B zoekt bevestiging achteraf. C maakt een onjuiste effectclaim.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een onzekerheid vertalen naar een kleine toets"
+  },
+  {
+    "id": "queen-q04",
+    "moduleId": "queen-w02",
+    "title": "Van probleem naar aantoonbare impact",
+    "status": "published",
+    "contentPath": "curriculum/queen-q04.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Volume, tijd en gevolg met eenheden scheiden",
+      "Een bovengrens onderscheiden van netto effect"
+    ],
+    "concepts": [
+      "impact"
+    ],
+    "prerequisiteIds": [
+      "queen-q03"
+    ],
+    "sourceIds": [
+      "S04"
+    ],
+    "quizId": "queen-q04-quiz",
+    "scenarioId": "unknown-impact",
+    "review": [
+      [
+        "Een taak duurt 5 uur. Is 5 uur automatisch bespaarbaar?",
+        [
+          "Nee, noodzakelijke handelingen en nieuwe werklast moeten apart worden onderzocht.",
+          "Ja, zodra software die taak ondersteunt."
+        ],
+        "a",
+        "Werklast is geen bewezen producteffect. Ondersteuning kan ook nieuwe taken veroorzaken."
+      ],
+      [
+        "Een tijdsmodel voorspelt 200 euro waarde. Is dat een lagere factuur?",
+        [
+          "Ja, interne tijdswaarde is altijd cash.",
+          "Niet noodzakelijk; beschikbaarheid en inzet van vrijgekomen tijd moeten nog blijken."
+        ],
+        "b",
+        "Een interne waardering verschilt van een werkelijk vermeden betaling."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "queen-q04-1",
+        "conceptId": "impact",
+        "prompt": "24 retouren × 3 minuten vermijdbare stap, minus 20 minuten beheer: wat volgt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "52 minuten mogelijke netto tijdswinst onder deze aannames."
+          },
+          {
+            "id": "b",
+            "text": "192 minuten gegarandeerde besparing."
+          },
+          {
+            "id": "c",
+            "text": "72 minuten netto zonder verdere controle."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A rekent de bedoelde stap en beheer correct mee, met onzekerheid. B rekent alle controle weg. C vergeet het nieuwe beheer.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q04-2",
+        "conceptId": "impact",
+        "prompt": "Sam schat acht minuten op één drukke middag. Wat doe je met dit getal?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Als vast weekgemiddelde gebruiken."
+          },
+          {
+            "id": "b",
+            "text": "Weglaten omdat schattingen waardeloos zijn."
+          },
+          {
+            "id": "c",
+            "text": "Als schatting markeren en bij voldoende belang vergelijkbare retouren observeren."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C houdt informatie bruikbaar en onzeker. A overdrijft representativiteit. B verwerpt een mogelijk startpunt zonder reden.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q04-3",
+        "conceptId": "impact",
+        "prompt": "Een proef is sneller maar mist meer schade. Wat is verstandig?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen de tijdswinst bespreken."
+          },
+          {
+            "id": "b",
+            "text": "De kwaliteitsgrens en totale gevolgen met de koper beoordelen, eventueel stoppen."
+          },
+          {
+            "id": "c",
+            "text": "De controle verder verkorten voor betere cijfers."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B behandelt de volledige afweging. A verzwijgt een gevolg; C optimaliseert een ongeschikte maat.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Volume, tijd en gevolg met eenheden scheiden"
+  },
+  {
+    "id": "queen-q05",
+    "moduleId": "queen-w02",
+    "title": "Prioriteit en koopproces begrijpen",
+    "status": "published",
+    "contentPath": "curriculum/queen-q05.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Urgentie toetsen aan een echte aanleiding",
+      "Gebruiker, beslisser en proces onderscheiden"
+    ],
+    "concepts": [
+      "buying-process"
+    ],
+    "prerequisiteIds": [
+      "queen-q04"
+    ],
+    "sourceIds": [
+      "S15"
+    ],
+    "quizId": "queen-q05-quiz",
+    "scenarioId": null,
+    "review": [
+      [
+        "Een gebruiker is enthousiast, maar uitgaven worden elders besloten. Welke stap past?",
+        [
+          "Hem onder druk zetten om toch te tekenen.",
+          "Met toestemming het beoordelingsproces en de benodigde informatie verhelderen."
+        ],
+        "b",
+        "Een gebruiker kan waardevolle context geven zonder contractbevoegdheid; druk lost dat verschil niet op."
+      ],
+      [
+        "Een prospect heeft geen vastgesteld budget. Welke conclusie is te sterk?",
+        [
+          "Er is dus nooit een kans op een relevant project.",
+          "De financiering en prioriteit zijn nog onzeker."
+        ],
+        "a",
+        "Geen vastgesteld budget sluit onderzoek niet uit. Het maakt een verkoopprognose wel onzeker."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "queen-q05-1",
+        "conceptId": "buying-process",
+        "prompt": "Sam zegt dat het deze maand moet. Welke vraag toetst dat?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Welke korting maakt tekenen vandaag mogelijk?"
+          },
+          {
+            "id": "b",
+            "text": "Wat verandert er als het volgende maand gebeurt, en wie moet voor die datum iets besluiten?"
+          },
+          {
+            "id": "c",
+            "text": "Wil je de belangrijkste klant van deze maand zijn?"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B onderzoekt gevolg en eigenaar. A en C maken druk of promotie zonder de aanleiding te begrijpen.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q05-2",
+        "conceptId": "buying-process",
+        "prompt": "Wie moet volledigheid in een proef beoordelen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen de verkoper, die kent zijn product."
+          },
+          {
+            "id": "b",
+            "text": "Alleen de snelste medewerker."
+          },
+          {
+            "id": "c",
+            "text": "De rol die de kwaliteit van de retourcontrole bewaakt, in overleg met de gebruiker."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C betrekt het relevante criterium en de eigenaar. A heeft een belangenconflict; B verwart snelheid met volledigheid.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q05-3",
+        "conceptId": "buying-process",
+        "prompt": "Er is nog geen budget voor een nieuw probleem. Wat past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Onzekerheid noteren en onderzoeken of een kleine, begrensde stap zinvol is."
+          },
+          {
+            "id": "b",
+            "text": "Een omzetdeal als zeker registreren."
+          },
+          {
+            "id": "c",
+            "text": "Het gesprek zonder verdere context automatisch afwijzen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A laat ruimte voor onderzoek zonder een verkoop te veronderstellen. B overschat zekerheid; C gebruikt kwalificatie te star.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Urgentie toetsen aan een echte aanleiding"
+  },
+  {
+    "id": "queen-q06",
+    "moduleId": "queen-w02",
+    "title": "Kwalificeren zonder jezelf te overtuigen",
+    "status": "published",
+    "contentPath": "curriculum/queen-q06.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een kans beoordelen op bewijs en onbekenden",
+      "Kiezen tussen voortzetten, parkeren en stoppen"
+    ],
+    "concepts": [
+      "qualification"
+    ],
+    "prerequisiteIds": [
+      "queen-q05"
+    ],
+    "sourceIds": [
+      "S15"
+    ],
+    "quizId": "queen-q06-quiz",
+    "scenarioId": null,
+    "review": [
+      [
+        "Een vereist onderdeel ontbreekt, maar staat op je roadmap. Wat mag je nu toezeggen?",
+        [
+          "Dat het al bruikbaar is omdat je het wilt bouwen.",
+          "Alleen wat werkelijk leverbaar is, met expliciete grenzen."
+        ],
+        "b",
+        "Een ontwikkelintentie is geen beschikbaar product en geen uitvoerbare belofte."
+      ],
+      [
+        "Je weet het budget nog niet. Hoe noteer je dat?",
+        [
+          "Als onbekend, met eventueel een passende vraag.",
+          "Als nul, zodat de tabel volledig oogt."
+        ],
+        "a",
+        "Onbekend en afwezig zijn verschillende toestanden. Een ingevulde nul kan je besluit vertekenen."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "queen-q06-1",
+        "conceptId": "qualification",
+        "prompt": "Podiumkar vereist een controle die je software niet ondersteunt. Welk besluit past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een contract sluiten en later zien hoe het lukt."
+          },
+          {
+            "id": "b",
+            "text": "Stoppen voor deze toepassing en de grens eerlijk uitleggen."
+          },
+          {
+            "id": "c",
+            "text": "De eis weglaten uit de gespreksnotitie."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B erkent huidige leverbaarheid. A neemt een onbeheerst risico; C verwijdert tegenbewijs.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q06-2",
+        "conceptId": "qualification",
+        "prompt": "Lichtloods wil eerst verhuizen en spreekt een later evaluatiemoment af. Hoe classificeer je dit?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Zekere omzet deze maand."
+          },
+          {
+            "id": "b",
+            "text": "Verloren klant zonder verder nut."
+          },
+          {
+            "id": "c",
+            "text": "Geparkeerd met concrete aanleiding en afgesproken vervolg."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past bij het bewijs. A negeert de prioriteit; B negeert de wederzijdse vervolgafspraak.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q06-3",
+        "conceptId": "qualification",
+        "prompt": "Welk verslag helpt het meest bij kwalificatie?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Probleem, bron, onbekenden, leverbaarheid en een herzienbaar besluit."
+          },
+          {
+            "id": "b",
+            "text": "Alleen het enthousiasme en de bedrijfsgrootte."
+          },
+          {
+            "id": "c",
+            "text": "Een percentage koopkans zonder onderbouwing."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A maakt de afweging controleerbaar. B selecteert oppervlakkige signalen; C voegt schijnprecisie toe.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een kans beoordelen op bewijs en onbekenden"
+  },
+  {
+    "id": "queen-q07",
+    "moduleId": "queen-w03",
+    "title": "Een aanbod dat je kunt waarmaken",
+    "status": "published",
+    "contentPath": "curriculum/queen-q07.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een aanbod aan een concreet probleem koppelen",
+      "Resultaat, scope, prijs en grenzen expliciet maken"
+    ],
+    "concepts": [
+      "offer-fit"
+    ],
+    "prerequisiteIds": [
+      "queen-q06"
+    ],
+    "sourceIds": [
+      "S04"
+    ],
+    "quizId": "queen-q07-quiz",
+    "scenarioId": null,
+    "review": [
+      [
+        "Je belooft een instructiesessie en minder fouten. Welke is direct leverbaar?",
+        [
+          "De sessie; minder fouten is een effect dat nog onderzocht moet worden.",
+          "Beide zijn even zeker zodra ze in de offerte staan."
+        ],
+        "a",
+        "Een beschreven activiteit kun je uitvoeren; een zakelijk gevolg hangt ook af van gebruik en omstandigheden."
+      ],
+      [
+        "Een proef stopt na twee weken. Mag je daarna vanzelf factureren voor vervolg?",
+        [
+          "Ja, tenzij de koper klaagt.",
+          "Alleen als die vervolgafspraak daadwerkelijk is gemaakt."
+        ],
+        "b",
+        "Een begrensde proef impliceert geen automatische vervolgopdracht."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "queen-q07-1",
+        "conceptId": "offer-fit",
+        "prompt": "Welke aanbodzin is het meest toetsbaar?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Wij maken jullie bedrijf foutloos."
+          },
+          {
+            "id": "b",
+            "text": "Twee weken één orderlijst voor één team, met instructie en telling van versiefouten."
+          },
+          {
+            "id": "c",
+            "text": "De slimste technologie voor jouw sector."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B benoemt scope en observatie. A belooft een onbeheersbaar gevolg; C gebruikt een onbewezen superlatief.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q07-2",
+        "conceptId": "offer-fit",
+        "prompt": "Een koper vraagt een boekhoudkoppeling buiten de afgesproken proef. Wat doe je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Zeggen dat alles erbij hoort."
+          },
+          {
+            "id": "b",
+            "text": "De vraag negeren zodat de proef doorgaat."
+          },
+          {
+            "id": "c",
+            "text": "Bespreken hoe dit scope, prijs, tijd en besluit verandert voordat je het toezegt."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C maakt de nieuwe ruil expliciet. A belooft zonder afweging; B laat een relevante verwachting onopgelost.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q07-3",
+        "conceptId": "offer-fit",
+        "prompt": "Wat is een goede begrenzing van de proef?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Einddatum, bijdragen en expliciet besluit over een eventuele vervolgopdracht."
+          },
+          {
+            "id": "b",
+            "text": "Alleen een startdatum en een aantrekkelijke titel."
+          },
+          {
+            "id": "c",
+            "text": "Een stilzwijgend jaarcontract zonder uitleg."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A geeft controle over einde en vervolg. B laat belangrijke afspraken open; C verbergt de werkelijke toezegging.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een aanbod aan een concreet probleem koppelen"
+  },
+  {
+    "id": "queen-q08",
+    "moduleId": "queen-w03",
+    "title": "Een bezwaar eerst begrijpen",
+    "status": "published",
+    "contentPath": "curriculum/queen-q08.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Prijs, risico en timing als verschillende zorgen onderzoeken",
+      "Een reactie aan het werkelijke bezwaar koppelen"
+    ],
+    "concepts": [
+      "objection-context"
+    ],
+    "prerequisiteIds": [
+      "queen-q07"
+    ],
+    "sourceIds": [
+      "S16"
+    ],
+    "quizId": "queen-q08-quiz",
+    "scenarioId": "price-objection",
+    "review": [
+      [
+        "De prijszorg blijkt eigenlijk te gaan over trainingsuren. Wat onderzoek je?",
+        [
+          "Hoe weinig korting je kunt geven.",
+          "Welke inzet werkelijk nodig en haalbaar is."
+        ],
+        "b",
+        "De inhoudelijke zorg gaat over werk, niet vanzelf over het factuurbedrag."
+      ],
+      [
+        "De koper wil na verduidelijking definitief stoppen. Wat past?",
+        [
+          "De keuze respecteren en afspraken afronden.",
+          "Nog drie tegenargumenten geven omdat ieder bezwaar koopinteresse is."
+        ],
+        "a",
+        "Een bezwaar is geen toestemming om door te blijven overtuigen."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "queen-q08-1",
+        "conceptId": "objection-context",
+        "prompt": "De koper zegt alleen “duur”. Wat is je beste eerste stap?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Onmiddellijk 25% korting aanbieden."
+          },
+          {
+            "id": "b",
+            "text": "Uitleggen dat goedkoop duurkoop is."
+          },
+          {
+            "id": "c",
+            "text": "Kort vragen welke vergelijking of zorg achter het bedrag zit."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C onderzoekt de betekenis. A verlaagt zonder diagnose; B veronderstelt dat de vergelijking onjuist is.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q08-2",
+        "conceptId": "objection-context",
+        "prompt": "De koper vreest twee dagen training; je aanbod bevat één sessie. Welk antwoord past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De werkelijke inzet verduidelijken en vragen of die haalbaar is."
+          },
+          {
+            "id": "b",
+            "text": "Doen alsof er geen inzet nodig is."
+          },
+          {
+            "id": "c",
+            "text": "Over de geavanceerde functies beginnen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A adresseert de zorg eerlijk. B verbergt werk; C wisselt van onderwerp.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q08-3",
+        "conceptId": "objection-context",
+        "prompt": "Je hebt nog geen bewijs voor een koppeling. Wat zeg je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Iedere koppeling is vast mogelijk."
+          },
+          {
+            "id": "b",
+            "text": "Ik weet dat nog niet; als dit doorslaggevend is, controleren we de vereisten vóór een toezegging."
+          },
+          {
+            "id": "c",
+            "text": "Andere klanten zijn tevreden, dus dit werkt ook."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B begrenst zekerheid. A belooft zonder toets; C gebruikt geen relevant bewijs en mag geen verzonnen referentie worden.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Prijs, risico en timing als verschillende zorgen onderzoeken"
+  },
+  {
+    "id": "queen-q09",
+    "moduleId": "queen-w03",
+    "title": "Onderhandelen met grenzen en alternatieven",
+    "status": "published",
+    "contentPath": "curriculum/queen-q09.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een alternatief buiten de overeenkomst benoemen",
+      "Prijs en scope als samenhangende ruil beoordelen"
+    ],
+    "concepts": [
+      "negotiation"
+    ],
+    "prerequisiteIds": [
+      "queen-q08"
+    ],
+    "sourceIds": [
+      "S14"
+    ],
+    "quizId": "queen-q09-quiz",
+    "scenarioId": null,
+    "review": [
+      [
+        "Is je BATNA hetzelfde als je gewenste contractprijs?",
+        [
+          "Nee, het is wat je het beste kunt doen zonder dit akkoord.",
+          "Ja, het is de hoogste prijs die je noemt."
+        ],
+        "a",
+        "Een alternatief buiten het akkoord verschilt van een wens binnen de onderhandeling."
+      ],
+      [
+        "Je verlaagt de prijs door ondersteuning te schrappen. Wat moet expliciet zijn?",
+        [
+          "Alleen de korting, de rest kan later.",
+          "De aangepaste scope en of die nog bruikbaar is voor de koper."
+        ],
+        "b",
+        "Een lagere prijs voor minder levering is een nieuwe ruil, geen ongewijzigd aanbod."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "queen-q09-1",
+        "conceptId": "negotiation",
+        "prompt": "Drie uur à 35 euro plus 30 euro directe kosten: welke modelwaarde klopt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "105 euro, want kosten zitten altijd in uren."
+          },
+          {
+            "id": "b",
+            "text": "135 euro, vóór overige niet-gemodelleerde kosten en risico."
+          },
+          {
+            "id": "c",
+            "text": "180 euro, want dat was de vraagprijs."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B telt 105 en 30 op en begrenst het model. A laat kosten weg. C verwart prijs met inzet.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q09-2",
+        "conceptId": "negotiation",
+        "prompt": "Je zegt dat er drie andere kopers wachten, maar dat is verzonnen. Wat gaat mis?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Je gebruikt een echte BATNA."
+          },
+          {
+            "id": "b",
+            "text": "Niets, onderhandelen vraagt bluffen over feiten."
+          },
+          {
+            "id": "c",
+            "text": "Je presenteert een niet-bestaand alternatief als feit en zet misleidende druk."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C benoemt het probleem. A noemt een verzinsel een alternatief; B maakt feitelijke misleiding normaal.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q09-3",
+        "conceptId": "negotiation",
+        "prompt": "Een kleinere proef verliest precies de functie die de koper nodig heeft. Wat doe je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Opnieuw beoordelen of een werkbaar aanbod mogelijk is; anders stoppen."
+          },
+          {
+            "id": "b",
+            "text": "Toch aanbieden omdat het budget nu past."
+          },
+          {
+            "id": "c",
+            "text": "De ontbrekende functie verzwijgen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A beoordeelt nut én haalbaarheid. B optimaliseert alleen prijs; C ondermijnt een geïnformeerd besluit.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een alternatief buiten de overeenkomst benoemen"
+  },
+  {
+    "id": "queen-q10",
+    "moduleId": "queen-w04",
+    "title": "Een gezamenlijke volgende stap",
+    "status": "published",
+    "contentPath": "curriculum/queen-q10.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een vervolgafspraak met eigenaar en doel formuleren",
+      "Toestemming onderscheiden van aannames over commitment"
+    ],
+    "concepts": [
+      "mutual-plan"
+    ],
+    "prerequisiteIds": [
+      "queen-q09"
+    ],
+    "sourceIds": [
+      "S04"
+    ],
+    "quizId": "queen-q10-quiz",
+    "scenarioId": null,
+    "review": [
+      [
+        "Een document wordt opgevraagd. Wat is daarmee bewezen?",
+        [
+          "Dat een jaarcontract volgt.",
+          "Dat informatie gewenst is; verdere toezeggingen blijven open."
+        ],
+        "b",
+        "Een kleine informatieactie staat niet gelijk aan budget of aankoop."
+      ],
+      [
+        "De afgesproken input ontbreekt. Wat past?",
+        [
+          "Prioriteit en haalbaarheid opnieuw bespreken, eventueel uitstellen of stoppen.",
+          "Zelf een proef starten met willekeurige gegevens."
+        ],
+        "a",
+        "Zonder benodigde input kan het oorspronkelijke plan onuitvoerbaar zijn."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "queen-q10-1",
+        "conceptId": "mutual-plan",
+        "prompt": "Welke afspraak is het meest wederzijds?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ik bel je iedere donderdag tot je tekent."
+          },
+          {
+            "id": "b",
+            "text": "We spreken elkaar nog."
+          },
+          {
+            "id": "c",
+            "text": "Ik stuur dinsdag de categorieën; jij kijkt met een collega; donderdag beslissen we samen of een proef nuttig is."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C verbindt bijdragen aan een besluit en kan worden bevestigd. A legt eenzijdig druk op; B mist inhoud en verantwoordelijkheid.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q10-2",
+        "conceptId": "mutual-plan",
+        "prompt": "Isa zegt “stuur maar iets”. Wat onderzoek je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Welke informatie zij nodig heeft en wat zij ermee wil besluiten."
+          },
+          {
+            "id": "b",
+            "text": "Welke contractdatum je alvast kunt invullen."
+          },
+          {
+            "id": "c",
+            "text": "Hoeveel XP een deal oplevert."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A verheldert haar bedoeling. B vergroot de toezegging zonder bewijs; C maakt jouw systeem belangrijker dan haar besluit.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q10-3",
+        "conceptId": "mutual-plan",
+        "prompt": "Je wilt de proef uitbreiden met betaald maatwerk. Wat is nodig?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Niets, het eerdere ja dekt iedere uitbreiding."
+          },
+          {
+            "id": "b",
+            "text": "Nieuwe expliciete afspraken over scope, kosten en verantwoordelijkheden."
+          },
+          {
+            "id": "c",
+            "text": "De extra kosten pas na afloop melden."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past toestemming aan de nieuwe ruil aan. A en C nemen instemming aan die niet is gegeven.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een vervolgafspraak met eigenaar en doel formuleren"
+  },
+  {
+    "id": "queen-q11",
+    "moduleId": "queen-w04",
+    "title": "Opvolgen en een nee respecteren",
+    "status": "published",
+    "contentPath": "curriculum/queen-q11.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een relevante opvolging aan een afspraak koppelen",
+      "Een afwijzing en contactgrens zichtbaar respecteren"
+    ],
+    "concepts": [
+      "respectful-followup"
+    ],
+    "prerequisiteIds": [
+      "queen-q10"
+    ],
+    "sourceIds": [
+      "S04"
+    ],
+    "quizId": "queen-q11-quiz",
+    "scenarioId": "respectful-no",
+    "review": [
+      [
+        "Een koper zegt “neem geen contact meer op”. Wat doe je?",
+        [
+          "Nog één aanbieding sturen om zeker te zijn.",
+          "De grens respecteren en geen nieuwe commerciële poging doen."
+        ],
+        "b",
+        "De expliciete grens is voldoende; een slotpitch negeert die."
+      ],
+      [
+        "Je krijgt geen antwoord. Welke notitie past?",
+        [
+          "Geen reactie; oorzaak en interesse onbekend.",
+          "Interesse bevestigd, alleen nog druk."
+        ],
+        "a",
+        "Stilte bewijst geen specifieke oorzaak en geen aankoopbereidheid."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "queen-q11-1",
+        "conceptId": "respectful-followup",
+        "prompt": "Welke opvolging past bij een gemiste afgesproken reactie?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dagelijks een bericht tot er antwoord is."
+          },
+          {
+            "id": "b",
+            "text": "Kort de afspraak noemen en vragen of vervolg nog nuttig is, met ruimte om af te ronden."
+          },
+          {
+            "id": "c",
+            "text": "Een korting met verzonnen vervaldatum sturen."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B sluit aan op de relatie en laat een keuze. A veronderstelt onbeperkte toestemming; C gebruikt onjuiste druk.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q11-2",
+        "conceptId": "respectful-followup",
+        "prompt": "“Niet dit kwartaal” wordt gezegd. Wat weet je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een aankoop volgend kwartaal staat vast."
+          },
+          {
+            "id": "b",
+            "text": "Je mag automatisch een campagne starten."
+          },
+          {
+            "id": "c",
+            "text": "Timing wordt genoemd; toestemming en nut van een later contact zijn nog niet vastgesteld."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C houdt de uitspraak beperkt. A en B maken er grotere toezeggingen van.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q11-3",
+        "conceptId": "respectful-followup",
+        "prompt": "De koper wil geen contact meer. Wat registreer je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De grens en afsluiting, zonder nieuwe commerciële poging."
+          },
+          {
+            "id": "b",
+            "text": "Een wekelijkse herinnering aan jezelf om toch te bellen."
+          },
+          {
+            "id": "c",
+            "text": "Een verzonnen reden waarom de concurrent won."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A respecteert de uitspraak. B omzeilt die; C vervangt ontbrekend bewijs door een verhaal.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een relevante opvolging aan een afspraak koppelen"
+  },
+  {
+    "id": "queen-q12",
+    "moduleId": "queen-w04",
+    "title": "Je gesprek kritisch terugkijken",
+    "status": "published",
+    "contentPath": "curriculum/queen-q12.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Eigen gedrag met tekstfragmenten beoordelen",
+      "Een gerichte verbetering formuleren zonder omzet als bewijs te gebruiken"
+    ],
+    "concepts": [
+      "conversation-review"
+    ],
+    "prerequisiteIds": [
+      "queen-q11"
+    ],
+    "sourceIds": [
+      "S04"
+    ],
+    "quizId": "queen-q12-quiz",
+    "scenarioId": null,
+    "review": [
+      [
+        "Je scoort jezelf hoog omdat je reactie lang is. Wat ontbreekt?",
+        [
+          "Een nog langere toelichting.",
+          "Bewijs dat de reactie de vijf criteria passend vervult."
+        ],
+        "b",
+        "Lengte is geen relevante maat voor contextbegrip of een uitvoerbare stap."
+      ],
+      [
+        "Je herschrijft een zwakke reactie. Hoe bewaar je die?",
+        [
+          "Naast de oorspronkelijke versie, als verbetering.",
+          "Als vervanging van wat werkelijk gezegd werd."
+        ],
+        "a",
+        "De twee versies scheiden maakt leren controleerbaar en voorkomt een mooier gemaakt verleden."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "queen-q12-1",
+        "conceptId": "conversation-review",
+        "prompt": "Welk bewijs ondersteunt contextbegrip het sterkst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een correctie van de koper verwerken in je voorstel."
+          },
+          {
+            "id": "b",
+            "text": "Veel vaktermen noemen."
+          },
+          {
+            "id": "c",
+            "text": "Een lange lijst standaardvragen afwerken zonder antwoorden te gebruiken."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A laat zien dat informatie je gedrag veranderde. B meet jargon; C meet activiteit zonder begrip.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q12-2",
+        "conceptId": "conversation-review",
+        "prompt": "Wat is een toetsbare verbetering?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Voortaan meer charisma tonen."
+          },
+          {
+            "id": "b",
+            "text": "Na de uitleg de werkwijze samenvatten en om correctie vragen vóór het aanbod."
+          },
+          {
+            "id": "c",
+            "text": "Altijd afsluiten met een verkoop, ongeacht fit."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B beschrijft observeerbaar gedrag. A is vaag; C maakt de uitkomst belangrijker dan passend advies.",
+        "difficulty": 2
+      },
+      {
+        "id": "queen-q12-3",
+        "conceptId": "conversation-review",
+        "prompt": "Een rollenspel krijgt een hoge zelfscore. Wat kun je concluderen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De markt wil het product."
+          },
+          {
+            "id": "b",
+            "text": "Je bent officieel gecertificeerd."
+          },
+          {
+            "id": "c",
+            "text": "Je hebt een reactie geoefend en zelf beoordeeld; echte marktvalidatie blijft open."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C houdt oefening en validatie apart. A veronderstelt klantgedrag; B suggereert accreditatie die niet bestaat.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Eigen gedrag met tekstfragmenten beoordelen"
+  }
+]

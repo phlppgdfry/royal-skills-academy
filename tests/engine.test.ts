@@ -59,10 +59,10 @@ function cloneRegistry() {
 
 test("De registry publiceert slechts volledige inhoud, niet het jaarplan", () => {
   assert.deepEqual(validateRegistry(registry, fs.existsSync), []);
-  assert.equal(publishedLessons().length, 1);
+  assert.equal(publishedLessons().length, 12);
   assert.equal(
     registry.lessons.find((l) => l.id === "queen-q02")?.status,
-    "planned",
+    "published",
   );
 });
 
@@ -385,7 +385,7 @@ test("Vandaag kiest hervatten, daarna herhalen en daarna de weekmissie", () => {
     },
   });
   assert.equal(nextAction(state, "2026-03-30").href, "/review/");
-  assert.equal(nextAction(state, "2026-03-28").href, "/ventures/");
+  assert.equal(nextAction(state, "2026-03-28").href, "/learn/queen-q02/");
 });
 
 test("De app laat alleen nieuwe voortgang toe die als backup terug te zetten is", () => {

@@ -22,7 +22,7 @@ export function getLesson(id = LESSON_ID) {
     ...markdown.matchAll(/^## (.+)\n([\s\S]*?)(?=^## |$(?![\s\S]))/gm),
   ].map((match) => ({ title: match[1], markdown: match[2].trim() }));
   const quizIndex = sections.findIndex((section) => section.title === "Quiz");
-  if (quizIndex < 1) throw new Error("Q01: theorie of quiz ontbreekt.");
+  if (quizIndex < 1) throw new Error("Les: theorie of quiz ontbreekt.");
   const theory = sections.slice(0, quizIndex);
   const mission = sections.find(
     (section) => section.title === "Praktijkmissie",
@@ -32,7 +32,7 @@ export function getLesson(id = LESSON_ID) {
     (section) => section.title === "Reflectie en herhaling",
   );
   if (!mission || !exercise || !review || !theory.length)
-    throw new Error("Q01: praktijkactie, oefening of reflectie ontbreekt.");
+    throw new Error("Les: praktijkactie, oefening of reflectie ontbreekt.");
   return {
     ...entry,
     theory,

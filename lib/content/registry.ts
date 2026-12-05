@@ -6,6 +6,9 @@ import {
   questions,
   sourceLinks,
 } from "./catalog";
+import queenLessons from "../../curriculum/queen-data.json";
+import queenModules from "../../curriculum/queen-modules.json";
+import queenExam from "../../curriculum/queen-exam.json";
 import seeds from "../../examples/sales-scenarios.json";
 
 export type ContentStatus = "planned" | "draft" | "published";
@@ -50,8 +53,15 @@ export type Registry = {
     outcomes: string[];
     lessonIds: string[];
     missionId: string | null;
+    caseStudy?: {
+      title: string;
+      context: string;
+      questions: string[];
+      reasoning: string;
+    };
   }[];
   lessons: LessonEntry[];
+  exams: (Omit<typeof queenExam, "questions"> & { status: ContentStatus })[];
   concepts: {
     id: string;
     title: string;
@@ -203,6 +213,7 @@ export const registry: Registry = {
     lessonIds: academy.id === "queen" ? [LESSON_ID, "queen-q02"] : [],
     missionId: academy.id === "queen" ? "queen-w01-mission" : null,
   })),
+  exams: [],
   lessons: [
     {
       id: LESSON_ID,
@@ -304,6 +315,125 @@ export const registry: Registry = {
   ],
 };
 
+// MP03 keeps all MP01/02 IDs and Q01 content/version stable.
+registry.academies.find((a) => a.id === "queen")!.moduleIds = queenModules.map(
+  (m) => m.id,
+);
+registry.modules = [
+  ...queenModules.map((m) => ({
+    id: m.id,
+    academyId: m.academyId,
+    title: m.title,
+    status: "published" as const,
+    outcomes: m.outcomes,
+    lessonIds: m.lessonIds,
+    missionId: m.missionId,
+    caseStudy: m.caseStudy,
+  })),
+  ...registry.modules.filter((m) => m.academyId !== "queen"),
+];
+registry.lessons = [
+  registry.lessons[0],
+  ...queenLessons.map((l) => ({
+    id: l.id,
+    moduleId: l.moduleId,
+    title: l.title,
+    status: "published" as const,
+    contentPath: l.contentPath,
+    durationMinutes: l.durationMinutes,
+    objectives: l.objectives,
+    concepts: l.concepts,
+    prerequisiteIds: l.prerequisiteIds,
+    sourceIds: l.sourceIds,
+    quizId: l.quizId,
+    scenarioId: l.scenarioId,
+  })),
+];
+for (const lesson of queenLessons) {
+  const conceptId = lesson.concepts[0];
+  const reviews = lesson.review.map(
+    ([prompt, options, answer, rationale], i) => ({
+      id: `${conceptId}-review-${i + 1}`,
+      conceptId,
+      prompt: prompt as string,
+      options: (options as string[]).map((text, j) => ({
+        id: String.fromCharCode(97 + j),
+        text,
+      })),
+      correctOptionId: answer as string,
+      rationale: rationale as string,
+      difficulty: 2,
+    }),
+  );
+  registry.questions.push(...lesson.questions, ...reviews);
+  registry.concepts.push({
+    id: conceptId,
+    title: lesson.conceptTitle,
+    lessonId: lesson.id,
+    sourceIds: lesson.sourceIds,
+    reviewQuestionIds: reviews.map((q) => q.id),
+  });
+  registry.quizzes.push({
+    id: lesson.quizId,
+    lessonId: lesson.id,
+    contentVersion: 1,
+    questionIds: lesson.questions.map((q) => q.id),
+  });
+}
+registry.missions = queenModules.map((m) => ({
+  ...m.mission,
+  id: m.missionId,
+  moduleId: m.id,
+  status: "published",
+  ventureRequired: true,
+}));
+const scenarioLessons: Record<string, string> = {
+  "skeptical-buyer": "queen-q01",
+  "unknown-impact": "queen-q04",
+  "price-objection": "queen-q08",
+  "respectful-no": "queen-q11",
+};
+registry.scenarios = seeds.scenarios.map((s) => ({
+  ...s,
+  status: "published",
+  lessonId: scenarioLessons[s.id],
+}));
+const { questions: examQuestions, ...exam } = queenExam;
+registry.exams = [{ ...exam, status: "published" }];
+registry.questions.push(...examQuestions);
+registry.sources.push(
+  {
+    id: "S14",
+    title: "Program on Negotiation — BATNA",
+    url: "https://www.pon.harvard.edu/daily/batna/translate-your-batna-to-the-current-deal/",
+    checkedAt: "2026-12-05",
+    supportedClaim:
+      "BATNA is het beste alternatief zonder deze overeenkomst; het helpt een akkoord met een buitenoptie vergelijken.",
+    limitation:
+      "Begrip gecontroleerd via de primaire zoekindex; rechtstreeks openen mislukte. Geen effectclaim of overgenomen onderhandelingscase.",
+  },
+  {
+    id: "S15",
+    title: "Salesforce Trailhead — Learn About the Sales Process",
+    url: "https://trailhead.salesforce.com/it/content/learn/modules/build-a-sales-process/learn-about-the-sales-process",
+    checkedAt: "2026-12-05",
+    supportedClaim:
+      "Kwalificatie onderzoekt behoefte, budget, tijdpad en bevoegdheid. Deze categorieën zijn een geheugensteun, geen slaagkansmodel.",
+    limitation:
+      "Primaire leverancierstekst, gecontroleerd via zoekindex; geen onafhankelijk bewijs voor verkoopsucces. De Academy-afwegingen zijn eigen onderwijskeuzes.",
+  },
+  {
+    id: "S16",
+    title: "HubSpot — Objection handling",
+    url: "https://blog.hubspot.com/sales/handling-common-sales-objections",
+    checkedAt: "2026-12-05",
+    supportedClaim:
+      "Een bezwaar kan een onderliggende aankoopzorg uitdrukken; onderzoek de zorg vóór je antwoordt.",
+    limitation:
+      "Commerciële praktijkbron. Geen scripts, quizvragen, statistieken of volledige methode overgenomen; een nee hoeft niet overwonnen te worden.",
+  },
+);
+
 export const publishedLessons = () =>
   registry.lessons.filter((lesson) => lesson.status === "published");
 export const publishedMissions = () =>
@@ -321,6 +451,7 @@ export function contentEntityIds() {
       ...registry.concepts,
       ...registry.scenarios,
       ...registry.missions,
+      ...registry.exams,
     ].map((item) => item.id),
   );
 }
@@ -333,3 +464,6 @@ export const availableLessonCount = (academyId: string) => {
     modules.includes(lesson.moduleId),
   ).length;
 };
+
+export const getExam = (id: string) =>
+  registry.exams.find((e) => e.id === id && e.status === "published");

@@ -13,7 +13,10 @@ export function ReadAction({ lessonId = LESSON_ID }: { lessonId?: string }) {
   const read = lessonStatus(progress, lessonId).read;
   return (
     <div className="read-action">
-      <p>Kun je het verschil tussen een waarneming en een aanname uitleggen?</p>
+      <p>
+        Kun je de leerdoelen in je eigen woorden toepassen op een andere
+        situatie?
+      </p>
       <button
         className="button button-primary"
         disabled={status === "loading" || status === "blocked" || read}
@@ -49,7 +52,7 @@ export function Quiz({
   scenarioId = SCENARIO_ID,
 }: {
   quizId?: string;
-  scenarioId?: string;
+  scenarioId?: string | null;
 }) {
   const entry = getQuiz(quizId)!;
   const questions = entry.questionIds.map((id) => getQuestion(id)!);
@@ -186,9 +189,9 @@ export function Quiz({
           <div className="button-row">
             <Link
               className="button button-primary"
-              href={`/practice/${scenarioId}/`}
+              href={scenarioId ? `/practice/${scenarioId}/` : "#mission"}
             >
-              Oefen het gesprek
+              {scenarioId ? "Oefen het gesprek" : "Pas toe in de praktijkactie"}
             </Link>
             <button
               className="button button-secondary"

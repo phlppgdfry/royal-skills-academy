@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.0 — MP03 Queen Sales — 6 december 2026
+
+- Twaalf volledige Queen-lessen, 36 lesvragen, vier modulecases en vier weekmissies; Q01 en IDs behouden.
+- Vier scenarioroutes, vier herbruikbare werkbladen en een nieuw kennis-/praktijkexamen met gescheiden resultaten en versiehistoriek.
+- Registrygestuurde vervolgstap en navigatie; missieselectie wisselt instructies/rubric mee.
+- Optionele praktijkpayload in het bestaande v1-examencontract; oude backups blijven inleesbaar. Geen examen-XP of automatische soft-skillscore.
+- 34 domein-/opslagtests, productiebuild, browserflows en identieke backup-/herstelcontrole. Bron- en auteursreview toegevoegd.
+
 ## 0.2.0 — MP02 — 2026-12-05
 
 Centrale contentregistry en relationele validatie, skill tree met lijstalternatief, herhaalkaarten, venturelogboek en praktijkbewijzen. Kalenderrekenen voor Europe/Brussels en ISO-weekreviews. Oude MP01-backups blijven bruikbaar; tabconflicten krijgen directe melding en veilige herstelkeuze. Nieuwe writes blijven binnen de herstelbare backupgrens. 29 tests en uitgebreide browsercontrole toegevoegd. Eén volledige les blijft gepubliceerd; MP03 is nog niet gestart.

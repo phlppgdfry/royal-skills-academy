@@ -124,19 +124,19 @@
         {
           "id": "explore",
           "speaker": "buyer",
-          "text": "Dat kan. Wat wil je concreet begrijpen?",
+          "text": "Er zijn twintig retouren, maar we hebben de tijd nog niet gemeten. Moet ik dan nu al een systeem kiezen?",
           "terminal": false,
           "choices": [
             {
               "id": "recent",
-              "text": "Eén recente situatie, jullie huidige aanpak en wat er toen goed of lastig ging.",
-              "feedback": "Concreet gedrag geeft een bruikbaar startpunt. Controleer je interpretatie.",
+              "text": "Nee. Welke deelstap kost mogelijk tijd, en is een kleine observatie de moeite waard?",
+              "feedback": "Je scheidt werklast en vervangbare tijd en vraagt toestemming voor een toets.",
               "nextNodeId": "end"
             },
             {
               "id": "pitch",
-              "text": "Vooral of je onze functies interessant vindt.",
-              "feedback": "Dit stuurt terug naar je aanbod voordat de context duidelijk is.",
+              "text": "Ja, twintig retouren betekent vast twintig uur besparing.",
+              "feedback": "Het volume geeft geen tijd per retour en geen effect van een oplossing. Dit is een ongefundeerde rekensprong.",
               "nextNodeId": "end"
             }
           ]
@@ -144,12 +144,12 @@
         {
           "id": "repair",
           "speaker": "coach",
-          "text": "Je hebt nog onvoldoende informatie om een aanbod of conclusie te onderbouwen.",
+          "text": "De gekozen reactie past nog niet bij het beschikbare bewijs of de grens van de koper.",
           "terminal": false,
           "choices": [
             {
               "id": "reframe",
-              "text": "Een stap terug: eerst begrijpen wat er werkelijk gebeurt en of een vervolg nuttig is.",
+              "text": "Ik herstel dit: geen effect verzinnen, eerst de zorg begrijpen en een duidelijke afwijzing respecteren.",
               "feedback": "Een correctie is nuttig. Noteer wat je eerst te snel aannam.",
               "nextNodeId": "end"
             }
@@ -208,19 +208,19 @@
         {
           "id": "explore",
           "speaker": "buyer",
-          "text": "Dat kan. Wat wil je concreet begrijpen?",
+          "text": "Het gaat niet alleen om het bedrag. Ik dacht dat de invoering ons twee hele werkdagen kost.",
           "terminal": false,
           "choices": [
             {
               "id": "recent",
-              "text": "Eén recente situatie, jullie huidige aanpak en wat er toen goed of lastig ging.",
-              "feedback": "Concreet gedrag geeft een bruikbaar startpunt. Controleer je interpretatie.",
+              "text": "Laten we de echte inzet en noodzakelijke ondersteuning bespreken; als die niet past, verkleinen we de proef of stoppen we.",
+              "feedback": "Je adresseert implementatiewerk in plaats van alleen de factuur te verlagen.",
               "nextNodeId": "end"
             },
             {
               "id": "pitch",
-              "text": "Vooral of je onze functies interessant vindt.",
-              "feedback": "Dit stuurt terug naar je aanbod voordat de context duidelijk is.",
+              "text": "Dan geef ik tien procent korting, de invoering bespreken we later.",
+              "feedback": "De korting verandert de benodigde inzet niet en laat de werkelijke zorg open.",
               "nextNodeId": "end"
             }
           ]
@@ -228,12 +228,12 @@
         {
           "id": "repair",
           "speaker": "coach",
-          "text": "Je hebt nog onvoldoende informatie om een aanbod of conclusie te onderbouwen.",
+          "text": "De gekozen reactie past nog niet bij het beschikbare bewijs of de grens van de koper.",
           "terminal": false,
           "choices": [
             {
               "id": "reframe",
-              "text": "Een stap terug: eerst begrijpen wat er werkelijk gebeurt en of een vervolg nuttig is.",
+              "text": "Ik herstel dit: geen effect verzinnen, eerst de zorg begrijpen en een duidelijke afwijzing respecteren.",
               "feedback": "Een correctie is nuttig. Noteer wat je eerst te snel aannam.",
               "nextNodeId": "end"
             }
@@ -292,19 +292,19 @@
         {
           "id": "explore",
           "speaker": "buyer",
-          "text": "Dat kan. Wat wil je concreet begrijpen?",
+          "text": "Sluit het alsjeblieft af. Ik wil ook later geen commerciële berichten hierover.",
           "terminal": false,
           "choices": [
             {
               "id": "recent",
-              "text": "Eén recente situatie, jullie huidige aanpak en wat er toen goed of lastig ging.",
-              "feedback": "Concreet gedrag geeft een bruikbaar startpunt. Controleer je interpretatie.",
+              "text": "Ik respecteer die grens en stop het commerciële contact.",
+              "feedback": "Een duidelijke grens hoeft niet opnieuw onderhandeld te worden. Je legt afsluiting vast.",
               "nextNodeId": "end"
             },
             {
               "id": "pitch",
-              "text": "Vooral of je onze functies interessant vindt.",
-              "feedback": "Dit stuurt terug naar je aanbod voordat de context duidelijk is.",
+              "text": "Dan stuur ik alleen nog één aanbieding voor later.",
+              "feedback": "Ook één extra commerciële aanbieding negeert de uitgesproken grens.",
               "nextNodeId": "end"
             }
           ]
@@ -312,12 +312,12 @@
         {
           "id": "repair",
           "speaker": "coach",
-          "text": "Je hebt nog onvoldoende informatie om een aanbod of conclusie te onderbouwen.",
+          "text": "De gekozen reactie past nog niet bij het beschikbare bewijs of de grens van de koper.",
           "terminal": false,
           "choices": [
             {
               "id": "reframe",
-              "text": "Een stap terug: eerst begrijpen wat er werkelijk gebeurt en of een vervolg nuttig is.",
+              "text": "Ik herstel dit: geen effect verzinnen, eerst de zorg begrijpen en een duidelijke afwijzing respecteren.",
               "feedback": "Een correctie is nuttig. Noteer wat je eerst te snel aannam.",
               "nextNodeId": "end"
             }

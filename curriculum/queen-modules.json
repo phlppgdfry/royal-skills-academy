@@ -1,0 +1,142 @@
+[
+  {
+    "id": "queen-w01",
+    "title": "Kopercontext en luisteren",
+    "outcomes": [
+      "Recent gedrag reconstrueren",
+      "Waarneming, interpretatie en vervolgstap scheiden"
+    ],
+    "caseStudy": {
+      "title": "Spaken: drie telefoontjes zijn geen drie verloren klanten",
+      "context": "Fictieve case. Noor werkt in een fietsenwerkplaats. Op dinsdag liepen twee reparaties uit. Zij belde drie klanten en één klant kwam later ophalen. Ze noemt de planning “chaos”. Duur van de gesprekken, klantreacties en frequentie zijn onbekend.",
+      "questions": [
+        "Wat weet je en wat vul je in?",
+        "Welke vraag reconstrueert één gebeurtenis zonder te sturen?",
+        "Welke kleine toets is de moeite waard, en wanneer stop je?"
+      ],
+      "reasoning": "De drie telefoontjes zijn gerapporteerd gedrag; klantverlies is niet aangetoond. Vraag naar het verloop van dinsdag en laat een samenvatting corrigeren. Alleen als Noor verder onderzoek nuttig vindt, past een korte telling van categorie en duur. Een kleine hinder of te belastende registratie kan een stop rechtvaardigen. Een compliment voor een oplossing is geen aankoopbewijs."
+    },
+    "mission": {
+      "title": "Onderzoek één echt klantprobleem",
+      "instructions": "Bereid één discoverygesprek voor, of voer het als expliciet fictief rollenspel. Richtdoel: één gesprek; kies een haalbaar eigen aantal en tijdsgrens. Observatie: geanonimiseerde recente gebeurtenis, huidig alternatief en wat werkelijk is uitgevoerd. Interpretatie: scheid feit en aanname, benoem onbekenden. Volgende stap: geef een toets met eigenaar en grens, of motiveer stoppen. Vermeld je streefaantal apart van werkelijk gevoerde gesprekken.",
+      "rubric": [
+        "Een recente gebeurtenis en huidige werkwijze zijn concreet beschreven",
+        "Waarneming en hypothese zijn gescheiden; onzekerheid blijft zichtbaar",
+        "Een passende stap of stop met eigenaar en tijdsgrens is onderbouwd"
+      ]
+    },
+    "academyId": "queen",
+    "status": "published",
+    "lessonIds": [
+      "queen-q01",
+      "queen-q02",
+      "queen-q03"
+    ],
+    "missionId": "queen-w01-mission"
+  },
+  {
+    "id": "queen-w02",
+    "title": "Probleem, impact en kwalificatie",
+    "outcomes": [
+      "Impact met eenheden en onzekerheid onderzoeken",
+      "Prioriteit, koopproces en leverbaarheid beoordelen"
+    ],
+    "caseStudy": {
+      "title": "Lichtloods: werklast is geen besparing",
+      "context": "Fictieve case. Een verhuurzaak telt 24 retouren per week met gemiddeld 8 minuten controle. Mogelijk kan een deelstap van 3 minuten veranderen, maar een nieuw systeem vraagt 20 minuten beheer per week. Sam gebruikt de controle; de magazijnverantwoordelijke bewaakt volledigheid. De eigenaar verhuist eerst en heeft geen proef goedgekeurd.",
+      "questions": [
+        "Bereken huidige werklast en mogelijke netto bovengrens.",
+        "Welke kwaliteitsgrens en rol ontbreken in een eenzijdige tijdsclaim?",
+        "Kies voortzetten, parkeren of stoppen; welk gegeven verandert je besluit?"
+      ],
+      "reasoning": "192 minuten is de totale werklast. Voor de deelstap is 72 minuten een bruto bovengrens; minus beheer blijft 52 minuten mogelijke nettowinst, geen gemeten resultaat. Volledigheid mag niet verslechteren. Zonder prioriteit en toestemming is een verkoop niet onderbouwd. Parkeren met een gewenste, expliciete vervolgafspraak kan passen; onbekend budget is niet hetzelfde als nul budget."
+    },
+    "mission": {
+      "title": "Vergelijk gesprekken en kwalificeer",
+      "instructions": "Vergelijk drie gesprekken of fictieve rollenspellen met het kwalificatiewerkblad. Drie is een aanpasbaar richtdoel: kies minder bij beperkte toegang en vermeld het werkelijk uitgevoerde aantal. Observatie: probleem, huidige aanpak, impactinputs met eenheden en informatiebron per gesprek. Interpretatie: rollen, prioriteit, leveringsrisico en onbekenden. Volgende stap: motiveer per gesprek voortzetten, parkeren of stoppen en benoem wat het besluit zou veranderen.",
+      "rubric": [
+        "Inputs hebben eenheden en bronlabels; onbekend wordt niet als nul ingevuld",
+        "Besluitproces, prioriteit en leverbaarheid worden afgewogen",
+        "Voortzetten, parkeren of stoppen volgt uit bewijs, met herzieningsvoorwaarde"
+      ]
+    },
+    "academyId": "queen",
+    "status": "published",
+    "lessonIds": [
+      "queen-q04",
+      "queen-q05",
+      "queen-q06"
+    ],
+    "missionId": "queen-w02-mission"
+  },
+  {
+    "id": "queen-w03",
+    "title": "Aanbod, bezwaren en onderhandelen",
+    "outcomes": [
+      "Een uitvoerbaar aanbod begrenzen",
+      "Een bezwaar onderzoeken en een werkbare ruil vergelijken"
+    ],
+    "caseStudy": {
+      "title": "Koren & Kom: wat koopt de cateraar?",
+      "context": "Fictieve case. De keuken gebruikte op twee gemelde dagen een oude orderlijst. Je biedt twee weken één gedeelde lijst, inrichting, één instructiesessie en ondersteuning voor 180 euro. De boekhoudkoppeling valt buiten scope. De koper noemt het duur en biedt 120 euro. Je rekent voor jezelf met drie uur à 35 euro plus 30 euro directe kosten; overige kosten zijn niet gemodelleerd.",
+      "questions": [
+        "Wat kun je leveren en welk effect blijft onbekend?",
+        "Welke verschillende zorgen kunnen achter “duur” zitten?",
+        "Past een kleinere ruil, of is geen akkoord beter?"
+      ],
+      "reasoning": "De proef levert een werkwijze en begeleiding, geen gegarandeerde foutreductie. Onderzoek of de zorg budget, effect, training of iets anders betreft. Het inzetmodel is 135 euro en is geen volledige kostprijs. Een kleiner aanbod vraagt expliciete scopewijziging en moet nog nuttig zijn. Het alternatief zonder akkoord is een concrete andere inzet van tijd, geen verzonnen andere koper."
+    },
+    "mission": {
+      "title": "Herschrijf een aanbod en drie bezwaarreacties",
+      "instructions": "Gebruik één eigen of fictief aanbod. Observatie: voeg de oorspronkelijke aanbodtekst en drie letterlijk of als oefening geformuleerde bezwaren toe. Interpretatie: onderzoek welke zorgen nog onbekend zijn en markeer onbewezen claims. Volgende stap: schrijf een begrensd nieuw aanbod en drie passende reacties met verhelderingsvraag, eventueel kleinere ruil of stop. Richtdoel drie bezwaren; pas dit aantal aan en vermeld jouw gekozen doel én uitgevoerd werk.",
+      "rubric": [
+        "Aanbod noemt doel, levering, scope, bijdragen, prijs, duur en einde",
+        "Bezwaarreacties onderzoeken de zorg vóór een oplossing te kiezen",
+        "Aanpassing of stop houdt rekening met nut, kosten en eerlijke grenzen"
+      ]
+    },
+    "academyId": "queen",
+    "status": "published",
+    "lessonIds": [
+      "queen-q07",
+      "queen-q08",
+      "queen-q09"
+    ],
+    "missionId": "queen-w03-mission"
+  },
+  {
+    "id": "queen-w04",
+    "title": "Besluit, opvolging en relatie",
+    "outcomes": [
+      "Een gezamenlijke stap en contactgrens vastleggen",
+      "Een gesprek kritisch beoordelen en gericht verbeteren"
+    ],
+    "caseStudy": {
+      "title": "Werkveer: een document is nog geen proefopdracht",
+      "context": "Fictieve case. Isa vraagt een categorie-indeling voor deelnemersvragen. Jij stuurt die dinsdag; zij wil met een collega kijken en donderdag terugkoppelen. Vrijdag is er geen antwoord. Later zegt Isa dat haar collega ziek is en een proef twee weken onmogelijk is. Zij heeft geen opdracht of budget toegezegd.",
+      "questions": [
+        "Welke toezegging bestaat werkelijk en welke niet?",
+        "Schrijf een proportionele opvolging; wat bij een contactstop?",
+        "Welke zin uit je reactie verdient verbetering volgens de rubric?"
+      ],
+      "reasoning": "Er is toestemming voor informatie en een afgesproken terugkoppeling, geen proefcontract. Een korte verwijzing naar de gemiste afspraak met ruimte om af te ronden kan passen. Stilte heeft een onbekende oorzaak. Een expliciete contactstop respecteer je. Beoordeel je tekst op context, impact, eerlijkheid en wederzijdsheid; een lang of beleefd antwoord is niet automatisch goed."
+    },
+    "mission": {
+      "title": "Beoordeel een onbekende case en je eigen gesprek",
+      "instructions": "Werk de examencase uit en review daarnaast één eigen geanonimiseerd of fictief gesprek. Eén gesprek is een aanpasbaar richtdoel. Observatie: oorspronkelijke reactie of reconstructie plus fragment per rubriccriterium. Interpretatie: vijf onderbouwde 0–4-zelfscores en ontbrekende informatie. Volgende stap: herschrijf één zwak beslismoment en motiveer een passend vervolg of stop. Houd oorspronkelijke en verbeterde tekst apart. Fictieve praktijk bewijst geen marktvalidatie.",
+      "rubric": [
+        "Oorspronkelijke tekst en verbetering zijn apart herkenbaar",
+        "Alle vijf salescriteria hebben een fragment of observatie als onderbouwing",
+        "De verbetering adresseert een concreet gebrek en respecteert toestemming of stop"
+      ]
+    },
+    "academyId": "queen",
+    "status": "published",
+    "lessonIds": [
+      "queen-q10",
+      "queen-q11",
+      "queen-q12"
+    ],
+    "missionId": "queen-w04-mission"
+  }
+]

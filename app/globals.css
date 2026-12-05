@@ -1935,3 +1935,21 @@ input[type="file"] {
     padding: 21px 18px;
   }
 }
+
+/* Queen practice and exam reuse the existing learning panels. */
+.rubric-row {
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--border, #d8dfe8);
+}
+.rubric-row h3 {
+  margin-bottom: 0.5rem;
+}
+.module-panel details p,
+.module-panel details ul {
+  margin-block: 1rem;
+}
+.module-panel details details {
+  padding: 0.8rem 1rem;
+  background: #f5f7fa;
+  border-radius: 0.5rem;
+}

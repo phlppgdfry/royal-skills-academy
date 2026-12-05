@@ -1,0 +1,276 @@
+{
+  "id": "queen-final-exam",
+  "academyId": "queen",
+  "title": "Queen — kennis en praktijk",
+  "contentVersion": 1,
+  "questionIds": [
+    "queen-exam-01",
+    "queen-exam-02",
+    "queen-exam-03",
+    "queen-exam-04",
+    "queen-exam-05",
+    "queen-exam-06",
+    "queen-exam-07",
+    "queen-exam-08",
+    "queen-exam-09",
+    "queen-exam-10"
+  ],
+  "caseId": "queen-exam-case-v1",
+  "caseTitle": "Fictieve nieuwe case: Veldatelier",
+  "caseText": "Veldatelier verzorgt buitencursussen. Coördinator Bo zegt: “Bij de laatste cursus stuurden we twee verschillende deelnemerslijsten naar de begeleiders. Eén begeleider belde om te controleren welke klopte. We hadden uiteindelijk iedereen op de juiste plek.” Hoe vaak dit voorkomt en hoeveel tijd het kost, is niet gemeten. De directeur keurt uitgaven goed en is pas over drie weken beschikbaar. Bo wil niet dat deelnemersgegevens in een onbekend systeem terechtkomen. Je kunt één gedeelde lijst en een instructiesessie leveren; je hebt nog geen koppeling met hun inschrijfsysteem. Bo zegt: “Als dit onder 150 euro kan en mij geen extra werk geeft, stuur maar een voorstel.” Er is geen afspraak over een proef of later contact.",
+  "task": "Schrijf je eerstvolgende reactie en een beknopt vervolgplan. Onderzoek context en impact zonder besparing te verzinnen. Maak grenzen van je aanbod en gegevensbehoefte duidelijk. Laat Bo kiezen voor een passende volgende stap of stop. Beoordeel daarna je eigen tekst en herschrijf het zwakste moment. Het volledige verhaal is fictief; je antwoord wordt niet automatisch inhoudelijk beoordeeld.",
+  "rubric": [
+    {
+      "id": "curiosity",
+      "title": "Nieuwsgierige vraagstelling",
+      "guide": "Onderzoek één recente gebeurtenis zonder het gewenste antwoord in de vraag te leggen.",
+      "practiceLessonId": "queen-q02"
+    },
+    {
+      "id": "context",
+      "title": "Kopercontext begrijpen",
+      "guide": "Gebruik huidige werkwijze, betrokken rollen, timing en gegevensgrens in je reactie.",
+      "practiceLessonId": "queen-q05"
+    },
+    {
+      "id": "impact",
+      "title": "Probleem en impact concretiseren",
+      "guide": "Onderscheid wat is gebeurd, wat nog onbekend is en welke beperkte meting nuttig kan zijn.",
+      "practiceLessonId": "queen-q04"
+    },
+    {
+      "id": "relevance",
+      "title": "Eerlijke relevantie",
+      "guide": "Koppel een leverbaar onderdeel aan de context en begrens effect, koppeling en inzet.",
+      "practiceLessonId": "queen-q07"
+    },
+    {
+      "id": "next",
+      "title": "Gezamenlijke volgende stap",
+      "guide": "Vraag instemming voor doel, bijdragen en beslismoment; laat een echte uitgang open.",
+      "practiceLessonId": "queen-q10"
+    }
+  ],
+  "questions": [
+    {
+      "id": "queen-exam-01",
+      "conceptId": "listening",
+      "prompt": "Een bakker meldt “klanten wachten te lang”, maar noemt geen voorbeeld. Welke notitie past?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gerapporteerde klacht; gebeurtenis, duur en gevolg nog te onderzoeken."
+        },
+        {
+          "id": "b",
+          "text": "Bewezen omzetverlies door wachten."
+        },
+        {
+          "id": "c",
+          "text": "Zeker behoefte aan jouw bestelapp."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A houdt bron en onzekerheid zichtbaar. B maakt een ongemeten effect feitelijk. C kiest al een oplossing.",
+      "difficulty": 3
+    },
+    {
+      "id": "queen-exam-02",
+      "conceptId": "test-step",
+      "prompt": "Een klein turflijstje vraagt zelf veel tijd en de koper wil niet meedoen. Wat doe je?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Toch starten omdat het gratis is."
+        },
+        {
+          "id": "b",
+          "text": "Een minder belastende stap onderzoeken of stoppen."
+        },
+        {
+          "id": "c",
+          "text": "De registratietijd verzwijgen."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B houdt inspanning en toestemming in beeld. A verwart gratis met zonder last. C maakt de keuze minder geïnformeerd.",
+      "difficulty": 3
+    },
+    {
+      "id": "queen-exam-03",
+      "conceptId": "impact",
+      "prompt": "Tien orders hebben elk 4 minuten invoerwerk; maximaal 1 minuut per order kan veranderen. Nieuw beheer kost 8 minuten. Welke mogelijke netto bovengrens volgt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "40 minuten."
+        },
+        {
+          "id": "b",
+          "text": "10 minuten."
+        },
+        {
+          "id": "c",
+          "text": "2 minuten, onder deze fictieve aannames."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C rekent 10 × 1 − 8. A rekent al het werk weg. B vergeet beheer. Ook 2 minuten is geen gemeten effect.",
+      "difficulty": 3
+    },
+    {
+      "id": "queen-exam-04",
+      "conceptId": "buying-process",
+      "prompt": "Een teamleider wil starten; een collega beslist over gegevensgebruik. Wat past?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Met toestemming verhelderen welke voorwaarden die collega moet beoordelen."
+        },
+        {
+          "id": "b",
+          "text": "De collega omzeilen omdat de gebruiker enthousiast is."
+        },
+        {
+          "id": "c",
+          "text": "Aannemen dat teamleider beide rollen heeft."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A onderzoekt het proces. B negeert een relevante voorwaarde. C vult bevoegdheid zonder bewijs in.",
+      "difficulty": 3
+    },
+    {
+      "id": "queen-exam-05",
+      "conceptId": "qualification",
+      "prompt": "De vereiste offlinefunctie ontbreekt en er is geen werkbaar alternatief. Welk advies past?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Toezeggen dat ontwikkeling snel genoeg zal zijn."
+        },
+        {
+          "id": "b",
+          "text": "De grens uitleggen en deze toepassing voorlopig niet verkopen."
+        },
+        {
+          "id": "c",
+          "text": "De offline-eis uit het voorstel weglaten."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B volgt uit huidige leverbaarheid. A belooft een onzekere toekomst. C verbergt een doorslaggevend gebrek.",
+      "difficulty": 3
+    },
+    {
+      "id": "queen-exam-06",
+      "conceptId": "offer-fit",
+      "prompt": "Welke zin maakt een proefafspraak begrijpelijker?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alles wat nodig is zit inbegrepen."
+        },
+        {
+          "id": "b",
+          "text": "Na de proef bespreken we misschien de details."
+        },
+        {
+          "id": "c",
+          "text": "Eén team, twee weken, één instructie; geen koppeling of automatische verlenging."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C benoemt grenzen. A en B laten belangrijke verwachtingen onbesproken.",
+      "difficulty": 3
+    },
+    {
+      "id": "queen-exam-07",
+      "conceptId": "objection-context",
+      "prompt": "Een prospect noemt de proefprijs maar bedoelt eigenlijk het werk voor zijn medewerkers. Wat helpt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De benodigde inzet en haalbaarheid bespreken."
+        },
+        {
+          "id": "b",
+          "text": "De factuur verlagen zonder de inzet te bespreken."
+        },
+        {
+          "id": "c",
+          "text": "Vertellen dat elk bedrijf deze techniek nodig heeft."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A adresseert de genoemde zorg. B laat die bestaan; C vervangt context door een algemene bewering.",
+      "difficulty": 3
+    },
+    {
+      "id": "queen-exam-08",
+      "conceptId": "negotiation",
+      "prompt": "Je alternatief is twee uur aan een bestaande, afgesproken opdracht besteden. Wat is een juiste vergelijking?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alleen het hoogste omzetbedrag vergelijken."
+        },
+        {
+          "id": "b",
+          "text": "Beide opties vergelijken op haalbare opbrengst, inzet, kosten en risico."
+        },
+        {
+          "id": "c",
+          "text": "Een denkbeeldige wachtlijst als feit opvoeren."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B vergelijkt werkbare alternatieven. A negeert de ruil. C verzint onderhandelingsmacht.",
+      "difficulty": 3
+    },
+    {
+      "id": "queen-exam-09",
+      "conceptId": "respectful-followup",
+      "prompt": "Een koper zegt na een voorstel: “Geen verdere berichten, graag.” Wat volgt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nog één kortingsvoorstel."
+        },
+        {
+          "id": "b",
+          "text": "Maandelijks een geautomatiseerde check-in."
+        },
+        {
+          "id": "c",
+          "text": "De contactgrens vastleggen en geen nieuwe commerciële poging doen."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C respecteert de uitspraak. A en B handelen tegen de expliciete grens.",
+      "difficulty": 3
+    },
+    {
+      "id": "queen-exam-10",
+      "conceptId": "conversation-review",
+      "prompt": "Je oorspronkelijke reactie overschatte de impact. Hoe laat je verbetering zien?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Origineel en herschreven fragment naast elkaar, met de gecorrigeerde aanname."
+        },
+        {
+          "id": "b",
+          "text": "Het origineel overschrijven en doen alsof het zo gezegd is."
+        },
+        {
+          "id": "c",
+          "text": "Je score verhogen omdat de nieuwe tekst langer is."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A maakt de verandering controleerbaar. B verbergt het leerpunt. C verwart lengte met kwaliteit.",
+      "difficulty": 3
+    }
+  ]
+}

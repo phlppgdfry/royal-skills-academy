@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { SCENARIO_ID, LESSON_ID } from "@/lib/content/catalog";
+import { registry } from "@/lib/content/registry";
 import { ScenarioRunner } from "@/components/scenario-runner";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
-  return [{ scenarioId: SCENARIO_ID }];
+  return registry.scenarios
+    .filter((s) => s.status === "published")
+    .map((s) => ({ scenarioId: s.id }));
 }
 export const metadata = { title: "Oefen het klantgesprek" };
 
@@ -15,20 +17,23 @@ export default async function PracticePage({
   params: Promise<{ scenarioId: string }>;
 }) {
   const { scenarioId } = await params;
-  if (scenarioId !== SCENARIO_ID) notFound();
+  const scenario = registry.scenarios.find(
+    (s) => s.id === scenarioId && s.status === "published",
+  );
+  if (!scenario) notFound();
   return (
     <div className="page-content">
-      <Link className="breadcrumb" href={`/learn/${LESSON_ID}/`}>
+      <Link className="breadcrumb" href={`/learn/${scenario.lessonId}/`}>
         Terug naar de salesles
       </Link>
       <div className="page-intro">
-        <h1>De sceptische zaakvoerder.</h1>
+        <h1>{scenario.title}</h1>
         <p>
-          Oefen een eerste reactie. Ontdek het probleem vóór je een oplossing
-          verkoopt.
+          {scenario.goal}. Fictieve keuzeoefening met vooraf geschreven
+          feedback.
         </p>
       </div>
-      <ScenarioRunner />
+      <ScenarioRunner scenarioId={scenarioId} />
     </div>
   );
 }

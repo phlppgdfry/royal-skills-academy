@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { examResult, type ExamEvent } from "@/lib/progress/exam";
 import { useState } from "react";
 import { registry } from "@/lib/content/registry";
 import { academyProgress, totalXP } from "@/lib/progress/model";
@@ -10,6 +11,13 @@ export function ProgressDashboard() {
   const { progress, status } = useProgress();
   const [view, setView] = useState<"tree" | "list">("tree");
   if (status === "loading") return <p>Je voortgang laden…</p>;
+  const latestExam = progress.events
+    .filter(
+      (e): e is ExamEvent =>
+        e.type === "exam-submitted" && e.entityId === "queen-final-exam",
+    )
+    .at(-1);
+  const examState = latestExam && examResult(latestExam);
   const attempts = progress.events.filter((e) => e.type === "quiz-submitted");
   const latest = attempts.slice(-10).reverse();
   return (
@@ -21,6 +29,28 @@ export function ProgressDashboard() {
           staan apart.
         </p>
       </div>
+      <section className="module-panel">
+        <h2>Queen-examen</h2>
+        <p>
+          Kennis:{" "}
+          {latestExam
+            ? `${latestExam.payload.correctCount}/${latestExam.payload.totalCount}${examState?.knowledgePassed ? " · richtdrempel gehaald" : " · nog oefenen"}`
+            : "nog niet getoetst"}
+          .
+        </p>
+        <p>
+          Praktijk:{" "}
+          {latestExam?.payload.practical
+            ? examState?.practicalPassed
+              ? "ingevulde zelfreview voldoet aan de richtdrempel"
+              : "zelfreview vraagt gerichte oefening"
+            : "nog niet bewaard"}
+          . Zelfbeoordeling, geen onafhankelijke certificering.
+        </p>
+        <Link className="text-link" href="/exam/queen/">
+          Naar examen en historiek
+        </Link>
+      </section>
       <div className="section-heading">
         <h2>Jouw skill tree</h2>
         <div className="view-toggle" aria-label="Weergave">

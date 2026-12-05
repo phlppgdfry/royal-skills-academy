@@ -29,17 +29,61 @@ function inline(text: string): ReactNode {
 export function Markdown({ text }: { text: string }) {
   return (
     <>
-      {text.split(/\n\s*\n/).map((block, i) => {
-        if (block.startsWith("- "))
-          return (
-            <ul key={i}>
-              {block.split("\n").map((line, j) => (
-                <li key={j}>{inline(line.replace(/^- /, ""))}</li>
-              ))}
-            </ul>
-          );
-        return <p key={i}>{inline(block.replace(/\n/g, " "))}</p>;
-      })}
+      {text
+        .trim()
+        .split(/\n\s*\n/)
+        .map((block, i) => {
+          if (block.startsWith("|")) {
+            const rows = block.split("\n").map((line) =>
+              line
+                .split("|")
+                .slice(1, -1)
+                .map((cell) => cell.trim()),
+            );
+            const [head, , ...body] = rows;
+            return (
+              <div key={i} style={{ overflowX: "auto" }}>
+                <table>
+                  <thead>
+                    <tr>
+                      {head.map((cell, j) => (
+                        <th key={j} scope="col">
+                          {inline(cell)}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {body.map((row, j) => (
+                      <tr key={j}>
+                        {row.map((cell, k) => (
+                          <td key={k}>{inline(cell) || "—"}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            );
+          }
+          if (/^\d+\. /.test(block))
+            return (
+              <ol key={i}>
+                {block.split("\n").map((line, j) => (
+                  <li key={j}>{inline(line.replace(/^\d+\. /, ""))}</li>
+                ))}
+              </ol>
+            );
+          if (block.startsWith("- "))
+            return (
+              <ul key={i}>
+                {block.split("\n").map((line, j) => (
+                  <li key={j}>{inline(line.replace(/^- /, ""))}</li>
+                ))}
+              </ul>
+            );
+          return <p key={i}>{inline(block.replace(/\n/g, " "))}</p>;
+        })}
     </>
   );
 }

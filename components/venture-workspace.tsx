@@ -141,6 +141,8 @@ function VentureForm({
 }
 
 function EvidenceForm({ venture }: { venture: Venture }) {
+  const [missionId, setMissionId] = useState(publishedMissions()[0].id);
+  const mission = publishedMissions().find((m) => m.id === missionId)!;
   const { store, status } = useProgress();
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
@@ -185,7 +187,14 @@ function EvidenceForm({ venture }: { venture: Venture }) {
       <fieldset disabled={status === "blocked"}>
         <label>
           Missie
-          <select name="mission">
+          <select
+            name="mission"
+            value={missionId}
+            onChange={(e) => {
+              setMissionId(e.target.value);
+              setMessage("");
+            }}
+          >
             {publishedMissions().map((mission) => (
               <option key={mission.id} value={mission.id}>
                 {mission.title}
@@ -193,7 +202,19 @@ function EvidenceForm({ venture }: { venture: Venture }) {
             ))}
           </select>
         </label>
-        <div className="note-box">{publishedMissions()[0]?.instructions}</div>
+        <div className="note-box">
+          <p>{mission.instructions}</p>
+          <strong>Zelfreview vóór indienen</strong>
+          <ul>
+            {mission.rubric.map((c) => (
+              <li key={c}>{c}</li>
+            ))}
+          </ul>
+          <p className="small muted">
+            Geen automatische inhoudsscore. Richtaantallen zijn plannen, geen
+            geregistreerde gesprekken.
+          </p>
+        </div>
         <label>
           Soort bewijs
           <select name="kind">
