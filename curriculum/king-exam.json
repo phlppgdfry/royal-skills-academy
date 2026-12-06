@@ -1,0 +1,276 @@
+{
+  "id": "king-final-exam",
+  "academyId": "king",
+  "title": "King — kennis en praktijk",
+  "contentVersion": 1,
+  "questionIds": [
+    "king-exam-01",
+    "king-exam-02",
+    "king-exam-03",
+    "king-exam-04",
+    "king-exam-05",
+    "king-exam-06",
+    "king-exam-07",
+    "king-exam-08",
+    "king-exam-09",
+    "king-exam-10"
+  ],
+  "caseId": "king-exam-case-v1",
+  "caseTitle": "Fictieve nieuwe case: Routekaart",
+  "caseText": "Routekaart maakt een invulbaar overdrachtsblad voor kleine reparatieteams. Het bestand bevat klantvraag, taak, eigenaar en status; teams vullen het zelf in. De maker wil “50% minder overdrachtsfouten” beloven maar heeft geen effectmeting. Eén oefenlezer begreep het voorbeeld. Een chatgroep en een bestaand document zijn alternatieven. Het team heeft twee uur en hoogstens 20 euro als fictieve budgetgrens. Zoekvraag en toegang tot relevante gemeenschappen zijn onbekend. Een log noemt 100 unieke bezoekers in april, 10 leads in april en 2 klanten in mei, zonder gekoppeld cohort. Er is niets gepubliceerd.",
+  "task": "Kies een specifiek segment en schrijf een begrensde belofte met passend bewijs. Vergelijk een kanaal met een alternatief en ontwerp één klein experiment: primaire maatstaf, periode, aantallen/noemer, middelen, beslisregel en verstoringen. Leg uit waarom het aangeleverde log geen geldige gezamenlijke funnel is. Beoordeel je tekst op vijf criteria en herschrijf het zwakste deel. Dit is een concept, geen live campagne.",
+  "rubric": [
+    {
+      "id": "audience",
+      "title": "Doelgroep",
+      "guide": "Kies een concrete situatie en taak; markeer onbekende behoefte.",
+      "practiceLessonId": "king-k01"
+    },
+    {
+      "id": "promise",
+      "title": "Belofte",
+      "guide": "Beschrijf de levering en handmatige inzet zonder onbewezen effect.",
+      "practiceLessonId": "king-k04"
+    },
+    {
+      "id": "proof",
+      "title": "Bewijs",
+      "guide": "Koppel claim aan passend bewijs en benoem wat een oefenlezer niet aantoont.",
+      "practiceLessonId": "king-k06"
+    },
+    {
+      "id": "channel",
+      "title": "Kanaal",
+      "guide": "Verbind route aan gedrag, toegang, inspanning en een alternatief.",
+      "practiceLessonId": "king-k07"
+    },
+    {
+      "id": "measurement",
+      "title": "Meting",
+      "guide": "Definieer primaire teller/noemer, periode, middelen, regel en verstoringen; meng geen perioden.",
+      "practiceLessonId": "king-k12"
+    }
+  ],
+  "questions": [
+    {
+      "id": "king-exam-01",
+      "conceptId": "marketing-segment",
+      "prompt": "Een maker richt zich op “alle bedrijven”. Welke aanpassing helpt een eerste test?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een rol, taak en aanleiding kiezen waarvoor je een concrete vraag kunt onderzoeken."
+        },
+        {
+          "id": "b",
+          "text": "Meer algemene voordelen toevoegen."
+        },
+        {
+          "id": "c",
+          "text": "Een marktgrootte verzinnen."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A maakt de vraag specifieker. B houdt context vaag; C verzint bewijs.",
+      "difficulty": 3
+    },
+    {
+      "id": "king-exam-02",
+      "conceptId": "marketing-alternatives",
+      "prompt": "Een team blijft een gratis gedeeld document gebruiken. Wat neem je mee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat gratis altijd onprofessioneel is."
+        },
+        {
+          "id": "b",
+          "text": "De voordelen en overstaplast van dat alternatief."
+        },
+        {
+          "id": "c",
+          "text": "Alleen betaalde concurrenten."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B onderzoekt de echte afweging. A is ongefundeerd; C mist de bestaande oplossing.",
+      "difficulty": 3
+    },
+    {
+      "id": "king-exam-03",
+      "conceptId": "marketing-promise",
+      "prompt": "Een handmatig blad bevat taakvelden. Welke claim is passend?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Geen team maakt ooit nog fouten."
+        },
+        {
+          "id": "b",
+          "text": "Ieder team verdient meer."
+        },
+        {
+          "id": "c",
+          "text": "Het blad bevat taak, eigenaar en status; het effect moet nog blijken."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C beschrijft levering en onzekerheid. A en B claimen onbewezen gevolgen.",
+      "difficulty": 3
+    },
+    {
+      "id": "king-exam-04",
+      "conceptId": "marketing-copy",
+      "prompt": "Een knop belooft een voorbeeld. Waar leidt die passend heen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Naar het aangekondigde voorbeeld met duidelijke eventuele vervolgstappen."
+        },
+        {
+          "id": "b",
+          "text": "Onverwacht naar een betaalde bestelling."
+        },
+        {
+          "id": "c",
+          "text": "Naar een automatische inschrijving voor andere diensten."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A houdt de verwachting gelijk. B en C voegen niet-toegezegde acties toe.",
+      "difficulty": 3
+    },
+    {
+      "id": "king-exam-05",
+      "conceptId": "marketing-claims",
+      "prompt": "Eén oefenlezer begrijpt het concept. Wat bewijst dat niet?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat die oefenreactie plaatsvond."
+        },
+        {
+          "id": "b",
+          "text": "Een algemeen effect op echte overdrachtsfouten."
+        },
+        {
+          "id": "c",
+          "text": "Dat je verder begrip kunt onderzoeken."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B gaat veel verder dan de test. A kan worden vastgelegd; C blijft een mogelijke vervolgactie.",
+      "difficulty": 3
+    },
+    {
+      "id": "king-exam-06",
+      "conceptId": "marketing-channel",
+      "prompt": "Een gemeenschap verbiedt reclame. Welke route past?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De reclame verbergen als neutraal advies."
+        },
+        {
+          "id": "b",
+          "text": "Toch posten omdat het een experiment is."
+        },
+        {
+          "id": "c",
+          "text": "De grens respecteren en een andere verantwoorde route onderzoeken."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C verwerkt toegang in de keuze. A en B omzeilen de grens.",
+      "difficulty": 3
+    },
+    {
+      "id": "king-exam-07",
+      "conceptId": "marketing-intent",
+      "prompt": "Wat past bij een zoekvraag naar een overdrachtsvoorbeeld?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een bruikbaar voorbeeld en uitleg die ook zonder aankoop helpt."
+        },
+        {
+          "id": "b",
+          "text": "Alleen herhaalde zoekwoorden."
+        },
+        {
+          "id": "c",
+          "text": "Een gegarandeerde eerste positie beloven."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A beantwoordt de taakvraag. B mist nut; C is geen onderbouwde SEO-belofte.",
+      "difficulty": 3
+    },
+    {
+      "id": "king-exam-08",
+      "conceptId": "marketing-funnel",
+      "prompt": "200 bezoekers, 20 leads, 5 gesprekken, 2 klanten in één genest cohort: totale conversie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10%, door klanten op leads te delen."
+        },
+        {
+          "id": "b",
+          "text": "1%, door 2 op 200 te delen."
+        },
+        {
+          "id": "c",
+          "text": "40%, door klanten op gesprekken te delen."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B gebruikt de instroom als noemer. A en C rekenen andere stappen uit.",
+      "difficulty": 3
+    },
+    {
+      "id": "king-exam-09",
+      "conceptId": "marketing-attribution",
+      "prompt": "Een log telt bezoekers in april en losse klanten in mei. Wat doe je?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Direct een kanaalrendement beloven."
+        },
+        {
+          "id": "b",
+          "text": "Alle klanten aan de laatste tekstwijziging toeschrijven."
+        },
+        {
+          "id": "c",
+          "text": "Cohort en observatievenster verhelderen vóór je een gezamenlijke ratio gebruikt."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C onderzoekt vergelijkbaarheid. A en B doen een te sterke gevolgtrekking.",
+      "difficulty": 3
+    },
+    {
+      "id": "king-exam-10",
+      "conceptId": "marketing-experiment",
+      "prompt": "Wat maakt een kleine test vooraf beslisbaar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een primaire maatstaf met noemer, periode, middelen, regel en bekende verstoringen."
+        },
+        {
+          "id": "b",
+          "text": "Na afloop het grootste positieve getal kiezen."
+        },
+        {
+          "id": "c",
+          "text": "Iedere reactie als klant tellen."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A maakt het besluit controleerbaar. B herschrijft succes; C verandert de definitie.",
+      "difficulty": 3
+    }
+  ]
+}

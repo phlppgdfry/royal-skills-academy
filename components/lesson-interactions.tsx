@@ -230,7 +230,7 @@ function ReflectionForm({ lessonId }: { lessonId: string }) {
       }}
     >
       <label htmlFor="lesson-reflection">
-        Wat wil je in een volgend gesprek anders doen?
+        Wat wil je in je volgende praktijkactie anders doen?
       </label>
       <textarea
         id="lesson-reflection"

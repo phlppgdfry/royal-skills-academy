@@ -12,6 +12,7 @@ const links = [
   { href: "/academies/", label: "Academies", icon: "book" },
   { href: "/progress/", label: "Voortgang", icon: "chart" },
   { href: "/review/", label: "Herhalen", icon: "clock" },
+  { href: "/labs/marketing/", label: "Marketing Lab", icon: "chart" },
   { href: "/ventures/", label: "Venturelogboek", icon: "compass" },
   { href: "/sources/", label: "Bronnen", icon: "sources" },
   { href: "/settings/", label: "Instellingen", icon: "settings" },

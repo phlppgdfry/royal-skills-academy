@@ -1,23 +1,55 @@
 "use client";
 
 import Link from "next/link";
+import { getMarketingNotes } from "@/lib/marketing/drafts";
 import { examResult, type ExamEvent } from "@/lib/progress/exam";
 import { useState } from "react";
 import { registry } from "@/lib/content/registry";
 import { academyProgress, totalXP } from "@/lib/progress/model";
 import { useProgress } from "./progress-provider";
 
+function ExamSummary({ examId }: { examId: string }) {
+  const { progress } = useProgress();
+  const exam = registry.exams.find((e) => e.id === examId)!;
+  const latest = progress.events
+    .filter(
+      (e): e is ExamEvent =>
+        e.type === "exam-submitted" && e.entityId === examId,
+    )
+    .at(-1);
+  const state = latest && examResult(latest);
+  return (
+    <section className="module-panel">
+      <h2>
+        {registry.academies.find((a) => a.id === exam.academyId)!.title}-examen
+      </h2>
+      <p>
+        Kennis:{" "}
+        {latest
+          ? `${latest.payload.correctCount}/${latest.payload.totalCount}${state?.knowledgePassed ? " · richtdrempel gehaald" : " · nog oefenen"}`
+          : "nog niet getoetst"}
+        .
+      </p>
+      <p>
+        Praktijk:{" "}
+        {latest?.payload.practical
+          ? state?.practicalPassed
+            ? "ingevulde zelfreview voldoet aan de richtdrempel"
+            : "zelfreview vraagt gerichte oefening"
+          : "nog niet bewaard"}
+        . Zelfbeoordeling, geen onafhankelijke certificering.
+      </p>
+      <Link className="text-link" href={`/exam/${exam.academyId}/`}>
+        Naar examen en historiek
+      </Link>
+    </section>
+  );
+}
+
 export function ProgressDashboard() {
   const { progress, status } = useProgress();
   const [view, setView] = useState<"tree" | "list">("tree");
   if (status === "loading") return <p>Je voortgang laden…</p>;
-  const latestExam = progress.events
-    .filter(
-      (e): e is ExamEvent =>
-        e.type === "exam-submitted" && e.entityId === "queen-final-exam",
-    )
-    .at(-1);
-  const examState = latestExam && examResult(latestExam);
   const attempts = progress.events.filter((e) => e.type === "quiz-submitted");
   const latest = attempts.slice(-10).reverse();
   return (
@@ -29,26 +61,25 @@ export function ProgressDashboard() {
           staan apart.
         </p>
       </div>
+      {registry.exams
+        .filter((e) => e.status === "published")
+        .map((e) => (
+          <ExamSummary key={e.id} examId={e.id} />
+        ))}
       <section className="module-panel">
-        <h2>Queen-examen</h2>
+        <h2>Marketing Lab</h2>
         <p>
-          Kennis:{" "}
-          {latestExam
-            ? `${latestExam.payload.correctCount}/${latestExam.payload.totalCount}${examState?.knowledgePassed ? " · richtdrempel gehaald" : " · nog oefenen"}`
-            : "nog niet getoetst"}
-          .
+          {
+            getMarketingNotes(
+              progress.notes,
+              progress.profile.activeVentureId ?? "",
+            ).length
+          }{" "}
+          werkbladen bewaard voor je huidige focusventure. Concepten en
+          zelfreviews zijn geen uitgevoerde campagne of gevalideerde klantvraag.
         </p>
-        <p>
-          Praktijk:{" "}
-          {latestExam?.payload.practical
-            ? examState?.practicalPassed
-              ? "ingevulde zelfreview voldoet aan de richtdrempel"
-              : "zelfreview vraagt gerichte oefening"
-            : "nog niet bewaard"}
-          . Zelfbeoordeling, geen onafhankelijke certificering.
-        </p>
-        <Link className="text-link" href="/exam/queen/">
-          Naar examen en historiek
+        <Link className="text-link" href="/labs/marketing/">
+          Naar positionering en experimentplan
         </Link>
       </section>
       <div className="section-heading">

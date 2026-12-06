@@ -41,3 +41,14 @@ Voor elke nieuwe bron: ID, auteur/organisatie, titel, URL, datum gecontroleerd, 
 S04 is opnieuw gericht bekeken als salesreferentie. De lessen Q02–Q12, Spaken, Lichtloods, Koren & Kom, Werkveer en Veldatelier zijn origineel geschreven; het zijn geen samenvattingen van externe cursussen. Fictieve bedragen, uren, bedrijven en gesprekken mogen niet als klantbewijs worden gebruikt. De korte bronclaims hierboven begrenzen wat werkelijk onderzocht is. Verdiepende aanbevelingen in de lessen zijn eigen onderwijskeuzes.
 
 Firecrawl was geauthenticeerd maar meldde uitgeputte credits. Daarom is beperkt via de gewone webkoppeling gezocht; geen credits aangekocht. Context7: Next.js eerst geresolveerd als `/vercel/next.js`, daarna actuele documentatie voor statische routes, `generateStaticParams` en asynchrone routeparameters bij metadata opgehaald. Geen nieuwe dependencies toegevoegd.
+
+## Gerichte King-controle — 6 december 2026
+
+| ID | Primaire bron | Ondersteunde claim | Begrenzing en hergebruik |
+|---|---|---|---|
+| S17 | [OpenStax — Product Positioning](https://openstax.org/books/principles-marketing/pages/5-6-product-positioning) | Positionering is verbonden met segment- en doelgroepkeuze. | Pagina rechtstreeks geopend. Alleen conceptreferentie; geen teksten, illustraties, quizbank of bedrijfsvoorbeelden overgenomen. King-oefeningen zijn origineel. |
+| S18 | [Google Search Central — SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) | SEO biedt geen zekere eerste positie. | Officiële gids rechtstreeks gecontroleerd. Geen technische audit, rankingmeting of actuele kanaalcijfers voor deze venture. |
+
+Zod-documentatie gecontroleerd via de voorgeschreven Context7 CLI: eerst library-resolve, daarna `/colinhacks/zod/v4.6.7` over discriminated unions, strikte objecten, safeParse en superRefine. Dit ondersteunt de gebruikte validatieaanpak; er is geen nieuwe dependency toegevoegd.
+
+Alle overige King-werkvormen, rekenmodellen en beslisgrenzen zijn eigen onderwijskeuzes met expliciete beperkingen. De Academy leert e-mail, organische distributie en advertenties als kanaalopties; zij geeft geen volledig juridisch of actueel platformbeleid en start niets extern.

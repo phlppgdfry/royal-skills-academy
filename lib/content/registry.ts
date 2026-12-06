@@ -6,6 +6,9 @@ import {
   questions,
   sourceLinks,
 } from "./catalog";
+import kingLessons from "../../curriculum/king-data.json";
+import kingModules from "../../curriculum/king-modules.json";
+import kingExam from "../../curriculum/king-exam.json";
 import queenLessons from "../../curriculum/queen-data.json";
 import queenModules from "../../curriculum/queen-modules.json";
 import queenExam from "../../curriculum/queen-exam.json";
@@ -46,6 +49,7 @@ export type Registry = {
     suggestedAcademyIds: string[];
   }[];
   modules: {
+    weekNumber?: number;
     id: string;
     academyId: string;
     title: string;
@@ -431,6 +435,103 @@ registry.sources.push(
       "Een bezwaar kan een onderliggende aankoopzorg uitdrukken; onderzoek de zorg vóór je antwoordt.",
     limitation:
       "Commerciële praktijkbron. Geen scripts, quizvragen, statistieken of volledige methode overgenomen; een nee hoeft niet overwonnen te worden.",
+  },
+);
+
+const kingAcademy = registry.academies.find((a) => a.id === "king")!;
+kingAcademy.status = "published";
+kingAcademy.moduleIds = kingModules.map((m) => m.id);
+kingAcademy.sourceIds = ["S17", "S18"];
+registry.modules = [
+  ...registry.modules.filter((m) => m.academyId !== "king"),
+  ...kingModules.map((m) => ({
+    id: m.id,
+    academyId: m.academyId,
+    title: m.title,
+    status: "published" as const,
+    outcomes: m.outcomes,
+    lessonIds: m.lessonIds,
+    missionId: m.missionId,
+    caseStudy: m.caseStudy,
+  })),
+];
+for (const m of registry.modules)
+  if (m.status === "published") m.weekNumber = Number(m.id.slice(-2));
+for (const l of kingLessons) {
+  registry.lessons.push({
+    id: l.id,
+    moduleId: l.moduleId,
+    title: l.title,
+    status: "published",
+    contentPath: l.contentPath,
+    durationMinutes: l.durationMinutes,
+    objectives: l.objectives,
+    concepts: l.concepts,
+    prerequisiteIds: l.prerequisiteIds,
+    sourceIds: l.sourceIds,
+    quizId: l.quizId,
+    scenarioId: l.scenarioId,
+  });
+  const conceptId = l.concepts[0];
+  const reviews = l.review.map(([prompt, options, answer, rationale], i) => ({
+    id: `${conceptId}-review-${i + 1}`,
+    conceptId,
+    prompt: prompt as string,
+    options: (options as string[]).map((text, j) => ({
+      id: String.fromCharCode(97 + j),
+      text,
+    })),
+    correctOptionId: answer as string,
+    rationale: rationale as string,
+    difficulty: 2,
+  }));
+  registry.questions.push(...l.questions, ...reviews);
+  registry.concepts.push({
+    id: conceptId,
+    title: l.conceptTitle,
+    lessonId: l.id,
+    sourceIds: l.sourceIds,
+    reviewQuestionIds: reviews.map((q) => q.id),
+  });
+  registry.quizzes.push({
+    id: l.quizId,
+    lessonId: l.id,
+    contentVersion: 1,
+    questionIds: l.questions.map((q) => q.id),
+  });
+}
+registry.missions.push(
+  ...kingModules.map((m) => ({
+    ...m.mission,
+    id: m.missionId,
+    moduleId: m.id,
+    status: "published" as const,
+    ventureRequired: true,
+  })),
+);
+const { questions: kingExamQuestions, ...kingExamEntry } = kingExam;
+registry.exams.push({ ...kingExamEntry, status: "published" });
+registry.questions.push(...kingExamQuestions);
+registry.sources.push(
+  {
+    id: "S17",
+    title: "OpenStax — Product Positioning",
+    url: "https://openstax.org/books/principles-marketing/pages/5-6-product-positioning",
+    checkedAt: "2026-12-06",
+    supportedClaim:
+      "Segmentatie, doelgroepkeuze en positionering hangen samen. Positionering stuurt hoe een aanbod begrepen moet worden ten opzichte van alternatieven.",
+    limitation:
+      "Leerboekreferentie; geen effecten of bedrijfsvoorbeelden overgenomen. King-cases en oefeningen zijn eigen lesmateriaal, geen bewezen omzetmethode.",
+  },
+  {
+    id: "S18",
+    title: "Google Search Central — SEO Starter Guide",
+    url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+    checkedAt: "2026-12-06",
+    supportedClaim:
+      "SEO helpt inhoud begrijpen en vinden. Nuttige leesbare informatie is belangrijk; indexatie en eerste positie zijn niet gegarandeerd.",
+    limitation:
+      "Officiële gids gecontroleerd, geen implementatieaudit of rankingtest. Platformdetails vóór live uitvoering opnieuw controleren; hier wordt geen website gepubliceerd.",
   },
 );
 

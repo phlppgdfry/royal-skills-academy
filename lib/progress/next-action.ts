@@ -1,3 +1,4 @@
+import { examResult, type ExamEvent } from "./exam";
 import { registry } from "../content/registry";
 import { lessonStatus } from "./model";
 import { reviewQueue } from "./reviews";
@@ -66,6 +67,35 @@ export function nextAction(progress: Progress, today = localDate()) {
       href: "/ventures/",
       reason: `Je lessen uit ${mission.title} zijn afgerond. Leg toepassing apart vast als oefening of echte observatie.`,
     };
+  const pendingExam = registry.exams.find((exam) => {
+    const modules = registry.academies.find(
+      (a) => a.id === exam.academyId,
+    )!.moduleIds;
+    const entries = lessons.filter((l) => modules.includes(l.moduleId));
+    return (
+      entries.length > 0 &&
+      entries.every((l) => {
+        const state = lessonStatus(progress, l.id);
+        return state.read && state.quizPassed;
+      }) &&
+      !progress.events.some(
+        (e) =>
+          e.type === "exam-submitted" &&
+          e.entityId === exam.id &&
+          examResult(e as ExamEvent).knowledgePassed &&
+          examResult(e as ExamEvent).practicalPassed,
+      )
+    );
+  });
+  if (pendingExam)
+    return {
+      lessonId: undefined,
+      title: pendingExam.title,
+      label: "Werk aan je examen",
+      href: `/exam/${pendingExam.academyId}/`,
+      reason:
+        "Toets kennis en een nieuwe case afzonderlijk. De praktijkbeoordeling blijft zelfreview.",
+    };
   const unread = lessons.find((l) => !lessonStatus(progress, l.id).read);
   if (unread)
     return {
@@ -77,10 +107,10 @@ export function nextAction(progress: Progress, today = localDate()) {
     };
   return {
     lessonId: undefined,
-    title: "Queen — kennis en praktijk",
-    label: "Werk aan je examen",
-    href: "/exam/queen/",
+    title: "Van plan naar praktijkbewijs",
+    label: "Werk aan je marketingexperiment",
+    href: "/labs/marketing/",
     reason:
-      "Toets kennis en beoordeel een nieuwe fictieve case afzonderlijk. Houd daarna een gebruiksperiode aan.",
+      "Gebruik je hypotheses en leg werkelijke observaties apart vast van oefeningen.",
   };
 }

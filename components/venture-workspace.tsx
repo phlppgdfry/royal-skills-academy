@@ -1,6 +1,12 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useState, useRef, type FormEvent } from "react";
+import {
+  getMarketingNotes,
+  marketingSummary,
+  parseMarketingNote,
+  sheets,
+} from "@/lib/marketing/drafts";
 import { publishedMissions, registry } from "@/lib/content/registry";
 import { isoWeek, localDate } from "@/lib/progress/calendar";
 import type { Progress } from "@/lib/progress/schema";
@@ -141,6 +147,9 @@ function VentureForm({
 }
 
 function EvidenceForm({ venture }: { venture: Venture }) {
+  const observationRef = useRef<HTMLTextAreaElement>(null);
+  const { progress } = useProgress();
+  const labNotes = getMarketingNotes(progress.notes, venture.id);
   const [missionId, setMissionId] = useState(publishedMissions()[0].id);
   const mission = publishedMissions().find((m) => m.id === missionId)!;
   const { store, status } = useProgress();
@@ -222,9 +231,45 @@ function EvidenceForm({ venture }: { venture: Venture }) {
             <option value="real">Werkelijke observatie of gesprek</option>
           </select>
         </label>
+        {labNotes.length > 0 && (
+          <div className="note-box">
+            <p>
+              Neem één bewaard marketingwerkblad over als observatie. Dit
+              vervangt de open observatietekst. Kies zelf de passende weekmissie
+              en het juiste soort bewijs; een concept is geen uitgevoerde
+              campagne.
+            </p>
+            {labNotes.map((n) => (
+              <button
+                className="button button-secondary"
+                type="button"
+                key={n.id}
+                onClick={() => {
+                  if (observationRef.current)
+                    observationRef.current.value = marketingSummary(
+                      parseMarketingNote(n.text),
+                    );
+                  setMessage("");
+                }}
+              >
+                Gebruik{" "}
+                {sheets
+                  .find((s) => s.id === parseMarketingNote(n.text).worksheet)!
+                  .title.toLowerCase()}{" "}
+                als observatie
+              </button>
+            ))}
+          </div>
+        )}
         <label>
           Wat heb je werkelijk waargenomen?
-          <textarea name="observation" required rows={3} maxLength={4000} />
+          <textarea
+            ref={observationRef}
+            name="observation"
+            required
+            rows={3}
+            maxLength={4000}
+          />
         </label>
         <label>
           Wat is je interpretatie?

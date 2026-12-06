@@ -28,41 +28,57 @@ for (const entry of publishedLessons()) {
       `${entry.id}: broncontrole ontbreekt.`,
     );
 }
-const queen = publishedLessons().filter((l) => l.moduleId.startsWith("queen-"));
-assert.equal(queen.length, 12);
-assert.equal(
-  new Set(
-    queen.flatMap(
-      (l) => registry.quizzes.find((q) => q.id === l.quizId)!.questionIds,
+for (const academyId of ["queen", "king"]) {
+  const entries = publishedLessons().filter((l) =>
+    registry.modules.some(
+      (m) => m.id === l.moduleId && m.academyId === academyId,
     ),
-  ).size,
-  36,
-);
-for (let week = 1; week <= 4; week++) {
-  const learningModule = registry.modules.find(
-    (m) => m.id === `queen-w0${week}`,
-  )!;
-  assert.equal(learningModule.title, plan.weeks[week - 1].topic);
-  assert.equal(learningModule.lessonIds.length, 3);
-  assert.ok(
-    learningModule.caseStudy?.context.startsWith("Fictieve case.") &&
-      learningModule.caseStudy.questions.length >= 3 &&
-      learningModule.caseStudy.reasoning,
   );
-  assert.ok(
-    registry.missions.find(
-      (m) =>
-        m.id === learningModule.missionId &&
-        m.status === "published" &&
-        m.rubric.length >= 3,
-    ),
+  assert.equal(entries.length, 12);
+  assert.equal(
+    new Set(
+      entries.flatMap(
+        (l) => registry.quizzes.find((q) => q.id === l.quizId)!.questionIds,
+      ),
+    ).size,
+    36,
+  );
+  const modules = registry.modules.filter(
+    (m) => m.academyId === academyId && m.status === "published",
+  );
+  assert.equal(modules.length, 4);
+  for (const learningModule of modules) {
+    assert.ok(learningModule.weekNumber);
+    assert.equal(
+      learningModule.title,
+      plan.weeks[learningModule.weekNumber! - 1].topic,
+    );
+    assert.equal(learningModule.lessonIds.length, 3);
+    assert.ok(
+      learningModule.caseStudy?.context.startsWith("Fictieve case.") &&
+        learningModule.caseStudy.questions.length >= 3 &&
+        learningModule.caseStudy.reasoning,
+    );
+    assert.ok(
+      registry.missions.find(
+        (m) =>
+          m.id === learningModule.missionId &&
+          m.status === "published" &&
+          m.rubric.length >= 3,
+      ),
+    );
+  }
+  assert.equal(
+    registry.exams.filter(
+      (e) => e.academyId === academyId && e.status === "published",
+    ).length,
+    1,
   );
 }
 assert.equal(
   registry.scenarios.filter((s) => s.status === "published").length,
   4,
 );
-assert.equal(registry.exams.filter((e) => e.status === "published").length, 1);
 console.log(
-  `Content geldig: 12 Queen-lessen, 36 lesvragen, 4 modulecases, 4 missies, 4 scenario’s, 10 examenvragen, ${registry.concepts.length} concepten met twee herhaalvarianten. Overige academies blijven gepland.`,
+  `Content geldig: Queen en King elk 12 lessen, 36 lesvragen, 4 modules/cases/missies, 1 examen met 10 nieuwe vragen; ${registry.concepts.length} concepten. Andere academies blijven gepland.`,
 );

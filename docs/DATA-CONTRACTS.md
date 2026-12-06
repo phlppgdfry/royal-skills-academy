@@ -57,3 +57,7 @@ Lees de oude versie → valideer → migreer in geheugen → valideer → bewaar
 ## Contentvalidator
 
 Controleer unieke IDs, verwijzingen, bestaande bestanden, niet-lege doelen, legale status, vraagantwoorden, bron-ID's en geldige scenario-overgangen. Detecteer prerequisitecycli. Publicatie moet falen bij ontbrekende gepubliceerde inhoud. Een lege academy mag gepland zichtbaar blijven.
+
+## MP04-notitievariant
+
+King-labwerk gebruikt de bestaande reflection-saved/notes-structuur met gereserveerde marketing-lab-IDs en strikt gevalideerde JSON-tekst. Geen nieuw eventtype of verplicht documentveld. Zie [structuur en compatibiliteit](MP04-STORAGE.md). Examenpraktijk gebruikt voor Queen en King dezelfde optionele practical-payload uit MP03, met verschillende geregistreerde case- en rubric-ID's.

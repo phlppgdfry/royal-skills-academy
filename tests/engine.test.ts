@@ -59,7 +59,14 @@ function cloneRegistry() {
 
 test("De registry publiceert slechts volledige inhoud, niet het jaarplan", () => {
   assert.deepEqual(validateRegistry(registry, fs.existsSync), []);
-  assert.equal(publishedLessons().length, 12);
+  assert.equal(
+    publishedLessons().filter((l) => l.moduleId.startsWith("queen-")).length,
+    12,
+  );
+  assert.equal(
+    publishedLessons().filter((l) => l.moduleId.startsWith("king-")).length,
+    12,
+  );
   assert.equal(
     registry.lessons.find((l) => l.id === "queen-q02")?.status,
     "published",

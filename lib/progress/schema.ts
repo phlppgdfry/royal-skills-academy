@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { validateMarketingNote, parseMarketingNote } from "../marketing/drafts";
 import { validScenarioPath } from "../content/scenario";
 import {
   registry,
@@ -200,6 +201,16 @@ export const eventSchema = z
           message: "De examencase of rubric klopt niet.",
         });
     }
+    if (
+      event.type === "reflection-saved" &&
+      event.entityId.startsWith("marketing-lab:") &&
+      !validateMarketingNote(event.entityId, event.payload.text)
+    )
+      ctx.addIssue({
+        code: "custom",
+        message:
+          "Het marketingwerkblad is ongeldig of hoort bij een andere context.",
+      });
     if (event.type === "review-answered") {
       const concept = registry.concepts.find((c) => c.id === event.entityId);
       if (concept) {
@@ -241,7 +252,17 @@ export const eventSchema = z
 
 const noteSchema = z
   .object({ id, entityId: id, text, updatedAt: timestamp })
-  .strict();
+  .strict()
+  .superRefine((note, ctx) => {
+    if (
+      note.entityId.startsWith("marketing-lab:") &&
+      !validateMarketingNote(note.entityId, note.text)
+    )
+      ctx.addIssue({
+        code: "custom",
+        message: "Ongeldig gestructureerd marketingwerkblad.",
+      });
+  });
 export const ventureSchema = z
   .object({
     id,
@@ -290,6 +311,18 @@ export const progressSchema = z
       if (new Set(data[key].map((item) => item.id)).size !== data[key].length)
         ctx.addIssue({ code: "custom", message: `Dubbele IDs in ${key}.` });
     }
+    for (const note of data.notes)
+      if (
+        note.entityId.startsWith("marketing-lab:") &&
+        validateMarketingNote(note.entityId, note.text) &&
+        !data.ventures.some(
+          (v) => v.id === parseMarketingNote(note.text).ventureId,
+        )
+      )
+        ctx.addIssue({
+          code: "custom",
+          message: "Venture van het marketingwerkblad ontbreekt.",
+        });
     for (const event of data.events) {
       if (event.type === "evidence-submitted") {
         const record = data.evidence.find(
@@ -382,7 +415,9 @@ export function orphanedIds(progress: Progress) {
           .filter((e) => e.type !== "weekly-review-submitted")
           .map((e) => e.entityId),
         ...progress.evidence.map((e) => e.missionId),
-      ].filter((value) => !known.has(value)),
+      ].filter(
+        (value) => !known.has(value) && !value.startsWith("marketing-lab:"),
+      ),
     ),
   ];
 }

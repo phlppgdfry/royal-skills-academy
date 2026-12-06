@@ -1,14 +1,14 @@
 "use client";
 import Link from "next/link";
 import { useState, type FormEvent } from "react";
-import { getExam, getQuestion } from "@/lib/content/registry";
+import { registry, getExam, getQuestion } from "@/lib/content/registry";
 import { eventBase, quizPayload, lessonStatus } from "@/lib/progress/model";
 import { examResult, type ExamEvent } from "@/lib/progress/exam";
 import { useProgress } from "./progress-provider";
-const EXAM_ID = "queen-final-exam";
-const exam = getExam(EXAM_ID)!;
-const questions = exam.questionIds.map((id) => getQuestion(id)!);
-function Form() {
+function Form({ examId }: { examId: string }) {
+  const EXAM_ID = examId;
+  const exam = getExam(EXAM_ID)!;
+  const questions = exam.questionIds.map((id) => getQuestion(id)!);
   const { progress, store, status } = useProgress();
   const history = progress.events.filter(
     (e): e is ExamEvent =>
@@ -31,9 +31,16 @@ function Form() {
   );
   const [error, setError] = useState("");
   const [message, setMessage] = useState("");
-  const completedLessons = Array.from({ length: 12 }, (_, i) =>
-    lessonStatus(progress, `queen-q${String(i + 1).padStart(2, "0")}`),
-  ).filter((s) => s.read && s.quizPassed).length;
+  const moduleIds = registry.academies.find(
+    (a) => a.id === exam.academyId,
+  )!.moduleIds;
+  const lessons = registry.lessons.filter(
+    (l) => moduleIds.includes(l.moduleId) && l.status === "published",
+  );
+  const completedLessons = lessons.filter((l) => {
+    const state = lessonStatus(progress, l.id);
+    return state.read && state.quizPassed;
+  }).length;
   const assessment = result && examResult(result);
   function save(event: FormEvent, practical = false) {
     event.preventDefault();
@@ -81,9 +88,9 @@ function Form() {
     <>
       <section className="note-box">
         <p>
-          Aanbevolen voorbereiding: {completedLessons}/12 lessen gelezen én quiz
-          gehaald. Het examen blijft toegankelijk. Gebruik een nieuwe eigen
-          reactie; modelantwoorden staan hier niet vooraf klaar.
+          Aanbevolen voorbereiding: {completedLessons}/{lessons.length} lessen
+          gelezen én quiz gehaald. Het examen blijft toegankelijk. Gebruik een
+          nieuwe eigen reactie; modelantwoorden staan hier niet vooraf klaar.
         </p>
         <p>
           Dit is een oefenexamen. Het kennisdeel wordt met de antwoordsleutel
@@ -362,7 +369,15 @@ function Form() {
     </>
   );
 }
-export function ExamPanel() {
+export function ExamPanel({
+  examId = "queen-final-exam",
+}: {
+  examId?: string;
+}) {
   const { status } = useProgress();
-  return status === "loading" ? <p>Je examen laden…</p> : <Form />;
+  return status === "loading" ? (
+    <p>Je examen laden…</p>
+  ) : (
+    <Form key={examId} examId={examId} />
+  );
 }

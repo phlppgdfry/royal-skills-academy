@@ -19,7 +19,11 @@ export function Today() {
   const next = nextAction(progress);
   const lesson = registry.lessons.find((l) => l.id === next.lessonId);
   const state = lessonStatus(progress, lesson?.id);
-  const academyState = academyProgress(progress, "queen");
+  const academyId =
+    registry.modules.find((m) => m.id === lesson?.moduleId)?.academyId ??
+    "queen";
+  const academy = academies.find((a) => a.id === academyId)!;
+  const academyState = academyProgress(progress, academyId);
   const dueCount = reviewQueue(progress).filter((card) => card.isDue).length;
 
   return (
@@ -70,8 +74,8 @@ export function Today() {
         <section className="lesson-feature" aria-labelledby="next-lesson">
           <div className="feature-top">
             <span className="feature-label">
-              <Icon name="queen" size={20} />
-              Queen Academy
+              <Icon name={academy.symbol} size={20} />
+              {academy.title} Academy
             </span>
             <span className="feature-time">
               <Icon name="clock" size={16} />
@@ -83,7 +87,7 @@ export function Today() {
           <div>
             <p className="lesson-number">
               {lesson
-                ? `Les ${registry.lessons.indexOf(lesson) + 1} · Week ${Number(lesson.moduleId.slice(-2))}`
+                ? `Les ${registry.lessons.filter((l) => registry.modules.some((m) => m.id === l.moduleId && m.academyId === academyId)).findIndex((l) => l.id === lesson.id) + 1} · Week ${Number(lesson.moduleId.slice(-2))}`
                 : "Je volgende leeractie"}
             </p>
             <h2 id="next-lesson">{next.title}</h2>
@@ -159,7 +163,7 @@ export function Today() {
       </div>
       <section className="progress-section" aria-labelledby="progress-title">
         <div className="section-heading">
-          <h2 id="progress-title">Je Queen-leerpad</h2>
+          <h2 id="progress-title">Je {academy.title}-leerpad</h2>
           <span>
             {ready ? "Op basis van jouw acties" : "Lokale voortgang laden…"}
           </span>
@@ -260,10 +264,12 @@ export function Today() {
               </strong>
               <span
                 className={
-                  academy.id === "queen" ? "status available" : "status"
+                  availableLessonCount(academy.id) > 0
+                    ? "status available"
+                    : "status"
                 }
               >
-                {academy.id === "queen"
+                {availableLessonCount(academy.id) > 0
                   ? `${availableLessonCount(academy.id)} lessen beschikbaar`
                   : "Gepland"}
               </span>

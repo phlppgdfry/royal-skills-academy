@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.0 — MP04 King Marketing — 6 december 2026
+
+- Twaalf originele marketinglessen, 36 lesvragen, vier cases/missies en een examen met tien nieuwe vragen en marketingrubric.
+- Marketing Lab: vier bewaarbare werkbladen, fictief concept-experiment en funnelcalculator met noemers, perioden en onbekenden.
+- Bestaande v1-notities strikt getypeerd voor labwerk; geen tweede opslagsysteem of XP. Oude Queen-data behouden.
+- Gedeelde examencomponent, academynavigatie en dashboard voor Queen en King; expliciete overdracht van labwerk naar bewijs.
+- 41 tests, contentchecks, productiebuild en browsercontrole inclusief mobile/keyboard, venture-isolatie en identiek backup/herstel.
+
 ## 0.3.0 — MP03 Queen Sales — 6 december 2026
 
 - Twaalf volledige Queen-lessen, 36 lesvragen, vier modulecases en vier weekmissies; Q01 en IDs behouden.

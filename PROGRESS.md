@@ -16,7 +16,7 @@
 | MP01 | Gereed | [Implementatie- en browserverslag](docs/MP01-VERIFICATION.md) |
 | MP02 | Gereed | [Implementatie- en browserverslag](docs/MP02-VERIFICATION.md) |
 | MP03 | Gereed | [Implementatie, inhoud en browsercontrole](docs/MP03-VERIFICATION.md) |
-| MP04 | Niet gestart | — |
+| MP04 | Gereed | [Implementatie, opslag en browsercontrole](docs/MP04-VERIFICATION.md) |
 | MP05 | Niet gestart | — |
 | MP06 | Niet gestart | — |
 | MP07 | Niet gestart | — |
@@ -31,4 +31,4 @@ Geen beoordeling van huidige vaardigheden uitgevoerd. Geen klantgesprekken, omze
 
 ## Huidige leerwebsite
 
-MP01–MP03 zijn beschikbaar. Queen bevat twaalf gepubliceerde lessen, 36 lesvragen, vier modulecases, vier missies, vier scenario’s en één examen met tien nieuwe kennisvragen plus praktijkzelfreview. De andere academies blijven gepland. Begin nu een gebruiksperiode; MP04 is nog niet gestart. De synthetische tests zijn geen persoonlijke leerresultaten.
+MP01–MP04 zijn beschikbaar. Queen en King hebben elk twaalf volledige lessen, 36 lesvragen, vier modulecases, vier missies en één examen. Queen heeft vier scenario's; King een Marketing Lab met vier lokale werkbladen en een funnelcalculator. De andere academies blijven gepland. Er is geen eigen gebruiksreview of echte campagne-uitkomst aangeleverd. De synthetische tests zijn geen persoonlijke leerresultaten. MP05 is nog niet gestart.

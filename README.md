@@ -1,6 +1,6 @@
 # Royal Skills Academy
 
-**Status: MP01–MP03 gebouwd en gecontroleerd.** Queen bevat twaalf volledige saleslessen, vier modulecases, vier weekmissies, vier scenario’s, werkbladen en een kennis-/praktijkexamen. Herhaling, skill tree, venturelogboek en lokale backup/herstel blijven dezelfde engine gebruiken. De overige academies zijn zichtbaar als plan. Taal: Nederlands (België).
+**Status: MP01–MP04 gebouwd en gecontroleerd.** Queen Sales en King Marketing hebben elk twaalf volledige lessen, vier modulecases, vier weekmissies en een kennis-/praktijkexamen. Queen heeft vier scenario's; King een lokaal Marketing Lab met vier werkbladen en een funnelcalculator. Herhaling, skill tree, venturelogboek en backup/herstel gebruiken dezelfde engine. De overige academies zijn zichtbaar als plan. Taal: Nederlands (België).
 
 ## De leerwebsite starten
 
@@ -23,13 +23,16 @@ Voortgang blijft alleen in het huidige browserprofiel en op hetzelfde adres. Geb
 - `/review/`: herhaalkaarten met feedback en kalenderplanning.
 - `/ventures/`: focusventure, hypotheses, onbekende baselinegegevens, praktijkbewijs en weekreview.
 - `/academies/queen/`: twaalf lessen verdeeld over vier weken; modulecases en missies.
+- `/academies/king/`: twaalf marketinglessen voor weken 5–8, cases en missies.
+- `/labs/marketing/`: positionering, drie boodschappen, kanaalkeuze en experimentplan lokaal bewaren; funnelcalculator met zichtbare noemers en perioden.
+- `/exam/king/`: tien nieuwe vragen en een marketingcase met vijf onderbouwde zelfscores.
 - `/worksheets/`: discovery, kwalificatie, aanbod en gespreksreview als download.
 - `/exam/queen/`: tien nieuwe kennisvragen en een nieuwe fictieve case met vijf onderbouwde zelfscores; beide resultaten apart en alle bewaarde versies zichtbaar.
 - Oude MP01-backups blijven bruikbaar. De opslagkey en versie zijn behouden; zie [opslagcontract](docs/MP02-STORAGE.md).
 
 ## Controles
 
-`npm run check` voert contentvalidatie, TypeScript, lint en 34 domein-/opslagtests uit. `npm run build` valideert en bouwt zonder secrets. Zie [MP03-verslag](docs/MP03-VERIFICATION.md), [MP02-verslag](docs/MP02-VERIFICATION.md) en [MP01-verslag](docs/MP01-VERIFICATION.md) voor de uitgevoerde browserflows en beperkingen.
+`npm run check` voert contentvalidatie, TypeScript, lint en 41 domein-/opslagtests uit. `npm run build` valideert en bouwt zonder secrets. Zie [MP04-verslag](docs/MP04-VERIFICATION.md), [MP03-verslag](docs/MP03-VERIFICATION.md), [MP02-verslag](docs/MP02-VERIFICATION.md) en [MP01-verslag](docs/MP01-VERIFICATION.md) voor de uitgevoerde browserflows en beperkingen.
 
 Gepinde stack: Next.js 16.5.0, React 19.3.1, Tailwind 4.3.5, Zod 4.6.7 en TypeScript 5.9.3; de lockfile bevat de volledige reproduceerbare dependencyset. Vertrouwde Markdown blijft in de repo; interactieve quiz- en scenarioonderdelen gebruiken expliciete componenten.
 
@@ -42,7 +45,7 @@ Lees alles in het zelfstandige [DOSSIER.html](DOSSIER.html), ook zonder internet
 1. Lees [START-HERE.md](START-HERE.md).
 2. Bekijk [ROADMAP.md](ROADMAP.md) en [CURRICULUM.md](CURRICULUM.md).
 3. Open [master-prompts/README.md](master-prompts/README.md).
-4. Gebruik eerst de werkende leercyclus. Neem nu een gebruiksperiode van twee weken: tien leersessies en drie praktijkverslagen als voorgestelde evaluatie. MP04 is de volgende geplande uitbreiding.
+4. Gebruik eerst de werkende leercyclus. Neem nu een gebruiksperiode van twee weken: tien leersessies en drie praktijkverslagen als voorgestelde evaluatie. MP05 is de volgende geplande uitbreiding.
 
 ## Het pakket
 
@@ -77,13 +80,13 @@ Queen/sales, King/marketing en Emperor/product zijn teruggevonden in een transcr
 
 ## Wat al bestaat
 
-De MP03-app en het voorbereidingsdossier: elf volledige masterprompts, een jaarcurriculum als plan, twaalf originele saleslessen, scenario's, rekenvoorbeelden, werkbladen en een controleprogramma voor het pakket. Gebruik `python3 scripts/verify_packet.py` voor de controle van bestanden, verwijzingen en curriculumgegevens.
+De MP04-app en het voorbereidingsdossier: elf volledige masterprompts, een jaarcurriculum als plan, twaalf originele saleslessen en twaalf marketinglessen, scenario's, rekenvoorbeelden, werkbladen en een controleprogramma voor het pakket. Gebruik `python3 scripts/verify_packet.py` voor de controle van bestanden, verwijzingen en curriculumgegevens.
 
 Met `python3 scripts/build_packet.py` bouw je het leesdossier, de promptbundel en een ZIP in de bovenliggende map opnieuw. De ZIP bevat geen Git-historiek, privésleutels of ruwe researchcache. De standaard Pythonbibliotheek volstaat; er is geen installatie nodig voor deze twee scripts.
 
 ## Wat nog gebouwd of geschreven moet worden
 
-De lessen voor andere academies, labs en uitgebreide simulaties. MP04–MP11 beschrijven die uitvoering. Er is geen AI-provider aangesloten, geen externe repository aangemaakt en geen website gepubliceerd. De eerste versie heeft geen betaalde API nodig.
+De lessen voor andere academies, labs en uitgebreide simulaties. MP05–MP11 beschrijven die uitvoering. Er is geen AI-provider aangesloten, geen externe repository aangemaakt en geen website gepubliceerd. De eerste versie heeft geen betaalde API nodig.
 
 ## Werkritme
 
@@ -94,3 +97,9 @@ Voorstel: vijf leerdagen per week, circa 60 minuten per dag. Platformwerk wordt 
 Gebruik Q01–Q03 en het discoverywerkblad. Bereid één gesprek over een recente gebeurtenis voor en vat het geanonimiseerd samen bij weekmissie 1. Geen gesprekspartner beschikbaar? Doe een rollenspel en markeer het als oefening. Een voornemen telt niet als uitgevoerd gesprek. Pas het richtaantal aan je tijd en toegang aan.
 
 Praktijkexamenscores zijn zelfbeoordelingen; de website beoordeelt de inhoud niet onafhankelijk. Alleen bewaarde versies worden na herladen hersteld. Maak een export via Instellingen. Nieuwe praktijkexamenpayloads vereisen de MP03-app; oude MP01/MP02-backups blijven in deze app bruikbaar.
+
+## Marketing Lab gebruiken
+
+Kies één focusventure. Laad desgewenst per werkblad het duidelijk fictieve voorbeeld, pas het aan en bewaar bewust. Een opgeslagen plan is geen uitgevoerde campagne of gevalideerde klantvraag. Werkbladen hebben een expliciete zelfreview en geen eigen XP. Neem één bewaard werkblad via het Venturelogboek over als observatie bij de passende weekmissie en vul interpretatie/vervolgstap zelf aan.
+
+De funnelcalculator bewaart geen open rekeninvoer en installeert geen tracking. Leeg betekent onbekend; nul in een noemer is niet-berekenbaar. Dezelfde cohortdefinities en perioden zijn nodig. [Fictief concept-experiment](examples/marketing-experiment.md), [opslagcontract](docs/MP04-STORAGE.md), [inhoudsreview](docs/MP04-CONTENT-REVIEW.md).

@@ -46,3 +46,12 @@ Standaardkeuzes: lokale persoonlijke versie, Nederlandse UI, Reviewell als aanpa
 - Praktijk is expliciete zelfreview: vijf 0–4-scores met tekstbewijs/observatie, oorspronkelijke reactie en verbetering. Richtdrempels zijn een hulpmiddel. Geen model dat vrije tekst objectief beoordeelt, geen certificaat en geen examen-XP. Elke opgeslagen versie blijft zichtbaar; alleen bewaarde invoer herstelt na herladen.
 - Werkbladen worden bij de statische build uit dezelfde Markdowntemplates gerenderd en als download aangeboden. Geen tweede kopie van het werkblad onderhouden.
 - Vandaag hervat een onafgemaakte les, biedt verschuldigde herhaling aan, daarna een weekmissie bij afgeronde modulelessen en vervolgens de volgende les. Leesroutes zijn niet vergrendeld. De examenlink blijft altijd bereikbaar vanuit Queen.
+
+## MP04 — King en Marketing Lab
+
+- De gebruiker vroeg expliciet door te gaan. Er was geen eigen gebruiksreview aangeleverd; dit is als ontbrekende input genoteerd in de inhoudsreview. Geen gebruikersfeedback of leerresultaten verzonnen.
+- Vier marketingwerkbladen gebruiken strikt gevalideerde JSON in de bestaande notitie-/reflection-events. Geen nieuwe top-levelvelden of migratie van oude Queen-data. Stabiele record-UUID's houden ook lange venture-ID's bruikbaar binnen het v1-ID-contract. Zie MP04-STORAGE.md.
+- Concepten mogen open velden hebben; “alle planvelden ingevuld” is geen inhoudelijke goedkeuring. Labwerk heeft geen eigen XP-systeem. Praktijkbewijs vraagt een afzonderlijke gebruikersactie.
+- Funnelberekeningen vereisen zichtbare definities en gelijke perioden in een genest cohort. Onbekend blijft null; noemer nul is niet-berekenbaar. Geen attributie, voorspelling of statistische toets.
+- Dezelfde examencomponent en resultaatlogica ondersteunen nu Queen en King met eigen content/rubric. Lesnavigatie blijft binnen de academy en eindigt bij het bijbehorende examen. Beschikbare routes blijven vrij toegankelijk.
+- Geen publicatie, mail, advertentie, prospectscraping of tracking toegevoegd. Een concreet fictief experiment is bewaarbaar in het lab en beschreven in examples/marketing-experiment.md.

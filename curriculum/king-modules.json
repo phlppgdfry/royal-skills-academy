@@ -1,0 +1,142 @@
+[
+  {
+    "id": "king-w05",
+    "academyId": "king",
+    "title": "Segment en positionering",
+    "status": "published",
+    "outcomes": [
+      "Een segment kiezen",
+      "Alternatieven en onderscheid onderbouwen"
+    ],
+    "lessonIds": [
+      "king-k01",
+      "king-k02",
+      "king-k03"
+    ],
+    "missionId": "king-w05-mission",
+    "caseStudy": {
+      "title": "Papierpad kiest",
+      "context": "Fictieve case. Papierpad onderzoekt een checklist voor vrijwilligers die voor het eerst een buurtactiviteit organiseren. Een chatgroep, papier en niets veranderen zijn mogelijke alternatieven. Er zijn nog geen klantgesprekken of verkoopgegevens. De taaklijst toont eigenaar en datum; het team moet die zelf invullen.",
+      "questions": [
+        "Wat maakt het segment bruikbaar?",
+        "Welke sterke kant heeft de chatgroep?",
+        "Wat zou de positionering tegenspreken?"
+      ],
+      "reasoning": "Een gedeelde situatie helpt gericht vragen stellen, maar bereik en behoefte zijn nog onbekend. Vergelijk ook bestaande werkwijzen. De concrete velden zijn levering; betere taakverdeling is een nog te toetsen effect. Een onbruikbaar bestand of ontbrekend probleem vraagt herziening."
+    },
+    "mission": {
+      "title": "Een positioneringshypothese maken",
+      "instructions": "Maak één positioneringsblad voor één focusventure. Observatie: gekozen situatie en informatiebron, of expliciete fictieve case. Interpretatie: probleem, drie alternatieven, relevant verschil, bewijs en onbekenden. Volgende stap: één vraag die de positionering kan verzwakken. Richtdoel één blad; pas tijd en aantallen aan. Zonder echte gegevens: oefen met de fictieve case en label je bewijs als oefening. Een voornemen telt niet als uitvoering.",
+      "rubric": [
+        "Segment koppelt rol, situatie en taak",
+        "Alternatief en verschil hebben bewijs of een zichtbaar hypotheselabel",
+        "Een onzekerheid en herzieningsvraag zijn benoemd"
+      ]
+    }
+  },
+  {
+    "id": "king-w06",
+    "academyId": "king",
+    "title": "Belofte, copy en bewijs",
+    "status": "published",
+    "outcomes": [
+      "Drie boodschappen vergelijken",
+      "Claims begrenzen"
+    ],
+    "lessonIds": [
+      "king-k04",
+      "king-k05",
+      "king-k06"
+    ],
+    "missionId": "king-w06-mission",
+    "caseStudy": {
+      "title": "Papierpad belooft",
+      "context": "Fictieve case. Papierpad heeft een voorbeeldbestand met taak, eigenaar en datum. De maker schrijft eerst “nooit meer misverstanden”. Er is geen effectmeting, alleen een productvoorbeeld. Drie mogelijke boodschappen leggen de nadruk op taakverdeling, één overzicht en het startmoment.",
+      "questions": [
+        "Wat bewijst het voorbeeld?",
+        "Wat moet gelijk blijven bij een boodschapvergelijking?",
+        "Welke zin schept een te sterke verwachting?"
+      ],
+      "reasoning": "Een productvoorbeeld toont de structuur en geen universeel effect. Vergelijk drie invalshoeken voor hetzelfde segment en aanbod. Benoem de handmatige inzet en laat de volgende stap doen wat de knop zegt. Een begripstoets is geen koopconversie."
+    },
+    "mission": {
+      "title": "Drie boodschappen vergelijken",
+      "instructions": "Schrijf drie boodschapvarianten voor dezelfde venture en hetzelfde segment. Observatie: oorspronkelijke zinnen of fictieve concepten. Interpretatie: claim, passend bewijs en grens per variant. Volgende stap: kies een variant met reden en een begripstoets. Richtdoel drie; pas het aan en rapporteer werkelijk gemaakt werk. Zonder echte gegevens: oefen met de fictieve case en label je bewijs als oefening. Een voornemen telt niet als uitvoering.",
+      "rubric": [
+        "Drie varianten houden doelgroep en aanbod gelijk",
+        "Elke claim heeft passend bewijs en een grens",
+        "De gekozen variant en begripstoets zijn beargumenteerd"
+      ]
+    }
+  },
+  {
+    "id": "king-w07",
+    "academyId": "king",
+    "title": "Kanalen en distributie",
+    "status": "published",
+    "outcomes": [
+      "Een kanaalroute afwegen",
+      "Inspanning en toegangsvoorwaarden benoemen"
+    ],
+    "lessonIds": [
+      "king-k07",
+      "king-k08",
+      "king-k09"
+    ],
+    "missionId": "king-w07-mission",
+    "caseStudy": {
+      "title": "Papierpad bereikt",
+      "context": "Fictieve case. Papierpad heeft twee uur per week. Zoeken, een passende gemeenschap en een advertentieconcept zijn opties. Zoekvraag en advertentiekosten zijn onbekend. De gemeenschap laat geen ongewenste promotie toe. Er is nog geen pagina gepubliceerd en er zijn geen berichten verstuurd.",
+      "questions": [
+        "Welke route past bij de leervraag?",
+        "Welke inzet heeft organische distributie?",
+        "Wat moet vóór echte uitvoering gecontroleerd worden?"
+      ],
+      "reasoning": "Kies op relevant gedrag en verantwoorde toegang. Geen betaalde media betekent geen gratis productiewerk. Schrijf eerst een begrijpelijke route met concrete verwachtingen. Een concept of toestemming tot informatie is geen acquisitieresultaat."
+    },
+    "mission": {
+      "title": "Eén kanaalexperiment voorbereiden",
+      "instructions": "Vergelijk drie kanalen en bereid één kleine route voor dezelfde focusventure voor. Observatie: bekende doelgroepmomenten en toegangsvoorwaarden. Interpretatie: inspanning, kostenaanname en onzekerheid per kanaal. Volgende stap: plan één kanaalexperiment met periode en controlepunten. Geen automatische publicatie, mail of uitgave. Zonder echte gegevens: oefen met de fictieve case en label je bewijs als oefening. Een voornemen telt niet als uitvoering.",
+      "rubric": [
+        "Kanaalkeuze volgt doelgroepgedrag en toegang",
+        "Kosten en werk staan als aannames of onbekenden",
+        "Een begrensde route en informatievraag zijn uitgewerkt"
+      ]
+    }
+  },
+  {
+    "id": "king-w08",
+    "academyId": "king",
+    "title": "Funnel, conversie en experiment",
+    "status": "published",
+    "outcomes": [
+      "Ratio’s met noemers interpreteren",
+      "Een vooraf afgesproken besluit nemen"
+    ],
+    "lessonIds": [
+      "king-k10",
+      "king-k11",
+      "king-k12"
+    ],
+    "missionId": "king-w08-mission",
+    "caseStudy": {
+      "title": "Papierpad meet",
+      "context": "Fictieve case. Een fictief begripsexperiment nodigt drie mensen uit. Twee bekijken het voorbeeld en één legt de taakvelden juist uit. Het plan gebruikt begrip onder kijkers als primaire maatstaf. Een apart oefencohort heeft 100 bezoekers, 10 leads, 4 gesprekken en 2 klanten in dezelfde periode.",
+      "questions": [
+        "Welke noemer hoort bij begrip?",
+        "Bereken bezoeker naar klant en lead naar gesprek.",
+        "Wat kun je nog niet over causaliteit of omzet zeggen?"
+      ],
+      "reasoning": "Begrip is 1/2 onder kijkers; bereik is apart 2/3. De funnel geeft 2/100=2% totaal en 4/10=40% lead naar gesprek. De groepen zijn klein, fictief en alleen onder de gekozen definities vergelijkbaar. Een verschil is geen bewezen kanaaleffect."
+    },
+    "mission": {
+      "title": "Resultaatlog en vervolgkeuze",
+      "instructions": "Maak een experimentplan en resultaatlog voor dezelfde focusventure. Observatie: primaire teller/noemer, cohort, periode en werkelijk gemeten of fictieve aantallen. Interpretatie: ontbrekende gegevens, selectie en verstoringen. Volgende stap: vergelijk met de vooraf bewaarde regel en kies aanpassen, vervolgen of stoppen. Zonder echte gegevens: oefen met de fictieve case en label je bewijs als oefening. Een voornemen telt niet als uitvoering.",
+      "rubric": [
+        "Maatstaf heeft teller, noemer, cohort en gelijke periode",
+        "Hypothese en beslisregel zijn vooraf vastgelegd",
+        "Vervolgkeuze respecteert kleine aantallen en alternatieve verklaringen"
+      ]
+    }
+  }
+]

@@ -1953,3 +1953,62 @@ input[type="file"] {
   background: #f5f7fa;
   border-radius: 0.5rem;
 }
+
+.lab-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-block: 1.5rem;
+}
+.lab-tabs [aria-pressed="true"] {
+  background: #122436;
+  color: #fff;
+}
+.lab-field {
+  margin-block: 1rem;
+}
+.lab-field label {
+  margin-bottom: 0.4rem;
+}
+.funnel-input-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+  margin-block: 1.5rem;
+}
+.funnel-input-grid fieldset {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid #d5dad6;
+  border-radius: 0.4rem;
+}
+.funnel-input-grid input {
+  width: 100%;
+  min-width: 0;
+  padding: 0.6rem;
+  border: 1px solid #c9cfc8;
+  background: #fffefa;
+}
+.funnel-input-grid label {
+  margin-top: 0.75rem;
+}
+.funnel-results {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.funnel-results dd {
+  font-size: 1.3rem;
+  margin-top: 0.4rem;
+}
+.funnel-results small {
+  display: block;
+  font-size: 0.8rem;
+  color: #596b75;
+}
+@media (max-width: 640px) {
+  .funnel-input-grid,
+  .funnel-results {
+    grid-template-columns: 1fr;
+  }
+}

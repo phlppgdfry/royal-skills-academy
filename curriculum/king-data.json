@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "king-k01",
+    "moduleId": "king-w05",
+    "title": "Een segment waarmee je kunt werken",
+    "status": "published",
+    "contentPath": "curriculum/king-k01.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een doelgroep op situatie en gedrag afbakenen",
+      "Een segmentkeuze als hypothese onderbouwen"
+    ],
+    "concepts": [
+      "marketing-segment"
+    ],
+    "prerequisiteIds": [
+      "queen-q12"
+    ],
+    "sourceIds": [
+      "S17"
+    ],
+    "quizId": "king-k01-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "king-k01-1",
+        "conceptId": "marketing-segment",
+        "prompt": "Welk segment helpt Papierpad een eerste boodschap testen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Iedereen die productief wil zijn."
+          },
+          {
+            "id": "b",
+            "text": "Vrijwilligers die voor het eerst met een klein team een buurtactiviteit plannen."
+          },
+          {
+            "id": "c",
+            "text": "Alle internetgebruikers boven achttien."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B koppelt rol, situatie en taak. A en C zijn breed zonder gedeelde aanleiding.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k01-2",
+        "conceptId": "marketing-segment",
+        "prompt": "Je hebt nog niemand gesproken. Hoe beschrijf je het probleem?",
+        "options": [
+          {
+            "id": "a",
+            "text": "We willen onderzoeken of taakverdeling bij eerste activiteiten lastig is."
+          },
+          {
+            "id": "b",
+            "text": "Onze doelgroep heeft bewezen ieder uur chaos."
+          },
+          {
+            "id": "c",
+            "text": "Iedere vrijwilliger wil onze checklist."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A markeert een hypothese. B verzint waarnemingen; C veronderstelt koopwens.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k01-3",
+        "conceptId": "marketing-segment",
+        "prompt": "Wat kan een reden zijn om het segment te herzien?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Je vindt een ander kleurenpalet mooier."
+          },
+          {
+            "id": "b",
+            "text": "Je wilt meer bezoekers kunnen noemen."
+          },
+          {
+            "id": "c",
+            "text": "De situatie blijkt zeldzaam of je kunt er geen relevante oplossing voor leveren."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C raakt nut en haalbaarheid. A is geen marktbewijs; B optimaliseert een oppervlakkig getal.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een doelgroep op situatie en gedrag afbakenen",
+    "review": [
+      [
+        "Een persona heeft veel hobby’s maar geen concrete taak. Wat ontbreekt?",
+        [
+          "Een relevante situatie die product en bereik helpt kiezen.",
+          "Een mooiere naam en avatar."
+        ],
+        "a",
+        "De taak en context helpen beslissen; decoratieve details vormen geen bewijs."
+      ],
+      [
+        "Een smal segment reageert niet. Wat weet je zeker?",
+        [
+          "Dat niemand het product wil.",
+          "Dat deze benadering nog geen bruikbare reactie gaf; segment, kanaal en boodschap kunnen meespelen."
+        ],
+        "b",
+        "Geen reactie heeft meerdere mogelijke oorzaken en verwerpt niet automatisch de hele markt."
+      ]
+    ]
+  },
+  {
+    "id": "king-k02",
+    "moduleId": "king-w05",
+    "title": "Alternatieven en betekenisvol onderscheid",
+    "status": "published",
+    "contentPath": "curriculum/king-k02.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Ook niets doen als alternatief herkennen",
+      "Een verschil aan een relevante afweging koppelen"
+    ],
+    "concepts": [
+      "marketing-alternatives"
+    ],
+    "prerequisiteIds": [
+      "king-k01"
+    ],
+    "sourceIds": [
+      "S17"
+    ],
+    "quizId": "king-k02-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "king-k02-1",
+        "conceptId": "marketing-alternatives",
+        "prompt": "Welk alternatief moet Papierpad ook meenemen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen betaalde checklistwinkels."
+          },
+          {
+            "id": "b",
+            "text": "Alleen producten met dezelfde kleur."
+          },
+          {
+            "id": "c",
+            "text": "Een vast chatbericht of niets veranderen."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C weerspiegelt hoe een taak zonder aankoop kan worden opgelost. A en B beperken de vergelijking kunstmatig.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k02-2",
+        "conceptId": "marketing-alternatives",
+        "prompt": "Welke vergelijking is het eerlijkst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Jouw product op alle criteria automatisch maximaal scoren."
+          },
+          {
+            "id": "b",
+            "text": "Alle opties op dezelfde relevante criteria beoordelen en onbekenden laten staan."
+          },
+          {
+            "id": "c",
+            "text": "Bij de concurrent alleen prijs en bij jezelf alleen voordelen noemen."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B maakt de afweging bruikbaar. A kiest de winnaar vooraf; C vergelijkt verschillende maatstaven.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k02-3",
+        "conceptId": "marketing-alternatives",
+        "prompt": "Wanneer is “één eigenaar per taak” een relevante boodschap?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Wanneer taakverantwoordelijkheid voor het gekozen segment een echte vraag is en het product die functie levert."
+          },
+          {
+            "id": "b",
+            "text": "Zodra de maker het een slimme functie vindt."
+          },
+          {
+            "id": "c",
+            "text": "Als je belooft dat hierdoor ieder evenement winstgevend wordt."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A koppelt context en levering. B verwart voorkeur met behoefte. C belooft een onbewezen effect.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Ook niets doen als alternatief herkennen",
+    "review": [
+      [
+        "Een koper houdt zijn bestaande spreadsheet. Wat is een relevante vraag?",
+        [
+          "Wat werkt eraan en welk deel blijft lastig?",
+          "Waarom ziet hij niet dat nieuw altijd beter is?"
+        ],
+        "a",
+        "Het alternatief heeft mogelijk echte voordelen; nieuwheid bewijst geen verbetering."
+      ],
+      [
+        "Je product heeft meer functies. Wat moet nog blijken?",
+        [
+          "Of die functies voor de gekozen situatie meer nut dan extra werk geven.",
+          "Alleen welke slogan het grootst gedrukt wordt."
+        ],
+        "a",
+        "Betekenisvol onderscheid hangt af van gebruik en afweging, niet alleen van aantallen functies."
+      ]
+    ]
+  },
+  {
+    "id": "king-k03",
+    "moduleId": "king-w05",
+    "title": "Een positioneringshypothese formuleren",
+    "status": "published",
+    "contentPath": "curriculum/king-k03.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Doelgroep, taak en alternatief in één keuze verbinden",
+      "Een positionering met tegenbewijs kunnen herzien"
+    ],
+    "concepts": [
+      "marketing-position"
+    ],
+    "prerequisiteIds": [
+      "king-k02"
+    ],
+    "sourceIds": [
+      "S17"
+    ],
+    "quizId": "king-k03-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "king-k03-1",
+        "conceptId": "marketing-position",
+        "prompt": "Welke zin is een controleerbare positioneringshypothese?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Wij zijn dé toekomst voor iedereen."
+          },
+          {
+            "id": "b",
+            "text": "Voor eerste buurtorganisatoren: een taaklijst met eigenaar en datum als alternatief voor verspreide chatafspraken."
+          },
+          {
+            "id": "c",
+            "text": "De nummer één zonder dat iemand ons heeft gebruikt."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B verbindt segment, taak en alternatief. A is vaag; C verzint status.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k03-2",
+        "conceptId": "marketing-position",
+        "prompt": "Je korte headline voegt “automatisch” toe, maar het team moet alles handmatig bijwerken. Wat doe je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De headline aanpassen zodat de benodigde inzet duidelijk blijft."
+          },
+          {
+            "id": "b",
+            "text": "Het woord behouden omdat het goed converteert."
+          },
+          {
+            "id": "c",
+            "text": "De onderhoudstaak verbergen in een onvindbare voetnoot."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A houdt betekenis en levering gelijk. B en C verhogen verwachtingen zonder grond.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k03-3",
+        "conceptId": "marketing-position",
+        "prompt": "Welk gegeven vraagt om herziening?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De maker houdt van een andere kleur."
+          },
+          {
+            "id": "b",
+            "text": "Een concurrent heeft meer volgers."
+          },
+          {
+            "id": "c",
+            "text": "Het gekozen segment kan het product in zijn dagelijkse context niet gebruiken."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C raakt de kern van de toepassing. A en B zeggen op zichzelf weinig over fit.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Doelgroep, taak en alternatief in één keuze verbinden",
+    "review": [
+      [
+        "Je slogan belooft eenvoud maar de gebruiker kan het bestand niet openen. Wat verdient aandacht?",
+        [
+          "De productervaring en de gekozen context.",
+          "Alleen een moderner lettertype."
+        ],
+        "a",
+        "De ervaring moet de positie kunnen dragen; styling verhelpt geen gebruiksbarrière."
+      ],
+      [
+        "Een positioneringszin klinkt overtuigend. Wat bewijst dat?",
+        [
+          "Dat de doelgroep de positie al deelt.",
+          "Dat je een hypothese hebt verwoord; begrip en nut moeten nog blijken."
+        ],
+        "b",
+        "Een sterke formulering is geen marktbewijs."
+      ]
+    ]
+  },
+  {
+    "id": "king-k04",
+    "moduleId": "king-w06",
+    "title": "Een concrete en begrensde belofte",
+    "status": "published",
+    "contentPath": "curriculum/king-k04.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een zichtbare levering van een zakelijk effect scheiden",
+      "Drie boodschapvarianten op dezelfde basis schrijven"
+    ],
+    "concepts": [
+      "marketing-promise"
+    ],
+    "prerequisiteIds": [
+      "king-k03"
+    ],
+    "sourceIds": [
+      "S17"
+    ],
+    "quizId": "king-k04-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "king-k04-1",
+        "conceptId": "marketing-promise",
+        "prompt": "Welke belofte past bij de beschikbare levering?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een invulbare taaklijst met eigenaar en datum."
+          },
+          {
+            "id": "b",
+            "text": "Gegarandeerd nul misverstanden."
+          },
+          {
+            "id": "c",
+            "text": "Minstens vijftig procent meer bezoekers."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A beschrijft wat geleverd wordt. B en C beloven effecten zonder bewijs.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k04-2",
+        "conceptId": "marketing-promise",
+        "prompt": "Wat maakt drie boodschapvarianten beter vergelijkbaar?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Per variant een ander product verkopen."
+          },
+          {
+            "id": "b",
+            "text": "De ene gratis maken en de andere duur."
+          },
+          {
+            "id": "c",
+            "text": "Doelgroep en aanbod gelijk houden en de nadruk in de boodschap veranderen."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C beperkt de variatie. A en B veranderen de ruil en daarmee de interpretatie.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k04-3",
+        "conceptId": "marketing-promise",
+        "prompt": "Een lezer denkt dat de lijst zichzelf invult. Wat doe je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Die verwachting laten bestaan zolang hij klikt."
+          },
+          {
+            "id": "b",
+            "text": "Onderzoeken welke tekst of presentatie dit oproept en de handmatige inzet duidelijker maken."
+          },
+          {
+            "id": "c",
+            "text": "Een extra badge “premium” toevoegen."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B herstelt begrip. A beloont een misverstand; C verandert de betekenis niet.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een zichtbare levering van een zakelijk effect scheiden",
+    "review": [
+      [
+        "Een voorbeeld toont een datumveld. Bewijst dat tijdwinst?",
+        [
+          "Ja, ieder datumveld bespaart tijd.",
+          "Nee, het toont de functie; een effect vraagt ander bewijs."
+        ],
+        "b",
+        "Een functie laten zien bewijst nog geen gebruikseffect."
+      ],
+      [
+        "Je vergelijkt copy en verandert ook de prijs. Wat wordt lastiger?",
+        [
+          "Het verschil aan alleen de boodschap toeschrijven.",
+          "De boodschap in een mooi lettertype zetten."
+        ],
+        "a",
+        "Meerdere wijzigingen maken de verklaring van een verschil onzeker."
+      ]
+    ]
+  },
+  {
+    "id": "king-k05",
+    "moduleId": "king-w06",
+    "title": "Copy schrijven rond kopercontext",
+    "status": "published",
+    "contentPath": "curriculum/king-k05.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een boodschap logisch opbouwen",
+      "Een passende volgende stap duidelijk maken"
+    ],
+    "concepts": [
+      "marketing-copy"
+    ],
+    "prerequisiteIds": [
+      "king-k04"
+    ],
+    "sourceIds": [
+      "S17"
+    ],
+    "quizId": "king-k05-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "king-k05-1",
+        "conceptId": "marketing-copy",
+        "prompt": "Welke openingszin helpt de concrete afweging?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De toekomst begint hier."
+          },
+          {
+            "id": "b",
+            "text": "Een invulbare lijst om taken, eigenaars en datums voor je buurtactiviteit te bekijken."
+          },
+          {
+            "id": "c",
+            "text": "Wij leveren universele excellentie."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B maakt de levering zichtbaar. A en C blijven abstract.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k05-2",
+        "conceptId": "marketing-copy",
+        "prompt": "Waar vermeld je vereiste bewerkingssoftware?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Pas na betaling."
+          },
+          {
+            "id": "b",
+            "text": "Alleen als iemand klaagt."
+          },
+          {
+            "id": "c",
+            "text": "Op een vindbare plek vóór de aankoopbeslissing."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C maakt een geïnformeerde keuze mogelijk. A en B laten een relevante voorwaarde te laat zien.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k05-3",
+        "conceptId": "marketing-copy",
+        "prompt": "Wat is een bruikbare reactie op een begripstoets?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Het concrete misverstand noteren en één relevante zin herschrijven."
+          },
+          {
+            "id": "b",
+            "text": "De lezer vertellen dat hij beter moet opletten."
+          },
+          {
+            "id": "c",
+            "text": "De ene reactie als bewezen conversiewinst opvoeren."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A gebruikt feedback om te verbeteren. B onderzoekt niets; C overschat wat gemeten is.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een boodschap logisch opbouwen",
+    "review": [
+      [
+        "De knop heet “Bekijk voorbeeld” maar opent een betaalformulier. Wat klopt niet?",
+        [
+          "De volgende stap komt niet overeen met de gewekte verwachting.",
+          "De knop moet alleen een andere kleur hebben."
+        ],
+        "a",
+        "Een duidelijke route vraagt overeenkomst tussen tekst en bestemming."
+      ],
+      [
+        "Eén lezer begrijpt het aanbod. Wat toont dat?",
+        [
+          "Een gegarandeerde verkoopkans.",
+          "Een bruikbare begripstoets bij die lezer, geen marktbrede uitkomst."
+        ],
+        "b",
+        "Begrip bij één persoon geeft geen conversiepercentage voor een markt."
+      ]
+    ]
+  },
+  {
+    "id": "king-k06",
+    "moduleId": "king-w06",
+    "title": "Claims controleren vóór publicatie",
+    "status": "published",
+    "contentPath": "curriculum/king-k06.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een claim aan passend bewijs koppelen",
+      "Sterkte en reikwijdte van bewijs begrenzen"
+    ],
+    "concepts": [
+      "marketing-claims"
+    ],
+    "prerequisiteIds": [
+      "king-k05"
+    ],
+    "sourceIds": [
+      "S17"
+    ],
+    "quizId": "king-k06-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "king-k06-1",
+        "conceptId": "marketing-claims",
+        "prompt": "Je hebt geen tijdmeting. Welke zin past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Iedere gebruiker wint drie uur per week."
+          },
+          {
+            "id": "b",
+            "text": "Gegarandeerd de snelste oplossing."
+          },
+          {
+            "id": "c",
+            "text": "Een voorbeeld toont de taakvelden; het effect op tijd is nog niet onderzocht."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C houdt levering en effect apart. A en B vereisen bewijs dat hier ontbreekt.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k06-2",
+        "conceptId": "marketing-claims",
+        "prompt": "Wat hoort bij een vergelijkende claim?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen de uitslag die jouw product bevoordeelt."
+          },
+          {
+            "id": "b",
+            "text": "Taak, alternatief, meting, context en relevante beperkingen."
+          },
+          {
+            "id": "c",
+            "text": "Een beroemde naam zonder verband met de test."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B maakt de vergelijking controleerbaar. A selecteert; C is geen relevant bewijs.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k06-3",
+        "conceptId": "marketing-claims",
+        "prompt": "Twee oefenpersonen vinden een concept duidelijk. Wat noteer je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een begripssignaal uit die oefening met context en beperkingen."
+          },
+          {
+            "id": "b",
+            "text": "Een onafhankelijke vijfsterrenklantreview."
+          },
+          {
+            "id": "c",
+            "text": "Bewezen marktbrede vraag."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A houdt de conclusie passend. B verandert oefening in klantbewijs; C generaliseert te ver.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een claim aan passend bewijs koppelen",
+    "review": [
+      [
+        "Een productdemo laat een functie zien. Welke claim ondersteunt die het directst?",
+        [
+          "Dat de functie in die getoonde versie aanwezig is.",
+          "Dat alle klanten daardoor winst maken."
+        ],
+        "a",
+        "Een demo kan levering tonen, geen algemeen zakelijk gevolg."
+      ],
+      [
+        "Een negatieve observatie verschijnt in je test. Wat doe je ermee?",
+        [
+          "Weglaten omdat het om marketing gaat.",
+          "Opnemen en beoordelen of claim of product moet veranderen."
+        ],
+        "b",
+        "Tegenbewijs helpt de reikwijdte van een claim eerlijk te bepalen."
+      ]
+    ]
+  },
+  {
+    "id": "king-k07",
+    "moduleId": "king-w07",
+    "title": "Kanalen kiezen op doelgroepgedrag",
+    "status": "published",
+    "contentPath": "curriculum/king-k07.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een kanaalhypothese aan een gebruiksmoment koppelen",
+      "Inspanning, toegang en risico samen afwegen"
+    ],
+    "concepts": [
+      "marketing-channel"
+    ],
+    "prerequisiteIds": [
+      "king-k06"
+    ],
+    "sourceIds": [
+      "S17"
+    ],
+    "quizId": "king-k07-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "king-k07-1",
+        "conceptId": "marketing-channel",
+        "prompt": "Welke reden ondersteunt een kanaalkeuze het best?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Daar zijn de meeste accounts."
+          },
+          {
+            "id": "b",
+            "text": "Een influencer zegt dat het altijd werkt."
+          },
+          {
+            "id": "c",
+            "text": "Er is onderbouwd relevant doelgroepgedrag, passende toegang en een haalbare leervraag."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C verbindt kanaal aan context. A en B vervangen geen onderbouwing.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k07-2",
+        "conceptId": "marketing-channel",
+        "prompt": "Hoe noteer je nog onbekende advertentiekosten?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Als nul om de vergelijking af te maken."
+          },
+          {
+            "id": "b",
+            "text": "Als onbekende aanname die vóór live uitvoering onderzocht moet worden."
+          },
+          {
+            "id": "c",
+            "text": "Als het laagste getal uit een willekeurige oude case."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B bewaart onzekerheid. A en C geven een ongefundeerde kostprijs.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k07-3",
+        "conceptId": "marketing-channel",
+        "prompt": "Wat kan een goede keuze voor een eerste cyclus zijn?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Eén route met doel, middelen en stopgrens."
+          },
+          {
+            "id": "b",
+            "text": "Vier kanalen tegelijk veranderen zonder logging."
+          },
+          {
+            "id": "c",
+            "text": "Alleen het hoogste aantal weergaven najagen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A maakt leren haalbaar. B bemoeilijkt verklaring; C kan losstaan van relevantie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een kanaalhypothese aan een gebruiksmoment koppelen",
+    "review": [
+      [
+        "Een kanaal is organisch. Welke conclusie is onjuist?",
+        [
+          "Er kan nog productie- en onderhoudswerk nodig zijn.",
+          "Het kost nooit iets aan tijd of middelen."
+        ],
+        "b",
+        "Geen betaalde plaatsing betekent geen gratis uitvoering."
+      ],
+      [
+        "Een gemeenschap verbiedt promotie. Wat volgt?",
+        [
+          "Die grens respecteren en een andere verantwoorde route onderzoeken.",
+          "Dezelfde promotie als zogenaamd neutrale tip plaatsen."
+        ],
+        "a",
+        "Toegang en regels maken deel uit van de kanaalkeuze."
+      ]
+    ]
+  },
+  {
+    "id": "king-k08",
+    "moduleId": "king-w07",
+    "title": "Content en zoekintentie verbinden",
+    "status": "published",
+    "contentPath": "curriculum/king-k08.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een zoekvraag aan een passende pagina koppelen",
+      "SEO als onzeker distributiewerk begrijpen"
+    ],
+    "concepts": [
+      "marketing-intent"
+    ],
+    "prerequisiteIds": [
+      "king-k07"
+    ],
+    "sourceIds": [
+      "S18"
+    ],
+    "quizId": "king-k08-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "king-k08-1",
+        "conceptId": "marketing-intent",
+        "prompt": "Welke pagina past bij “taken buurtfeest voorbeeld”?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een concreet voorbeeld met uitleg over taken en verantwoordelijkheden."
+          },
+          {
+            "id": "b",
+            "text": "Alleen een onbekende prijs zonder uitleg."
+          },
+          {
+            "id": "c",
+            "text": "Een pagina met dezelfde zoekwoorden honderd keer."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A helpt de informatievraag. B mist de inhoud; C vervangt bruikbaarheid door herhaling.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k08-2",
+        "conceptId": "marketing-intent",
+        "prompt": "Wat kan een begrijpelijkheidstest van een concept aantonen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dat Google de pagina morgen indexeert."
+          },
+          {
+            "id": "b",
+            "text": "Dat een deelnemer de taakindeling wel of niet begrijpt."
+          },
+          {
+            "id": "c",
+            "text": "Dat de pagina gegarandeerd boven concurrenten komt."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past bij de test. A en C gaan over ongeteste distributie-uitkomsten.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k08-3",
+        "conceptId": "marketing-intent",
+        "prompt": "Waarom is korte-termijnverkeer geen zekere SEO-belofte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Omdat goede teksten nooit gevonden worden."
+          },
+          {
+            "id": "b",
+            "text": "Omdat alleen betaalde advertenties bestaan."
+          },
+          {
+            "id": "c",
+            "text": "Omdat vindbaarheid tijd en verschillende onzekere factoren kent."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C begrenst de verwachting. A en B zijn onjuiste absolute uitspraken.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een zoekvraag aan een passende pagina koppelen",
+    "review": [
+      [
+        "Een pagina is duidelijk maar krijgt weinig bezoeken. Wat volgt?",
+        [
+          "Dat de uitleg zeker waardeloos is.",
+          "Dat kwaliteit en distributie apart onderzocht moeten worden."
+        ],
+        "b",
+        "Bezoek kan door verschillende factoren beperkt zijn; het zegt niet alleen iets over uitleg."
+      ],
+      [
+        "Garandeert naleving van een SEO-gids de eerste plaats?",
+        [
+          "Nee, vindbaarheid en positie blijven onzeker.",
+          "Ja, als je genoeg trefwoorden herhaalt."
+        ],
+        "a",
+        "De officiële gids biedt geen automatische rankinggarantie."
+      ]
+    ]
+  },
+  {
+    "id": "king-k09",
+    "moduleId": "king-w07",
+    "title": "Een kleine acquisitieroute ontwerpen",
+    "status": "published",
+    "contentPath": "curriculum/king-k09.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een kanaal aan een eerlijke volgende stap verbinden",
+      "E-mail, organisch en betaald als opties afwegen"
+    ],
+    "concepts": [
+      "marketing-route"
+    ],
+    "prerequisiteIds": [
+      "king-k08"
+    ],
+    "sourceIds": [
+      "S17"
+    ],
+    "quizId": "king-k09-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "king-k09-1",
+        "conceptId": "marketing-route",
+        "prompt": "Welke overgang is begrijpelijk?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een voorbeeldknop opent zonder uitleg een contract."
+          },
+          {
+            "id": "b",
+            "text": "Een nieuwsbriefinschrijving leidt automatisch tot allerlei andere campagnes."
+          },
+          {
+            "id": "c",
+            "text": "Een voorbeeldknop toont het beloofde voorbeeld; verdere keuzes blijven expliciet."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C houdt verwachting en gevolg gelijk. A en B vergroten de toezegging zonder grond.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k09-2",
+        "conceptId": "marketing-route",
+        "prompt": "Wat onderscheidt een betaald kanaal van bewezen acquisitie?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Betaalde distributie garandeert geen passende koper of winstgevende klant."
+          },
+          {
+            "id": "b",
+            "text": "Ieder betaald bezoek is een klant."
+          },
+          {
+            "id": "c",
+            "text": "Een advertentie bewijst product-market fit."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A benoemt de beperkte betekenis. B en C maken ongefundeerde sprongen.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k09-3",
+        "conceptId": "marketing-route",
+        "prompt": "Wat past in een oefenroute zonder externe uitvoering?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een echte adreslijst scrapen om de demo te vullen."
+          },
+          {
+            "id": "b",
+            "text": "Een concept met stapdefinities, verwachtingen en een geplande maatstaf."
+          },
+          {
+            "id": "c",
+            "text": "Alvast berichten versturen omdat het maar een test is."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B bereidt de uitvoering voor. A en C voeren externe acties uit die niet nodig zijn voor het concept.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een kanaal aan een eerlijke volgende stap verbinden",
+    "review": [
+      [
+        "Iemand schrijft zich voor voorbeelden in. Wat is niet bewezen?",
+        [
+          "Dat een aankoop of toestemming voor ieder ander contactdoel bestaat.",
+          "Dat die persoon om voorbeelden heeft gevraagd."
+        ],
+        "a",
+        "Een beperkte actie is geen brede toestemming of betaling."
+      ],
+      [
+        "Een funnel heeft veel stappen. Wanneer is dat nuttig?",
+        [
+          "Altijd, meer stappen bewijzen volwassen marketing.",
+          "Alleen als de stappen een relevante afweging helpen en hun last te rechtvaardigen is."
+        ],
+        "b",
+        "Aantal stappen is geen kwaliteitsmaat."
+      ]
+    ]
+  },
+  {
+    "id": "king-k10",
+    "moduleId": "king-w08",
+    "title": "Een funnel met noemers definiëren",
+    "status": "published",
+    "contentPath": "curriculum/king-k10.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Cohort, periode en stapdefinities vastleggen",
+      "Percentages met hun juiste noemer berekenen"
+    ],
+    "concepts": [
+      "marketing-funnel"
+    ],
+    "prerequisiteIds": [
+      "king-k09"
+    ],
+    "sourceIds": [
+      "S17"
+    ],
+    "quizId": "king-k10-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "king-k10-1",
+        "conceptId": "marketing-funnel",
+        "prompt": "100 bezoekers, 10 leads, 4 gesprekken, 2 klanten in hetzelfde cohort: totale conversie?",
+        "options": [
+          {
+            "id": "a",
+            "text": "20%, want 2/10."
+          },
+          {
+            "id": "b",
+            "text": "50%, want 2/4."
+          },
+          {
+            "id": "c",
+            "text": "2%, want 2/100."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C gebruikt de totale instroom. A is lead naar klant; B is gesprek naar klant.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k10-2",
+        "conceptId": "marketing-funnel",
+        "prompt": "Wat betekent nul in de noemer?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Niet berekenbaar; controleer de definitie en gegevens."
+          },
+          {
+            "id": "b",
+            "text": "Altijd 0%."
+          },
+          {
+            "id": "c",
+            "text": "Altijd 100%."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A vermijdt delen door nul. B en C verzinnen een verhouding.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k10-3",
+        "conceptId": "marketing-funnel",
+        "prompt": "De klanten horen bij een andere maand dan de bezoekers. Wat past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De perioden negeren zodat een cijfer verschijnt."
+          },
+          {
+            "id": "b",
+            "text": "Geen gezamenlijke funnelratio tonen vóór vergelijkbaarheid is vastgesteld."
+          },
+          {
+            "id": "c",
+            "text": "De ratio als bewezen marketingeffect presenteren."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B respecteert de waarnemingsbasis. A en C maken een ongeldige vergelijking.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Cohort, periode en stapdefinities vastleggen",
+    "review": [
+      [
+        "Een lege conversieteller wordt als nul weergegeven. Wat gaat verloren?",
+        [
+          "Het verschil tussen niet gemeten en werkelijk geen gebeurtenissen.",
+          "Alleen een mooier lettertype."
+        ],
+        "a",
+        "Onbekend en geobserveerde nul hebben een andere betekenis."
+      ],
+      [
+        "Twee klanten uit honderd bezoekers: welke noemer gebruik je voor totale conversie?",
+        [
+          "De tien leads, omdat dat gunstiger oogt.",
+          "De honderd bezoekers van hetzelfde cohort."
+        ],
+        "b",
+        "Totale bezoekconversie gebruikt bezoekers, niet een later stadium."
+      ]
+    ]
+  },
+  {
+    "id": "king-k11",
+    "moduleId": "king-w08",
+    "title": "Conversie en attributie begrenzen",
+    "status": "published",
+    "contentPath": "curriculum/king-k11.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een geregistreerde herkomst van oorzaak onderscheiden",
+      "Kleine aantallen en vertraging in conclusies meenemen"
+    ],
+    "concepts": [
+      "marketing-attribution"
+    ],
+    "prerequisiteIds": [
+      "king-k10"
+    ],
+    "sourceIds": [
+      "S17"
+    ],
+    "quizId": "king-k11-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "king-k11-1",
+        "conceptId": "marketing-attribution",
+        "prompt": "Wat toont een geregistreerde laatste klik?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een bewezen oorzaak van de aankoop."
+          },
+          {
+            "id": "b",
+            "text": "De herkomst volgens de gebruikte registratieregel."
+          },
+          {
+            "id": "c",
+            "text": "Dat alle eerdere contacten waardeloos waren."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B houdt het label beperkt. A en C trekken oorzakelijke conclusies zonder onderbouwing.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k11-2",
+        "conceptId": "marketing-attribution",
+        "prompt": "Een extra klant bij 50 bezoekers verschijnt na een tekstwijziging. Wat concludeer je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De tekst zal ieder maandresultaat verdubbelen."
+          },
+          {
+            "id": "b",
+            "text": "Het kanaal is gegarandeerd winstgevend."
+          },
+          {
+            "id": "c",
+            "text": "Er is een klein verschil; bezoekersmix, toeval en andere invloeden blijven mogelijke verklaringen."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C benoemt het beperkte bewijs. A voorspelt te veel; B negeert kosten en oorzaak.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k11-3",
+        "conceptId": "marketing-attribution",
+        "prompt": "Waarom leg je het observatievenster vooraf vast?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Om vergelijkbaarheid en interpretatie te bewaren in plaats van achteraf een gunstige periode te kiezen."
+          },
+          {
+            "id": "b",
+            "text": "Om te garanderen dat elke bezoeker koopt."
+          },
+          {
+            "id": "c",
+            "text": "Om onbekende herkomst automatisch aan advertenties toe te kennen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A ondersteunt eerlijke vergelijking. B en C volgen niet uit een tijdvenster.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een geregistreerde herkomst van oorzaak onderscheiden",
+    "review": [
+      [
+        "De laatste klik is direct. Bewijst dat dat eerdere contacten geen rol hadden?",
+        [
+          "Nee, het label beschrijft één registratieregel.",
+          "Ja, de laatste registratie is de volledige oorzaak."
+        ],
+        "a",
+        "Een attributieregel bevat niet vanzelf de hele route of een tegenfeitelijke vergelijking."
+      ],
+      [
+        "Conversie gaat van 2% naar 4%. Is dat twee procentpunten?",
+        [
+          "Ja; relatieve verdubbeling en absoluut verschil zijn verschillende beschrijvingen.",
+          "Nee, elk verschil is automatisch honderd procentpunten."
+        ],
+        "a",
+        "4 minus 2 is 2 procentpunten. Relatief is het 100% hoger, zonder dat causaliteit is bewezen."
+      ]
+    ]
+  },
+  {
+    "id": "king-k12",
+    "moduleId": "king-w08",
+    "title": "Een experiment plannen en beoordelen",
+    "status": "published",
+    "contentPath": "curriculum/king-k12.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een vooraf beslisbaar experiment bewaren",
+      "Een uitkomst met onzekerheid naar een vervolgkeuze vertalen"
+    ],
+    "concepts": [
+      "marketing-experiment"
+    ],
+    "prerequisiteIds": [
+      "king-k11"
+    ],
+    "sourceIds": [
+      "S17"
+    ],
+    "quizId": "king-k12-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "king-k12-1",
+        "conceptId": "marketing-experiment",
+        "prompt": "Wat hoort vóór uitvoering in het experimentplan?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen een optimistische omzetdoelstelling."
+          },
+          {
+            "id": "b",
+            "text": "Doelgroep, hypothese, primaire maatstaf, periode, aantallen, middelen, beslisregel en verstoringen."
+          },
+          {
+            "id": "c",
+            "text": "Een willekeurige winnaar kiezen."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B maakt uitvoering en besluit controleerbaar. A is onvoldoende; C vervangt onderzoek.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k12-2",
+        "conceptId": "marketing-experiment",
+        "prompt": "Drie uitgenodigd, twee bekeken, één begrijpt. Wat is de gekozen begripmaatstaf?",
+        "options": [
+          {
+            "id": "a",
+            "text": "1/3 zonder verdere uitleg."
+          },
+          {
+            "id": "b",
+            "text": "2/3 omdat twee mensen keken."
+          },
+          {
+            "id": "c",
+            "text": "1/2 onder wie het voorbeeld zag; bereik is apart 2/3."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C houdt de twee noemers uit elkaar. A gebruikt een andere populatie; B meet bereik in plaats van begrip.",
+        "difficulty": 2
+      },
+      {
+        "id": "king-k12-3",
+        "conceptId": "marketing-experiment",
+        "prompt": "Het vooraf gekozen criterium wordt niet gehaald. Wat past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De uitkomst bewaren en een gerichte aanpassing of stop onderbouwen."
+          },
+          {
+            "id": "b",
+            "text": "De maatstaf stil veranderen naar het hoogste getal."
+          },
+          {
+            "id": "c",
+            "text": "De fictieve cijfers als echte klantvraag publiceren."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A gebruikt bewijs voor een besluit. B herschrijft succes achteraf; C verandert oefening in marktclaim.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een vooraf beslisbaar experiment bewaren",
+    "review": [
+      [
+        "Drie mensen uitgenodigd, twee bekeken, één begrijpt. Wat is de begripratio onder kijkers?",
+        [
+          "1/2, met de kleine en geselecteerde groep expliciet vermeld.",
+          "2/3, want twee is meer dan één."
+        ],
+        "a",
+        "De maatstaf gebruikt wie werkelijk keek als noemer; bereik is een andere ratio."
+      ],
+      [
+        "Je vindt na de test een nieuwe interessante vraag. Hoe leg je die vast?",
+        [
+          "Als vooraf bewezen doel.",
+          "Als vervolgonderzoek naast de oorspronkelijke hypothese en uitkomst."
+        ],
+        "b",
+        "Een nieuwe vraag is waardevol, maar herschrijft het eerdere plan niet."
+      ]
+    ]
+  }
+]

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getLesson } from "@/lib/content/lesson";
-import { publishedLessons } from "@/lib/content/registry";
+import { registry, publishedLessons } from "@/lib/content/registry";
 import { Markdown } from "@/components/markdown";
 import { Quiz, ReadAction, Reflection } from "@/components/lesson-interactions";
 import { Icon } from "@/components/icon";
@@ -18,7 +18,7 @@ export async function generateMetadata({
   const { lessonId } = await params;
   return {
     title:
-      publishedLessons().find((l) => l.id === lessonId)?.title ?? "Salesles",
+      publishedLessons().find((l) => l.id === lessonId)?.title ?? "Academyles",
   };
 }
 
@@ -30,13 +30,21 @@ export default async function LessonPage({
   const { lessonId } = await params;
   if (!publishedLessons().some((lesson) => lesson.id === lessonId)) notFound();
   const lesson = getLesson(lessonId);
-  const list = publishedLessons();
+  const learningModule = registry.modules.find(
+    (m) => m.id === lesson.moduleId,
+  )!;
+  const academy = registry.academies.find(
+    (a) => a.id === learningModule.academyId,
+  )!;
+  const list = publishedLessons().filter((l) =>
+    academy.moduleIds.includes(l.moduleId),
+  );
   const index = list.findIndex((l) => l.id === lessonId);
   const next = list[index + 1];
   return (
     <div className="page-content lesson-page">
-      <Link className="breadcrumb" href="/academies/queen/">
-        Queen Academy · Sales
+      <Link className="breadcrumb" href={`/academies/${academy.id}/`}>
+        {academy.title} Academy · {academy.skill}
       </Link>
       <header className="lesson-header">
         <h1>{lesson.title}</h1>
@@ -47,7 +55,7 @@ export default async function LessonPage({
             {lesson.durationMinutes} minuten theorie
           </span>
           <span>
-            Les {index + 1} · Week {Math.floor(index / 3) + 1}
+            Les {index + 1} · Week {learningModule.weekNumber}
           </span>
           <span>Eigen les · {lesson.sourceIds.join(", ")}</span>
         </div>
@@ -102,16 +110,22 @@ export default async function LessonPage({
       </section>
       <div className="lesson-footer">
         <Link href="/sources/">Bronnen en grenzen</Link>
-        <Link href="/worksheets/">Werkbladen</Link>
+        <Link
+          href={academy.id === "king" ? "/labs/marketing/" : "/worksheets/"}
+        >
+          Werkbladen
+        </Link>
         {index > 0 && (
           <Link href={`/learn/${list[index - 1].id}/`}>Vorige les</Link>
         )}
         <Link href="/ventures/">Bewijs bij je weekmissie</Link>
         <Link
-          href={next ? `/learn/${next.id}/` : "/exam/queen/"}
+          href={next ? `/learn/${next.id}/` : `/exam/${academy.id}/`}
           className="button button-primary"
         >
-          {next ? `Volgende les: ${next.title}` : "Naar het Queen-examen"}
+          {next
+            ? `Volgende les: ${next.title}`
+            : `Naar het ${academy.title}-examen`}
         </Link>
       </div>
     </div>
