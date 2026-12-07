@@ -1,0 +1,187 @@
+[
+  {
+    "id": "emperor-w09",
+    "academyId": "emperor",
+    "weekNumber": 9,
+    "title": "Probleemonderzoek",
+    "status": "published",
+    "outcomes": [
+      "Een probleemhypothese formuleren",
+      "Gedrag en alternatieven onderzoeken",
+      "Een interviewpatroon kritisch beoordelen"
+    ],
+    "lessonIds": [
+      "emperor-e01",
+      "emperor-e02",
+      "emperor-e03"
+    ],
+    "missionId": "emperor-w09-mission",
+    "caseStudy": {
+      "title": "Werkbank zoekt een probleem",
+      "context": "Fictieve case. Een vrijwilliger belt bij een overdracht een collega en vindt daarna een foto. Twee geselecteerde gesprekken noemen verwarring; een derde vindt de papieren kaart voldoende. Tijden en frequentie zijn niet gemeten.",
+      "questions": [
+        "Wat is waarneming en wat hypothese?",
+        "Welke sterkte heeft het alternatief?",
+        "Hoe kan de selectie het patroon verklaren?"
+      ],
+      "reasoning": "Het bellen bewijst geen verspilling. De reden kan een noodzakelijke controle zijn. Het tegenvoorbeeld kan een andere context of routine tonen. Een volgende observatie is informatiever dan een marktpercentage uit drie verhalen."
+    },
+    "mission": {
+      "title": "Een probleemkaart met observaties",
+      "instructions": "Maak een probleemkaart met drie concrete observaties als aanpasbaar richtdoel. Observatie: recente gebeurtenissen, bron en wat goed werkt. Interpretatie: patroon, selectie en alternatieve verklaringen. Volgende stap: een gerichte vraag die het probleem kan tegenspreken. Zonder echte toegang: duidelijk fictief rollenspel. Een doel of plan telt niet als uitgevoerde proef; oefening blijft gemarkeerd.",
+      "rubric": [
+        "Probleem is los van oplossing beschreven",
+        "Bron, selectie en tegenvoorbeeld zijn zichtbaar",
+        "Een relevante volgende toets of stop is onderbouwd"
+      ]
+    }
+  },
+  {
+    "id": "emperor-w10",
+    "academyId": "emperor",
+    "weekNumber": 10,
+    "title": "Waarde en doelgroepfit",
+    "status": "published",
+    "outcomes": [
+      "Een taak en gewenste uitkomst beschrijven",
+      "Kosten van verandering onderzoeken",
+      "Een waardepropositie afbakenen"
+    ],
+    "lessonIds": [
+      "emperor-e04",
+      "emperor-e05",
+      "emperor-e06"
+    ],
+    "missionId": "emperor-w10-mission",
+    "caseStudy": {
+      "title": "Werkbank weegt verandering",
+      "context": "Fictieve case. Een kaart belooft mogelijk tien minuten minder zoekwerk per week. Invoer vraagt naar schatting twee uur en onderhoud vijftien minuten per week. Een gedeelde telefoon is de normale gebruikscontext; een demo werkte alleen op een groot scherm.",
+      "questions": [
+        "Welke taak moet slagen?",
+        "Wat blijft na nieuwe werklast over?",
+        "Wanneer past een dienst of kleine papieren aanpassing?"
+      ],
+      "reasoning": "De tijdclaim is niet onderbouwd als nieuw onderhoud groter is. Kwaliteit kan een aparte waarde zijn maar vraagt eigen toets. De echte context en overstaplast zijn relevant; een begeleide dienst bewijst geen zelfstandig softwaregebruik."
+    },
+    "mission": {
+      "title": "Doelgroep en prioriteitsprobleem kiezen",
+      "instructions": "Kies één doelgroep en taak voor dezelfde focusventure. Observatie: huidig alternatief en veranderlast. Interpretatie: waarde, randvoorwaarden en wat buiten scope valt. Volgende stap: beperkte propositie of dienstvorm onderzoeken. Richtdoel één keuze; pas inzet en aantal gesprekken aan. Een doel of plan telt niet als uitgevoerde proef; oefening blijft gemarkeerd.",
+      "rubric": [
+        "Taak en gewenste uitkomst zijn concreet",
+        "Huidig alternatief en overstaplast zijn eerlijk afgewogen",
+        "Levering, grens en open risico zijn expliciet"
+      ]
+    }
+  },
+  {
+    "id": "emperor-w11",
+    "academyId": "emperor",
+    "weekNumber": 11,
+    "title": "Experimenten en MVP",
+    "status": "published",
+    "outcomes": [
+      "De riskantste aanname kiezen",
+      "Een minimale proef ontwerpen",
+      "Vooraf besliscriteria bepalen"
+    ],
+    "lessonIds": [
+      "emperor-e07",
+      "emperor-e08",
+      "emperor-e09"
+    ],
+    "missionId": "emperor-w11-mission",
+    "caseStudy": {
+      "title": "Werkbank bewaart een proef",
+      "context": "Fictieve case. Drie passende oefenpersonen lezen een fictieve kaart zonder hints. De vooraf gekozen leervuistregel vraagt minstens twee correcte uitvoeringen van twee velden. Bij onveilige of gevoelige invoer stopt de proef. Er zijn nog geen reacties.",
+      "questions": [
+        "Welke aanname wordt werkelijk getest?",
+        "Wat ondersteunt deze kleine proef niet?",
+        "Hoe leg je een latere criteriumwijziging vast?"
+      ],
+      "reasoning": "Dit is een begrensde begripstoets, geen betaling of fitmeting. Eerst criteria bewaren. Latere wijzigingen krijgen datum en reden; resultaten blijven gekoppeld aan hun gekozen eerdere planversie."
+    },
+    "mission": {
+      "title": "Proefplan met vooraf gekozen criteria",
+      "instructions": "Bewaar één aanname en een minimale proef. Observatie: bekende feiten en open punten. Interpretatie: belang, bewijs en gekozen test. Volgende stap: populatie, handeling, periode, uitkomst, minimum bewijs, stopcriteria, ethische grenzen en alternatieve verklaringen vóór resultaten vastleggen. Wijzigingen vragen datum en reden. Een doel of plan telt niet als uitgevoerde proef; oefening blijft gemarkeerd.",
+      "rubric": [
+        "Een relevante aanname stuurt de kleine proef",
+        "Criteria en grenzen staan vóór resultaat in een bewaarde versie",
+        "Herzieningen laten eerdere versies intact"
+      ]
+    }
+  },
+  {
+    "id": "emperor-w12",
+    "academyId": "emperor",
+    "weekNumber": 12,
+    "title": "Pricing en betalingsbereidheid",
+    "status": "published",
+    "outcomes": [
+      "Prijs en waarde onderscheiden",
+      "Prijsopties economisch vergelijken",
+      "Interesse van betalingsgedrag scheiden"
+    ],
+    "lessonIds": [
+      "emperor-e10",
+      "emperor-e11",
+      "emperor-e12"
+    ],
+    "missionId": "emperor-w12-mission",
+    "caseStudy": {
+      "title": "Werkbank onderzoekt de ruil",
+      "context": "Fictieve case. Een kaart kost fictief 12 euro met 2 euro directe kosten; begeleiding 40 euro met 10 euro directe kosten en één uur inzet. Veel mensen reageren sympathiek. Een betaling, als die plaatsvindt, kan alleen voor begeleiding gelden.",
+      "questions": [
+        "Welke kosten ontbreken?",
+        "Wie gebruikt en wie beslist over betalen?",
+        "Wat bewijst een compliment of eerste betaling niet?"
+      ],
+      "reasoning": "De eenvoudige bijdragen zijn 10 en 30 euro vóór ontbrekende kosten en tijd. Geen optimale prijs volgt uit deze som. Gebruik, betalen en terugkeer zijn aparte signalen. De dienst kan een andere toepassing zijn dan zelfstandige software."
+    },
+    "mission": {
+      "title": "Een prijsproef voorbereiden",
+      "instructions": "Vergelijk drie prijsopties met waarde, levering, directe kosten, uren en alternatieven. Observatie: echte of fictieve signalen precies benoemen. Interpretatie: onbekende kosten en verschil tussen interesse en betaling. Volgende stap: een afgebakende prijsproef voorbereiden of stoppen. Geen echte betaling nodig of gestart. Een doel of plan telt niet als uitgevoerde proef; oefening blijft gemarkeerd.",
+      "rubric": [
+        "Prijs en scope zijn zichtbaar samen beoordeeld",
+        "Kosten en onbekenden zijn niet stil ingevuld",
+        "De gekozen toets richt zich op werkelijk open betalings- of leveringsrisico"
+      ]
+    }
+  },
+  {
+    "id": "emperor-w13",
+    "academyId": "emperor",
+    "weekNumber": 13,
+    "title": "Gebruik, retentie en fit",
+    "status": "published",
+    "outcomes": [
+      "Activering en herhaalgebruik definiëren",
+      "Cohorten en kleine aantallen interpreteren",
+      "Een productbesluit onderbouwen"
+    ],
+    "lessonIds": [
+      "emperor-e13",
+      "emperor-e14",
+      "emperor-e15"
+    ],
+    "missionId": "emperor-w13-mission",
+    "caseStudy": {
+      "title": "Werkbank neemt een besluit",
+      "context": "Fictieve case. Een vast fictief cohort van vijf gebruikers heeft drie en daarna twee terugkeerders in gelijke volledige weken. Een begripstoets kan 3/3 of juist 1/3 geven tegen de bewaarde grens van 2/3. Alle resultaten zijn oefenmateriaal.",
+      "questions": [
+        "Welke noemer en periode gebruik je?",
+        "Wat blijft na 3/3 onbekend?",
+        "Wanneer zijn aanpassen of stoppen onderbouwd?"
+      ],
+      "reasoning": "Cohortratios zijn 60% en 40%, geen marktfitpercentage. Een gunstig begripssignaal kan een volgende gebruiksproef ondersteunen. Een ontkrachtende proef kan aanpassen of stoppen ondersteunen. Tegenbewijs, context en oorspronkelijke criteria blijven zichtbaar."
+    },
+    "mission": {
+      "title": "Validatiememo: doorgaan, aanpassen of stoppen",
+      "instructions": "Schrijf een memo tegen een eerder bewaarde proefversie. Observatie: uitgevoerd of plan, resultaat en onbekende gegevens. Interpretatie: tegenbewijs, alternatieve verklaringen en eventueel consistente cohortdata. Volgende stap: doorgaan, aanpassen of stoppen met grens. Geen data? Bewaar een plan of gemarkeerde fictieve proef. Een doel of plan telt niet als uitgevoerde proef; oefening blijft gemarkeerd.",
+      "rubric": [
+        "Resultaat verwijst naar de oorspronkelijke planversie",
+        "Tegenbewijs en resterende onzekerheid zijn expliciet",
+        "Elke mogelijke uitkomst wordt met een concrete vervolgstap afgewogen"
+      ]
+    }
+  }
+]

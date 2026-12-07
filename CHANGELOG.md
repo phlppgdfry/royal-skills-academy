@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.0 — MP05 Emperor Product — 7 december 2026
+
+- Vijftien originele productlessen, 45 lesvragen, vijf cases/missies en een nieuw examen op dezelfde leerengine.
+- Product Lab met probleem, aannames, proefplan, prijsopties, retentie en validatiebesluit.
+- Vooraf bewaarde criteria, redenplicht bij wijziging en blijvende verwijzing naar de oorspronkelijke planversie. Plan, fictieve uitkomst en echte zelfrapportage blijven onderscheiden.
+- Transparante prioriteit, begrensde prijs-/cohortmodellen en expliciete bewijs-overdracht; geen extra lab-XP of automatisch ventureproduct.
+- 50 tests, inhoudsvalidatie, build en browsercontrole met beide oefenuitkomsten, mobile/keyboard en identiek backup/herstel.
+
 ## 0.4.0 — MP04 King Marketing — 6 december 2026
 
 - Twaalf originele marketinglessen, 36 lesvragen, vier cases/missies en een examen met tien nieuwe vragen en marketingrubric.

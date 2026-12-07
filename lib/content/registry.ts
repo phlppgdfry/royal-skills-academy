@@ -6,6 +6,9 @@ import {
   questions,
   sourceLinks,
 } from "./catalog";
+import emperorLessons from "../../curriculum/emperor-data.json";
+import emperorModules from "../../curriculum/emperor-modules.json";
+import emperorExam from "../../curriculum/emperor-exam.json";
 import kingLessons from "../../curriculum/king-data.json";
 import kingModules from "../../curriculum/king-modules.json";
 import kingExam from "../../curriculum/king-exam.json";
@@ -534,6 +537,92 @@ registry.sources.push(
       "Officiële gids gecontroleerd, geen implementatieaudit of rankingtest. Platformdetails vóór live uitvoering opnieuw controleren; hier wordt geen website gepubliceerd.",
   },
 );
+
+const emperorAcademy = registry.academies.find((a) => a.id === "emperor")!;
+emperorAcademy.status = "published";
+emperorAcademy.moduleIds = emperorModules.map((m) => m.id);
+emperorAcademy.sourceIds = ["S19"];
+registry.modules = [
+  ...registry.modules.filter((m) => m.academyId !== "emperor"),
+  ...emperorModules.map((m) => ({
+    id: m.id,
+    academyId: m.academyId,
+    weekNumber: m.weekNumber,
+    title: m.title,
+    status: "published" as const,
+    outcomes: m.outcomes,
+    lessonIds: m.lessonIds,
+    missionId: m.missionId,
+    caseStudy: m.caseStudy,
+  })),
+];
+for (const m of registry.modules)
+  if (m.status === "published") m.weekNumber = Number(m.id.slice(-2));
+for (const l of emperorLessons) {
+  registry.lessons.push({
+    id: l.id,
+    moduleId: l.moduleId,
+    title: l.title,
+    status: "published",
+    contentPath: l.contentPath,
+    durationMinutes: l.durationMinutes,
+    objectives: l.objectives,
+    concepts: l.concepts,
+    prerequisiteIds: l.prerequisiteIds,
+    sourceIds: l.sourceIds,
+    quizId: l.quizId,
+    scenarioId: l.scenarioId,
+  });
+  const conceptId = l.concepts[0];
+  const reviews = l.review.map(([prompt, options, answer, rationale], i) => ({
+    id: `${conceptId}-review-${i + 1}`,
+    conceptId,
+    prompt: prompt as string,
+    options: (options as string[]).map((text, j) => ({
+      id: String.fromCharCode(97 + j),
+      text,
+    })),
+    correctOptionId: answer as string,
+    rationale: rationale as string,
+    difficulty: 2,
+  }));
+  registry.questions.push(...l.questions, ...reviews);
+  registry.concepts.push({
+    id: conceptId,
+    title: l.conceptTitle,
+    lessonId: l.id,
+    sourceIds: l.sourceIds,
+    reviewQuestionIds: reviews.map((q) => q.id),
+  });
+  registry.quizzes.push({
+    id: l.quizId,
+    lessonId: l.id,
+    contentVersion: 1,
+    questionIds: l.questions.map((q) => q.id),
+  });
+}
+registry.missions.push(
+  ...emperorModules.map((m) => ({
+    ...m.mission,
+    id: m.missionId,
+    moduleId: m.id,
+    status: "published" as const,
+    ventureRequired: true,
+  })),
+);
+const { questions: emperorExamQuestions, ...emperorExamEntry } = emperorExam;
+registry.exams.push({ ...emperorExamEntry, status: "published" });
+registry.questions.push(...emperorExamQuestions);
+registry.sources.push({
+  id: "S19",
+  title: "Strategyzer — Formulating Strong Hypotheses",
+  url: "https://www.strategyzer.com/library/mastering-business-testing-formulating-strong-hypotheses",
+  checkedAt: "2026-12-06",
+  supportedClaim:
+    "Producthypothesen moeten concreet toetsbaar zijn; belang en risico helpen een te onderzoeken aanname kiezen.",
+  limitation:
+    "Primaire praktijkreferentie, rechtstreeks gecontroleerd. De Academy gebruikt eigen cases, schalen, beslisregels en werkbladen; geen effectgarantie of overgenomen cursus. Retentie- en prijsberekeningen zijn expliciete eigen oefenmodellen.",
+});
 
 export const publishedLessons = () =>
   registry.lessons.filter((lesson) => lesson.status === "published");

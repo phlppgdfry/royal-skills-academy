@@ -1,3 +1,5 @@
+import { parseProductNote, validProductNote } from "../product/drafts";
+import { productHistoryErrors } from "../product/history";
 import { z } from "zod";
 import { validateMarketingNote, parseMarketingNote } from "../marketing/drafts";
 import { validScenarioPath } from "../content/scenario";
@@ -211,6 +213,15 @@ export const eventSchema = z
         message:
           "Het marketingwerkblad is ongeldig of hoort bij een andere context.",
       });
+    if (
+      event.type === "reflection-saved" &&
+      event.entityId.startsWith("product-lab:") &&
+      !validProductNote(event.entityId, event.payload.text)
+    )
+      ctx.addIssue({
+        code: "custom",
+        message: "Ongeldig gestructureerd productwerkblad.",
+      });
     if (event.type === "review-answered") {
       const concept = registry.concepts.find((c) => c.id === event.entityId);
       if (concept) {
@@ -262,6 +273,11 @@ const noteSchema = z
         code: "custom",
         message: "Ongeldig gestructureerd marketingwerkblad.",
       });
+    if (
+      note.entityId.startsWith("product-lab:") &&
+      !validProductNote(note.entityId, note.text)
+    )
+      ctx.addIssue({ code: "custom", message: "Ongeldig productwerkblad." });
   });
 export const ventureSchema = z
   .object({
@@ -323,6 +339,35 @@ export const progressSchema = z
           code: "custom",
           message: "Venture van het marketingwerkblad ontbreekt.",
         });
+    for (const message of productHistoryErrors(data.events))
+      ctx.addIssue({ code: "custom", message });
+    for (const note of data.notes)
+      if (
+        note.entityId.startsWith("product-lab:") &&
+        validProductNote(note.entityId, note.text)
+      ) {
+        const draft = parseProductNote(note.text);
+        if (!data.ventures.some((v) => v.id === draft.ventureId))
+          ctx.addIssue({
+            code: "custom",
+            message: "Venture van het productwerkblad ontbreekt.",
+          });
+        const latest = data.events
+          .filter(
+            (e) =>
+              e.type === "reflection-saved" && e.entityId === note.entityId,
+          )
+          .at(-1);
+        if (
+          !latest ||
+          latest.type !== "reflection-saved" ||
+          latest.payload.text !== note.text
+        )
+          ctx.addIssue({
+            code: "custom",
+            message: "Productnotitie en versiehistoriek komen niet overeen.",
+          });
+      }
     for (const event of data.events) {
       if (event.type === "evidence-submitted") {
         const record = data.evidence.find(
@@ -416,7 +461,10 @@ export function orphanedIds(progress: Progress) {
           .map((e) => e.entityId),
         ...progress.evidence.map((e) => e.missionId),
       ].filter(
-        (value) => !known.has(value) && !value.startsWith("marketing-lab:"),
+        (value) =>
+          !known.has(value) &&
+          !value.startsWith("marketing-lab:") &&
+          !value.startsWith("product-lab:"),
       ),
     ),
   ];

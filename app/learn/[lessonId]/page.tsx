@@ -111,7 +111,13 @@ export default async function LessonPage({
       <div className="lesson-footer">
         <Link href="/sources/">Bronnen en grenzen</Link>
         <Link
-          href={academy.id === "king" ? "/labs/marketing/" : "/worksheets/"}
+          href={
+            academy.id === "king"
+              ? "/labs/marketing/"
+              : academy.id === "emperor"
+                ? "/labs/product/"
+                : "/worksheets/"
+          }
         >
           Werkbladen
         </Link>

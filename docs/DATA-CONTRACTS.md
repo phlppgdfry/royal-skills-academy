@@ -61,3 +61,7 @@ Controleer unieke IDs, verwijzingen, bestaande bestanden, niet-lege doelen, lega
 ## MP04-notitievariant
 
 King-labwerk gebruikt de bestaande reflection-saved/notes-structuur met gereserveerde marketing-lab-IDs en strikt gevalideerde JSON-tekst. Geen nieuw eventtype of verplicht documentveld. Zie [structuur en compatibiliteit](MP04-STORAGE.md). Examenpraktijk gebruikt voor Queen en King dezelfde optionele practical-payload uit MP03, met verschillende geregistreerde case- en rubric-ID's.
+
+## MP05-notitievariant
+
+Product Lab gebruikt product-lab-IDs en strikt getypeerde JSON in bestaande reflection-events/notes. Criteriumwijzigingen vragen een reden, resultaatbesluiten verwijzen naar een eerdere volledige planversie van dezelfde venture. Actuele notitie en laatste event moeten overeenkomen. Geen nieuw eventtype of verplicht top-levelveld; zie [structuur en historie](MP05-STORAGE.md).

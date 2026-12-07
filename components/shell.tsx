@@ -13,6 +13,7 @@ const links = [
   { href: "/progress/", label: "Voortgang", icon: "chart" },
   { href: "/review/", label: "Herhalen", icon: "clock" },
   { href: "/labs/marketing/", label: "Marketing Lab", icon: "chart" },
+  { href: "/labs/product/", label: "Product Lab", icon: "compass" },
   { href: "/ventures/", label: "Venturelogboek", icon: "compass" },
   { href: "/sources/", label: "Bronnen", icon: "sources" },
   { href: "/settings/", label: "Instellingen", icon: "settings" },

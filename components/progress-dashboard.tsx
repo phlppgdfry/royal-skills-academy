@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { productNotes } from "@/lib/product/drafts";
 import { getMarketingNotes } from "@/lib/marketing/drafts";
 import { examResult, type ExamEvent } from "@/lib/progress/exam";
 import { useState } from "react";
@@ -80,6 +81,20 @@ export function ProgressDashboard() {
         </p>
         <Link className="text-link" href="/labs/marketing/">
           Naar positionering en experimentplan
+        </Link>
+      </section>
+      <section className="module-panel">
+        <h2>Product Lab</h2>
+        <p>
+          {
+            productNotes(progress.notes, progress.profile.activeVentureId ?? "")
+              .length
+          }{" "}
+          werkbladen voor je focusventure. Bewaarde criteria, resultaten en
+          besluiten blijven afzonderlijk; een ingevuld plan is niet uitgevoerd.
+        </p>
+        <Link className="text-link" href="/labs/product/">
+          Naar aannames, proefplan en versielog
         </Link>
       </section>
       <div className="section-heading">

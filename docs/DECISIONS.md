@@ -55,3 +55,12 @@ Standaardkeuzes: lokale persoonlijke versie, Nederlandse UI, Reviewell als aanpa
 - Funnelberekeningen vereisen zichtbare definities en gelijke perioden in een genest cohort. Onbekend blijft null; noemer nul is niet-berekenbaar. Geen attributie, voorspelling of statistische toets.
 - Dezelfde examencomponent en resultaatlogica ondersteunen nu Queen en King met eigen content/rubric. Lesnavigatie blijft binnen de academy en eindigt bij het bijbehorende examen. Beschikbare routes blijven vrij toegankelijk.
 - Geen publicatie, mail, advertentie, prospectscraping of tracking toegevoegd. Een concreet fictief experiment is bewaarbaar in het lab en beschreven in examples/marketing-experiment.md.
+
+## MP05 — Emperor en Product Lab
+
+- Vijftien lessen volgen weken 9–13, met vijf missies, cases en één examen op dezelfde registry/engine. Geen nieuw ventureproduct bouwen in deze fase.
+- Productwerk gebruikt bestaande v1-notities en reflection-events met een strikt eigen type. De zesde tab Retentie vult de vijf gevraagde productwerkbladen aan voor de expliciete cohortopdracht.
+- Bij een criteriumwijziging: nieuwe versie, datum en reden. Besluiten verwijzen naar een specifiek eerder volledig plan; oude resultaten veranderen niet mee. Het lokale zelfrapportagelog is geen onafhankelijk auditbewijs.
+- Niet-uitgevoerd blijft plan. Gunstige en ontkrachtende voorbeeldresultaten zijn expliciet alternatieve fictieve scenario's. Doorgaan, aanpassen en stoppen zijn gelijkwaardig en leveren geen extra lab-XP op.
+- Aannameprioriteit is een transparante eigen formule; prijsmodel geeft alleen bekende bijdrage vóór overige kosten; retentie gebruikt vaste cohorten en volledige gelijke vensters. Geen automatisch optimale prijs of fitpercentage.
+- Geen klantdata opgehaald, campagne gestart of betaling aangevraagd. Oude Queen/King-voortgang blijft behouden. Werkelijke probleemhinder, toegang, betalingscontext en herhaald nut blijven onderzoeksvragen.

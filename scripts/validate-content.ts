@@ -28,25 +28,25 @@ for (const entry of publishedLessons()) {
       `${entry.id}: broncontrole ontbreekt.`,
     );
 }
-for (const academyId of ["queen", "king"]) {
+for (const academyId of ["queen", "king", "emperor"]) {
   const entries = publishedLessons().filter((l) =>
     registry.modules.some(
       (m) => m.id === l.moduleId && m.academyId === academyId,
     ),
   );
-  assert.equal(entries.length, 12);
+  assert.equal(entries.length, academyId === "emperor" ? 15 : 12);
   assert.equal(
     new Set(
       entries.flatMap(
         (l) => registry.quizzes.find((q) => q.id === l.quizId)!.questionIds,
       ),
     ).size,
-    36,
+    academyId === "emperor" ? 45 : 36,
   );
   const modules = registry.modules.filter(
     (m) => m.academyId === academyId && m.status === "published",
   );
-  assert.equal(modules.length, 4);
+  assert.equal(modules.length, academyId === "emperor" ? 5 : 4);
   for (const learningModule of modules) {
     assert.ok(learningModule.weekNumber);
     assert.equal(
@@ -80,5 +80,5 @@ assert.equal(
   4,
 );
 console.log(
-  `Content geldig: Queen en King elk 12 lessen, 36 lesvragen, 4 modules/cases/missies, 1 examen met 10 nieuwe vragen; ${registry.concepts.length} concepten. Andere academies blijven gepland.`,
+  `Content geldig: Queen/King elk 12 lessen; Emperor 15 lessen, 45 lesvragen en 5 modules/cases/missies. Elk 1 examen met 10 nieuwe vragen; ${registry.concepts.length} concepten. Andere academies blijven gepland.`,
 );

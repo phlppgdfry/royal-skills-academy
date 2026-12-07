@@ -1,5 +1,12 @@
 "use client";
 
+import {
+  productNotes,
+  parseProductNote,
+  productSummary,
+  productSheets,
+} from "@/lib/product/drafts";
+import { productHistory } from "@/lib/product/history";
 import { useState, useRef, type FormEvent } from "react";
 import {
   getMarketingNotes,
@@ -150,6 +157,10 @@ function EvidenceForm({ venture }: { venture: Venture }) {
   const observationRef = useRef<HTMLTextAreaElement>(null);
   const { progress } = useProgress();
   const labNotes = getMarketingNotes(progress.notes, venture.id);
+  const productLabNotes = productNotes(progress.notes, venture.id);
+  const productPlans = productHistory(progress.events, venture.id).filter(
+    (h) => h.draft.worksheet === "experiment",
+  );
   const [missionId, setMissionId] = useState(publishedMissions()[0].id);
   const mission = publishedMissions().find((m) => m.id === missionId)!;
   const { store, status } = useProgress();
@@ -255,6 +266,43 @@ function EvidenceForm({ venture }: { venture: Venture }) {
                 Gebruik{" "}
                 {sheets
                   .find((s) => s.id === parseMarketingNote(n.text).worksheet)!
+                  .title.toLowerCase()}{" "}
+                als observatie
+              </button>
+            ))}
+          </div>
+        )}
+        {productLabNotes.length > 0 && (
+          <div className="note-box">
+            <p>
+              Neem één bewaard productwerkblad over. Dit vervangt alleen de open
+              observatietekst. Kies zelf missie en soort bewijs; een plan is
+              geen uitgevoerde proef.
+            </p>
+            {productLabNotes.map((n) => (
+              <button
+                type="button"
+                className="button button-secondary"
+                key={n.id}
+                onClick={() => {
+                  const draft = parseProductNote(n.text);
+                  const ref =
+                    draft.worksheet === "decision"
+                      ? productPlans.find(
+                          (h) => h.eventId === draft.experimentEventId,
+                        )
+                      : undefined;
+                  const label = ref
+                    ? `Proefversie ${productPlans.indexOf(ref) + 1} · ${ref.occurredAt.slice(0, 16).replace("T", " ")} UTC`
+                    : undefined;
+                  if (observationRef.current)
+                    observationRef.current.value = productSummary(draft, label);
+                  setMessage("");
+                }}
+              >
+                Gebruik{" "}
+                {productSheets
+                  .find((s) => s.id === parseProductNote(n.text).worksheet)!
                   .title.toLowerCase()}{" "}
                 als observatie
               </button>

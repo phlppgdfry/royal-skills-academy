@@ -2,9 +2,9 @@
 
 **Aanbeveling:** bouw eerst één complete leercyclus. Daarna uitbreiden op basis van gebruik.
 
-## MP01–MP04 zijn beschikbaar
+## MP01–MP05 zijn beschikbaar
 
-Start lokaal met `npm run build` en daarna `npm start` (eenmalig `npm ci` bij een nieuwe checkout). Open `http://127.0.0.1:3017`. Volg Q01, quiz en scenario en download daarna je eerste backup via Instellingen. Gebruik Queen nu twee weken; MP05 is de volgende geplande bouwstap; de oorspronkelijke MP01-startopdracht hieronder blijft bewaard als referentie.
+Start lokaal met `npm run build` en daarna `npm start` (eenmalig `npm ci` bij een nieuwe checkout). Open `http://127.0.0.1:3017`. Volg Q01, quiz en scenario en download daarna je eerste backup via Instellingen. Gebruik Queen nu twee weken; MP06 is de volgende geplande bouwstap; de oorspronkelijke MP01-startopdracht hieronder blijft bewaard als referentie.
 
 ## Vandaag, ook zonder website
 
@@ -45,3 +45,5 @@ Persoonlijke gegevens komen later in browseropslag of een afzonderlijke privéma
 De plannen en criteria liggen vast genoeg om te bouwen. Het betekent niet dat de cursus volledig geschreven is, de markt is gevalideerd of de website al werkt.
 
 King Marketing en het Marketing Lab zijn beschikbaar via het Academy-overzicht en `/labs/marketing/`. Begin met één positioneringshypothese; plannen en fictieve oefening zijn geen uitgevoerde campagne.
+
+Emperor Product en het Product Lab zijn beschikbaar via het Academy-overzicht en `/labs/product/`. Begin met één probleemkaart en een belangrijke aanname; bewaar criteria vóór het resultaat. Een onderbouwde stop is een geldige uitkomst.

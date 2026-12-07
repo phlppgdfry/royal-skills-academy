@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "emperor-e01",
+    "moduleId": "emperor-w09",
+    "title": "Een probleemhypothese die kan falen",
+    "status": "published",
+    "contentPath": "curriculum/emperor-e01.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een probleem van je oplossing scheiden",
+      "Een onderzoekbare hypothese met context schrijven"
+    ],
+    "concepts": [
+      "product-problem"
+    ],
+    "prerequisiteIds": [
+      "king-k12"
+    ],
+    "sourceIds": [
+      "S19"
+    ],
+    "quizId": "emperor-e01-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "emperor-e01-1",
+        "conceptId": "product-problem",
+        "prompt": "Welke formulering onderzoekt een probleem?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Wij moeten een app met meldingen bouwen."
+          },
+          {
+            "id": "b",
+            "text": "Bij overdracht kan de overnemer de laatste stap mogelijk niet vinden."
+          },
+          {
+            "id": "c",
+            "text": "Onze techniek is vernieuwend."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B beschrijft context en hinder. A kiest een oplossing; C zegt niets over gebruikersgedrag.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e01-2",
+        "conceptId": "product-problem",
+        "prompt": "Eén vrijwilliger belde een collega. Wat volgt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dat telefoontje is een gerapporteerde gebeurtenis; reden en patroon zijn nog onbekend."
+          },
+          {
+            "id": "b",
+            "text": "Alle vrijwilligers verliezen dagelijks uren."
+          },
+          {
+            "id": "c",
+            "text": "Een betaald appabonnement is bewezen nodig."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A houdt de waarneming beperkt. B generaliseert; C veronderstelt koopvraag.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e01-3",
+        "conceptId": "product-problem",
+        "prompt": "Welke bevinding verzwakt de hypothese?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Je kunt snel programmeren."
+          },
+          {
+            "id": "b",
+            "text": "Een lezer vindt je idee sympathiek."
+          },
+          {
+            "id": "c",
+            "text": "Overnemers vinden de stap meestal direct op hun huidige kaart."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C spreekt de veronderstelde hinder tegen. A betreft techniek; B betreft een compliment.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een probleem van je oplossing scheiden",
+    "review": [
+      [
+        "Een ontbrekend dashboard is genoemd. Is dat al een probleemomschrijving?",
+        [
+          "Nee, vraag welke taak en gebeurtenis lastig zijn.",
+          "Ja, ieder ontbrekend scherm is productvraag."
+        ],
+        "a",
+        "Een functiegebrek is niet vanzelf een relevant probleem."
+      ],
+      [
+        "Wat maakt een hypothese onderzoekbaar?",
+        [
+          "Een formulering die alleen positieve antwoorden toelaat.",
+          "Een concrete situatie met mogelijk tegenbewijs."
+        ],
+        "b",
+        "Een hypothese moet door observaties kunnen worden verzwakt."
+      ]
+    ]
+  },
+  {
+    "id": "emperor-e02",
+    "moduleId": "emperor-w09",
+    "title": "Gedrag en bestaande alternatieven onderzoeken",
+    "status": "published",
+    "contentPath": "curriculum/emperor-e02.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Recent gedrag boven losse intenties onderzoeken",
+      "Sterke kanten van de huidige aanpak beschrijven"
+    ],
+    "concepts": [
+      "product-behavior"
+    ],
+    "prerequisiteIds": [
+      "emperor-e01"
+    ],
+    "sourceIds": [
+      "S19"
+    ],
+    "quizId": "emperor-e02-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "emperor-e02-1",
+        "conceptId": "product-behavior",
+        "prompt": "Welke vraag levert de beste reconstructie?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Hoe verliep de laatste overdracht toen de kaart ontbrak?"
+          },
+          {
+            "id": "b",
+            "text": "Wil je de modernste app?"
+          },
+          {
+            "id": "c",
+            "text": "Hoeveel functies moeten wij bouwen?"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A onderzoekt gedrag. B stuurt een voorkeur; C ontwerpt al een oplossing.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e02-2",
+        "conceptId": "product-behavior",
+        "prompt": "Waarom onderzoek je sterke kanten van papier?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Om innovatie altijd af te wijzen."
+          },
+          {
+            "id": "b",
+            "text": "Omdat gebruikers de voordelen en overgangslast meewegen."
+          },
+          {
+            "id": "c",
+            "text": "Om alle digitale gegevens als fout te noemen."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B beschrijft de echte ruil. A en C zijn ongegronde absolute keuzes.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e02-3",
+        "conceptId": "product-behavior",
+        "prompt": "Jo belde mogelijk voor zekerheid. Wat doe je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dat detail weglaten."
+          },
+          {
+            "id": "b",
+            "text": "Het bellen als bewezen verspilling opvoeren."
+          },
+          {
+            "id": "c",
+            "text": "De reden onderzoeken en een andere verklaring openhouden."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C toetst interpretatie. A selecteert bewijs; B trekt te snel een conclusie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Recent gedrag boven losse intenties onderzoeken",
+    "review": [
+      [
+        "Iemand zegt dat hij je idee zal gebruiken. Wat wil je aanvullend weten?",
+        [
+          "Hoe hij de relevante taak recent oploste.",
+          "Alleen welke kleur hij kiest."
+        ],
+        "a",
+        "Recent gedrag geeft context die een losse intentie niet geeft."
+      ],
+      [
+        "Een handmatige controle kost tijd. Is die daarom verspilling?",
+        [
+          "Ja, software moet elke controle schrappen.",
+          "Nee, onderzoek welke waarde of zekerheid ze levert."
+        ],
+        "b",
+        "Tijdsinzet kan noodzakelijk nut hebben."
+      ]
+    ]
+  },
+  {
+    "id": "emperor-e03",
+    "moduleId": "emperor-w09",
+    "title": "Een interviewpatroon kritisch beoordelen",
+    "status": "published",
+    "contentPath": "curriculum/emperor-e03.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een patroon van een geselecteerde steekproef onderscheiden",
+      "Tegenvoorbeelden zichtbaar in je conclusie houden"
+    ],
+    "concepts": [
+      "product-pattern"
+    ],
+    "prerequisiteIds": [
+      "emperor-e02"
+    ],
+    "sourceIds": [
+      "S19"
+    ],
+    "quizId": "emperor-e03-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "emperor-e03-1",
+        "conceptId": "product-pattern",
+        "prompt": "Welke conclusie past bij twee probleemverhalen uit drie geselecteerde gesprekken?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Twee concrete situaties verdienen verdere toetsing; marktdekking is onbekend."
+          },
+          {
+            "id": "b",
+            "text": "De markt heeft voor 67% bewezen behoefte."
+          },
+          {
+            "id": "c",
+            "text": "Betaling en retentie zijn nu bevestigd."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A blijft bij de gegevens. B suggereert representativiteit; C springt naar andere signalen.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e03-2",
+        "conceptId": "product-pattern",
+        "prompt": "De derde gebruiker heeft een goed werkende kaart. Wat onderzoek je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Waarom hij jouw idee niet begrijpt."
+          },
+          {
+            "id": "b",
+            "text": "Welke context en routine zijn situatie anders maken."
+          },
+          {
+            "id": "c",
+            "text": "Hoe je zijn antwoord uit de samenvatting houdt."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B gebruikt tegenbewijs. A en C beschermen alleen de voorkeursconclusie.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e03-3",
+        "conceptId": "product-pattern",
+        "prompt": "Een relevante doelgroep is onbereikbaar voor onderzoek. Wat betekent dat?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dat bereikbaarheid vanzelf oplost na bouwen."
+          },
+          {
+            "id": "b",
+            "text": "Dat je alvast toestemming mag aannemen."
+          },
+          {
+            "id": "c",
+            "text": "Dat toegang een open risico is en parkeren of een andere toepassing passend kan zijn."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C betrekt uitvoerbaarheid. A en B veronderstellen wat nog niet bestaat.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een patroon van een geselecteerde steekproef onderscheiden",
+    "review": [
+      [
+        "Drie bekenden zijn positief. Wat mag je concluderen?",
+        [
+          "De hele markt wil dit.",
+          "Er is een signaal in deze geselecteerde groep dat nader onderzoek kan helpen."
+        ],
+        "b",
+        "De selectie en omvang begrenzen de conclusie."
+      ],
+      [
+        "Een afwijkend gesprek ontstaat. Wat is een nuttige reactie?",
+        [
+          "Onderzoeken waarom de situatie verschilt.",
+          "Het zonder reden verwijderen uit het verslag."
+        ],
+        "a",
+        "Tegenvoorbeelden kunnen segment of verklaring verbeteren."
+      ]
+    ]
+  },
+  {
+    "id": "emperor-e04",
+    "moduleId": "emperor-w10",
+    "title": "De taak en gewenste uitkomst beschrijven",
+    "status": "published",
+    "contentPath": "curriculum/emperor-e04.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een gewenste uitkomst zonder vaste oplossing formuleren",
+      "Functionele en contextuele voorwaarden afwegen"
+    ],
+    "concepts": [
+      "product-job"
+    ],
+    "prerequisiteIds": [
+      "emperor-e03"
+    ],
+    "sourceIds": [
+      "S19"
+    ],
+    "quizId": "emperor-e04-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "emperor-e04-1",
+        "conceptId": "product-job",
+        "prompt": "Welke taakomschrijving laat oplossingsruimte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Iedereen moet ons dashboard gebruiken."
+          },
+          {
+            "id": "b",
+            "text": "Bij overdracht de laatste stap verantwoord kunnen terugvinden."
+          },
+          {
+            "id": "c",
+            "text": "We willen zeven AI-functies lanceren."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B beschrijft voortgang. A en C beginnen bij productvorm of output.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e04-2",
+        "conceptId": "product-job",
+        "prompt": "Een proef op een groot scherm slaagt. Wat blijft open?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Of dit ook in de echte gedeelde-telefooncontext werkt."
+          },
+          {
+            "id": "b",
+            "text": "Of er überhaupt een scherm bestond."
+          },
+          {
+            "id": "c",
+            "text": "Of de markt gegarandeerd zal betalen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A is een relevante transfergrens. B is al zichtbaar; C wordt door deze proef niet beantwoord.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e04-3",
+        "conceptId": "product-job",
+        "prompt": "Welke optie kan vóór een app waardevol zijn?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen een volledig platform."
+          },
+          {
+            "id": "b",
+            "text": "Geen onderzoek totdat alle functies af zijn."
+          },
+          {
+            "id": "c",
+            "text": "Een afgebakende dienst die samen een bestaande kaart verbetert."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C kan taak en leerdoel ondersteunen. A en B sluiten kleinere vormen zonder reden uit.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een gewenste uitkomst zonder vaste oplossing formuleren",
+    "review": [
+      [
+        "De gebruiker opent de app vaak maar kan zijn taak niet uitvoeren. Is dat waardevol gebruik?",
+        [
+          "Niet noodzakelijk; de taakuitkomst moet worden onderzocht.",
+          "Altijd, openen is het primaire doel."
+        ],
+        "a",
+        "Activiteit zonder relevante voortgang kan een slechte maatstaf zijn."
+      ],
+      [
+        "Een taak komt maandelijks voor. Welke retentieperiode past mogelijk?",
+        [
+          "Altijd dagelijks omdat dat meer data geeft.",
+          "Een ritme dat bij de taak en observatiemogelijkheid past."
+        ],
+        "b",
+        "De taakcontext hoort de meetperiode te sturen."
+      ]
+    ]
+  },
+  {
+    "id": "emperor-e05",
+    "moduleId": "emperor-w10",
+    "title": "Kosten van verandering begrijpen",
+    "status": "published",
+    "contentPath": "curriculum/emperor-e05.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Invoer, leren en vertrouwen als overgangslast meenemen",
+      "Een waardevol probleem zonder haalbare overstap herkennen"
+    ],
+    "concepts": [
+      "product-switching"
+    ],
+    "prerequisiteIds": [
+      "emperor-e04"
+    ],
+    "sourceIds": [
+      "S19"
+    ],
+    "quizId": "emperor-e05-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "emperor-e05-1",
+        "conceptId": "product-switching",
+        "prompt": "Welke vergelijking is het eerlijkst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen ideale appvoordelen tegen de slechtste papieren situatie."
+          },
+          {
+            "id": "b",
+            "text": "Alleen aanschafprijs zonder werkzaamheden."
+          },
+          {
+            "id": "c",
+            "text": "Voordeel en veranderlast in dezelfde context met zichtbare aannames."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C vergelijkt de hele ruil. A selecteert gunstig; B mist belangrijke inzet.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e05-2",
+        "conceptId": "product-switching",
+        "prompt": "Tien minuten mogelijke weekwinst en vijftien minuten nieuw onderhoud: welke claim past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Gegarandeerde nettotijdwinst."
+          },
+          {
+            "id": "b",
+            "text": "Een zuivere tijdsbesparingsclaim is onder deze aannames niet onderbouwd."
+          },
+          {
+            "id": "c",
+            "text": "Vijf minuten extra omzet."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B volgt uit de vergelijking. A keert haar om; C verwart tijd en omzet.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e05-3",
+        "conceptId": "product-switching",
+        "prompt": "Bereik en begeleiding zijn niet haalbaar. Wat is een geldige uitkomst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Parkeren of stoppen met onderbouwing."
+          },
+          {
+            "id": "b",
+            "text": "Meer functies bouwen als vervanging voor toegang."
+          },
+          {
+            "id": "c",
+            "text": "Toestemming aannemen omdat het probleem waardevol is."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A erkent uitvoerbaarheid. B en C lossen de beperking niet op.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Invoer, leren en vertrouwen als overgangslast meenemen",
+    "review": [
+      [
+        "Een app vraagt meer onderhoud dan de veronderstelde tijdwinst. Wat past?",
+        [
+          "De claim en alternatieve waarde opnieuw beoordelen.",
+          "Het onderhoud uit de vergelijking weglaten."
+        ],
+        "a",
+        "Nieuwe taken horen bij de ruil."
+      ],
+      [
+        "Een bestaand kaartveld lost het probleem mogelijk op. Wat doe je?",
+        [
+          "Dat negeren omdat je software wilt bouwen.",
+          "Die kleinere optie serieus onderzoeken."
+        ],
+        "b",
+        "Een passende oplossing hoeft geen nieuw product te zijn."
+      ]
+    ]
+  },
+  {
+    "id": "emperor-e06",
+    "moduleId": "emperor-w10",
+    "title": "Een waardepropositie afbakenen",
+    "status": "published",
+    "contentPath": "curriculum/emperor-e06.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een beperkte levering aan een concrete taak koppelen",
+      "Wat je niet kunt leveren expliciet laten meewegen"
+    ],
+    "concepts": [
+      "product-value"
+    ],
+    "prerequisiteIds": [
+      "emperor-e05"
+    ],
+    "sourceIds": [
+      "S19"
+    ],
+    "quizId": "emperor-e06-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "emperor-e06-1",
+        "conceptId": "product-value",
+        "prompt": "Welke propositie is het meest afgebakend?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een platform dat elk clubprobleem oplost."
+          },
+          {
+            "id": "b",
+            "text": "Een gedeelde overdrachtkaart voor een specifieke situatie, met handmatige invoer en zichtbare grenzen."
+          },
+          {
+            "id": "c",
+            "text": "Alles automatisch zonder inzet."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B koppelt context en levering. A en C beloven te breed.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e06-2",
+        "conceptId": "product-value",
+        "prompt": "Wat bewijst een getoonde kaart direct?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dat de getoonde versie bepaalde velden bevat."
+          },
+          {
+            "id": "b",
+            "text": "Dat alle clubs ervoor betalen."
+          },
+          {
+            "id": "c",
+            "text": "Dat retentie is aangetoond."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A is zichtbaar. B en C vragen ander gedrag en bewijs.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e06-3",
+        "conceptId": "product-value",
+        "prompt": "Waarom kan een dienst eerst passen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Omdat software nooit waarde heeft."
+          },
+          {
+            "id": "b",
+            "text": "Omdat handwerk automatisch schaalbaar is."
+          },
+          {
+            "id": "c",
+            "text": "Omdat een begrensde begeleide taak kan helpen leren voordat meer software wordt gebouwd."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C koppelt vorm en leerdoel. A is absoluut; B verwart dienstuitvoering en schaalbaarheid.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een beperkte levering aan een concrete taak koppelen",
+    "review": [
+      [
+        "Een begeleide proef slaagt. Wat moet je nog apart onderzoeken?",
+        [
+          "Of dezelfde taak zonder jouw begeleiding lukt.",
+          "Of je genoeg superlatieven gebruikte."
+        ],
+        "a",
+        "Begeleiding kan een deel van het waargenomen effect verklaren."
+      ],
+      [
+        "Iedere wens komt in de eerste proef. Wat is een risico?",
+        [
+          "Je krijgt automatisch sterker bewijs.",
+          "Je kunt moeilijker bepalen welke aanname en levering het gedrag verklaren."
+        ],
+        "b",
+        "Te veel tegelijk vermindert de gerichtheid van het onderzoek."
+      ]
+    ]
+  },
+  {
+    "id": "emperor-e07",
+    "moduleId": "emperor-w11",
+    "title": "De riskantste aanname kiezen",
+    "status": "published",
+    "contentPath": "curriculum/emperor-e07.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Belangrijkheid en bewijssterkte afzonderlijk beoordelen",
+      "Een transparante prioriteit als gesprekshulp gebruiken"
+    ],
+    "concepts": [
+      "product-risk"
+    ],
+    "prerequisiteIds": [
+      "emperor-e06"
+    ],
+    "sourceIds": [
+      "S19"
+    ],
+    "quizId": "emperor-e07-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "emperor-e07-1",
+        "conceptId": "product-risk",
+        "prompt": "Wat betekent bewijssterkte 0 in dit lab?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dat het product zeker mislukt."
+          },
+          {
+            "id": "b",
+            "text": "Dat volgens je eigen invoer nog geen bruikbaar bewijs is vastgelegd."
+          },
+          {
+            "id": "c",
+            "text": "Dat klanten niets waard zijn."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B beschrijft de invoer. A en C volgen daar niet uit.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e07-2",
+        "conceptId": "product-risk",
+        "prompt": "Welke aanname verdient aandacht als probleemhinder onbekend is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Of de bedoelde gebruikers bij recente overdrachten werkelijk hinder ervaren."
+          },
+          {
+            "id": "b",
+            "text": "Welke animatie het dashboard krijgt."
+          },
+          {
+            "id": "c",
+            "text": "Of de merknaam meer letters moet hebben."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A raakt de noodzaak van het plan. B en C kunnen dat risico niet oplossen.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e07-3",
+        "conceptId": "product-risk",
+        "prompt": "Je wijkt af van de hoogste score. Wat hoort erbij?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De formule verbergen."
+          },
+          {
+            "id": "b",
+            "text": "De oude invoer achteraf aanpassen tot de keuze wint."
+          },
+          {
+            "id": "c",
+            "text": "Een expliciete reden, bijvoorbeeld een veiligheids- of toegangsvoorwaarde."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C laat oordeel en score controleerbaar. A en B verbergen de afweging.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Belangrijkheid en bewijssterkte afzonderlijk beoordelen",
+    "review": [
+      [
+        "Belang 3 en bewijs 0: welke oefenprioriteit volgt?",
+        [
+          "9; dit is een zelfingevulde ordenhulp.",
+          "100% marktfit."
+        ],
+        "a",
+        "3 × (3−0) is 9; de schaal is geen succespercentage."
+      ],
+      [
+        "De techniek werkt. Welk risico kan nog open zijn?",
+        [
+          "Geen enkel risico.",
+          "Of de doelgroep een relevant probleem en veranderbereidheid heeft."
+        ],
+        "b",
+        "Technische werking en vraag zijn verschillende aannames."
+      ]
+    ]
+  },
+  {
+    "id": "emperor-e08",
+    "moduleId": "emperor-w11",
+    "title": "Een minimale proef ontwerpen",
+    "status": "published",
+    "contentPath": "curriculum/emperor-e08.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een proef aan één onzekerheid koppelen",
+      "Handmatige begeleiding en producteffect apart houden"
+    ],
+    "concepts": [
+      "product-mvp"
+    ],
+    "prerequisiteIds": [
+      "emperor-e07"
+    ],
+    "sourceIds": [
+      "S19"
+    ],
+    "quizId": "emperor-e08-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "emperor-e08-1",
+        "conceptId": "product-mvp",
+        "prompt": "Welke proef past bij de vraag of mensen de kaart begrijpen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een lees- en taakproef met passende deelnemers zonder ingebouwde antwoorden."
+          },
+          {
+            "id": "b",
+            "text": "Een volledig betalingssysteem bouwen."
+          },
+          {
+            "id": "c",
+            "text": "Alleen de maker laten zeggen dat de kaart logisch is."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A observeert relevant gedrag. B beantwoordt een andere vraag; C mist onafhankelijke reacties.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e08-2",
+        "conceptId": "product-mvp",
+        "prompt": "Waarom vermeld je handmatige begeleiding?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Omdat diensten nooit zinvol zijn."
+          },
+          {
+            "id": "b",
+            "text": "Omdat zij kan verklaren waarom de proef lukt."
+          },
+          {
+            "id": "c",
+            "text": "Omdat de prijs dan automatisch optimaal is."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B houdt het effect interpreteerbaar. A en C zijn ongegrond.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e08-3",
+        "conceptId": "product-mvp",
+        "prompt": "Wat is een goede minimale scope?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Zo weinig mogelijk, ook als niets meer te leren valt."
+          },
+          {
+            "id": "b",
+            "text": "Alles bouwen voor zekerheid."
+          },
+          {
+            "id": "c",
+            "text": "Alleen wat nodig is om één relevante onzekerheid verantwoord te onderzoeken."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C verbindt omvang en leervraag. A en B gebruiken omvang als doel.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een proef aan één onzekerheid koppelen",
+    "review": [
+      [
+        "Een handmatige proef slaagt met veel hints. Wat blijft open?",
+        [
+          "Of de taak zonder die hulp lukt.",
+          "Alleen welke naam het product krijgt."
+        ],
+        "a",
+        "Ondersteuning kan het resultaat verklaren."
+      ],
+      [
+        "Een prototype is snel gemaakt. Is de leervraag daarmee beantwoord?",
+        [
+          "Ja, bouwsnelheid bewijst vraag.",
+          "Nee, de relevante observatie moet nog plaatsvinden."
+        ],
+        "b",
+        "Productie van een prototype is iets anders dan testen."
+      ]
+    ]
+  },
+  {
+    "id": "emperor-e09",
+    "moduleId": "emperor-w11",
+    "title": "Besliscriteria vooraf vastleggen",
+    "status": "published",
+    "contentPath": "curriculum/emperor-e09.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Minimum bewijs en stopgrenzen vooraf bewaren",
+      "Een wijziging met datum en reden zichtbaar houden"
+    ],
+    "concepts": [
+      "product-criteria"
+    ],
+    "prerequisiteIds": [
+      "emperor-e08"
+    ],
+    "sourceIds": [
+      "S19"
+    ],
+    "quizId": "emperor-e09-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "emperor-e09-1",
+        "conceptId": "product-criteria",
+        "prompt": "Welke regel hoort vooraf in het plan?",
+        "options": [
+          {
+            "id": "a",
+            "text": "We kiezen later het gunstigste getal."
+          },
+          {
+            "id": "b",
+            "text": "De proef slaagt altijd als iemand vriendelijk is."
+          },
+          {
+            "id": "c",
+            "text": "Minimaal twee duidelijke taakuitvoeringen uit drie geplande deelnemers, met context en stopgrens."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C maakt een eigen beslissing vooraf expliciet. A en B bieden geen bruikbare toets.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e09-2",
+        "conceptId": "product-criteria",
+        "prompt": "Een criterium wijzigt. Wat vraagt het lab?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een nieuwe bewaarde versie met datum en reden; de oude blijft bestaan."
+          },
+          {
+            "id": "b",
+            "text": "Het oude resultaat verwijderen."
+          },
+          {
+            "id": "c",
+            "text": "De proef automatisch als succesvol markeren."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A bewaart de redenering. B en C vervormen geschiedenis.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e09-3",
+        "conceptId": "product-criteria",
+        "prompt": "Waarom link je een resultaat aan een specifieke planversie?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Om alle latere plannen te blokkeren."
+          },
+          {
+            "id": "b",
+            "text": "Om te laten zien tegen welke criteria de uitkomst is beoordeeld."
+          },
+          {
+            "id": "c",
+            "text": "Om een fitpercentage te berekenen."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B maakt het besluit controleerbaar. A en C zijn geen doel van de versieband.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Minimum bewijs en stopgrenzen vooraf bewaren",
+    "review": [
+      [
+        "Je verlaagt de grens nadat je de uitkomst kent. Wat volgt?",
+        [
+          "Het oude experiment is automatisch geslaagd.",
+          "Er is een nieuwe regel; de oude beoordeling blijft apart."
+        ],
+        "b",
+        "Een criteriumwijziging herschrijft geen eerdere uitkomst."
+      ],
+      [
+        "Wat kan de app over vooraf bewaren aantonen?",
+        [
+          "Welke versie vóór het resultaat in het log is bewaard.",
+          "Onafhankelijk wanneer elk echt gesprek plaatsvond."
+        ],
+        "a",
+        "Bewaarvolgorde is zichtbaar, externe uitvoering niet automatisch geverifieerd."
+      ]
+    ]
+  },
+  {
+    "id": "emperor-e10",
+    "moduleId": "emperor-w12",
+    "title": "Prijs en waarde onderscheiden",
+    "status": "published",
+    "contentPath": "curriculum/emperor-e10.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een waardeclaim van een prijskeuze scheiden",
+      "Bereikbaarheid en betalingscontext meenemen"
+    ],
+    "concepts": [
+      "product-price-value"
+    ],
+    "prerequisiteIds": [
+      "emperor-e09"
+    ],
+    "sourceIds": [
+      "S19"
+    ],
+    "quizId": "emperor-e10-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "emperor-e10-1",
+        "conceptId": "product-price-value",
+        "prompt": "Welke uitspraak is passend bij een nog niet geteste prijs?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De markt betaalt zeker 40 euro."
+          },
+          {
+            "id": "b",
+            "text": "40 euro is een prijsoptie voor een afgebakende levering die we nog onderzoeken."
+          },
+          {
+            "id": "c",
+            "text": "Elke prijs onder theoretische waarde wordt gekocht."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B markeert een hypothese. A en C voorspellen gedrag zonder bewijs.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e10-2",
+        "conceptId": "product-price-value",
+        "prompt": "De gebruiker heeft geen budget. Wat onderzoek je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Wie zo’n uitgave beslist en of een passende ruil bestaat."
+          },
+          {
+            "id": "b",
+            "text": "Hoe je hem toch persoonlijk laat betalen."
+          },
+          {
+            "id": "c",
+            "text": "Alleen extra functies om de vraag te ontwijken."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A onderzoekt context. B zet ongepaste druk; C laat het risico open.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e10-3",
+        "conceptId": "product-price-value",
+        "prompt": "Waarom vergelijkt het werkblad ook de huidige aanpak?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Om ieder betaald aanbod af te wijzen."
+          },
+          {
+            "id": "b",
+            "text": "Omdat alternatieven geen waarde hebben."
+          },
+          {
+            "id": "c",
+            "text": "Omdat de koper die bestaande ruil en overstaplast meeweegt."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C beschrijft een relevante vergelijking. A en B zijn absolute aannames.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een waardeclaim van een prijskeuze scheiden",
+    "review": [
+      [
+        "Een vrijwilliger vindt het hulpmiddel nuttig. Is een koper daarmee gevonden?",
+        [
+          "Niet noodzakelijk; budget en besluitproces kunnen elders liggen.",
+          "Ja, gebruiker en betaler zijn altijd dezelfde persoon."
+        ],
+        "a",
+        "Nut en mogelijkheid tot betalen zijn verschillende vragen."
+      ],
+      [
+        "Geeft een waardeberekening automatisch een optimale prijs?",
+        [
+          "Ja, een spreadsheet bepaalt betalingsbereidheid.",
+          "Nee, de echte ruil en het gedrag moeten nog worden onderzocht."
+        ],
+        "b",
+        "Een model van waarde is geen waargenomen betaling."
+      ]
+    ]
+  },
+  {
+    "id": "emperor-e11",
+    "moduleId": "emperor-w12",
+    "title": "Prijsopties economisch vergelijken",
+    "status": "published",
+    "contentPath": "curriculum/emperor-e11.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Prijs en leverkosten met eenheden vergelijken",
+      "Niet-gemodelleerde kosten zichtbaar laten"
+    ],
+    "concepts": [
+      "product-price-cost"
+    ],
+    "prerequisiteIds": [
+      "emperor-e10"
+    ],
+    "sourceIds": [
+      "S19"
+    ],
+    "quizId": "emperor-e11-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "emperor-e11-1",
+        "conceptId": "product-price-cost",
+        "prompt": "40 euro prijs minus 10 euro directe kosten geeft wat?",
+        "options": [
+          {
+            "id": "a",
+            "text": "30 euro gegarandeerde nettowinst."
+          },
+          {
+            "id": "b",
+            "text": "Een optimale verkoopprijs."
+          },
+          {
+            "id": "c",
+            "text": "30 euro bijdrage vóór niet-gemodelleerde tijd en kosten."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C begrenst de berekening. A negeert kosten; B volgt niet uit aftrekken.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e11-2",
+        "conceptId": "product-price-cost",
+        "prompt": "Een hogere prijsoptie vraagt veel meer begeleiding. Wat vergelijk je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ook scope, uren, capaciteit en nut."
+          },
+          {
+            "id": "b",
+            "text": "Alleen het hoogste omzetgetal."
+          },
+          {
+            "id": "c",
+            "text": "De uren als nul omdat je zelf werkt."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A beoordeelt de ruil vollediger. B en C verbergen inzet.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e11-3",
+        "conceptId": "product-price-cost",
+        "prompt": "Waarom blijft een berekende optie een hypothese?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Omdat rekenen nooit nuttig is."
+          },
+          {
+            "id": "b",
+            "text": "Omdat koperwaarde, levering en betalingsgedrag nog eigen bewijs vragen."
+          },
+          {
+            "id": "c",
+            "text": "Omdat alle bedragen altijd hetzelfde zijn."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B houdt model en markt apart. A en C zijn onjuist.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Prijs en leverkosten met eenheden vergelijken",
+    "review": [
+      [
+        "Prijs minus directe leverkosten is positief. Wat mag je nog niet concluderen?",
+        [
+          "Dat er automatisch nettowinst is.",
+          "Dat de twee bekende getallen een verschil hebben."
+        ],
+        "a",
+        "Andere kosten en risico kunnen nog ontbreken."
+      ],
+      [
+        "Leveringsuren zijn onbekend. Wat doe je?",
+        [
+          "Zonder vermelding nul invullen.",
+          "Onbekend laten en onderzoeken als ze belangrijk zijn voor het besluit."
+        ],
+        "b",
+        "Een ontbrekend gegeven is geen waargenomen nul."
+      ]
+    ]
+  },
+  {
+    "id": "emperor-e12",
+    "moduleId": "emperor-w12",
+    "title": "Interesse van betalingsgedrag scheiden",
+    "status": "published",
+    "contentPath": "curriculum/emperor-e12.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Compliment, aanmelding, bestelling en betaling apart benoemen",
+      "Een prijsproef eerlijk begrenzen"
+    ],
+    "concepts": [
+      "product-payment"
+    ],
+    "prerequisiteIds": [
+      "emperor-e11"
+    ],
+    "sourceIds": [
+      "S19"
+    ],
+    "quizId": "emperor-e12-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "emperor-e12-1",
+        "conceptId": "product-payment",
+        "prompt": "Welke notitie is het meest precies?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Drie voorinschrijvingen zijn drie betalende klanten."
+          },
+          {
+            "id": "b",
+            "text": "Vijf complimenten betekenen gegarandeerde omzet."
+          },
+          {
+            "id": "c",
+            "text": "Eén betaling ontvangen voor de afgesproken begeleide levering; verder gebruik nog onbekend."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C bewaart gedrag en context. A en B vergroten het signaal.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e12-2",
+        "conceptId": "product-payment",
+        "prompt": "De conceptproef is niet uitgevoerd. Wat hoort in het resultaatveld?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Plan, nog geen reacties of uitkomst bekend."
+          },
+          {
+            "id": "b",
+            "text": "Drie positieve klanten omdat dat het doel was."
+          },
+          {
+            "id": "c",
+            "text": "Een geschatte betaling als werkelijk ontvangen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A houdt plan en resultaat apart. B en C verzinnen uitvoering.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e12-3",
+        "conceptId": "product-payment",
+        "prompt": "Iemand betaalt voor handmatige begeleiding. Wat is ondersteund?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alle toekomstige softwareabonnementen."
+          },
+          {
+            "id": "b",
+            "text": "Een specifieke ruil voor die dienst onder die voorwaarden."
+          },
+          {
+            "id": "c",
+            "text": "Een product-market-fitpercentage."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B beschrijft de waargenomen afspraak. A en C gaan verder dan het bewijs.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Compliment, aanmelding, bestelling en betaling apart benoemen",
+    "review": [
+      [
+        "Een eerste koper betaalt. Is alle productfit nu bewezen?",
+        [
+          "Ja, één betaling lost elk risico op.",
+          "Nee, context, levering en herhaald nut blijven relevante vragen."
+        ],
+        "b",
+        "Een betaling is een specifiek signaal, geen totale validatie."
+      ],
+      [
+        "Veel complimenten maar geen concrete stap. Wat helpt?",
+        [
+          "Onderzoeken welke verklaring het uitblijvende gedrag kan verklaren.",
+          "De complimenten als ontvangen omzet opschrijven."
+        ],
+        "a",
+        "Een volgende toets moet het open risico raken."
+      ]
+    ]
+  },
+  {
+    "id": "emperor-e13",
+    "moduleId": "emperor-w13",
+    "title": "Activering en herhaalgebruik definiëren",
+    "status": "published",
+    "contentPath": "curriculum/emperor-e13.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een waardeactie van openen of registreren onderscheiden",
+      "Een herhaalperiode aan de taak koppelen"
+    ],
+    "concepts": [
+      "product-activation"
+    ],
+    "prerequisiteIds": [
+      "emperor-e12"
+    ],
+    "sourceIds": [
+      "S19"
+    ],
+    "quizId": "emperor-e13-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "emperor-e13-1",
+        "conceptId": "product-activation",
+        "prompt": "Welke activeringsdefinitie past bij de taak?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Iedere willekeurige klik."
+          },
+          {
+            "id": "b",
+            "text": "De overnemer vindt de juiste vastgelegde stap in een omschreven overdracht."
+          },
+          {
+            "id": "c",
+            "text": "De maker opent zijn eigen dashboard."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B verbindt gedrag en nut. A en C kunnen zonder gebruikerswaarde plaatsvinden.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e13-2",
+        "conceptId": "product-activation",
+        "prompt": "Waarom blijft de startgroep vast?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Om terugkeer met een consistente noemer te interpreteren."
+          },
+          {
+            "id": "b",
+            "text": "Om nieuwe gebruikers te verbieden."
+          },
+          {
+            "id": "c",
+            "text": "Om alle uitkomsten positief te maken."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A maakt de cohortberekening betekenisvol. B en C zijn geen gevolg.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e13-3",
+        "conceptId": "product-activation",
+        "prompt": "Wat als er nog geen gebruiksdata is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Het lab vult verwachte reacties in."
+          },
+          {
+            "id": "b",
+            "text": "Je moet een account verkopen voor je verder kunt."
+          },
+          {
+            "id": "c",
+            "text": "Definities en plan bewaren, aantallen onbekend laten."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C ondersteunt eerlijk voorbereiden. A verzint bewijs; B is geen leervereiste.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een waardeactie van openen of registreren onderscheiden",
+    "review": [
+      [
+        "Een gebruiker maakt een account. Is de relevante waardeactie daarmee uitgevoerd?",
+        [
+          "Niet noodzakelijk; de gekozen taakactie moet apart worden vastgesteld.",
+          "Altijd, registratie is universele waarde."
+        ],
+        "a",
+        "Registratie en taaknut zijn verschillende gebeurtenissen."
+      ],
+      [
+        "De volgperiode loopt nog. Hoe noteer je retentie?",
+        [
+          "Als nul om de grafiek te vullen.",
+          "Nog niet volledig observeerbaar."
+        ],
+        "b",
+        "Een onvoltooide periode geeft geen volledige uitkomst."
+      ]
+    ]
+  },
+  {
+    "id": "emperor-e14",
+    "moduleId": "emperor-w13",
+    "title": "Cohorten en kleine aantallen interpreteren",
+    "status": "published",
+    "contentPath": "curriculum/emperor-e14.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een vaste noemer en volledige observatievensters gebruiken",
+      "Terugkeer niet als universele fitmeting presenteren"
+    ],
+    "concepts": [
+      "product-retention"
+    ],
+    "prerequisiteIds": [
+      "emperor-e13"
+    ],
+    "sourceIds": [
+      "S19"
+    ],
+    "quizId": "emperor-e14-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "emperor-e14-1",
+        "conceptId": "product-retention",
+        "prompt": "Drie terugkeerders uit vijf starters is wat?",
+        "options": [
+          {
+            "id": "a",
+            "text": "60% voor deze definitie en dit cohort, geen universele fitclaim."
+          },
+          {
+            "id": "b",
+            "text": "60% van alle mogelijke klanten."
+          },
+          {
+            "id": "c",
+            "text": "Een gegarandeerde voorspelling voor volgend jaar."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A begrenst de ratio. B en C generaliseren te ver.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e14-2",
+        "conceptId": "product-retention",
+        "prompt": "Welke invoer past niet bij een cohort van vijf?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Twee terugkeerders in een volledig venster."
+          },
+          {
+            "id": "b",
+            "text": "Zes unieke terugkeerders uit hetzelfde cohort."
+          },
+          {
+            "id": "c",
+            "text": "Een onbekende teller voor nog niet waargenomen gebruik."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B overschrijdt de noemer. A en C kunnen geldig zijn.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e14-3",
+        "conceptId": "product-retention",
+        "prompt": "Waarom blijft een onvoltooid venster open?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Omdat de uitkomst anders ongunstig lijkt."
+          },
+          {
+            "id": "b",
+            "text": "Omdat de app elke maand moet wachten."
+          },
+          {
+            "id": "c",
+            "text": "Omdat niet iedereen de volledige gekozen observatiegelegenheid heeft gehad."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C betreft meetbaarheid. A en B geven geen inhoudelijke reden.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een vaste noemer en volledige observatievensters gebruiken",
+    "review": [
+      [
+        "Een gebruiker slaat week één over maar keert in week twee terug. Kan dat?",
+        [
+          "Ja, terugkeer per venster hoeft niet strikt te dalen.",
+          "Nee, latere terugkeer moet altijd lager zijn."
+        ],
+        "a",
+        "Heractivatie is mogelijk; de cohortnoemer blijft de grens."
+      ],
+      [
+        "Twee periodes hebben verschillende lengte. Wat doe je?",
+        [
+          "Vergelijk ze zonder vermelding als dezelfde maat.",
+          "Eerst vergelijkbaarheid herstellen of de reeks begrenzen."
+        ],
+        "b",
+        "Gelegenheid tot gebruik is anders bij ongelijke vensters."
+      ]
+    ]
+  },
+  {
+    "id": "emperor-e15",
+    "moduleId": "emperor-w13",
+    "title": "Doorgaan, aanpassen of stoppen onderbouwen",
+    "status": "published",
+    "contentPath": "curriculum/emperor-e15.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een besluit aan een concrete planversie en bewijs koppelen",
+      "Tegenbewijs en resterende onzekerheid meenemen"
+    ],
+    "concepts": [
+      "product-decision"
+    ],
+    "prerequisiteIds": [
+      "emperor-e14"
+    ],
+    "sourceIds": [
+      "S19"
+    ],
+    "quizId": "emperor-e15-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "emperor-e15-1",
+        "conceptId": "product-decision",
+        "prompt": "Wat hoort in een validatiememo?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Planversie, werkelijk resultaat, tegenbewijs, alternatieve verklaring en begrensde keuze."
+          },
+          {
+            "id": "b",
+            "text": "Alleen enthousiaste citaten."
+          },
+          {
+            "id": "c",
+            "text": "Een fitpercentage uit het aantal gebouwde functies."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A maakt het oordeel controleerbaar. B selecteert; C mist een verantwoorde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e15-2",
+        "conceptId": "product-decision",
+        "prompt": "De proef is niet uitgevoerd. Welke status past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bewezen vraag."
+          },
+          {
+            "id": "b",
+            "text": "Plan, nog geen waargenomen resultaat."
+          },
+          {
+            "id": "c",
+            "text": "Drie klanten omdat dat de doelstelling was."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B bewaart onzekerheid. A en C verzinnen een uitkomst.",
+        "difficulty": 2
+      },
+      {
+        "id": "emperor-e15-3",
+        "conceptId": "product-decision",
+        "prompt": "Wat maakt doorgaan passend begrensd?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Meteen alle functies en kanalen uitrollen."
+          },
+          {
+            "id": "b",
+            "text": "De tegenvoorbeelden verwijderen."
+          },
+          {
+            "id": "c",
+            "text": "Een specifieke volgende toets met middelen, grens en open vragen."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C sluit aan op het bewijs. A schaalt te snel; B vervormt de afweging.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een besluit aan een concrete planversie en bewijs koppelen",
+    "review": [
+      [
+        "Een eerste proef haalt de eigen grens. Wat volgt automatisch?",
+        [
+          "Alle marktfit is bewezen.",
+          "Niets onbeperkt; kies een passende volgende stap en benoem open risico’s."
+        ],
+        "b",
+        "Een specifieke proef geeft een begrensd signaal."
+      ],
+      [
+        "Een goed onderbouwd stopbesluit ontstaat. Is dat een slechte leeruitkomst?",
+        [
+          "Nee, het kan sterk oordeel en goed gebruik van tegenbewijs tonen.",
+          "Ja, alleen doorgaan telt als leren."
+        ],
+        "a",
+        "Leren en een positieve zakelijke uitkomst zijn verschillende zaken."
+      ]
+    ]
+  }
+]

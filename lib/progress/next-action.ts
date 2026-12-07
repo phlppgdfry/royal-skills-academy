@@ -107,9 +107,9 @@ export function nextAction(progress: Progress, today = localDate()) {
     };
   return {
     lessonId: undefined,
-    title: "Van plan naar praktijkbewijs",
-    label: "Werk aan je marketingexperiment",
-    href: "/labs/marketing/",
+    title: "Van aanname naar validatiebesluit",
+    label: "Werk aan je productbesluit",
+    href: "/labs/product/",
     reason:
       "Gebruik je hypotheses en leg werkelijke observaties apart vast van oefeningen.",
   };

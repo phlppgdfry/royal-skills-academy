@@ -1,0 +1,276 @@
+{
+  "id": "emperor-final-exam",
+  "academyId": "emperor",
+  "title": "Emperor — kennis en praktijk",
+  "contentVersion": 1,
+  "questionIds": [
+    "emperor-exam-01",
+    "emperor-exam-02",
+    "emperor-exam-03",
+    "emperor-exam-04",
+    "emperor-exam-05",
+    "emperor-exam-06",
+    "emperor-exam-07",
+    "emperor-exam-08",
+    "emperor-exam-09",
+    "emperor-exam-10"
+  ],
+  "caseId": "emperor-exam-case-v1",
+  "caseTitle": "Fictieve nieuwe case: Buitenpost",
+  "caseText": "Buitenpost wil overdrachten tussen vrijwilligers van een kleine moestuin ondersteunen. De maker heeft een werkend AI-prototype. Twee bekenden vinden het idee leuk; één vrijwilliger gebruikt al tevreden een schrift. Er is geen waargenomen probleemfrequentie, geen betaling en geen herhaaldata. Vrijwilligers willen geen persoonsgegevens invoeren. De maker heeft hoogstens drie uur voor onderzoek en stelt alvast “50% minder overdrachtswerk” voor. Een handmatig samen ingevuld blad is ook mogelijk. Een eerdere kaartleesproef met drie oefenpersonen had vooraf een grens van twee correcte taakuitvoeringen; de fictieve uitkomst was één. De maker wil achteraf de grens op één zetten.",
+  "task": "Beschrijf probleemhypothese, werkelijk bewijs en alternatief. Kies een relevante open aanname en ontwerp een kleine verantwoorde proef met context, maatstaf, periode, minimum bewijs, stopcriteria en andere verklaringen. Beoordeel de eerdere uitkomst tegen de oorspronkelijke grens en leg een eventuele nieuwe regel apart vast. Kies doorgaan, aanpassen of stoppen, benoem tegenbewijs en wat nog echt klantonderzoek vraagt. Beoordeel je tekst met de vijf criteria en herschrijf het zwakste deel.",
+  "rubric": [
+    {
+      "id": "problem",
+      "title": "Probleem",
+      "guide": "Scheid technische mogelijkheid, concrete hinder en doelgroepcontext.",
+      "practiceLessonId": "emperor-e01"
+    },
+    {
+      "id": "evidence",
+      "title": "Bewijs",
+      "guide": "Benoem signaal, bron, selectie, ontbrekende data en tegenbewijs.",
+      "practiceLessonId": "emperor-e03"
+    },
+    {
+      "id": "alternative",
+      "title": "Alternatief",
+      "guide": "Weeg het bestaande schrift of een dienst en de veranderlast mee.",
+      "practiceLessonId": "emperor-e05"
+    },
+    {
+      "id": "experiment",
+      "title": "Experiment",
+      "guide": "Kies een kleine toets met context, uitkomst en verantwoorde grenzen.",
+      "practiceLessonId": "emperor-e08"
+    },
+    {
+      "id": "rule",
+      "title": "Beslisregel",
+      "guide": "Bewaar oorspronkelijke criteria en motiveer doorgaan, aanpassen of stoppen met open vragen.",
+      "practiceLessonId": "emperor-e15"
+    }
+  ],
+  "questions": [
+    {
+      "id": "emperor-exam-01",
+      "conceptId": "product-problem",
+      "prompt": "Een AI-prototype werkt. Welke vraag blijft apart open?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Of de bedoelde gebruikers een relevant probleem hebben."
+        },
+        {
+          "id": "b",
+          "text": "Of er code is geschreven."
+        },
+        {
+          "id": "c",
+          "text": "Of een demo kan worden geopend."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A gaat over nut en vraag. B en C zijn technische signalen, geen probleemonderzoek.",
+      "difficulty": 3
+    },
+    {
+      "id": "emperor-exam-02",
+      "conceptId": "product-pattern",
+      "prompt": "Twee bekenden geven een compliment. Hoe noteer je dat?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als bewezen marktfit."
+        },
+        {
+          "id": "b",
+          "text": "Als beperkt signaal in een geselecteerde groep, zonder betaal- of gebruiksbewijs."
+        },
+        {
+          "id": "c",
+          "text": "Als twee terugkerende klanten."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B houdt het signaal precies. A en C voegen gedrag toe dat niet plaatsvond.",
+      "difficulty": 3
+    },
+    {
+      "id": "emperor-exam-03",
+      "conceptId": "product-switching",
+      "prompt": "Een schrift werkt goed en overstappen vraagt veel invoer. Wat past?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De invoerlast verbergen."
+        },
+        {
+          "id": "b",
+          "text": "De gebruiker meer urgentie aanpraten."
+        },
+        {
+          "id": "c",
+          "text": "Alternatief en veranderlast onderzoeken; mogelijk niets veranderen."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C neemt de ruil serieus. A en B vervangen geen onderbouwing.",
+      "difficulty": 3
+    },
+    {
+      "id": "emperor-exam-04",
+      "conceptId": "product-risk",
+      "prompt": "Belangrijkheid 3 en bewijssterkte 1 geven welke eigen oefenprioriteit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6 volgens 3×(3−1), geen fitpercentage."
+        },
+        {
+          "id": "b",
+          "text": "33% marktfit."
+        },
+        {
+          "id": "c",
+          "text": "Een gegarandeerde opbrengst."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A rekent de eigen schaal correct. B en C hebben geen basis.",
+      "difficulty": 3
+    },
+    {
+      "id": "emperor-exam-05",
+      "conceptId": "product-mvp",
+      "prompt": "Welke proef helpt kaartbegrip onderzoeken?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een heel platform bouwen."
+        },
+        {
+          "id": "b",
+          "text": "Een begrensde taakproef met passende mensen en vastgelegde hints of afwezigheid daarvan."
+        },
+        {
+          "id": "c",
+          "text": "Alleen vragen of de kleuren leuk zijn."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B observeert relevant gedrag. A is niet gericht; C onderzoekt een andere vraag.",
+      "difficulty": 3
+    },
+    {
+      "id": "emperor-exam-06",
+      "conceptId": "product-criteria",
+      "prompt": "Uitkomst 1/3 bij vooraf gekozen grens 2/3. Wat doet een nieuwe grens van 1/3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maakt de oorspronkelijke proef automatisch geslaagd."
+        },
+        {
+          "id": "b",
+          "text": "Verwijdert tegenbewijs."
+        },
+        {
+          "id": "c",
+          "text": "Vormt een nieuwe regel; de oude beoordeling blijft zichtbaar."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C bewaart geschiedenis. A en B veranderen het eerdere bewijs.",
+      "difficulty": 3
+    },
+    {
+      "id": "emperor-exam-07",
+      "conceptId": "product-price-cost",
+      "prompt": "Een optie van 30 euro heeft 8 euro directe kosten. Wat is 22 euro?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een bijdrage vóór ontbrekende uren en overige kosten."
+        },
+        {
+          "id": "b",
+          "text": "Gegarandeerde nettowinst."
+        },
+        {
+          "id": "c",
+          "text": "De optimale marktprijs."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A begrenst de berekening. B en C volgen niet uit de twee getallen.",
+      "difficulty": 3
+    },
+    {
+      "id": "emperor-exam-08",
+      "conceptId": "product-payment",
+      "prompt": "Een eerste betaling betreft handmatige begeleiding. Wat ondersteunt dat?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Universele vraag naar onbegeleide software."
+        },
+        {
+          "id": "b",
+          "text": "De specifieke ruil voor die dienst; zelfstandig gebruik en retentie blijven open."
+        },
+        {
+          "id": "c",
+          "text": "Een objectief fitpercentage."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B houdt context en andere risico’s apart. A en C generaliseren te ver.",
+      "difficulty": 3
+    },
+    {
+      "id": "emperor-exam-09",
+      "conceptId": "product-retention",
+      "prompt": "Vier starters, drie keren in een volledig gelijk venster terug. Wat volgt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "75% van de hele markt."
+        },
+        {
+          "id": "b",
+          "text": "Bewezen causaliteit van een nieuwe functie."
+        },
+        {
+          "id": "c",
+          "text": "75% terugkeer in dit cohort volgens de gekozen definitie; kleine groep."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C beschrijft de ratio. A en B voegen ongetoetste claims toe.",
+      "difficulty": 3
+    },
+    {
+      "id": "emperor-exam-10",
+      "conceptId": "product-decision",
+      "prompt": "De proef is niet uitgevoerd. Wat bewaar je?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een plan met open resultaten en eventueel een voorgenomen vervolgstap."
+        },
+        {
+          "id": "b",
+          "text": "Een verwachte uitkomst als werkelijk resultaat."
+        },
+        {
+          "id": "c",
+          "text": "Positieve klanten om het dossier af te maken."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A bewaart onzekerheid. B en C verzinnen uitvoering.",
+      "difficulty": 3
+    }
+  ]
+}

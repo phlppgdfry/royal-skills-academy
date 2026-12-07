@@ -52,3 +52,13 @@ Firecrawl was geauthenticeerd maar meldde uitgeputte credits. Daarom is beperkt 
 Zod-documentatie gecontroleerd via de voorgeschreven Context7 CLI: eerst library-resolve, daarna `/colinhacks/zod/v4.6.7` over discriminated unions, strikte objecten, safeParse en superRefine. Dit ondersteunt de gebruikte validatieaanpak; er is geen nieuwe dependency toegevoegd.
 
 Alle overige King-werkvormen, rekenmodellen en beslisgrenzen zijn eigen onderwijskeuzes met expliciete beperkingen. De Academy leert e-mail, organische distributie en advertenties als kanaalopties; zij geeft geen volledig juridisch of actueel platformbeleid en start niets extern.
+
+## Gerichte Emperor-controle — 6–7 december 2026
+
+| ID | Primaire bron | Ondersteunde claim | Begrenzing en hergebruik |
+|---|---|---|---|
+| S19 | [Tendayi Viki / Strategyzer — Formulating Strong Hypotheses](https://www.strategyzer.com/library/mastering-business-testing-formulating-strong-hypotheses), 3 december 2019 | Hypothesen moeten concreet toetsbaar zijn; belang en risico helpen een te onderzoeken aanname kiezen. | Rechtstreeks gelezen. Geen cursus, testkaart, figuur, quizbank of bedrijfsvoorbeeld overgenomen. De Academy-schalen en modellen zijn eigen onderwijskeuzes. |
+
+S05 (MIT New Enterprises) is opnieuw geopend als algemene startreferentie voor ondernemingskansen; de pagina beschrijft een cursus uit 2013. De nieuwe opening van YC's essential advice gaf geen leesbare paginaregels; daar zijn geen nieuwe specifieke claims aan ontleend. S03/S05 bewijzen geen huidige productvraag of universele fitmethode.
+
+De nieuwe retentie- en prijsrekenvoorbeelden zijn expliciete fictieve oefenmodellen. Geen omzet, marktfit, actuele platformregel of bekende startupgeschiedenis uit geheugen als geverifieerd feit opgevoerd. De bestaande Context7-documentatie voor de gepinde Zod-versie en dezelfde strikte schema-/refine-aanpak is hergebruikt; er zijn geen nieuwe dependencies of externe API's toegevoegd.

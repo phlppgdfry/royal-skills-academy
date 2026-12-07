@@ -157,4 +157,4 @@ if errors:
 print(f"OK: {len(markdown_files)} Markdownbestanden; lokale links geldig; 11 masterprompts.")
 print("OK: 52 weken, 156 lesbriefs en 52 missies als plan; domeinverdeling en bronnen correct.")
 print("OK: 4 scenarioseeds en 12 financiële referentiegevallen intern gecontroleerd.")
-print("Niet door dit script gecontroleerd: appgedrag, volledige cursuskwaliteit of externe URL-beschikbaarheid. Zie npm run check en de MP01–MP04-browserverslagen voor de app.")
+print("Niet door dit script gecontroleerd: appgedrag, volledige cursuskwaliteit of externe URL-beschikbaarheid. Zie npm run check en de MP01–MP05-browserverslagen voor de app.")
