@@ -107,9 +107,9 @@ export function nextAction(progress: Progress, today = localDate()) {
     };
   return {
     lessonId: undefined,
-    title: "Van aanname naar validatiebesluit",
-    label: "Werk aan je productbesluit",
-    href: "/labs/product/",
+    title: "Winst en kas naast elkaar",
+    label: "Werk aan je financiële besluit",
+    href: "/labs/finance/",
     reason:
       "Gebruik je hypotheses en leg werkelijke observaties apart vast van oefeningen.",
   };

@@ -1,6 +1,6 @@
 # Royal Skills Academy
 
-**Status: MP01–MP05 gebouwd en gecontroleerd.** Queen Sales en King Marketing hebben elk twaalf lessen; Emperor Product heeft vijftien lessen. Elk heeft cases, weekmissies en een kennis-/praktijkexamen. Queen heeft vier scenario's; Marketing Lab en Product Lab bewaren lokaal werk bij één focusventure. Herhaling, skill tree, venturebewijs en backup/herstel gebruiken dezelfde engine. De overige vier academies blijven gepland. Taal: Nederlands (België).
+**Status: MP01–MP06 gebouwd en gecontroleerd.** Queen Sales en King Marketing hebben elk twaalf lessen; Emperor Product heeft vijftien lessen. Elk heeft cases, weekmissies en een kennis-/praktijkexamen. Queen heeft vier scenario's; Marketing Lab en Product Lab bewaren lokaal werk bij één focusventure. Herhaling, skill tree, venturebewijs en backup/herstel gebruiken dezelfde engine. Financial heeft achttien lessen, zes cases/missies en een vierde examen. Finance Lab bewaart drie scenario’s, dertien kasweken en een besluitmemo. De overige drie academies blijven gepland. Taal: Nederlands (België).
 
 ## De leerwebsite starten
 
@@ -22,6 +22,9 @@ Voortgang blijft alleen in het huidige browserprofiel en op hetzelfde adres. Geb
 - `/progress/`: afzonderlijke kennis-, oefen- en praktijkstatus, skill tree en lijstalternatief.
 - `/review/`: herhaalkaarten met feedback en kalenderplanning.
 - `/ventures/`: focusventure, hypotheses, onbekende baselinegegevens, praktijkbewijs en weekreview.
+- `/academies/financial/`: achttien lessen voor weken 14–19, zes cases/missies en een examen.
+- `/labs/finance/`: bijdrage, bruto- en contributiemarge, break-even, burn/runway, CAC/payback, scenario’s, dertien kasweken, NPV-oefening en besluitmemo.
+- `/exam/financial/`: tien nieuwe vragen en Studio Maan: winst tegenover liquiditeit.
 - `/academies/queen/`: twaalf lessen verdeeld over vier weken; modulecases en missies.
 - `/academies/emperor/`: vijftien productlessen voor weken 9–13, vijf cases/missies en een examen.
 - `/labs/product/`: probleemkaart, assumptiemap, proefplan, prijsopties, retentie en validatiebesluit met versielog.
@@ -35,7 +38,7 @@ Voortgang blijft alleen in het huidige browserprofiel en op hetzelfde adres. Geb
 
 ## Controles
 
-`npm run check` voert contentvalidatie, TypeScript, lint en 50 domein-/opslagtests uit. `npm run build` valideert en bouwt zonder secrets. Zie [MP05-verslag](docs/MP05-VERIFICATION.md), [MP04-verslag](docs/MP04-VERIFICATION.md), [MP03-verslag](docs/MP03-VERIFICATION.md), [MP02-verslag](docs/MP02-VERIFICATION.md) en [MP01-verslag](docs/MP01-VERIFICATION.md) voor de uitgevoerde browserflows en beperkingen.
+`npm run check` voert contentvalidatie, TypeScript, lint en 70 domein-/opslagtests uit. `npm run build` valideert en bouwt zonder secrets. Zie [MP06-verslag](docs/MP06-VERIFICATION.md), [MP05-verslag](docs/MP05-VERIFICATION.md), [MP04-verslag](docs/MP04-VERIFICATION.md), [MP03-verslag](docs/MP03-VERIFICATION.md), [MP02-verslag](docs/MP02-VERIFICATION.md) en [MP01-verslag](docs/MP01-VERIFICATION.md) voor de uitgevoerde browserflows en beperkingen.
 
 Gepinde stack: Next.js 16.5.0, React 19.3.1, Tailwind 4.3.5, Zod 4.6.7 en TypeScript 5.9.3; de lockfile bevat de volledige reproduceerbare dependencyset. Vertrouwde Markdown blijft in de repo; interactieve quiz- en scenarioonderdelen gebruiken expliciete componenten.
 
@@ -48,7 +51,7 @@ Lees alles in het zelfstandige [DOSSIER.html](DOSSIER.html), ook zonder internet
 1. Lees [START-HERE.md](START-HERE.md).
 2. Bekijk [ROADMAP.md](ROADMAP.md) en [CURRICULUM.md](CURRICULUM.md).
 3. Open [master-prompts/README.md](master-prompts/README.md).
-4. Gebruik eerst de werkende leercyclus. Neem nu een gebruiksperiode van twee weken: tien leersessies en drie praktijkverslagen als voorgestelde evaluatie. MP06 is de volgende geplande uitbreiding.
+4. Gebruik eerst de werkende leercyclus. Neem nu een gebruiksperiode van twee weken: tien leersessies en drie praktijkverslagen als voorgestelde evaluatie. MP07 is de volgende geplande uitbreiding.
 
 ## Het pakket
 
@@ -83,13 +86,13 @@ Queen/sales, King/marketing en Emperor/product zijn teruggevonden in een transcr
 
 ## Wat al bestaat
 
-De MP05-app en het voorbereidingsdossier: elf volledige masterprompts, een jaarcurriculum als plan, twaalf originele saleslessen, twaalf marketinglessen en vijftien productlessen, scenario's, rekenvoorbeelden, werkbladen en een controleprogramma voor het pakket. Gebruik `python3 scripts/verify_packet.py` voor de controle van bestanden, verwijzingen en curriculumgegevens.
+De MP06-app en het voorbereidingsdossier: elf volledige masterprompts, een jaarcurriculum als plan, twaalf originele saleslessen, twaalf marketinglessen vijftien productlessen en achttien financiële lessen, scenario's, rekenvoorbeelden, werkbladen en een controleprogramma voor het pakket. Gebruik `python3 scripts/verify_packet.py` voor de controle van bestanden, verwijzingen en curriculumgegevens.
 
 Met `python3 scripts/build_packet.py` bouw je het leesdossier, de promptbundel en een ZIP in de bovenliggende map opnieuw. De ZIP bevat geen Git-historiek, privésleutels of ruwe researchcache. De standaard Pythonbibliotheek volstaat; er is geen installatie nodig voor deze twee scripts.
 
 ## Wat nog gebouwd of geschreven moet worden
 
-De lessen voor andere academies, labs en uitgebreide simulaties. MP06–MP11 beschrijven die uitvoering. Er is geen AI-provider aangesloten, geen externe repository aangemaakt en geen website gepubliceerd. De eerste versie heeft geen betaalde API nodig.
+De lessen voor andere academies, labs en uitgebreide simulaties. MP07–MP11 beschrijven die uitvoering. Er is geen AI-provider aangesloten, geen externe repository aangemaakt en geen website gepubliceerd. De eerste versie heeft geen betaalde API nodig.
 
 ## Werkritme
 
@@ -112,3 +115,9 @@ De funnelcalculator bewaart geen open rekeninvoer en installeert geen tracking. 
 Kies een focusventure, leg een probleem en aannames vast en bewaar een klein proefplan vóór je een resultaat noteert. Bij wijziging van criteria vraagt het lab een reden en bewaart het de eerdere versie. Een besluit verwijst naar één oorspronkelijke planversie en bevat tegenbewijs. Doorgaan, aanpassen en stoppen zijn gelijkwaardige keuzes; niet-uitgevoerd blijft plan.
 
 Prijs- en cohortmodellen houden onbekenden open en geven geen optimale prijs of fitpercentage. De Werkbank-voorbeelden zijn fictief. [Twee oefenuitkomsten](examples/product-validation.md), [opslagcontract](docs/MP05-STORAGE.md), [inhoudsreview](docs/MP05-CONTENT-REVIEW.md). Werkelijke probleemhinder, toegang, betalingscontext en herhaald nut vragen nog klantonderzoek.
+
+## Finance Lab gebruiken
+
+Kies een focusventure, laad eventueel het fictieve voorbeeld en controleer perioden, bron en kostenafbakening. Vul getallen als `1234,56` of `1234.56` in, zonder duizendtalseparatoren. Leeg blijft onbekend. Tabs delen de open invoer; bewaar vóór navigatie, herladen of venturewisseling. Een geladen voorbeeld is pas na bewaren opgeslagen.
+
+Bruto en bijdrage gebruiken verschillende kostenpakketten. Payback gebruikt bijdrage vóór acquisitie, geen omzet. De levensduuroefening veronderstelt expliciet blijven en betalen. Het weekschema is een aparte planning; onbekende kasweken worden niet nul. De bedragen zijn EUR exclusief belastingen en andere expliciete vereenvoudigingen. Geen bankintegratie of professionele financiële goedkeuring. [Mini-administraties en handcontrole](examples/finance-administration.md), [opslag-/rekencontract](docs/MP06-STORAGE.md), [inhoudsreview](docs/MP06-CONTENT-REVIEW.md).

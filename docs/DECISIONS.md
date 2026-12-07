@@ -64,3 +64,9 @@ Standaardkeuzes: lokale persoonlijke versie, Nederlandse UI, Reviewell als aanpa
 - Niet-uitgevoerd blijft plan. Gunstige en ontkrachtende voorbeeldresultaten zijn expliciet alternatieve fictieve scenario's. Doorgaan, aanpassen en stoppen zijn gelijkwaardig en leveren geen extra lab-XP op.
 - Aannameprioriteit is een transparante eigen formule; prijsmodel geeft alleen bekende bijdrage vóór overige kosten; retentie gebruikt vaste cohorten en volledige gelijke vensters. Geen automatisch optimale prijs of fitpercentage.
 - Geen klantdata opgehaald, campagne gestart of betaling aangevraagd. Oude Queen/King-voortgang blijft behouden. Werkelijke probleemhinder, toegang, betalingscontext en herhaald nut blijven onderzoeksvragen.
+
+## MP06 — 7 december 2026
+
+Finance Lab deelt de bestaande v1-notitie-/exportengine. Eén financieel rekenblad houdt drie vergelijkbare scenario's, dertien kasweken en memo samen. Geen apart financieel accountsysteem; modellen zijn bewust begrensd. COGS is hier volledig variabel; overige variabele kosten staan apart en acquisitiekosten worden niet dubbel naast resultaatkosten afgetrokken. De complete lesadministratie, afzonderlijk acquisitiecohort en losse lab-stressaannames zijn expliciet gescheiden.
+
+NPV is als extra rekenoefening opgenomen omdat de vastgelegde acceptatiefixtures dit vereisen. Integercenten voorkomen een te hoge break-evenafronding door binaire decimalen. Ratio's blijven voldoende precies tot weergave. Nederlandse invoer is ondubbelzinnig, onbekenden blijven null, periodewijziging rekent niet automatisch om. Opgeslagen concepten hoeven nog niet volledig berekenbaar te zijn. Zie [opslag en formules](MP06-STORAGE.md).

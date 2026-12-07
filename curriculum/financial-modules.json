@@ -1,0 +1,224 @@
+[
+  {
+    "id": "financial-w14",
+    "academyId": "financial",
+    "weekNumber": 14,
+    "title": "Omzet, kosten en winst",
+    "status": "published",
+    "outcomes": [
+      "Resultatenrekening lezen",
+      "Vaste en variabele kosten onderscheiden",
+      "Marge met eenheden berekenen"
+    ],
+    "lessonIds": [
+      "financial-f01",
+      "financial-f02",
+      "financial-f03"
+    ],
+    "missionId": "financial-w14-mission",
+    "caseStudy": {
+      "title": "Atelier Kader: resultaat en definities",
+      "context": "Fictieve case. Fictief Atelier Kader, oktober 2026, EUR exclusief belastingen: 50 geleverde orders à 100; COGS 1500, overige variabele kosten 500, vast 2000. Ontvangen 3000, betaald 4000, begin kas 5000. Beginbalans: kas 5000, vordering 0, voorraad 1000, apparatuur 3000; leveranciers 2000, lening 3000, eigen vermogen 4000. Eindbalans: kas 4000, vordering 2000, voorraad 1000, apparatuur 3000; leveranciers 2000, lening 3000, eigen vermogen 5000. Productinkoop en verbruik beide 1500; geen overige mutaties, rente, afschrijving, belastingen of privé-opnamen.",
+      "questions": [
+        "Bereken bruto, bijdrage en resultaat.",
+        "Welke kosten zijn variabel en wat is weggelaten?",
+        "Waarom zijn 3000 ontvangsten geen 5000 omzet?"
+      ],
+      "reasoning": "Bruto 3500/70%, bijdrage 3000/60%, resultaat 1000 vóór weggelaten posten. COGS is hier variabel, niet universeel. De open vordering van 2000 verklaart dat een levering niet gelijk is aan ontvangst."
+    },
+    "mission": {
+      "title": "Een resultatenrekening controleren",
+      "instructions": "Controleer de fictieve resultatenrekening of een geanonimiseerd eigen model. Observatie: periode, valuta, levering en genoemde posten. Interpretatie: bruto, bijdrage, resultaat en weglatingen. Volgende stap: welke definitie of kost vraagt controle? Zonder eigen data: fictieve administratie gebruiken en als oefening markeren. Geen bank- of boekhoudgegevens opgehaald.",
+      "rubric": [
+        "Omzet en kosten passen bij dezelfde periode",
+        "Bruto en bijdrage gebruiken expliciete postlijsten",
+        "Resultaat wordt begrensd door de vereenvoudigingen"
+      ]
+    }
+  },
+  {
+    "id": "financial-w15",
+    "academyId": "financial",
+    "weekNumber": 15,
+    "title": "Balans en werkkapitaal",
+    "status": "published",
+    "outcomes": [
+      "Bezittingen en financiering verbinden",
+      "Vorderingen en voorraad begrijpen",
+      "Werkkapitaal en liquiditeit afwegen"
+    ],
+    "lessonIds": [
+      "financial-f04",
+      "financial-f05",
+      "financial-f06"
+    ],
+    "missionId": "financial-w15-mission",
+    "caseStudy": {
+      "title": "Atelier Kader: balans en werkkapitaal",
+      "context": "Fictieve case. Fictief Atelier Kader, oktober 2026, EUR exclusief belastingen: 50 geleverde orders à 100; COGS 1500, overige variabele kosten 500, vast 2000. Ontvangen 3000, betaald 4000, begin kas 5000. Beginbalans: kas 5000, vordering 0, voorraad 1000, apparatuur 3000; leveranciers 2000, lening 3000, eigen vermogen 4000. Eindbalans: kas 4000, vordering 2000, voorraad 1000, apparatuur 3000; leveranciers 2000, lening 3000, eigen vermogen 5000. Productinkoop en verbruik beide 1500; geen overige mutaties, rente, afschrijving, belastingen of privé-opnamen.",
+      "questions": [
+        "Controleer begin- en eindtotaal.",
+        "Waar blijft de winst als de kas daalt?",
+        "Welke afbakening gebruik je voor werkkapitaal?"
+      ],
+      "reasoning": "Begin 9000 en eind 10000 aan beide kanten. Resultaat +1000 verhoogt eigen vermogen, kas −1000 en vordering +2000 geven bezittingen +1000. Netto werkkapitaal inclusief kas is 7000−2000=5000, operationeel zonder kas 1000+2000−2000=1000 onder de gegeven classificatie."
+    },
+    "mission": {
+      "title": "Balans en kasconsequenties uitleggen",
+      "instructions": "Maak een eenvoudige begin-/eindbalans. Observatie: bezittingen, verplichtingen, eigen vermogen en datum. Interpretatie: aansluiting, vorderingen, voorraad en de gekozen werkkapitaaldefinitie. Volgende stap: een concrete liquiditeitsvraag. Zonder eigen data: fictieve administratie gebruiken en als oefening markeren. Geen bank- of boekhoudgegevens opgehaald.",
+      "rubric": [
+        "Beide kanten en mutaties sluiten aan",
+        "Kas is onderscheiden van andere bezittingen",
+        "Termijnen en onbekende waarderingen worden benoemd"
+      ]
+    }
+  },
+  {
+    "id": "financial-w16",
+    "academyId": "financial",
+    "weekNumber": 16,
+    "title": "Cashflow en runway",
+    "status": "published",
+    "outcomes": [
+      "Winst en kasstroom onderscheiden",
+      "Netto burn en runway berekenen",
+      "Betaalmomenten modelleren"
+    ],
+    "lessonIds": [
+      "financial-f07",
+      "financial-f08",
+      "financial-f09"
+    ],
+    "missionId": "financial-w16-mission",
+    "caseStudy": {
+      "title": "Atelier Kader: betaalmomenten",
+      "context": "Fictieve case. Fictief Atelier Kader, oktober 2026, EUR exclusief belastingen: 50 geleverde orders à 100; COGS 1500, overige variabele kosten 500, vast 2000. Ontvangen 3000, betaald 4000, begin kas 5000. Beginbalans: kas 5000, vordering 0, voorraad 1000, apparatuur 3000; leveranciers 2000, lening 3000, eigen vermogen 4000. Eindbalans: kas 4000, vordering 2000, voorraad 1000, apparatuur 3000; leveranciers 2000, lening 3000, eigen vermogen 5000. Productinkoop en verbruik beide 1500; geen overige mutaties, rente, afschrijving, belastingen of privé-opnamen.",
+      "questions": [
+        "Verklaar resultaat +1000 en kas −1000.",
+        "Wat geeft runway met 5000 en 1000 maandburn?",
+        "Waarom vraagt een dertienwekenplan echte data?"
+      ],
+      "reasoning": "Een vorderingsstijging van 2000 verklaart het verschil binnen deze complete vereenvoudiging. Runway is vijf modelmaanden vanaf beginsaldo, vier vanaf eindsaldo. Weekmomenten mogen niet zonder aanname uit een maandgemiddelde worden afgeleid."
+    },
+    "mission": {
+      "title": "Dertienweken-kasplan met tegenvaller",
+      "instructions": "Bewaar een dertienweken-kasplan. Observatie: startsaldo en ontvang-/betaaldata met bron. Interpretatie: laag saldo, onbekende weken en verschil met resultaat. Volgende stap: modelleer één latere ontvangst en een begrensde reactie. Zonder eigen data: fictieve administratie gebruiken en als oefening markeren. Geen bank- of boekhoudgegevens opgehaald.",
+      "rubric": [
+        "Alle weken hebben een datum en expliciete nul of onbekend",
+        "Onbekende stromen worden niet overgeslagen",
+        "Timingtegenvaller en besluit zijn onderbouwd"
+      ]
+    }
+  },
+  {
+    "id": "financial-w17",
+    "academyId": "financial",
+    "weekNumber": 17,
+    "title": "Unit economics",
+    "status": "published",
+    "outcomes": [
+      "Bijdrage per product berekenen",
+      "CAC met consistente definities bepalen",
+      "LTV-aannames en terugverdientijd beoordelen"
+    ],
+    "lessonIds": [
+      "financial-f10",
+      "financial-f11",
+      "financial-f12"
+    ],
+    "missionId": "financial-w17-mission",
+    "caseStudy": {
+      "title": "Afzonderlijk novembercohort",
+      "context": "Fictieve case. Afzonderlijke fictieve acquisitiecase, november 2026, EUR exclusief belastingen: 1200 gekozen acquisitiekosten, 6 nieuwe klanten uit dezelfde afbakening. Verwachte opbrengst 100 per klantmaand, productkosten 30 en andere variabele servicekosten 20; bijdrage 50 vóór overige kosten. Werkelijke retentie en inning onbekend. Deze 1200 zit niet stil in het oktoberresultaat.",
+      "questions": [
+        "Bereken CAC en payback.",
+        "Wat is de noemer en wat ontbreekt?",
+        "Waarom is 8×50 alleen een scenario?"
+      ],
+      "reasoning": "CAC 200 en payback vier maanden bij constante 50 bijdrage. Acht perioden geven 400 vóór overige kosten onder expliciete retentie- en betaalveronderstellingen. Een kanaallabel bewijst geen oorzaak."
+    },
+    "mission": {
+      "title": "Eén venturemodel met onbekenden",
+      "instructions": "Definieer een eenheid en acquisitiecohort. Observatie: gekozen kosten, klanten en periode. Interpretatie: bijdrage, CAC, payback en optioneel begrensde levensduur. Volgende stap: onderzoek de belangrijkste onzekere invoer. Zonder eigen data: fictieve administratie gebruiken en als oefening markeren. Geen bank- of boekhoudgegevens opgehaald.",
+      "rubric": [
+        "Noemers en kostenafbakening zijn consistent",
+        "Payback gebruikt bijdrage, geen omzet",
+        "Retentie en inning blijven aannames als ze niet gemeten zijn"
+      ]
+    }
+  },
+  {
+    "id": "financial-w18",
+    "academyId": "financial",
+    "weekNumber": 18,
+    "title": "Break-even en scenarioanalyse",
+    "status": "published",
+    "outcomes": [
+      "Break-even onder voorwaarden bepalen",
+      "Gevoeligheid voor prijs en kosten onderzoeken",
+      "Een tegenvallerscenario modelleren"
+    ],
+    "lessonIds": [
+      "financial-f13",
+      "financial-f14",
+      "financial-f15"
+    ],
+    "missionId": "financial-w18-mission",
+    "caseStudy": {
+      "title": "Drie fictieve maandmodellen",
+      "context": "Fictieve case. Drie fictieve maandscenario’s, EUR exclusief belastingen. Base: prijs 100, totale variabele kosten 40, vast 3000, volume 50. Upside: 110, 35, 3000, 60. Downside: 90, 50, 3300, 40. Geen investeringen of financieringsmutaties verondersteld; kasontvangsten en betalingen moeten afzonderlijk worden ingevuld.",
+      "questions": [
+        "Bereken resultaat per variant.",
+        "Wat is break-even in base en bij vast 3001?",
+        "Welke invoer verandert het besluit?"
+      ],
+      "reasoning": "Resultaten 0, +1500 en −1700. Break-even base 50; bij vast 3001 naar boven 51. Geen eindig punt bij niet-positieve bijdrage. Scenario’s zijn geen voorspellingen of kansen; kas kan afwijken door timing."
+    },
+    "mission": {
+      "title": "Drie scenario’s op kasimpact vergelijken",
+      "instructions": "Bewaar base/upside/downside met dezelfde definities. Observatie: invoer en bron/fictief-label. Interpretatie: resultaat, break-even, cash burn en onbekende betaalmomenten. Volgende stap: een gevoeligheid of uitstelgrens kiezen. Zonder eigen data: fictieve administratie gebruiken en als oefening markeren. Geen bank- of boekhoudgegevens opgehaald.",
+      "rubric": [
+        "Definities en perioden blijven gelijk",
+        "Positieve bijdrage en afrondingsgrens zijn gecontroleerd",
+        "Scenario’s zijn geen kansen of voorspellingen"
+      ]
+    }
+  },
+  {
+    "id": "financial-w19",
+    "academyId": "financial",
+    "weekNumber": 19,
+    "title": "Managementinformatie",
+    "status": "published",
+    "outcomes": [
+      "Een klein financieel dashboard kiezen",
+      "Misleidende ratio’s herkennen",
+      "Een zakelijk besluit onderbouwen"
+    ],
+    "lessonIds": [
+      "financial-f16",
+      "financial-f17",
+      "financial-f18"
+    ],
+    "missionId": "financial-w19-mission",
+    "caseStudy": {
+      "title": "Een begrensd financieel memo",
+      "context": "Fictieve case. Fictief Atelier Kader, oktober 2026, EUR exclusief belastingen: 50 geleverde orders à 100; COGS 1500, overige variabele kosten 500, vast 2000. Ontvangen 3000, betaald 4000, begin kas 5000. Beginbalans: kas 5000, vordering 0, voorraad 1000, apparatuur 3000; leveranciers 2000, lening 3000, eigen vermogen 4000. Eindbalans: kas 4000, vordering 2000, voorraad 1000, apparatuur 3000; leveranciers 2000, lening 3000, eigen vermogen 5000. Productinkoop en verbruik beide 1500; geen overige mutaties, rente, afschrijving, belastingen of privé-opnamen.",
+      "questions": [
+        "Kies vier relevante managementmaten.",
+        "Welke ratio’s zijn niet direct vergelijkbaar?",
+        "Welke stap volgt uit open inning?"
+      ],
+      "reasoning": "Lees resultaat, kas, vordering en betaalplanning samen. Toon definities, bron en tijdsbasis. Onderzoek inning en tegenvallers vóór een uitbreiding; een positief onderwijsmodel is geen professionele goedkeuring."
+    },
+    "mission": {
+      "title": "Financieel memo met beperkingen",
+      "instructions": "Schrijf een kort financieel besluitmemo voor dezelfde venture. Observatie: gegevens en bron. Interpretatie: kernmaten, tegenbewijs en kas/winstverschil. Volgende stap: doorgaan, aanpassen, uitstellen of stoppen met grens; benoem deskundige review waar nodig. Zonder eigen data: fictieve administratie gebruiken en als oefening markeren. Geen bank- of boekhoudgegevens opgehaald.",
+      "rubric": [
+        "Resultaat en kas worden apart uitgelegd",
+        "Onbekenden en tegenvallers blijven zichtbaar",
+        "De keuze volgt uit het model zonder professionele goedkeuring te suggereren"
+      ]
+    }
+  }
+]

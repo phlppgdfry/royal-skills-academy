@@ -65,3 +65,7 @@ King-labwerk gebruikt de bestaande reflection-saved/notes-structuur met gereserv
 ## MP05-notitievariant
 
 Product Lab gebruikt product-lab-IDs en strikt getypeerde JSON in bestaande reflection-events/notes. Criteriumwijzigingen vragen een reden, resultaatbesluiten verwijzen naar een eerdere volledige planversie van dezelfde venture. Actuele notitie en laatste event moeten overeenkomen. Geen nieuw eventtype of verplicht top-levelveld; zie [structuur en historie](MP05-STORAGE.md).
+
+## MP06 financiële uitbreiding
+
+`financial-f01`–`financial-f18`, `financial-w14`–`financial-w19`, zes stabiele missie-ID's en `financial-final-exam` zijn gepubliceerd. Het examen gebruikt de bestaande kennis-/praktijkpayload met vijf financecriteria. `finance-lab:<UUID>` is een gereserveerde reflection-ID voor strikt versie-1 financiële JSON; geen nieuw voortgangsschema of XP. Actuele notitie, laatste event en venture moeten overeenkomen. Zie [exact reken-/opslagcontract](MP06-STORAGE.md).

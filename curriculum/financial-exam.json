@@ -1,0 +1,276 @@
+{
+  "id": "financial-final-exam",
+  "academyId": "financial",
+  "title": "Financial — kennis en praktijk",
+  "contentVersion": 1,
+  "questionIds": [
+    "financial-exam-01",
+    "financial-exam-02",
+    "financial-exam-03",
+    "financial-exam-04",
+    "financial-exam-05",
+    "financial-exam-06",
+    "financial-exam-07",
+    "financial-exam-08",
+    "financial-exam-09",
+    "financial-exam-10"
+  ],
+  "caseId": "financial-exam-case-v1",
+  "caseTitle": "Fictieve nieuwe case: Studio Maan",
+  "caseText": "Studio Maan leverde in november 2026 40 orders à 150 EUR. Alle bedragen zijn exclusief belastingen. Productkosten zijn in dit model volledig variabel: 2000, overige variabele kosten 400, vaste periodekosten 2400. Van klanten kwam 2500 binnen; de genoemde kosten van 4800 zijn betaald. Begin kas 4000. Er zijn geen voorraad-, leveranciers-, investerings-, lening- of eigenaarmutaties en geen afschrijving, rente of belastingen opgenomen. De overige 3500 omzet staat open als vordering. De maker wil uitbreiden omdat er winst is. Timing van komende ontvangsten is onbekend.",
+  "task": "Bereken omzet, bruto, bijdrage, resultaat en kasmutatie/eindsaldo. Leg het verschil uit met de vordering. Bepaal break-even bij dezelfde prijs en eenheidskosten, met opwaartse afronding. Formuleer een tegenvaller voor inning en een beperkte vervolgstap; presenteer onbekende betaalmomenten niet als nul. Benoem weggelaten posten en wat deskundige controle vraagt. Beoordeel je tekst op formule, eenheid, input, onzekerheid en besluit; verbeter het zwakste deel.",
+  "rubric": [
+    {
+      "id": "formula",
+      "title": "Formule",
+      "guide": "Gebruik passende sommen en onderscheid bruto, bijdrage, resultaat en kas.",
+      "practiceLessonId": "financial-f03"
+    },
+    {
+      "id": "unit",
+      "title": "Eenheid",
+      "guide": "Toon EUR, periode, eenheid en noemer; meng geen maanden en weken.",
+      "practiceLessonId": "financial-f17"
+    },
+    {
+      "id": "input",
+      "title": "Input",
+      "guide": "Gebruik de gegeven administratie en markeer ontbrekende posten en betaalmomenten.",
+      "practiceLessonId": "financial-f01"
+    },
+    {
+      "id": "uncertainty",
+      "title": "Onzekerheid",
+      "guide": "Benoem inning, scenarioaannames en de grenzen van het vereenvoudigde model.",
+      "practiceLessonId": "financial-f15"
+    },
+    {
+      "id": "decision",
+      "title": "Besluit",
+      "guide": "Kies een begrensde stap met tegenvaller, zonder professioneel goedkeuringsoordeel.",
+      "practiceLessonId": "financial-f18"
+    }
+  ],
+  "questions": [
+    {
+      "id": "financial-exam-01",
+      "conceptId": "finance-income",
+      "prompt": "8000 omzet, 2500 COGS, 500 overige variabele kosten, 3000 vast. Modelresultaat?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2000 vóór weggelaten posten."
+        },
+        {
+          "id": "b",
+          "text": "8000 nettowinst."
+        },
+        {
+          "id": "c",
+          "text": "2500 beschikbaar geld."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A trekt alle genoemde kosten af. B laat ze weg; C noemt een kost kas.",
+      "difficulty": 3
+    },
+    {
+      "id": "financial-exam-02",
+      "conceptId": "finance-margins",
+      "prompt": "100 prijs, 30 COGS en 10 andere variabele kosten. Welke ratios passen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Beide 70%."
+        },
+        {
+          "id": "b",
+          "text": "70% bruto en 60% bijdrage binnen deze definities."
+        },
+        {
+          "id": "c",
+          "text": "Beide 100%."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B onderscheidt afbakening. A vergeet andere variabele kosten; C negeert kosten.",
+      "difficulty": 3
+    },
+    {
+      "id": "financial-exam-03",
+      "conceptId": "finance-balance",
+      "prompt": "Kas stijgt door een nieuwe lening. Wat is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dit is verkoopomzet."
+        },
+        {
+          "id": "b",
+          "text": "Dit is automatisch winst."
+        },
+        {
+          "id": "c",
+          "text": "Financiering en kas stijgen; operationele winst is hiermee niet bewezen."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C scheidt de transactie. A en B verwarren ontvangst en resultaat.",
+      "difficulty": 3
+    },
+    {
+      "id": "financial-exam-04",
+      "conceptId": "finance-profit-cash",
+      "prompt": "Winst +1200 en vorderingen +3500, zonder andere verschillen. Welke kasmutatie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2300 onder deze aannames."
+        },
+        {
+          "id": "b",
+          "text": "+4700."
+        },
+        {
+          "id": "c",
+          "text": "+1200 altijd."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A trekt nog niet geïnde opbrengst af. B telt op; C negeert timing.",
+      "difficulty": 3
+    },
+    {
+      "id": "financial-exam-05",
+      "conceptId": "finance-runway",
+      "prompt": "30000 kas en 5000 positieve maandburn: modelrunway?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zes weken."
+        },
+        {
+          "id": "b",
+          "text": "Zes maanden bij gelijke constante aannames."
+        },
+        {
+          "id": "c",
+          "text": "Een gegarandeerde overlevingsduur."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B gebruikt de juiste eenheid en grens. A mengt tijd; C is te sterk.",
+      "difficulty": 3
+    },
+    {
+      "id": "financial-exam-06",
+      "conceptId": "finance-cac",
+      "prompt": "1200 gekozen acquisitiekosten en nul nieuwe klanten. Wat toon je?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 euro CAC."
+        },
+        {
+          "id": "b",
+          "text": "1200 klanten."
+        },
+        {
+          "id": "c",
+          "text": "CAC niet berekenbaar; uitgaven blijven apart bekend."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C vermijdt delen door nul. A en B verzinnen betekenis.",
+      "difficulty": 3
+    },
+    {
+      "id": "financial-exam-07",
+      "conceptId": "finance-payback",
+      "prompt": "CAC 240 en maandbijdrage 60 geven welke payback?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vier modelmaanden, niet omzet gebruiken."
+        },
+        {
+          "id": "b",
+          "text": "Vier euro omzet."
+        },
+        {
+          "id": "c",
+          "text": "Een optimale acquisitieprijs."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A deelt passende bedragen met een tijdseenheid. B en C volgen niet.",
+      "difficulty": 3
+    },
+    {
+      "id": "financial-exam-08",
+      "conceptId": "finance-break-even",
+      "prompt": "Vast 3001, prijs 100, variabel 40, ondeelbare producten. Break-even?",
+      "options": [
+        {
+          "id": "a",
+          "text": "50."
+        },
+        {
+          "id": "b",
+          "text": "51 bij positieve bijdrage."
+        },
+        {
+          "id": "c",
+          "text": "Geen kosten nodig."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B rondt de grens opwaarts af. A mist één euro dekking; C is onjuist.",
+      "difficulty": 3
+    },
+    {
+      "id": "financial-exam-09",
+      "conceptId": "finance-ratios",
+      "prompt": "Welke invoer is in het lab toegestaan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1.234,56 als duizendnotatie."
+        },
+        {
+          "id": "b",
+          "text": "1,000 met dubbele betekenis."
+        },
+        {
+          "id": "c",
+          "text": "1234,56 of 1234.56, geen duizendtalseparator."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C volgt de expliciete notatie. A en B zijn niet toegestaan.",
+      "difficulty": 3
+    },
+    {
+      "id": "financial-exam-10",
+      "conceptId": "finance-memo",
+      "prompt": "Een winstgevende case heeft dalende kas en onzekere inning. Wat past?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Timing en tegenvaller onderzoeken vóór een begrensd besluit."
+        },
+        {
+          "id": "b",
+          "text": "Automatisch uitbreiden omdat winst positief is."
+        },
+        {
+          "id": "c",
+          "text": "Onbekende ontvangst als binnengekomen tellen."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A gebruikt resultaat én liquiditeit. B en C negeren onzekerheid.",
+      "difficulty": 3
+    }
+  ]
+}

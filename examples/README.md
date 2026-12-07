@@ -5,3 +5,5 @@
 - [Gecombineerde oefencase](venture-case.md): een fictief dilemma met modelredenering.
 
 De app moet deze data nog integreren. Een geslaagde pakketcontrole bewijst niet dat toekomstige calculators al geïmplementeerd zijn.
+
+[Complete fictieve financiële administratie, scenario’s en handcontrole](finance-administration.md): de lescase, afzonderlijk acquisitiecohort, Finance Lab-stressaannames en Studio Maan.

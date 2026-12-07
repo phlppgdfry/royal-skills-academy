@@ -1,6 +1,11 @@
 "use client";
 
 import {
+  financeNotes,
+  parseFinanceNote,
+  financeSummary,
+} from "@/lib/finance/draft";
+import {
   productNotes,
   parseProductNote,
   productSummary,
@@ -156,6 +161,7 @@ function VentureForm({
 function EvidenceForm({ venture }: { venture: Venture }) {
   const observationRef = useRef<HTMLTextAreaElement>(null);
   const { progress } = useProgress();
+  const financeLabNotes = financeNotes(progress.notes, venture.id);
   const labNotes = getMarketingNotes(progress.notes, venture.id);
   const productLabNotes = productNotes(progress.notes, venture.id);
   const productPlans = productHistory(progress.events, venture.id).filter(
@@ -268,6 +274,31 @@ function EvidenceForm({ venture }: { venture: Venture }) {
                   .find((s) => s.id === parseMarketingNote(n.text).worksheet)!
                   .title.toLowerCase()}{" "}
                 als observatie
+              </button>
+            ))}
+          </div>
+        )}
+        {financeLabNotes.length > 0 && (
+          <div className="note-box">
+            <p>
+              Neem je bewaarde financiële rekenblad over. Kies zelf missie en
+              soort bewijs; scenario’s zijn geen gerealiseerde cijfers. Dit
+              vervangt alleen de open observatietekst.
+            </p>
+            {financeLabNotes.map((n) => (
+              <button
+                type="button"
+                className="button button-secondary"
+                key={n.id}
+                onClick={() => {
+                  if (observationRef.current)
+                    observationRef.current.value = financeSummary(
+                      parseFinanceNote(n.text),
+                    );
+                  setMessage("");
+                }}
+              >
+                Gebruik financieel rekenblad als observatie
               </button>
             ))}
           </div>

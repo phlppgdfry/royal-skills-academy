@@ -18,7 +18,7 @@
 | MP03 | Gereed | [Implementatie, inhoud en browsercontrole](docs/MP03-VERIFICATION.md) |
 | MP04 | Gereed | [Implementatie, opslag en browsercontrole](docs/MP04-VERIFICATION.md) |
 | MP05 | Gereed | [Implementatie, historie en browsercontrole](docs/MP05-VERIFICATION.md) |
-| MP06 | Niet gestart | — |
+| MP06 | Gereed | [Implementatie, berekeningen en browsercontrole](docs/MP06-VERIFICATION.md) |
 | MP07 | Niet gestart | — |
 | MP08 | Niet gestart | — |
 | MP09 | Niet gestart | — |
@@ -31,4 +31,4 @@ Geen beoordeling van huidige vaardigheden uitgevoerd. Geen klantgesprekken, omze
 
 ## Huidige leerwebsite
 
-MP01–MP05 zijn beschikbaar. Queen en King hebben elk twaalf lessen; Emperor vijftien, vijf cases/missies en een examen. Er zijn 39 beschikbare lessen en drie examens. Marketing Lab en Product Lab gebruiken dezelfde lokale opslag en venturecontext. De overige vier academies blijven gepland. Geen echte gebruiksreview of klant-/campagne-uitkomst is aangeleverd. Synthetische tests zijn geen persoonlijke leerresultaten. MP06 is nog niet gestart.
+MP01–MP06 zijn beschikbaar. Queen en King hebben elk twaalf lessen; Emperor vijftien; Financial achttien. In totaal 57 lessen, vier examens, drie labs en 19 modulecases/missies. Finance Lab bewaart drie scenario's, dertien kasweken en een besluitmemo bij een venture. De overige drie academies blijven gepland. Geen echte gebruiksreview of bedrijfsuitkomst is aangeleverd. Synthetische tests zijn geen persoonlijke leerresultaten. MP07 is nog niet gestart.

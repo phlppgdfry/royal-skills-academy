@@ -103,8 +103,9 @@ export default async function LessonPage({
           <summary>Naslag: beslisoefening en zelfreview</summary>
           <Markdown text={lesson.exercise.markdown} />
           <p>
-            Zelfbeoordeling: stelde je een concrete vraag, onderzocht je de
-            kopercontext en vermeed je onbewezen claims? Wat zou je anders doen?
+            {academy.id === "financial"
+              ? "Zelfbeoordeling: kloppen formule, eenheid, kostenafbakening en periode? Welke invoer is onzeker en wat verandert daardoor aan je besluit?"
+              : "Zelfbeoordeling: stelde je een concrete vraag, onderzocht je de kopercontext en vermeed je onbewezen claims? Wat zou je anders doen?"}
           </p>
         </details>
       </section>
@@ -116,7 +117,9 @@ export default async function LessonPage({
               ? "/labs/marketing/"
               : academy.id === "emperor"
                 ? "/labs/product/"
-                : "/worksheets/"
+                : academy.id === "financial"
+                  ? "/labs/finance/"
+                  : "/worksheets/"
           }
         >
           Werkbladen

@@ -6,6 +6,9 @@ import {
   questions,
   sourceLinks,
 } from "./catalog";
+import financialLessons from "../../curriculum/financial-data.json";
+import financialModules from "../../curriculum/financial-modules.json";
+import financialExam from "../../curriculum/financial-exam.json";
 import emperorLessons from "../../curriculum/emperor-data.json";
 import emperorModules from "../../curriculum/emperor-modules.json";
 import emperorExam from "../../curriculum/emperor-exam.json";
@@ -623,6 +626,113 @@ registry.sources.push({
   limitation:
     "Primaire praktijkreferentie, rechtstreeks gecontroleerd. De Academy gebruikt eigen cases, schalen, beslisregels en werkbladen; geen effectgarantie of overgenomen cursus. Retentie- en prijsberekeningen zijn expliciete eigen oefenmodellen.",
 });
+
+const financialAcademy = registry.academies.find((a) => a.id === "financial")!;
+financialAcademy.status = "published";
+financialAcademy.moduleIds = financialModules.map((m) => m.id);
+financialAcademy.sourceIds = ["S20", "S21", "S22"];
+registry.modules = [
+  ...registry.modules.filter((m) => m.academyId !== "financial"),
+  ...financialModules.map((m) => ({
+    id: m.id,
+    academyId: m.academyId,
+    weekNumber: m.weekNumber,
+    title: m.title,
+    status: "published" as const,
+    outcomes: m.outcomes,
+    lessonIds: m.lessonIds,
+    missionId: m.missionId,
+    caseStudy: m.caseStudy,
+  })),
+];
+for (const l of financialLessons) {
+  registry.lessons.push({
+    id: l.id,
+    moduleId: l.moduleId,
+    title: l.title,
+    status: "published",
+    contentPath: l.contentPath,
+    durationMinutes: l.durationMinutes,
+    objectives: l.objectives,
+    concepts: l.concepts,
+    prerequisiteIds: l.prerequisiteIds,
+    sourceIds: l.sourceIds,
+    quizId: l.quizId,
+    scenarioId: l.scenarioId,
+  });
+  const conceptId = l.concepts[0];
+  const reviews = l.review.map(([prompt, options, answer, rationale], i) => ({
+    id: `${conceptId}-review-${i + 1}`,
+    conceptId,
+    prompt: prompt as string,
+    options: (options as string[]).map((text, j) => ({
+      id: String.fromCharCode(97 + j),
+      text,
+    })),
+    correctOptionId: answer as string,
+    rationale: rationale as string,
+    difficulty: 2,
+  }));
+  registry.questions.push(...l.questions, ...reviews);
+  registry.concepts.push({
+    id: conceptId,
+    title: l.conceptTitle,
+    lessonId: l.id,
+    sourceIds: l.sourceIds,
+    reviewQuestionIds: reviews.map((q) => q.id),
+  });
+  registry.quizzes.push({
+    id: l.quizId,
+    lessonId: l.id,
+    contentVersion: 1,
+    questionIds: l.questions.map((q) => q.id),
+  });
+}
+registry.missions.push(
+  ...financialModules.map((m) => ({
+    ...m.mission,
+    id: m.missionId,
+    moduleId: m.id,
+    status: "published" as const,
+    ventureRequired: true,
+  })),
+);
+const { questions: financialExamQuestions, ...financialExamEntry } =
+  financialExam;
+registry.exams.push({ ...financialExamEntry, status: "published" });
+registry.questions.push(...financialExamQuestions);
+registry.sources.push(
+  {
+    id: "S20",
+    title: "SEC — Beginners' Guide to Financial Statements",
+    url: "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements",
+    checkedAt: "2026-12-07",
+    supportedClaim:
+      "Balans, resultatenrekening en kasstromen beschrijven verschillende financiële invalshoeken. Bezittingen sluiten aan op verplichtingen plus eigen vermogen.",
+    limitation:
+      "Primaire onderwijsbron, geen Belgische verslaggevings- of belastinggoedkeuring. Alle mini-administraties en afbakeningen zijn eigen fictieve lesmodellen.",
+  },
+  {
+    id: "S21",
+    title: "SBA — Break-Even Calculator",
+    url: "https://bec.www.sba.gov/",
+    checkedAt: "2026-12-07",
+    supportedClaim:
+      "Break-even in eenheden gebruikt vaste kosten gedeeld door verkoopprijs min variabele kosten per eenheid.",
+    limitation:
+      "Eenvoudig model met constante aannames. De Academy toont eigen afrondings- en randgevalregels; geen bewijs van vraag, capaciteit of financierbaarheid.",
+  },
+  {
+    id: "S22",
+    title: "Stripe — CAC payback period",
+    url: "https://stripe.com/resources/more/what-is-the-cac-payback-period",
+    checkedAt: "2026-12-07",
+    supportedClaim:
+      "Payback beoordeelt het terugverdienen van acquisitiekosten vanuit een winstgerichte klantbijdrage, niet alleen onverminderde omzet.",
+    limitation:
+      "Commerciële praktijkreferentie. De Academy kiest een expliciet bijdragepakket en neemt geen benchmarks of gegarandeerde klantlevensduur over; geen Stripe-integratie.",
+  },
+);
 
 export const publishedLessons = () =>
   registry.lessons.filter((lesson) => lesson.status === "published");

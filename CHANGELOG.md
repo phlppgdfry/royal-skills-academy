@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.0 — MP06 Financial Academy — 7 december 2026
+
+- Achttien originele financiële lessen, 54 lesvragen, zes cases/missies en een nieuw kennis-/praktijkexamen.
+- Finance Lab met bijdrage, afzonderlijke marges, break-even, burn/runway, CAC/payback, drie scenario’s, dertienweken-kasplan, NPV-oefening en besluitmemo.
+- Ondubbelzinnige Nederlandse invoer, centenrekenen, periodegrenzen, onbekenden en expliciete modelaannames.
+- Lokaal bewaren, backup/herstel en bewuste overdracht naar venturebewijs binnen dezelfde v1-engine, zonder lab-XP.
+- 70 tests, alle twaalf financiële fixtures, productiebuild en browserflows inclusief zes lesquizzen, examen, mobile/keyboard en identieke export/import.
+
 ## 0.5.0 — MP05 Emperor Product — 7 december 2026
 
 - Vijftien originele productlessen, 45 lesvragen, vijf cases/missies en een nieuw examen op dezelfde leerengine.

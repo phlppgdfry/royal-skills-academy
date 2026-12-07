@@ -1,0 +1,2018 @@
+[
+  {
+    "id": "financial-f01",
+    "moduleId": "financial-w14",
+    "title": "Een resultatenrekening lezen",
+    "status": "published",
+    "contentPath": "curriculum/financial-f01.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Omzet en kosten aan een periode koppelen",
+      "Winst met expliciete vereenvoudigingen uitleggen"
+    ],
+    "concepts": [
+      "finance-income"
+    ],
+    "prerequisiteIds": [
+      "emperor-e15"
+    ],
+    "sourceIds": [
+      "S20"
+    ],
+    "quizId": "financial-f01-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f01-1",
+        "conceptId": "finance-income",
+        "prompt": "Wat is het resultaat in het getoonde model?",
+        "options": [
+          {
+            "id": "a",
+            "text": "3000, de ontvangen betalingen."
+          },
+          {
+            "id": "b",
+            "text": "1000, na de genoemde toegerekende kosten."
+          },
+          {
+            "id": "c",
+            "text": "5000, omdat omzet winst is."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B rekent alle genoemde kosten af. A is ontvangst; C laat kosten weg.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f01-2",
+        "conceptId": "finance-income",
+        "prompt": "Wat moet vóór vergelijking van maandresultaten duidelijk zijn?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Periode en dezelfde omzet-/kostendefinities."
+          },
+          {
+            "id": "b",
+            "text": "Alleen welke maand het hoogste getal heeft."
+          },
+          {
+            "id": "c",
+            "text": "Een nieuwe kleur voor de grafiek."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A maakt de vergelijking betekenisvol. B en C lossen definitieverschillen niet op.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f01-3",
+        "conceptId": "finance-income",
+        "prompt": "Welke conclusie is te sterk?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De oefenrekening rekent zonder belastingen."
+          },
+          {
+            "id": "b",
+            "text": "Er is nog 2000 aan klantfacturen open."
+          },
+          {
+            "id": "c",
+            "text": "De 1000 is zonder deskundige controle een volledig goedgekeurde nettowinst."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C presenteert onderwijsoutput als goedkeuring. A en B zijn gegeven modelinformatie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Omzet en kosten aan een periode koppelen",
+    "review": [
+      [
+        "Een geleverde factuur is nog niet betaald. Welk verschil blijft relevant?",
+        [
+          "Omzet kan al aan een periode zijn toegerekend terwijl ontvangst later komt.",
+          "Omzet en ontvangst zijn altijd identiek."
+        ],
+        "a",
+        "Levering/toerekening en betaaldatum zijn verschillende gebeurtenissen."
+      ],
+      [
+        "Een lesmodel laat belastingen weg. Wat betekent dat?",
+        [
+          "Dat het bedrijf niets verschuldigd kan zijn.",
+          "Dat die post niet is gemodelleerd, geen fiscale conclusie."
+        ],
+        "b",
+        "Een vereenvoudiging is geen juridische of fiscale vaststelling."
+      ]
+    ]
+  },
+  {
+    "id": "financial-f02",
+    "moduleId": "financial-w14",
+    "title": "Vaste en variabele kosten onderscheiden",
+    "status": "published",
+    "contentPath": "curriculum/financial-f02.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Kostengedrag binnen een bereik beschrijven",
+      "Kosten niet dubbel meetellen"
+    ],
+    "concepts": [
+      "finance-costs"
+    ],
+    "prerequisiteIds": [
+      "financial-f01"
+    ],
+    "sourceIds": [
+      "S20"
+    ],
+    "quizId": "financial-f02-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f02-1",
+        "conceptId": "finance-costs",
+        "prompt": "Hoeveel totale variabele kosten telt de case?",
+        "options": [
+          {
+            "id": "a",
+            "text": "1500, zonder overige variabele kosten."
+          },
+          {
+            "id": "b",
+            "text": "3500, door COGS dubbel op te nemen."
+          },
+          {
+            "id": "c",
+            "text": "2000: 1500 plus 500, ieder één keer."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C telt beide componenten. A laat een component weg; B dubbelt.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f02-2",
+        "conceptId": "finance-costs",
+        "prompt": "Wat beschrijft een vaste kost in dit model?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een bedrag dat binnen de gekozen periode en capaciteit niet met iedere extra order verandert."
+          },
+          {
+            "id": "b",
+            "text": "Iedere kost die ooit betaald is."
+          },
+          {
+            "id": "c",
+            "text": "Een post die nooit kan stijgen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A begrenst de aanname. B verwart kas; C is te absoluut.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f02-3",
+        "conceptId": "finance-costs",
+        "prompt": "Wat doe je bij een gemengde kost?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alles zonder uitleg vast noemen."
+          },
+          {
+            "id": "b",
+            "text": "De relevante componenten en aannames zichtbaar maken."
+          },
+          {
+            "id": "c",
+            "text": "De kost weglaten voor een positieve marge."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B helpt modelleren. A en C verbergen onzekerheid.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Kostengedrag binnen een bereik beschrijven",
+    "review": [
+      [
+        "Is iedere productkost overal variabel?",
+        [
+          "Nee, rapportage en kostengedrag kunnen verschillend worden afgebakend.",
+          "Ja, COGS betekent altijd volledig variabel."
+        ],
+        "a",
+        "De casekeuze mag niet als universele regel worden gepresenteerd."
+      ],
+      [
+        "Extra volume vraagt een extra pand. Wat verandert?",
+        [
+          "Niets aan het model.",
+          "De vaste-kosten- en capaciteitsaannames moeten opnieuw worden bekeken."
+        ],
+        "b",
+        "Buiten het gekozen bereik kan de kostenstructuur veranderen."
+      ]
+    ]
+  },
+  {
+    "id": "financial-f03",
+    "moduleId": "financial-w14",
+    "title": "Bruto- en contributiemarge uit elkaar houden",
+    "status": "published",
+    "contentPath": "curriculum/financial-f03.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Bedrag en percentage met een noemer tonen",
+      "Kostenafbakening van beide marges onderscheiden"
+    ],
+    "concepts": [
+      "finance-margins"
+    ],
+    "prerequisiteIds": [
+      "financial-f02"
+    ],
+    "sourceIds": [
+      "S20"
+    ],
+    "quizId": "financial-f03-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f03-1",
+        "conceptId": "finance-margins",
+        "prompt": "Welke combinatie klopt bij 100 prijs, 30 COGS en 10 andere variabele kosten?",
+        "options": [
+          {
+            "id": "a",
+            "text": "70 bruto en 60 bijdrage."
+          },
+          {
+            "id": "b",
+            "text": "60 bruto en 70 bijdrage."
+          },
+          {
+            "id": "c",
+            "text": "100 winst en geen kosten."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A volgt uit beide aftreksommen. B draait ze om; C laat kosten weg.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f03-2",
+        "conceptId": "finance-margins",
+        "prompt": "Wat ontbreekt bij een nulomzetnoemer?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alle kennis van kosten."
+          },
+          {
+            "id": "b",
+            "text": "Een berekenbaar margepercentage op omzet."
+          },
+          {
+            "id": "c",
+            "text": "De mogelijkheid om nul te registreren."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B benoemt de ongeldige deling. A en C volgen daar niet uit.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f03-3",
+        "conceptId": "finance-margins",
+        "prompt": "Waarom is brutowinst niet altijd de juiste break-evenbijdrage?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Omdat rekenen met marges verboden is."
+          },
+          {
+            "id": "b",
+            "text": "Omdat vaste kosten nooit bestaan."
+          },
+          {
+            "id": "c",
+            "text": "Omdat andere variabele kosten nog afgetrokken moeten worden."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C raakt de kostendefinitie. A en B zijn onjuist.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Bedrag en percentage met een noemer tonen",
+    "review": [
+      [
+        "Een marge wordt berekend op kosten in plaats van omzet. Is dat dezelfde verhouding?",
+        [
+          "Nee, de noemer verandert de betekenis.",
+          "Ja, ieder percentage is onderling uitwisselbaar."
+        ],
+        "a",
+        "Een opslag op kosten en marge op omzet zijn verschillende maten."
+      ],
+      [
+        "Brutomarge 70%, contributiemarge 60%. Wat kan het verschil verklaren?",
+        [
+          "Een onmogelijk model.",
+          "Overige variabele kosten buiten de gekozen COGS-afbakening."
+        ],
+        "b",
+        "De twee afbakeningen kunnen bewust verschillen."
+      ]
+    ]
+  },
+  {
+    "id": "financial-f04",
+    "moduleId": "financial-w15",
+    "title": "Bezittingen en financiering verbinden",
+    "status": "published",
+    "contentPath": "curriculum/financial-f04.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een balans op een datum lezen",
+      "Bezittingen met verplichtingen en eigen vermogen laten aansluiten"
+    ],
+    "concepts": [
+      "finance-balance"
+    ],
+    "prerequisiteIds": [
+      "financial-f03"
+    ],
+    "sourceIds": [
+      "S20"
+    ],
+    "quizId": "financial-f04-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f04-1",
+        "conceptId": "finance-balance",
+        "prompt": "Welke aansluiting geldt in dit model?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bezittingen = alleen eigen vermogen."
+          },
+          {
+            "id": "b",
+            "text": "Bezittingen = verplichtingen plus eigen vermogen."
+          },
+          {
+            "id": "c",
+            "text": "Kas = omzet."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B is de balansidentiteit. A mist verplichtingen; C verwart geld en opbrengst.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f04-2",
+        "conceptId": "finance-balance",
+        "prompt": "Waarom stijgt het eindtotaal met 1000?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Vorderingen +2000 en kas −1000 geven netto +1000, tegenover de winstmutatie in eigen vermogen."
+          },
+          {
+            "id": "b",
+            "text": "De kas stijgt met de volledige omzet."
+          },
+          {
+            "id": "c",
+            "text": "Alle apparatuur wordt winst."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A sluit de gegeven mutaties aan. B en C verzinnen bewegingen.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f04-3",
+        "conceptId": "finance-balance",
+        "prompt": "Wat kan ondanks positief eigen vermogen voorkomen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Geen enkele betalingsvraag."
+          },
+          {
+            "id": "b",
+            "text": "Automatisch onbeperkte kas."
+          },
+          {
+            "id": "c",
+            "text": "Te weinig direct beschikbaar geld voor een vervaldag."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C onderscheidt vermogen en liquiditeit. A en B doen dat niet.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een balans op een datum lezen",
+    "review": [
+      [
+        "Een lening komt binnen. Is dit omzet?",
+        [
+          "Niet automatisch; het is een financieringsbeweging.",
+          "Ja, iedere ontvangst is omzet."
+        ],
+        "a",
+        "Kasontvangst en opbrengst hebben een andere betekenis."
+      ],
+      [
+        "Een balans sluit. Is de inhoud dan professioneel goedgekeurd?",
+        [
+          "Ja, optellen bewijst iedere waardering.",
+          "Nee, aansluiting controleert slechts een deel van de juistheid."
+        ],
+        "b",
+        "Waardering en volledigheid vragen extra controle."
+      ]
+    ]
+  },
+  {
+    "id": "financial-f05",
+    "moduleId": "financial-w15",
+    "title": "Vorderingen en voorraad begrijpen",
+    "status": "published",
+    "contentPath": "curriculum/financial-f05.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een vordering van ontvangst onderscheiden",
+      "Inkoop en verbruik uit elkaar houden"
+    ],
+    "concepts": [
+      "finance-working-assets"
+    ],
+    "prerequisiteIds": [
+      "financial-f04"
+    ],
+    "sourceIds": [
+      "S20"
+    ],
+    "quizId": "financial-f05-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f05-1",
+        "conceptId": "finance-working-assets",
+        "prompt": "Wat betekent de 2000 eindvordering?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Al ontvangen geld bovenop de kas."
+          },
+          {
+            "id": "b",
+            "text": "Winst zonder onzekerheid."
+          },
+          {
+            "id": "c",
+            "text": "Nog niet geïnde verkoopfacturen in dit model."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C houdt de betaalstatus correct. A en B gaan verder dan de gegevens.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f05-2",
+        "conceptId": "finance-working-assets",
+        "prompt": "Waarom zijn inkoop en COGS afzonderlijke begrippen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Inkoop kan eerst voorraad vormen en pas bij verkoop/verbruik in de kosten van verkochte goederen terugkomen."
+          },
+          {
+            "id": "b",
+            "text": "Omdat inkoop nooit geld kost."
+          },
+          {
+            "id": "c",
+            "text": "Omdat COGS altijd nul is."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A beschrijft de logische scheiding. B en C zijn onjuist.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f05-3",
+        "conceptId": "finance-working-assets",
+        "prompt": "Wat vraagt een onzeker ontvangstmoment?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Het geld toch als kas tellen."
+          },
+          {
+            "id": "b",
+            "text": "Een expliciete aanname en tegenvallerscenario in het kasplan."
+          },
+          {
+            "id": "c",
+            "text": "De vordering uit ieder verslag wissen."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B maakt timingrisico zichtbaar. A is te optimistisch; C verliest informatie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een vordering van ontvangst onderscheiden",
+    "review": [
+      [
+        "Een oude verkoopfactuur wordt betaald. Wat gebeurt er in het eenvoudige model?",
+        [
+          "Kas stijgt en de vordering daalt.",
+          "De omzet van dezelfde verkoop wordt verdubbeld."
+        ],
+        "a",
+        "Inning is een andere stap dan de oorspronkelijke levering."
+      ],
+      [
+        "Is voorraad direct beschikbaar geld?",
+        [
+          "Altijd.",
+          "Nee, realiseerbaarheid en timing moeten worden onderzocht."
+        ],
+        "b",
+        "Een bezit is niet automatisch liquide."
+      ]
+    ]
+  },
+  {
+    "id": "financial-f06",
+    "moduleId": "financial-w15",
+    "title": "Werkkapitaal en liquiditeit afwegen",
+    "status": "published",
+    "contentPath": "curriculum/financial-f06.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een afgesproken werkkapitaaldefinitie toepassen",
+      "Een voorraad- of debiteurenpiek als kasvraag herkennen"
+    ],
+    "concepts": [
+      "finance-working-capital"
+    ],
+    "prerequisiteIds": [
+      "financial-f05"
+    ],
+    "sourceIds": [
+      "S20"
+    ],
+    "quizId": "financial-f06-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f06-1",
+        "conceptId": "finance-working-capital",
+        "prompt": "Welke uitkomst hoort bij 7000 vlottende bezittingen min 2000 kortlopende schuld?",
+        "options": [
+          {
+            "id": "a",
+            "text": "9000."
+          },
+          {
+            "id": "b",
+            "text": "5000 onder deze definitie."
+          },
+          {
+            "id": "c",
+            "text": "1000 kas."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B trekt de genoemde posten af. A telt op; C gebruikt een andere betekenis.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f06-2",
+        "conceptId": "finance-working-capital",
+        "prompt": "Waarom is een betaalplanning nog nodig?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bezittingen worden niet noodzakelijk vóór iedere vervaldag geld."
+          },
+          {
+            "id": "b",
+            "text": "Omdat een balans geen cijfers bevat."
+          },
+          {
+            "id": "c",
+            "text": "Omdat alle vorderingen oninbaar zijn."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A wijst op timing. B en C zijn te absoluut.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f06-3",
+        "conceptId": "finance-working-capital",
+        "prompt": "Wat ondersteunt een zinvol besluit?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een vaste ratio zonder context."
+          },
+          {
+            "id": "b",
+            "text": "Een hoge omzetclaim."
+          },
+          {
+            "id": "c",
+            "text": "Definitie, betaalmomenten, inning en onzekerheden samen beoordelen."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C verbindt voorraad-/financieringsposities met liquiditeit. A en B zijn onvoldoende.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een afgesproken werkkapitaaldefinitie toepassen",
+    "review": [
+      [
+        "Twee werkkapitaaldefinities geven andere getallen. Wat doe je?",
+        [
+          "De afbakeningen expliciet tonen.",
+          "De grootste als universele waarheid gebruiken."
+        ],
+        "a",
+        "De definitie bepaalt wat het getal beschrijft."
+      ],
+      [
+        "Extra omzet vraagt eerst voorraadinkoop. Wat kan ontstaan?",
+        [
+          "Automatisch minder geldvraag.",
+          "Een tijdelijke kasbehoefte ondanks mogelijke winst."
+        ],
+        "b",
+        "Voorfinanciering en resultaat lopen niet altijd gelijk."
+      ]
+    ]
+  },
+  {
+    "id": "financial-f07",
+    "moduleId": "financial-w16",
+    "title": "Winst van kasstroom onderscheiden",
+    "status": "published",
+    "contentPath": "curriculum/financial-f07.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een winst-kasverschil met transacties verklaren",
+      "Financiering en bedrijfsresultaat apart houden"
+    ],
+    "concepts": [
+      "finance-profit-cash"
+    ],
+    "prerequisiteIds": [
+      "financial-f06"
+    ],
+    "sourceIds": [
+      "S20"
+    ],
+    "quizId": "financial-f07-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f07-1",
+        "conceptId": "finance-profit-cash",
+        "prompt": "Welke kasmutatie volgt uit 3000 ontvangst en 4000 betaling?",
+        "options": [
+          {
+            "id": "a",
+            "text": "+1000."
+          },
+          {
+            "id": "b",
+            "text": "−1000."
+          },
+          {
+            "id": "c",
+            "text": "+5000."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B rekent geld in min geld uit. A draait het teken om; C is omzet.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f07-2",
+        "conceptId": "finance-profit-cash",
+        "prompt": "Wat verklaart hier het verschil met +1000 resultaat?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De stijging van nog niet geïnde vorderingen met 2000."
+          },
+          {
+            "id": "b",
+            "text": "Een verzonnen belastingvrijstelling."
+          },
+          {
+            "id": "c",
+            "text": "Alleen een andere valuta."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A volgt uit de case. B en C zijn niet gegeven.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f07-3",
+        "conceptId": "finance-profit-cash",
+        "prompt": "Wat moet een groter kasstroommodel doen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Resultaat altijd één op één kopiëren."
+          },
+          {
+            "id": "b",
+            "text": "Financiering als verkoop tellen."
+          },
+          {
+            "id": "c",
+            "text": "Ook andere relevante mutaties, categorieën en betaalmomenten expliciet meenemen."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C houdt het model volledig genoeg voor zijn doel. A en B mengen begrippen.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een winst-kasverschil met transacties verklaren",
+    "review": [
+      [
+        "Kas stijgt door een lening. Is het bedrijfsmodel daardoor winstgevend?",
+        [
+          "Niet bewezen; financiering is iets anders dan operationeel resultaat.",
+          "Ja, ieder hoger saldo is winst."
+        ],
+        "a",
+        "De bron van geld bepaalt de interpretatie."
+      ],
+      [
+        "Een winstgevende verkoop wordt later betaald. Wat blijft relevant?",
+        [
+          "Alleen de factuurkleur.",
+          "Het ontvangstmoment voor de liquiditeitsplanning."
+        ],
+        "b",
+        "Winst en betaalvermogen kunnen in de tijd uiteenlopen."
+      ]
+    ]
+  },
+  {
+    "id": "financial-f08",
+    "moduleId": "financial-w16",
+    "title": "Netto burn en runway berekenen",
+    "status": "published",
+    "contentPath": "curriculum/financial-f08.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Netto geldverbruik per periode berekenen",
+      "Een constante-burnscenario begrenzen"
+    ],
+    "concepts": [
+      "finance-runway"
+    ],
+    "prerequisiteIds": [
+      "financial-f07"
+    ],
+    "sourceIds": [
+      "S20"
+    ],
+    "quizId": "financial-f08-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f08-1",
+        "conceptId": "finance-runway",
+        "prompt": "5000 begin kas en 1000 positieve maandburn geven wat?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Vijf maanden onder constante aannames."
+          },
+          {
+            "id": "b",
+            "text": "Vijf euro winst."
+          },
+          {
+            "id": "c",
+            "text": "Een zekere einddatum zonder risico."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A is de verhouding met begrenzing. B heeft verkeerde eenheid; C voorspelt te sterk.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f08-2",
+        "conceptId": "finance-runway",
+        "prompt": "Wat is netto burn bij 4000 betaling en 3000 ontvangst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "7000."
+          },
+          {
+            "id": "b",
+            "text": "1000 per gelijke periode."
+          },
+          {
+            "id": "c",
+            "text": "−3000 omzet."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B trekt ontvangsten af van uitgaven. A telt stromen op; C mengt termen.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f08-3",
+        "conceptId": "finance-runway",
+        "prompt": "Wat doe je met ontbrekende ontvangsten?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Automatisch nul nemen."
+          },
+          {
+            "id": "b",
+            "text": "Een gunstige schatting als feit invullen."
+          },
+          {
+            "id": "c",
+            "text": "Onbekend laten en het scenario niet berekenen alsof het gegeven is."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C bewaart onzekerheid. A en B verzinnen invoer.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Netto geldverbruik per periode berekenen",
+    "review": [
+      [
+        "Netto burn is nul. Wat toont de formule?",
+        [
+          "Geen eindige runway volgens dit model.",
+          "Een gegarandeerd eeuwig veilig bedrijf."
+        ],
+        "a",
+        "De formule heeft geen positieve verbruiksnoemer; dat is geen garantie."
+      ],
+      [
+        "Mag je weekuitgaven met maandontvangsten mengen?",
+        [
+          "Zonder uitleg wel.",
+          "Niet zonder consistente periodedefinitie of expliciete omzetting."
+        ],
+        "b",
+        "Een tijdseenheid hoort bij de stroom."
+      ]
+    ]
+  },
+  {
+    "id": "financial-f09",
+    "moduleId": "financial-w16",
+    "title": "Een dertienweken-kasplan maken",
+    "status": "published",
+    "contentPath": "curriculum/financial-f09.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Ontvangsten en betalingen op momenten plaatsen",
+      "Onbekende weken laten doorwerken in het saldo"
+    ],
+    "concepts": [
+      "finance-cash-plan"
+    ],
+    "prerequisiteIds": [
+      "financial-f08"
+    ],
+    "sourceIds": [
+      "S20"
+    ],
+    "quizId": "financial-f09-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f09-1",
+        "conceptId": "finance-cash-plan",
+        "prompt": "5000 start, 1000 ontvangst en 1500 betaling: eindsaldo?",
+        "options": [
+          {
+            "id": "a",
+            "text": "7500."
+          },
+          {
+            "id": "b",
+            "text": "4500."
+          },
+          {
+            "id": "c",
+            "text": "500."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B gebruikt start plus ontvangst min betaling. A telt uitgaven op; C vergeet startgeld.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f09-2",
+        "conceptId": "finance-cash-plan",
+        "prompt": "Een lege betalingscel betekent wat in dit lab?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Onbekend, niet automatisch nul."
+          },
+          {
+            "id": "b",
+            "text": "Zeker geen betaling."
+          },
+          {
+            "id": "c",
+            "text": "Een voltooide bankcontrole."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A bewaart de invoerbetekenis. B en C voegen zekerheid toe.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f09-3",
+        "conceptId": "finance-cash-plan",
+        "prompt": "Wat laat ontvangst later in de reeks zien?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dat omzet altijd verandert."
+          },
+          {
+            "id": "b",
+            "text": "Dat alle kosten verdwijnen."
+          },
+          {
+            "id": "c",
+            "text": "Dat gelijke totaalbedragen toch een ander tijdelijk saldo kunnen geven."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C beschrijft timing. A en B volgen niet uit het verschuiven van inning.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Ontvangsten en betalingen op momenten plaatsen",
+    "review": [
+      [
+        "Een eerdere week is onbekend. Wat gebeurt met latere doorlopende saldi?",
+        [
+          "Die blijven onzeker totdat de ontbrekende stroom is ingevuld.",
+          "Die worden veilig nul."
+        ],
+        "a",
+        "Cumulatieve saldi hangen af van eerdere mutaties."
+      ],
+      [
+        "Het eindsaldo is positief. Zijn alle weken dan veilig?",
+        [
+          "Altijd.",
+          "Niet noodzakelijk; kijk naar tussentijdse tekorten."
+        ],
+        "b",
+        "Het tijdpad kan een tekort bevatten."
+      ]
+    ]
+  },
+  {
+    "id": "financial-f10",
+    "moduleId": "financial-w17",
+    "title": "Bijdrage per product beoordelen",
+    "status": "published",
+    "contentPath": "curriculum/financial-f10.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een eenheid en variabele kosten definiëren",
+      "Bijdrage los van totale winst interpreteren"
+    ],
+    "concepts": [
+      "finance-unit"
+    ],
+    "prerequisiteIds": [
+      "financial-f09"
+    ],
+    "sourceIds": [
+      "S20"
+    ],
+    "quizId": "financial-f10-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f10-1",
+        "conceptId": "finance-unit",
+        "prompt": "100 maandopbrengst min 50 opgenomen variabele kosten betekent?",
+        "options": [
+          {
+            "id": "a",
+            "text": "50 bijdrage per klantmaand vóór overige kosten."
+          },
+          {
+            "id": "b",
+            "text": "50 gegarandeerde nettowinst per nieuwe klant."
+          },
+          {
+            "id": "c",
+            "text": "150 kasontvangst."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A houdt eenheid en grens correct. B en C veranderen betekenis.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f10-2",
+        "conceptId": "finance-unit",
+        "prompt": "Wat gebeurt bij groei met blijvend negatieve eenheidsbijdrage?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Automatisch winst door meer klanten."
+          },
+          {
+            "id": "b",
+            "text": "Meer volume kan het verlies vergroten binnen hetzelfde model."
+          },
+          {
+            "id": "c",
+            "text": "Vaste kosten verdwijnen volledig."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B volgt uit de negatieve bijdrage. A en C zijn ongegrond.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f10-3",
+        "conceptId": "finance-unit",
+        "prompt": "Welke invoer is verdacht?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een duidelijke klantmaanddefinitie."
+          },
+          {
+            "id": "b",
+            "text": "Een expliciet ontbrekende post."
+          },
+          {
+            "id": "c",
+            "text": "Onbekende servicekosten stil op nul zetten."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C verbetert een ratio zonder bewijs. A en B helpen juist de interpretatie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een eenheid en variabele kosten definiëren",
+    "review": [
+      [
+        "Een product heeft positieve bijdrage. Is totale winst bewezen?",
+        [
+          "Nee, vaste kosten, volume en andere posten blijven relevant.",
+          "Ja, ieder positief eenheidsgetal is nettowinst."
+        ],
+        "a",
+        "Bijdrage is een gedeeltelijke resultaatmaat."
+      ],
+      [
+        "Eenmalige prijs en maandkosten staan in één som. Wat moet duidelijk zijn?",
+        [
+          "Alleen het hoogste bedrag.",
+          "Welke periode en levering je vergelijkt."
+        ],
+        "b",
+        "Tijdseenheden horen bij de economische eenheid."
+      ]
+    ]
+  },
+  {
+    "id": "financial-f11",
+    "moduleId": "financial-w17",
+    "title": "CAC met consistente definities bepalen",
+    "status": "published",
+    "contentPath": "curriculum/financial-f11.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Acquisitiekosten aan een passende klantgroep koppelen",
+      "Nul en selectie in de noemer behandelen"
+    ],
+    "concepts": [
+      "finance-cac"
+    ],
+    "prerequisiteIds": [
+      "financial-f10"
+    ],
+    "sourceIds": [
+      "S22"
+    ],
+    "quizId": "financial-f11-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f11-1",
+        "conceptId": "finance-cac",
+        "prompt": "1200 acquisitiekosten en zes nieuwe klanten geven welke beperkte CAC?",
+        "options": [
+          {
+            "id": "a",
+            "text": "7200."
+          },
+          {
+            "id": "b",
+            "text": "200."
+          },
+          {
+            "id": "c",
+            "text": "6%."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B deelt het gekozen kostenpakket door nieuwe klanten. A vermenigvuldigt; C heeft een verkeerde eenheid.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f11-2",
+        "conceptId": "finance-cac",
+        "prompt": "Wat maakt twee CAC-cijfers vergelijkbaar?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dezelfde kosten-, klant- en periode/cohortdefinities."
+          },
+          {
+            "id": "b",
+            "text": "Alleen dezelfde kleur in een dashboard."
+          },
+          {
+            "id": "c",
+            "text": "De laagste uitkomst kiezen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A bewaart de basis. B en C lossen definitieverschillen niet op.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f11-3",
+        "conceptId": "finance-cac",
+        "prompt": "Wat bewijst een periode-CAC niet automatisch?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een rekenkundige verhouding."
+          },
+          {
+            "id": "b",
+            "text": "Welke posten in je eigen pakket staan."
+          },
+          {
+            "id": "c",
+            "text": "Dat het gekozen kanaal alle nieuwe klanten veroorzaakte."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C vereist meer onderbouwing. A en B kunnen wel worden beschreven.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Acquisitiekosten aan een passende klantgroep koppelen",
+    "review": [
+      [
+        "Nul nieuwe klanten bij bekende kosten: welke CAC volgt?",
+        [
+          "Niet berekenbaar; de kosten blijven een afzonderlijk gegeven.",
+          "Automatisch nul euro."
+        ],
+        "a",
+        "Delen door nul levert geen klantkost op."
+      ],
+      [
+        "Zijn zes leads hetzelfde als zes klanten?",
+        [
+          "Altijd.",
+          "Niet zonder een passende expliciete klantdefinitie."
+        ],
+        "b",
+        "Verschillende funnelacties hebben verschillende betekenis."
+      ]
+    ]
+  },
+  {
+    "id": "financial-f12",
+    "moduleId": "financial-w17",
+    "title": "Terugverdientijd en LTV-aannames begrenzen",
+    "status": "published",
+    "contentPath": "curriculum/financial-f12.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Terugverdienen uit bijdrage in plaats van omzet rekenen",
+      "Een levensduurmodel als scenario benoemen"
+    ],
+    "concepts": [
+      "finance-payback"
+    ],
+    "prerequisiteIds": [
+      "financial-f11"
+    ],
+    "sourceIds": [
+      "S22"
+    ],
+    "quizId": "financial-f12-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f12-1",
+        "conceptId": "finance-payback",
+        "prompt": "CAC 200 en positieve maandbijdrage 50 geven?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Twee maanden door omzet te gebruiken."
+          },
+          {
+            "id": "b",
+            "text": "Vier euro omzet."
+          },
+          {
+            "id": "c",
+            "text": "Vier modelmaanden payback onder de gekozen aannames."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C gebruikt de bijdrage en tijdseenheid. A is een andere, ongeschikte noemer; B een verkeerde eenheid.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f12-2",
+        "conceptId": "finance-payback",
+        "prompt": "Wat bij nul of negatieve bijdrage?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Geen eindige payback volgens deze formule."
+          },
+          {
+            "id": "b",
+            "text": "Een gegarandeerde onmiddellijke terugbetaling."
+          },
+          {
+            "id": "c",
+            "text": "Automatisch één maand."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A begrenst het model. B en C verzinnen een uitkomst.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f12-3",
+        "conceptId": "finance-payback",
+        "prompt": "Welke LTV-beschrijving is eerlijk?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Gegarandeerde waarde van ieder toekomstig cohort."
+          },
+          {
+            "id": "b",
+            "text": "Een vereenvoudigd scenario met expliciete duur-, retentie-, bijdrage- en betaalveronderstellingen."
+          },
+          {
+            "id": "c",
+            "text": "Zekere nettowinst zonder kostenafbakening."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B houdt het scenario voorwaardelijk. A en C zijn te sterk.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Terugverdienen uit bijdrage in plaats van omzet rekenen",
+    "review": [
+      [
+        "Waarom gebruik je bijdrage voor deze payback?",
+        [
+          "Levering kost ook geld en omzet is niet volledig beschikbaar om acquisitie te dragen.",
+          "Om de uitkomst willekeurig hoger te maken."
+        ],
+        "a",
+        "De gekozen kostenaftrek is essentieel voor de betekenis."
+      ],
+      [
+        "Een LTV-scenario neemt acht gelijke perioden aan. Wat is nog niet bewezen?",
+        [
+          "Dat acht maal vijftig vierhonderd is.",
+          "Dat echte klanten die perioden blijven en dezelfde bijdrage opleveren."
+        ],
+        "b",
+        "De vermenigvuldiging is geen gedragspredictie."
+      ]
+    ]
+  },
+  {
+    "id": "financial-f13",
+    "moduleId": "financial-w18",
+    "title": "Break-even onder voorwaarden bepalen",
+    "status": "published",
+    "contentPath": "curriculum/financial-f13.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Positieve bijdrage als voorwaarde herkennen",
+      "Ondeelbare eenheden naar boven afronden"
+    ],
+    "concepts": [
+      "finance-break-even"
+    ],
+    "prerequisiteIds": [
+      "financial-f12"
+    ],
+    "sourceIds": [
+      "S21"
+    ],
+    "quizId": "financial-f13-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f13-1",
+        "conceptId": "finance-break-even",
+        "prompt": "Wat is de bijdrage in base?",
+        "options": [
+          {
+            "id": "a",
+            "text": "140."
+          },
+          {
+            "id": "b",
+            "text": "60 per eenheid."
+          },
+          {
+            "id": "c",
+            "text": "3000 per eenheid."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B trekt variabele kosten van prijs af. A telt op; C is vaste periodekost.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f13-2",
+        "conceptId": "finance-break-even",
+        "prompt": "Waarom is bij 3001 vaste kosten 51 nodig?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Vijftig bijdragen leveren slechts 3000 en de producten zijn ondeelbaar."
+          },
+          {
+            "id": "b",
+            "text": "Omdat ieder model 51 voorschrijft."
+          },
+          {
+            "id": "c",
+            "text": "Omdat omzet altijd winst is."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A controleert de grens direct. B en C zijn onjuist.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f13-3",
+        "conceptId": "finance-break-even",
+        "prompt": "Wat bewijst een break-evenberekening niet?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Welke formule is gebruikt."
+          },
+          {
+            "id": "b",
+            "text": "Een rekenkundige modelgrens."
+          },
+          {
+            "id": "c",
+            "text": "Dat de markt en capaciteit de benodigde afzet werkelijk leveren."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C vraagt aanvullende gegevens. A en B kunnen wel worden getoond.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Positieve bijdrage als voorwaarde herkennen",
+    "review": [
+      [
+        "Een exacte uitkomst is 50,016 eenheden. Wat bij ondeelbare producten?",
+        [
+          "51 voor het halen van de grens.",
+          "50 omdat afronden altijd omlaag moet."
+        ],
+        "a",
+        "De grens vraagt opwaartse afronding voor ondeelbare eenheden."
+      ],
+      [
+        "Prijs 30 en variabele kosten 40. Wat geeft het model?",
+        [
+          "Een automatisch winstgevende schaal.",
+          "Geen eindig break-evenpunt bij deze bijdrage."
+        ],
+        "b",
+        "Extra eenheden dragen de vaste kosten niet positief."
+      ]
+    ]
+  },
+  {
+    "id": "financial-f14",
+    "moduleId": "financial-w18",
+    "title": "Gevoeligheid voor prijs en kosten onderzoeken",
+    "status": "published",
+    "contentPath": "curriculum/financial-f14.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Eén wijziging van een compleet scenario onderscheiden",
+      "Een beslissende invoer zichtbaar maken"
+    ],
+    "concepts": [
+      "finance-sensitivity"
+    ],
+    "prerequisiteIds": [
+      "financial-f13"
+    ],
+    "sourceIds": [
+      "S21"
+    ],
+    "quizId": "financial-f14-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f14-1",
+        "conceptId": "finance-sensitivity",
+        "prompt": "Alleen prijs 90, variabele kosten 40, volume 50 en vast 3000: resultaat?",
+        "options": [
+          {
+            "id": "a",
+            "text": "−500."
+          },
+          {
+            "id": "b",
+            "text": "+500."
+          },
+          {
+            "id": "c",
+            "text": "4500 winst."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A rekent 50×50−3000. B keert het teken om; C is omzet zonder kosten.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f14-2",
+        "conceptId": "finance-sensitivity",
+        "prompt": "Alleen variabele kosten 45 bij verder base: resultaat?",
+        "options": [
+          {
+            "id": "a",
+            "text": "+250."
+          },
+          {
+            "id": "b",
+            "text": "−250."
+          },
+          {
+            "id": "c",
+            "text": "0 zonder verandering."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B rekent 50×55−3000. A draait het teken om; C negeert de wijziging.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f14-3",
+        "conceptId": "finance-sensitivity",
+        "prompt": "Welke aanname verdient onderzoek?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen het lettertype."
+          },
+          {
+            "id": "b",
+            "text": "De meest gunstige naam."
+          },
+          {
+            "id": "c",
+            "text": "Een invoer waarvan een kleine plausibele wijziging het besluit kantelt."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C maakt gevoeligheid bruikbaar. A en B veranderen geen financieel mechanisme.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Eén wijziging van een compleet scenario onderscheiden",
+    "review": [
+      [
+        "Je verandert prijs en volume tegelijk. Kun je het effect alleen prijs noemen?",
+        [
+          "Nee, het pakket bevat meerdere oorzaken binnen het model.",
+          "Ja, alle gevolgen zijn prijs."
+        ],
+        "a",
+        "Een scenario en een afzonderlijke gevoeligheidsstap zijn verschillend."
+      ],
+      [
+        "Een hogere prijs met gelijk volume is doorgerekend. Wat blijft open?",
+        [
+          "Of optellen mogelijk is.",
+          "Of het volume in de markt onder die prijs gelijk blijft."
+        ],
+        "b",
+        "Rekenen verifieert geen klantgedrag."
+      ]
+    ]
+  },
+  {
+    "id": "financial-f15",
+    "moduleId": "financial-w18",
+    "title": "Een tegenvallerscenario modelleren",
+    "status": "published",
+    "contentPath": "curriculum/financial-f15.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Winstscenario en kasscenario apart vergelijken",
+      "Tegenvallende timing niet uit een gemiddelde verbergen"
+    ],
+    "concepts": [
+      "finance-downside"
+    ],
+    "prerequisiteIds": [
+      "financial-f14"
+    ],
+    "sourceIds": [
+      "S21"
+    ],
+    "quizId": "financial-f15-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f15-1",
+        "conceptId": "finance-downside",
+        "prompt": "Welke downside-uitkomst klopt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "1600 winst."
+          },
+          {
+            "id": "b",
+            "text": "−1700 resultaat na de genoemde vaste kosten."
+          },
+          {
+            "id": "c",
+            "text": "3600 vrije kas."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B trekt 3300 af van 1600 bijdrage. A vergeet vaste kosten; C is omzet.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f15-2",
+        "conceptId": "finance-downside",
+        "prompt": "Wat geeft upside in dit model?",
+        "options": [
+          {
+            "id": "a",
+            "text": "1500 resultaat vóór weggelaten posten."
+          },
+          {
+            "id": "b",
+            "text": "6600 nettowinst."
+          },
+          {
+            "id": "c",
+            "text": "Een gegarandeerde toekomstige marktuitkomst."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A rekent de genoemde kosten mee. B en C gaan te ver.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f15-3",
+        "conceptId": "finance-downside",
+        "prompt": "Welke extra vraag past bij een kasscenario?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Welke naam het gunstigst klinkt."
+          },
+          {
+            "id": "b",
+            "text": "Hoeveel likes de voorspelling krijgt."
+          },
+          {
+            "id": "c",
+            "text": "Wanneer ontvangsten en betalingen werkelijk of verondersteld plaatsvinden."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C bepaalt timing. A en B vervangen geen gegevens.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Winstscenario en kasscenario apart vergelijken",
+    "review": [
+      [
+        "Is base een gemeten kans of verwacht resultaat?",
+        [
+          "Niet vanzelf; het is een benoemde aannameset.",
+          "Altijd precies de toekomstige uitkomst."
+        ],
+        "a",
+        "Scenarionamen verifiëren geen waarschijnlijkheid."
+      ],
+      [
+        "Is verlies −1700 automatisch kasmutatie −1700?",
+        [
+          "Altijd.",
+          "Niet zonder aanvullende aannames over betaling en andere kasposten."
+        ],
+        "b",
+        "Resultaat en kas kunnen verschillen."
+      ]
+    ]
+  },
+  {
+    "id": "financial-f16",
+    "moduleId": "financial-w19",
+    "title": "Een klein financieel dashboard kiezen",
+    "status": "published",
+    "contentPath": "curriculum/financial-f16.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een beperkt aantal maten aan beslissingen koppelen",
+      "Peildatum en bron naast uitkomsten tonen"
+    ],
+    "concepts": [
+      "finance-dashboard"
+    ],
+    "prerequisiteIds": [
+      "financial-f15"
+    ],
+    "sourceIds": [
+      "S20"
+    ],
+    "quizId": "financial-f16-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f16-1",
+        "conceptId": "finance-dashboard",
+        "prompt": "Welk pakket helpt hier winst en liquiditeit onderscheiden?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen omzetgroei."
+          },
+          {
+            "id": "b",
+            "text": "Resultaat, kas, vorderingen en betaalplanning met definities."
+          },
+          {
+            "id": "c",
+            "text": "Eén onverklaarde gezondheidsscore."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B toont samenhangende invalshoeken. A en C verbergen het onderscheid.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f16-2",
+        "conceptId": "finance-dashboard",
+        "prompt": "Waarom beperk je het aantal maten?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Om beslisrelevantie en onderhoud beheersbaar te houden."
+          },
+          {
+            "id": "b",
+            "text": "Om ongunstige feiten te verbergen."
+          },
+          {
+            "id": "c",
+            "text": "Omdat kosten nooit relevant zijn."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A is een doelgerichte keuze. B en C zijn geen geldige reden.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f16-3",
+        "conceptId": "finance-dashboard",
+        "prompt": "Wat doet de app niet automatisch?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Fictieve velden tonen."
+          },
+          {
+            "id": "b",
+            "text": "Lokale invoer bewaren."
+          },
+          {
+            "id": "c",
+            "text": "Werkelijke banksaldi of boekhoudkundige juistheid verifiëren."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C vraagt een integratie of onafhankelijke controle die hier ontbreekt.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een beperkt aantal maten aan beslissingen koppelen",
+    "review": [
+      [
+        "Wat maakt een dashboardmaat bruikbaar?",
+        [
+          "Een duidelijke definitie en een bijbehorende vraag of beslissing.",
+          "Dat zij bij een bekend bedrijf populair is."
+        ],
+        "a",
+        "Nut hangt af van het eigen besluit en gegevens."
+      ],
+      [
+        "Een cijfer heeft geen bron of peildatum. Wat ontbreekt?",
+        [
+          "Alleen een icoon.",
+          "De context om het zinvol te interpreteren."
+        ],
+        "b",
+        "Bron en tijdsbasis begrenzen de betekenis."
+      ]
+    ]
+  },
+  {
+    "id": "financial-f17",
+    "moduleId": "financial-w19",
+    "title": "Misleidende ratio’s herkennen",
+    "status": "published",
+    "contentPath": "curriculum/financial-f17.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Noemer, scope en tijdseenheid controleren",
+      "Afronding niet als bewijs behandelen"
+    ],
+    "concepts": [
+      "finance-ratios"
+    ],
+    "prerequisiteIds": [
+      "financial-f16"
+    ],
+    "sourceIds": [
+      "S20"
+    ],
+    "quizId": "financial-f17-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f17-1",
+        "conceptId": "finance-ratios",
+        "prompt": "Welke notatie is toegestaan voor twaalfhonderdvierendertig euro en 56 cent?",
+        "options": [
+          {
+            "id": "a",
+            "text": "1.234,56."
+          },
+          {
+            "id": "b",
+            "text": "1,234.56."
+          },
+          {
+            "id": "c",
+            "text": "1234,56 of 1234.56."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C gebruikt geen duizendtalseparator. A en B combineren separatorrollen.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f17-2",
+        "conceptId": "finance-ratios",
+        "prompt": "Welke vergelijking vraagt herdefinitie?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Weekkosten naast maandontvangsten alsof het één periode is."
+          },
+          {
+            "id": "b",
+            "text": "Twee expliciete gelijke maanden."
+          },
+          {
+            "id": "c",
+            "text": "Een ratio met getoonde teller en noemer."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A mengt tijdseenheden. B en C kunnen juist bruikbaar zijn.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f17-3",
+        "conceptId": "finance-ratios",
+        "prompt": "Een lege cel wordt automatisch nul. Wat gaat mis?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Niets, alle ontbrekende gegevens zijn nul."
+          },
+          {
+            "id": "b",
+            "text": "Onbekende informatie verandert in een ongefundeerde waarneming."
+          },
+          {
+            "id": "c",
+            "text": "Alleen het lettertype."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B benoemt het betekenisverlies. A en C negeren dat.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Noemer, scope en tijdseenheid controleren",
+    "review": [
+      [
+        "Een nauwkeurige ratio gebruikt geschatte invoer. Wat blijft waar?",
+        [
+          "De schatting is niet zekerder geworden door meer decimalen.",
+          "De uitkomst is nu onafhankelijk geverifieerd."
+        ],
+        "a",
+        "Rekenprecisie en bewijskwaliteit zijn verschillende eigenschappen."
+      ],
+      [
+        "Waarom weigert het lab 1,000?",
+        [
+          "Alle komma’s zijn verboden.",
+          "De notatie heeft drie decimalen of een ambigue duizendtalmogelijkheid."
+        ],
+        "b",
+        "De toegestane conventie voorkomt dubbele interpretatie."
+      ]
+    ]
+  },
+  {
+    "id": "financial-f18",
+    "moduleId": "financial-w19",
+    "title": "Een financieel besluit onderbouwen",
+    "status": "published",
+    "contentPath": "curriculum/financial-f18.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een begrensd besluit aan gegevens en aannames koppelen",
+      "Professionele controle van onderwijsoutput onderscheiden"
+    ],
+    "concepts": [
+      "finance-memo"
+    ],
+    "prerequisiteIds": [
+      "financial-f17"
+    ],
+    "sourceIds": [
+      "S20"
+    ],
+    "quizId": "financial-f18-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "financial-f18-1",
+        "conceptId": "finance-memo",
+        "prompt": "Wat hoort bij het uitbreidingsbesluit?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen de positieve winst noemen."
+          },
+          {
+            "id": "b",
+            "text": "Winst, kas, vordering, timing en tegenvalleraannames samen afwegen."
+          },
+          {
+            "id": "c",
+            "text": "De onzekere ontvangst als binnengekomen tellen."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B gebruikt de relevante gegevens. A en C verbergen liquiditeitsrisico.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f18-2",
+        "conceptId": "finance-memo",
+        "prompt": "Welke vervolgstap is begrensd?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Eerst inning en betaalmomenten verhelderen en het kasplan bijwerken."
+          },
+          {
+            "id": "b",
+            "text": "Automatisch een lening starten."
+          },
+          {
+            "id": "c",
+            "text": "Alle scenario’s als voorspelling publiceren."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past bij het open gegeven. B en C zijn niet onderbouwd of geautoriseerd.",
+        "difficulty": 2
+      },
+      {
+        "id": "financial-f18-3",
+        "conceptId": "finance-memo",
+        "prompt": "Wat blijft bij echte financiële toepassingen mogelijk nodig?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen meer decimalen."
+          },
+          {
+            "id": "b",
+            "text": "Geen verdere beoordeling ooit."
+          },
+          {
+            "id": "c",
+            "text": "Deskundige review van belasting, waardering, voorwaarden en volledige gegevens."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C benoemt de grens van deze opleiding. A en B lossen die niet op.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een begrensd besluit aan gegevens en aannames koppelen",
+    "review": [
+      [
+        "Een financieel memo kiest uitstel door onzekere kas. Kan dat een goede leeruitkomst zijn?",
+        [
+          "Ja, als de redenering en ontbrekende informatie duidelijk zijn.",
+          "Nee, alleen investeren telt als succes."
+        ],
+        "a",
+        "Kwaliteit zit in onderbouwing, niet in een vooraf gewenste keuze."
+      ],
+      [
+        "Is een positief calculatorresultaat een investeringsoordeel?",
+        [
+          "Automatisch.",
+          "Nee, aannames, risico en passende deskundigheid blijven relevant."
+        ],
+        "b",
+        "Een onderwijsmodel is geen professionele goedkeuring."
+      ]
+    ]
+  }
+]

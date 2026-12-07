@@ -62,3 +62,13 @@ Alle overige King-werkvormen, rekenmodellen en beslisgrenzen zijn eigen onderwij
 S05 (MIT New Enterprises) is opnieuw geopend als algemene startreferentie voor ondernemingskansen; de pagina beschrijft een cursus uit 2013. De nieuwe opening van YC's essential advice gaf geen leesbare paginaregels; daar zijn geen nieuwe specifieke claims aan ontleend. S03/S05 bewijzen geen huidige productvraag of universele fitmethode.
 
 De nieuwe retentie- en prijsrekenvoorbeelden zijn expliciete fictieve oefenmodellen. Geen omzet, marktfit, actuele platformregel of bekende startupgeschiedenis uit geheugen als geverifieerd feit opgevoerd. De bestaande Context7-documentatie voor de gepinde Zod-versie en dezelfde strikte schema-/refine-aanpak is hergebruikt; er zijn geen nieuwe dependencies of externe API's toegevoegd.
+
+## Gerichte Financial-controle — 7 december 2026
+
+| ID | Bron | Gecontroleerde claim | Begrenzing en hergebruik |
+|---|---|---|---|
+| S20 | [SEC — Beginners' Guide to Financial Statements](https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements), primaire onderwijsbron, rechtstreeks geopend | Balans op datum, resultaten en kasstromen over een periode beschrijven verschillende zaken; bezittingen = verplichtingen + eigen vermogen. | Geen Belgische verslaggevings- of fiscale goedkeuring. Alle getallen en mini-administraties zijn origineel fictief. |
+| S21 | [U.S. Small Business Administration — Break-Even Calculator](https://bec.www.sba.gov/), primaire overheidsbron, rechtstreeks geopend | Vaste kosten gedeeld door prijs minus variabele kosten geeft eenvoudig break-even in eenheden. | Constant model. Opwaartse afronding, centenrekenen en randgevalmeldingen zijn eigen implementatiekeuzes; geen garantie op vraag of financiering. |
+| S22 | [Stripe — CAC payback period](https://stripe.com/resources/more/what-is-the-cac-payback-period), primaire praktijkreferentie | De formule gebruikt CAC tegenover maandelijkse winstbijdrage, niet zomaar bruto-omzet. | Formule via primaire zoekindex gecontroleerd; paginatoegang gaf vooral navigatietekst. Academy gebruikt expliciet gedefinieerde bijdragevariant; geen benchmarks of Stripe-integratie. |
+
+S06 blijft algemene corporate-financeverdieping. NPV en overige calculatoruitkomsten zijn eigen wiskundige uitwerkingen, getoetst aan de twaalf eerder vastgelegde fixtures en een onafhankelijke handberekening. Geen actuele fiscale, juridische of persoonlijke beleggingsclaim toegevoegd. De eerder opgehaalde Context7-documentatie voor dezelfde gepinde Zod-schema's en Next.js-routes is hergebruikt; geen nieuwe dependency of externe API.

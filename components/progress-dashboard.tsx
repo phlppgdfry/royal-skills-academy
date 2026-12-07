@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { financeNotes } from "@/lib/finance/draft";
 import { productNotes } from "@/lib/product/drafts";
 import { getMarketingNotes } from "@/lib/marketing/drafts";
 import { examResult, type ExamEvent } from "@/lib/progress/exam";
@@ -95,6 +96,20 @@ export function ProgressDashboard() {
         </p>
         <Link className="text-link" href="/labs/product/">
           Naar aannames, proefplan en versielog
+        </Link>
+      </section>
+      <section className="module-panel">
+        <h2>Finance Lab</h2>
+        <p>
+          {
+            financeNotes(progress.notes, progress.profile.activeVentureId ?? "")
+              .length
+          }{" "}
+          rekenblad(en) voor je focusventure. Winst, kas en aannames blijven
+          apart; dit is geen professionele financiële goedkeuring.
+        </p>
+        <Link className="text-link" href="/labs/finance/">
+          Naar scenario’s en kasplan
         </Link>
       </section>
       <div className="section-heading">

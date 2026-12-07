@@ -1,3 +1,4 @@
+import { parseFinanceNote, validFinanceNote } from "../finance/draft";
 import { parseProductNote, validProductNote } from "../product/drafts";
 import { productHistoryErrors } from "../product/history";
 import { z } from "zod";
@@ -222,6 +223,15 @@ export const eventSchema = z
         code: "custom",
         message: "Ongeldig gestructureerd productwerkblad.",
       });
+    if (
+      event.type === "reflection-saved" &&
+      event.entityId.startsWith("finance-lab:") &&
+      !validFinanceNote(event.entityId, event.payload.text)
+    )
+      ctx.addIssue({
+        code: "custom",
+        message: "Ongeldig gestructureerd financieel rekenblad.",
+      });
     if (event.type === "review-answered") {
       const concept = registry.concepts.find((c) => c.id === event.entityId);
       if (concept) {
@@ -278,6 +288,14 @@ const noteSchema = z
       !validProductNote(note.entityId, note.text)
     )
       ctx.addIssue({ code: "custom", message: "Ongeldig productwerkblad." });
+    if (
+      note.entityId.startsWith("finance-lab:") &&
+      !validFinanceNote(note.entityId, note.text)
+    )
+      ctx.addIssue({
+        code: "custom",
+        message: "Ongeldig financieel rekenblad.",
+      });
   });
 export const ventureSchema = z
   .object({
@@ -366,6 +384,34 @@ export const progressSchema = z
           ctx.addIssue({
             code: "custom",
             message: "Productnotitie en versiehistoriek komen niet overeen.",
+          });
+      }
+    for (const note of data.notes)
+      if (
+        note.entityId.startsWith("finance-lab:") &&
+        validFinanceNote(note.entityId, note.text)
+      ) {
+        const draft = parseFinanceNote(note.text);
+        if (!data.ventures.some((v) => v.id === draft.ventureId))
+          ctx.addIssue({
+            code: "custom",
+            message: "Venture van het financiële rekenblad ontbreekt.",
+          });
+        const latest = data.events
+          .filter(
+            (e) =>
+              e.type === "reflection-saved" && e.entityId === note.entityId,
+          )
+          .at(-1);
+        if (
+          !latest ||
+          latest.type !== "reflection-saved" ||
+          latest.payload.text !== note.text
+        )
+          ctx.addIssue({
+            code: "custom",
+            message:
+              "Financiële notitie en laatste bewaarde versie komen niet overeen.",
           });
       }
     for (const event of data.events) {
@@ -464,7 +510,8 @@ export function orphanedIds(progress: Progress) {
         (value) =>
           !known.has(value) &&
           !value.startsWith("marketing-lab:") &&
-          !value.startsWith("product-lab:"),
+          !value.startsWith("product-lab:") &&
+          !value.startsWith("finance-lab:"),
       ),
     ),
   ];
