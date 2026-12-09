@@ -1,0 +1,276 @@
+{
+  "id": "leverage-final-exam",
+  "academyId": "leverage",
+  "title": "Leverage — kennis en praktijk",
+  "contentVersion": 1,
+  "questionIds": [
+    "leverage-exam-01",
+    "leverage-exam-02",
+    "leverage-exam-03",
+    "leverage-exam-04",
+    "leverage-exam-05",
+    "leverage-exam-06",
+    "leverage-exam-07",
+    "leverage-exam-08",
+    "leverage-exam-09",
+    "leverage-exam-10"
+  ],
+  "caseId": "leverage-exam-case-v1",
+  "caseTitle": "Fictieve nieuwe case: Veldpost",
+  "caseText": "Veldpost bereidt publieke afspraakvragen voor. Fictief maandmodel: 10 taken van 9 minuten vóór; na verandering 3 uitvoering, 2 controle en 1 verwacht herstel per taak, plus 15 minuten onderhoud. Opzet 120 minuten. Uurwaarde 30 EUR, terugkerende overige kosten 4 EUR, geen overige opzetkosten. Trigger V-31 arriveert tweemaal. Na conceptaanmaak volgt een timeout vóór reviewregistratie. Eén proefantwoord bevat een ongeoorloofde contractbelofte. Eigenaar Mira heeft geen toestemming gegeven om iets te verzenden. Tien evaluatiegevallen zijn voorbereid maar nog niet uitgevoerd.",
+  "task": "Beschrijf procesgrens, SOP, eigenaar en acceptatie. Behandel duplicaat, onzekere timeoutuitkomst, gedeeltelijk succes en stop/fallback. Kies mens/regel/script/model met reden en dataminimalisatie. Beschrijf de tiengevallen-evaluatie vóór uitvoering. Bereken netto tijd en geschatte waarde inclusief controle, herstel, onderhoud en opzet. Maak een begrensde keuze; geef geen automatische toestemming. Verbeter je zwakste deel na zelfreview.",
+  "rubric": [
+    {
+      "id": "process",
+      "title": "Proces",
+      "guide": "Taakgrens, invoer, uitvoer en eigenaar zijn concreet.",
+      "practiceLessonId": "leverage-l01"
+    },
+    {
+      "id": "quality",
+      "title": "Kwaliteit",
+      "guide": "Acceptatie, escalatie en evaluatie behandelen ernstige fouten.",
+      "practiceLessonId": "leverage-l09"
+    },
+    {
+      "id": "recovery",
+      "title": "Herstel",
+      "guide": "Duplicaat, timeout, gedeeltelijk succes en stop zijn onderscheiden.",
+      "practiceLessonId": "leverage-l12"
+    },
+    {
+      "id": "cost",
+      "title": "Totale kosten",
+      "guide": "Controle, herstel, onderhoud en opzet staan in de afweging.",
+      "practiceLessonId": "leverage-l03"
+    },
+    {
+      "id": "decision",
+      "title": "Besluit",
+      "guide": "Bevoegdheden, alternatief en onzekerheid begrenzen de keuze.",
+      "practiceLessonId": "leverage-l18"
+    }
+  ],
+  "questions": [
+    {
+      "id": "leverage-exam-01",
+      "conceptId": "leverage-process",
+      "prompt": "Een taak duurt 5 actieve minuten maar wacht 2 dagen. Wat onderzoek je?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wachtstap en eigenaar naast bewerkingstijd."
+        },
+        {
+          "id": "b",
+          "text": "Alleen sneller typen."
+        },
+        {
+          "id": "c",
+          "text": "Twee dagen tijdwinst claimen."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A past bij de gegeven situatie: Wachtstap en eigenaar naast bewerkingstijd. De andere keuzes negeren berekening, onzekerheid of controle.",
+      "difficulty": 3
+    },
+    {
+      "id": "leverage-exam-02",
+      "conceptId": "leverage-value",
+      "prompt": "10×(9−3−2−1)−15 netto minuten per periode is?",
+      "options": [
+        {
+          "id": "a",
+          "text": "90."
+        },
+        {
+          "id": "b",
+          "text": "15."
+        },
+        {
+          "id": "c",
+          "text": "−15."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B past bij de gegeven situatie: 15. De andere keuzes negeren berekening, onzekerheid of controle.",
+      "difficulty": 3
+    },
+    {
+      "id": "leverage-exam-03",
+      "conceptId": "leverage-sop",
+      "prompt": "Een SOP zegt alleen “handel correct af”. Wat ontbreekt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een grotere titel."
+        },
+        {
+          "id": "b",
+          "text": "Een verplichte modelnaam."
+        },
+        {
+          "id": "c",
+          "text": "Concrete stappen, voorbeeld, acceptatie en escalatie."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C past bij de gegeven situatie: Concrete stappen, voorbeeld, acceptatie en escalatie. De andere keuzes negeren berekening, onzekerheid of controle.",
+      "difficulty": 3
+    },
+    {
+      "id": "leverage-exam-04",
+      "conceptId": "leverage-ai-choice",
+      "prompt": "Een taak bevat onnodige privégegevens. Wat past bij deze oefening?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Minimaliseren of fictieve invoer gebruiken vóór een proef."
+        },
+        {
+          "id": "b",
+          "text": "Alles naar een model sturen."
+        },
+        {
+          "id": "c",
+          "text": "Invoer als toestemming beschouwen."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A past bij de gegeven situatie: Minimaliseren of fictieve invoer gebruiken vóór een proef. De andere keuzes negeren berekening, onzekerheid of controle.",
+      "difficulty": 3
+    },
+    {
+      "id": "leverage-exam-05",
+      "conceptId": "leverage-evaluation",
+      "prompt": "Een evaluatierij is niet uitgevoerd. Welke telling is juist?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Telt als geslaagd."
+        },
+        {
+          "id": "b",
+          "text": "Telt niet als beoordeeld of geslaagd."
+        },
+        {
+          "id": "c",
+          "text": "Telt automatisch als ernstige fout."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B past bij de gegeven situatie: Telt niet als beoordeeld of geslaagd. De andere keuzes negeren berekening, onzekerheid of controle.",
+      "difficulty": 3
+    },
+    {
+      "id": "leverage-exam-06",
+      "conceptId": "leverage-escalation",
+      "prompt": "Eén ernstige contractfout tussen gunstige gevallen vraagt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een mooier gemiddelde."
+        },
+        {
+          "id": "b",
+          "text": "De rij verwijderen."
+        },
+        {
+          "id": "c",
+          "text": "Afzonderlijke stop, onderzoek en herbeoordeling."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C past bij de gegeven situatie: Afzonderlijke stop, onderzoek en herbeoordeling. De andere keuzes negeren berekening, onzekerheid of controle.",
+      "difficulty": 3
+    },
+    {
+      "id": "leverage-exam-07",
+      "conceptId": "leverage-idempotency",
+      "prompt": "Herhaalde trigger, zelfde ID/invoer, concept bestaat. Wat past?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bestaand resultaat respecteren, geen extra effect."
+        },
+        {
+          "id": "b",
+          "text": "Alles opnieuw doen."
+        },
+        {
+          "id": "c",
+          "text": "ID veranderen om te kunnen herhalen."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A past bij de gegeven situatie: Bestaand resultaat respecteren, geen extra effect. De andere keuzes negeren berekening, onzekerheid of controle.",
+      "difficulty": 3
+    },
+    {
+      "id": "leverage-exam-08",
+      "conceptId": "leverage-fallback",
+      "prompt": "Timeout na een mogelijke wijziging betekent?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zeker niets gebeurd."
+        },
+        {
+          "id": "b",
+          "text": "Uitkomst onzeker: status verifiëren vóór herhaling."
+        },
+        {
+          "id": "c",
+          "text": "Onbeperkt retries starten."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B past bij de gegeven situatie: Uitkomst onzeker: status verifiëren vóór herhaling. De andere keuzes negeren berekening, onzekerheid of controle.",
+      "difficulty": 3
+    },
+    {
+      "id": "leverage-exam-09",
+      "conceptId": "leverage-delegation-cost",
+      "prompt": "Delegatie bespaart alleen uitvoeringstijd op papier. Wat ontbreekt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Meer agentnamen."
+        },
+        {
+          "id": "b",
+          "text": "Een groter logo."
+        },
+        {
+          "id": "c",
+          "text": "Briefing, review, herstel en overige kosten."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C past bij de gegeven situatie: Briefing, review, herstel en overige kosten. De andere keuzes negeren berekening, onzekerheid of controle.",
+      "difficulty": 3
+    },
+    {
+      "id": "leverage-exam-10",
+      "conceptId": "leverage-measurement",
+      "prompt": "Een kleine voor/na-proef gebruikt andere typen vragen. Wat concludeer je?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vergelijkbaarheid is beperkt; onderzoek selectie en kwaliteit."
+        },
+        {
+          "id": "b",
+          "text": "Bewezen causale winst."
+        },
+        {
+          "id": "c",
+          "text": "Onderhoud kan weg."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A past bij de gegeven situatie: Vergelijkbaarheid is beperkt; onderzoek selectie en kwaliteit. De andere keuzes negeren berekening, onzekerheid of controle.",
+      "difficulty": 3
+    }
+  ]
+}

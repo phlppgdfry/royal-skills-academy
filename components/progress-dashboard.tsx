@@ -1,4 +1,5 @@
 "use client";
+import { workshopNotes } from "@/lib/leverage/workshop";
 
 import Link from "next/link";
 import { financeNotes } from "@/lib/finance/draft";
@@ -110,6 +111,23 @@ export function ProgressDashboard() {
         </p>
         <Link className="text-link" href="/labs/finance/">
           Naar scenario’s en kasplan
+        </Link>
+      </section>
+      <section className="module-panel">
+        <h2>Systemenwerkplaats</h2>
+        <p>
+          {
+            workshopNotes(
+              progress.notes,
+              progress.profile.activeVentureId ?? "",
+            ).length
+          }{" "}
+          werkbladen voor je focusventure. Plannen, zelfreview en gerapporteerde
+          uitkomsten blijven onderscheiden; er draait geen model of
+          bedrijfsproces.
+        </p>
+        <Link className="text-link" href="/labs/systems/">
+          Naar proces, SOP en evaluatie
         </Link>
       </section>
       <div className="section-heading">

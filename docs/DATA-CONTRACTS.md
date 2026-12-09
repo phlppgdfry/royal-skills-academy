@@ -69,3 +69,7 @@ Product Lab gebruikt product-lab-IDs en strikt getypeerde JSON in bestaande refl
 ## MP06 financiële uitbreiding
 
 `financial-f01`–`financial-f18`, `financial-w14`–`financial-w19`, zes stabiele missie-ID's en `financial-final-exam` zijn gepubliceerd. Het examen gebruikt de bestaande kennis-/praktijkpayload met vijf financecriteria. `finance-lab:<UUID>` is een gereserveerde reflection-ID voor strikt versie-1 financiële JSON; geen nieuw voortgangsschema of XP. Actuele notitie, laatste event en venture moeten overeenkomen. Zie [exact reken-/opslagcontract](MP06-STORAGE.md).
+
+## MP07 systemenuitbreiding
+
+`leverage-l01`–`leverage-l18`, `leverage-w20`–`leverage-w25`, zes missies en `leverage-final-exam` zijn gepubliceerd. Praktijkrubric: proces, kwaliteit, herstel, totale kosten en besluit. `systems-lab:<UUID>` is gereserveerd voor strikt versie-1 werkblad-JSON binnen reflections/notities. Geen nieuw voortgangsschema, top-level veld of XP. [Volledig contract](MP07-STORAGE.md).

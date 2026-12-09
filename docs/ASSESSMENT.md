@@ -44,3 +44,7 @@ Leesinhoud is niet hard vergrendeld. De skill tree toont aanbevolen voorwaarden 
 ## Capstone
 
 Eén bestaande venture. Lever klantprobleem, bronnen, aanbod, acquisitie-experiment, economische afweging, operationeel proces en besluitmemo op. Rubric: bewijskwaliteit, samenhang, uitvoering, onzekerheid, financiële logica, reflectie; elk 0–4. Voorstel: minstens 18/24 en geen criterium 0. Een goed onderbouwde stopbeslissing kan slagen. Geen verplicht omzetbedrag, accreditatie of diploma van een externe instelling.
+
+## Leverage-zelfreview
+
+Proces: taakgrens/eigenaar; kwaliteit: acceptatie en ernstige fouten; herstel: duplicaat/timeout/gedeeltelijk succes/stop; totale kosten: controle/herstel/onderhoud/opzet; besluit: bevoegdheid, alternatief en onzekerheid. De bestaande 0–4-ankers blijven gelden. Werkbladstatus ready controleert alleen beschreven zelfreview. Een evaluatieset is geen modelrun; niet-uitgevoerd en ontbrekend resultaat tellen niet als beoordeeld of geslaagd.

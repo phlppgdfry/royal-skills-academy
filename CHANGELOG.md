@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.0 — MP07 Leverage Academy — 9 december 2026
+
+- Achttien originele lessen, 54 lesvragen, zes cases/missies en een kennis-/praktijkexamen over proces en herstel.
+- Zeven bewaarbare werkbladen: procescanvas, SOP, AI-afweging, evaluatieset, automationplan, delegatiebrief en netto verbeterwaarde.
+- Tien voorbeelden met vooraf verwacht gedrag en ernstige fout; niet-uitgevoerd en ontbrekende resultaten tellen niet als beoordeeld.
+- Vijf vaste droge-proefpaden zonder uitvoerbare workflow of modelcall. Negatief waardevoorbeeld telt controle, herstel, onderhoud en opzet mee.
+- Dezelfde lokale v1-backupengine, bewuste bewijs-overdracht en geen lab-XP. 78 tests, build en browserflows met bestaande finance/sales, zeven werkbladen, zes quizzen, examen en mobile/keyboard.
+
 ## 0.6.0 — MP06 Financial Academy — 7 december 2026
 
 - Achttien originele financiële lessen, 54 lesvragen, zes cases/missies en een nieuw kennis-/praktijkexamen.

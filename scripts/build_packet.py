@@ -35,6 +35,8 @@ order.extend(f"curriculum/emperor-e{i:02}.md" for i in range(1,16))
 order.extend(["docs/MP05-CONTENT-REVIEW.md", "docs/MP05-STORAGE.md", "docs/MP05-VERIFICATION.md", "docs/handoffs/MP05.md", "examples/product-validation.md"])
 order.extend(f"curriculum/financial-f{i:02}.md" for i in range(1,19))
 order.extend(["docs/MP06-CONTENT-REVIEW.md", "docs/MP06-STORAGE.md", "docs/MP06-VERIFICATION.md", "docs/handoffs/MP06.md", "examples/finance-administration.md"])
+order.extend(f"curriculum/leverage-l{i:02}.md" for i in range(1,19))
+order.extend(["docs/MP07-CONTENT-REVIEW.md", "docs/MP07-STORAGE.md", "docs/MP07-VERIFICATION.md", "docs/handoffs/MP07.md", "examples/systems-sop.md"])
 order.append("master-prompts/README.md")
 order.extend(str(p.relative_to(ROOT)) for p in prompts)
 order.extend(["AGENTS.md", "PROGRESS.md", "CHANGELOG.md"])
@@ -174,8 +176,8 @@ blockquote{border-left:3px solid var(--gold);margin:18px 0;padding:10px 18px;bac
 @media print{header{background:white;color:black;padding:10px}header p{color:black}aside,.skip{display:none}.layout{display:block}main{padding:0}article{break-before:page;border:0}table{font-size:10px}a{color:inherit}pre{white-space:pre-wrap}}
 </style></head><body><a class="skip" href="#content">Naar inhoud</a>
 <header><div class="tag">Persoonlijk ondernemerschap · Nederlands</div>
-<h1>Royal Skills Academy</h1><p>Onderzoek, curriculum, architectuur en elf uitvoerbare masterprompts. Dit is het leesdossier. MP01–MP06 zijn gebouwd, met Queen Sales, King Marketing, Emperor Product, Financial Academy, drie labs, examens en venturelogboek; de README legt uit hoe je die lokaal start.</p>
-<span class="badge">MP06 beschikbaar · december 2026</span></header>
+<h1>Royal Skills Academy</h1><p>Onderzoek, curriculum, architectuur en elf uitvoerbare masterprompts. Dit is het leesdossier. MP01–MP07 zijn gebouwd, met Queen Sales, King Marketing, Emperor Product, Financial en Leverage Academy, vier labs, examens en venturelogboek; de README legt uit hoe je die lokaal start.</p>
+<span class="badge">MP07 beschikbaar · december 2026</span></header>
 <div class="layout"><aside><details open><summary>Inhoud van het dossier</summary><nav aria-label="Dossieronderdelen">NAVIGATION</nav></details></aside>
 <main id="content">ARTICLES</main></div></body></html>'''
 page = page.replace("NAVIGATION", "\n".join(nav)).replace("ARTICLES", "\n".join(articles))

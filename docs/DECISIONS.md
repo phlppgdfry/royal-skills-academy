@@ -70,3 +70,9 @@ Standaardkeuzes: lokale persoonlijke versie, Nederlandse UI, Reviewell als aanpa
 Finance Lab deelt de bestaande v1-notitie-/exportengine. Eén financieel rekenblad houdt drie vergelijkbare scenario's, dertien kasweken en memo samen. Geen apart financieel accountsysteem; modellen zijn bewust begrensd. COGS is hier volledig variabel; overige variabele kosten staan apart en acquisitiekosten worden niet dubbel naast resultaatkosten afgetrokken. De complete lesadministratie, afzonderlijk acquisitiecohort en losse lab-stressaannames zijn expliciet gescheiden.
 
 NPV is als extra rekenoefening opgenomen omdat de vastgelegde acceptatiefixtures dit vereisen. Integercenten voorkomen een te hoge break-evenafronding door binaire decimalen. Ratio's blijven voldoende precies tot weergave. Nederlandse invoer is ondubbelzinnig, onbekenden blijven null, periodewijziging rekent niet automatisch om. Opgeslagen concepten hoeven nog niet volledig berekenbaar te zijn. Zie [opslag en formules](MP06-STORAGE.md).
+
+## MP07 — 9 december 2026
+
+Zeven compacte werkbladen binnen dezelfde lokale v1-engine. Geen workflow-builder, betaalde modellen, agents of live integraties. Vaste droge-proefpaden maken dubbele triggers, onbekende timeoutuitkomst, gedeeltelijk succes en stop bespreekbaar zonder vrije tekst uit te voeren. Een plan krijgt geen uitvoeringsclaim.
+
+Concepten mogen onvolledig blijven; ready is expliciet tekstuele zelfreview, geen uitvoering. Tien evaluatiegevallen zijn een oefenminimum; resultaten beginnen niet-uitgevoerd en oordelen tellen alleen mét beschrijving mee. De bron ondersteunt de algemene risicoafweging; geen universele AI-geschiktheidsscore. Het waardemodel telt controle/herstel/onderhoud/opzet mee en bevat bewust een negatief voorbeeld. Zie [contract](MP07-STORAGE.md).

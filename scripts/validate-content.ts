@@ -28,7 +28,7 @@ for (const entry of publishedLessons()) {
       `${entry.id}: broncontrole ontbreekt.`,
     );
 }
-for (const academyId of ["queen", "king", "emperor", "financial"]) {
+for (const academyId of ["queen", "king", "emperor", "financial", "leverage"]) {
   const entries = publishedLessons().filter((l) =>
     registry.modules.some(
       (m) => m.id === l.moduleId && m.academyId === academyId,
@@ -36,7 +36,11 @@ for (const academyId of ["queen", "king", "emperor", "financial"]) {
   );
   assert.equal(
     entries.length,
-    academyId === "financial" ? 18 : academyId === "emperor" ? 15 : 12,
+    ["financial", "leverage"].includes(academyId)
+      ? 18
+      : academyId === "emperor"
+        ? 15
+        : 12,
   );
   assert.equal(
     new Set(
@@ -44,14 +48,22 @@ for (const academyId of ["queen", "king", "emperor", "financial"]) {
         (l) => registry.quizzes.find((q) => q.id === l.quizId)!.questionIds,
       ),
     ).size,
-    academyId === "financial" ? 54 : academyId === "emperor" ? 45 : 36,
+    ["financial", "leverage"].includes(academyId)
+      ? 54
+      : academyId === "emperor"
+        ? 45
+        : 36,
   );
   const modules = registry.modules.filter(
     (m) => m.academyId === academyId && m.status === "published",
   );
   assert.equal(
     modules.length,
-    academyId === "financial" ? 6 : academyId === "emperor" ? 5 : 4,
+    ["financial", "leverage"].includes(academyId)
+      ? 6
+      : academyId === "emperor"
+        ? 5
+        : 4,
   );
   for (const learningModule of modules) {
     assert.ok(learningModule.weekNumber);
@@ -86,5 +98,5 @@ assert.equal(
   4,
 );
 console.log(
-  `Content geldig: Queen/King elk 12 lessen; Emperor 15 lessen, 45 lesvragen en 5 modules/cases/missies. Elk 1 examen met 10 nieuwe vragen; ${registry.concepts.length} concepten. Financial: 18 lessen, 54 vragen en 6 modules/cases/missies. Drie academies blijven gepland.`,
+  `Content geldig: Queen/King elk 12 lessen; Emperor 15 lessen, 45 lesvragen en 5 modules/cases/missies. Elk 1 examen met 10 nieuwe vragen; ${registry.concepts.length} concepten. Financial: 18 lessen, 54 vragen en 6 modules/cases/missies. Leverage: 18 lessen, 54 vragen en 6 modules/cases/missies. Twee academies blijven gepland.`,
 );

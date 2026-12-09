@@ -1,4 +1,10 @@
 "use client";
+import {
+  workshopNotes,
+  parseWorkshop,
+  workshopSummary,
+  sheets as systemSheets,
+} from "@/lib/leverage/workshop";
 
 import {
   financeNotes,
@@ -162,6 +168,7 @@ function EvidenceForm({ venture }: { venture: Venture }) {
   const observationRef = useRef<HTMLTextAreaElement>(null);
   const { progress } = useProgress();
   const financeLabNotes = financeNotes(progress.notes, venture.id);
+  const systemsNotes = workshopNotes(progress.notes, venture.id);
   const labNotes = getMarketingNotes(progress.notes, venture.id);
   const productLabNotes = productNotes(progress.notes, venture.id);
   const productPlans = productHistory(progress.events, venture.id).filter(
@@ -272,6 +279,35 @@ function EvidenceForm({ venture }: { venture: Venture }) {
                 Gebruik{" "}
                 {sheets
                   .find((s) => s.id === parseMarketingNote(n.text).worksheet)!
+                  .title.toLowerCase()}{" "}
+                als observatie
+              </button>
+            ))}
+          </div>
+        )}
+        {systemsNotes.length > 0 && (
+          <div className="note-box">
+            <p>
+              Neem één bewaard systemenwerkblad over. Dit vervangt alleen de
+              open observatietekst. Kies zelf missie en soort bewijs; een plan
+              of zelfreview is geen uitgevoerd proces.
+            </p>
+            {systemsNotes.map((n) => (
+              <button
+                type="button"
+                className="button button-secondary"
+                key={n.id}
+                onClick={() => {
+                  if (observationRef.current)
+                    observationRef.current.value = workshopSummary(
+                      parseWorkshop(n.text),
+                    );
+                  setMessage("");
+                }}
+              >
+                Gebruik{" "}
+                {systemSheets
+                  .find((s) => s.id === parseWorkshop(n.text).worksheet)!
                   .title.toLowerCase()}{" "}
                 als observatie
               </button>

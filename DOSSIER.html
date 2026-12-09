@@ -24,8 +24,8 @@ blockquote{border-left:3px solid var(--gold);margin:18px 0;padding:10px 18px;bac
 @media print{header{background:white;color:black;padding:10px}header p{color:black}aside,.skip{display:none}.layout{display:block}main{padding:0}article{break-before:page;border:0}table{font-size:10px}a{color:inherit}pre{white-space:pre-wrap}}
 </style></head><body><a class="skip" href="#content">Naar inhoud</a>
 <header><div class="tag">Persoonlijk ondernemerschap · Nederlands</div>
-<h1>Royal Skills Academy</h1><p>Onderzoek, curriculum, architectuur en elf uitvoerbare masterprompts. Dit is het leesdossier. MP01–MP06 zijn gebouwd, met Queen Sales, King Marketing, Emperor Product, Financial Academy, drie labs, examens en venturelogboek; de README legt uit hoe je die lokaal start.</p>
-<span class="badge">MP06 beschikbaar · december 2026</span></header>
+<h1>Royal Skills Academy</h1><p>Onderzoek, curriculum, architectuur en elf uitvoerbare masterprompts. Dit is het leesdossier. MP01–MP07 zijn gebouwd, met Queen Sales, King Marketing, Emperor Product, Financial en Leverage Academy, vier labs, examens en venturelogboek; de README legt uit hoe je die lokaal start.</p>
+<span class="badge">MP07 beschikbaar · december 2026</span></header>
 <div class="layout"><aside><details open><summary>Inhoud van het dossier</summary><nav aria-label="Dossieronderdelen"><a href="#doc-0">Royal Skills Academy</a>
 <a href="#doc-1">Start hier</a>
 <a href="#doc-2">Roadmap: bouwen en leren</a>
@@ -147,23 +147,46 @@ blockquote{border-left:3px solid var(--gold);margin:18px 0;padding:10px 18px;bac
 <a href="#doc-118">MP06 — Financial Academy: implementatie en verificatie</a>
 <a href="#doc-119">MP06 — handoff</a>
 <a href="#doc-120">Fictieve financiële administratie en controle</a>
-<a href="#doc-121">Masterprompts MP01–MP11</a>
-<a href="#doc-122">MP01 — Foundation en eerste werkende leercyclus</a>
-<a href="#doc-123">MP02 — Leerengine en betrouwbare voortgang</a>
-<a href="#doc-124">MP03 — Queen Academy: Sales Mastery</a>
-<a href="#doc-125">MP04 — King Academy en Marketing Lab</a>
-<a href="#doc-126">MP05 — Emperor Academy en Product Lab</a>
-<a href="#doc-127">MP06 — Financial Academy en Finance Lab</a>
-<a href="#doc-128">MP07 — Leverage Academy en systemenwerkplaats</a>
-<a href="#doc-129">MP08 — Strategic Leadership Academy</a>
-<a href="#doc-130">MP09 — Capital Allocation Academy</a>
-<a href="#doc-131">MP10 — Simulaties, mentor en venture-integratie</a>
-<a href="#doc-132">MP11 — Integratie, Mastery System en releasevoorbereiding</a>
-<a href="#doc-133">Instructies voor uitvoering</a>
-<a href="#doc-134">Voortgang</a>
-<a href="#doc-135">Changelog</a></nav></details></aside>
+<a href="#doc-121">Een proces in stappen beschrijven</a>
+<a href="#doc-122">Een knelpunt observeren</a>
+<a href="#doc-123">Waarde van verbetering ramen</a>
+<a href="#doc-124">Een uitvoerbare SOP schrijven</a>
+<a href="#doc-125">Invoer en uitvoercriteria vastleggen</a>
+<a href="#doc-126">Controle en escalatie ontwerpen</a>
+<a href="#doc-127">Een taak op AI-geschiktheid beoordelen</a>
+<a href="#doc-128">Regels en modelwerk onderscheiden</a>
+<a href="#doc-129">Een kleine evaluatieset ontwerpen</a>
+<a href="#doc-130">Een trigger en toestand definiëren</a>
+<a href="#doc-131">Dubbele acties en fouten afhandelen</a>
+<a href="#doc-132">Een terugvalprocedure ontwerpen</a>
+<a href="#doc-133">Een resultaatgerichte opdracht schrijven</a>
+<a href="#doc-134">Controlepunten en eigenaarschap kiezen</a>
+<a href="#doc-135">Totale kosten van delegatie afwegen</a>
+<a href="#doc-136">Een capaciteitsgrens herkennen</a>
+<a href="#doc-137">Betrouwbaarheid en snelheid afwegen</a>
+<a href="#doc-138">Een systeemverbetering meten</a>
+<a href="#doc-139">MP07 — inhoud en auteursreview</a>
+<a href="#doc-140">MP07 — systemenwerkplaats en opslagcontract</a>
+<a href="#doc-141">MP07 — Leverage Academy: implementatie en verificatie</a>
+<a href="#doc-142">MP07 — handoff</a>
+<a href="#doc-143">Fictieve SOP — publieke handleidingvraag</a>
+<a href="#doc-144">Masterprompts MP01–MP11</a>
+<a href="#doc-145">MP01 — Foundation en eerste werkende leercyclus</a>
+<a href="#doc-146">MP02 — Leerengine en betrouwbare voortgang</a>
+<a href="#doc-147">MP03 — Queen Academy: Sales Mastery</a>
+<a href="#doc-148">MP04 — King Academy en Marketing Lab</a>
+<a href="#doc-149">MP05 — Emperor Academy en Product Lab</a>
+<a href="#doc-150">MP06 — Financial Academy en Finance Lab</a>
+<a href="#doc-151">MP07 — Leverage Academy en systemenwerkplaats</a>
+<a href="#doc-152">MP08 — Strategic Leadership Academy</a>
+<a href="#doc-153">MP09 — Capital Allocation Academy</a>
+<a href="#doc-154">MP10 — Simulaties, mentor en venture-integratie</a>
+<a href="#doc-155">MP11 — Integratie, Mastery System en releasevoorbereiding</a>
+<a href="#doc-156">Instructies voor uitvoering</a>
+<a href="#doc-157">Voortgang</a>
+<a href="#doc-158">Changelog</a></nav></details></aside>
 <main id="content"><article id="doc-0"><div class="file">README.md</div><h2>Royal Skills Academy</h2>
-<p><strong>Status: MP01–MP06 gebouwd en gecontroleerd.</strong> Queen Sales en King Marketing hebben elk twaalf lessen; Emperor Product heeft vijftien lessen. Elk heeft cases, weekmissies en een kennis-/praktijkexamen. Queen heeft vier scenario&#x27;s; Marketing Lab en Product Lab bewaren lokaal werk bij één focusventure. Herhaling, skill tree, venturebewijs en backup/herstel gebruiken dezelfde engine. Financial heeft achttien lessen, zes cases/missies en een vierde examen. Finance Lab bewaart drie scenario’s, dertien kasweken en een besluitmemo. De overige drie academies blijven gepland. Taal: Nederlands (België).</p>
+<p><strong>Status: MP01–MP07 gebouwd en gecontroleerd.</strong> Queen Sales en King Marketing hebben elk twaalf lessen; Emperor Product heeft vijftien lessen. Elk heeft cases, weekmissies en een kennis-/praktijkexamen. Queen heeft vier scenario&#x27;s; Marketing Lab en Product Lab bewaren lokaal werk bij één focusventure. Herhaling, skill tree, venturebewijs en backup/herstel gebruiken dezelfde engine. Financial heeft achttien lessen, zes cases/missies en een vierde examen. Finance Lab bewaart drie scenario’s, dertien kasweken en een besluitmemo. Leverage heeft achttien lessen, zes cases/missies, een vijfde examen en een systemenwerkplaats. Leadership en Capital blijven gepland. Taal: Nederlands (België).</p>
 <h3>De leerwebsite starten</h3>
 <p>In deze map, na installatie met <code>npm ci</code>:</p>
 <pre><code>
@@ -180,6 +203,8 @@ npm start
 <li><code>/progress/</code>: afzonderlijke kennis-, oefen- en praktijkstatus, skill tree en lijstalternatief.</li>
 <li><code>/review/</code>: herhaalkaarten met feedback en kalenderplanning.</li>
 <li><code>/ventures/</code>: focusventure, hypotheses, onbekende baselinegegevens, praktijkbewijs en weekreview.</li>
+<li><code>/academies/leverage/</code>: achttien lessen voor weken 20–25, zes cases/missies en Leverage-examen.</li>
+<li><code>/labs/systems/</code>: procescanvas, SOP, AI-afweging, tien evaluatievoorbeelden, automationplan/droge proef, delegatiebrief en verbeterwaarde.</li>
 <li><code>/academies/financial/</code>: achttien lessen voor weken 14–19, zes cases/missies en een examen.</li>
 <li><code>/labs/finance/</code>: bijdrage, bruto- en contributiemarge, break-even, burn/runway, CAC/payback, scenario’s, dertien kasweken, NPV-oefening en besluitmemo.</li>
 <li><code>/exam/financial/</code>: tien nieuwe vragen en Studio Maan: winst tegenover liquiditeit.</li>
@@ -195,7 +220,7 @@ npm start
 <li>Oude MP01-backups blijven bruikbaar. De opslagkey en versie zijn behouden; zie <a href="#doc-23">opslagcontract</a>.</li>
 </ul>
 <h3>Controles</h3>
-<p><code>npm run check</code> voert contentvalidatie, TypeScript, lint en 70 domein-/opslagtests uit. <code>npm run build</code> valideert en bouwt zonder secrets. Zie <a href="#doc-118">MP06-verslag</a>, <a href="#doc-95">MP05-verslag</a>, <a href="#doc-75">MP04-verslag</a>, <a href="#doc-59">MP03-verslag</a>, <a href="#doc-22">MP02-verslag</a> en <a href="#doc-21">MP01-verslag</a> voor de uitgevoerde browserflows en beperkingen.</p>
+<p><code>npm run check</code> voert contentvalidatie, TypeScript, lint en 78 domein-/opslagtests uit. <code>npm run build</code> valideert en bouwt zonder secrets. Zie <a href="#doc-141">MP07-verslag</a>, <a href="#doc-118">MP06-verslag</a>, <a href="#doc-95">MP05-verslag</a>, <a href="#doc-75">MP04-verslag</a>, <a href="#doc-59">MP03-verslag</a>, <a href="#doc-22">MP02-verslag</a> en <a href="#doc-21">MP01-verslag</a> voor de uitgevoerde browserflows en beperkingen.</p>
 <p>Gepinde stack: Next.js 16.5.0, React 19.3.1, Tailwind 4.3.5, Zod 4.6.7 en TypeScript 5.9.3; de lockfile bevat de volledige reproduceerbare dependencyset. Vertrouwde Markdown blijft in de repo; interactieve quiz- en scenarioonderdelen gebruiken expliciete componenten.</p>
 <p>Een persoonlijke ondernemersopleiding waarin je leert verkopen, vraag creëren, producten valideren en zakelijke beslissingen onderbouwen. Je eigen onderneming dient als praktijkomgeving. De eerste gebruiker ben jij; een publieke SaaS-versie is een latere mogelijkheid die nog gevalideerd moet worden.</p>
 <h3>Begin hier</h3>
@@ -203,8 +228,8 @@ npm start
 <ol>
 <li>Lees <a href="#doc-1">START-HERE.md</a>.</li>
 <li>Bekijk <a href="#doc-2">ROADMAP.md</a> en <a href="#doc-3">CURRICULUM.md</a>.</li>
-<li>Open <a href="#doc-121">master-prompts/README.md</a>.</li>
-<li>Gebruik eerst de werkende leercyclus. Neem nu een gebruiksperiode van twee weken: tien leersessies en drie praktijkverslagen als voorgestelde evaluatie. MP07 is de volgende geplande uitbreiding.</li>
+<li>Open <a href="#doc-144">master-prompts/README.md</a>.</li>
+<li>Gebruik eerst de werkende leercyclus. Neem nu een gebruiksperiode van twee weken: tien leersessies en drie praktijkverslagen als voorgestelde evaluatie. MP08 is de volgende geplande uitbreiding.</li>
 </ol>
 <h3>Het pakket</h3>
 <div class="table-wrap"><table>
@@ -222,12 +247,12 @@ npm start
 <tr><td>Testscenario&#x27;s en releasecriteria</td><td><a href="#doc-16">QA.md</a></td></tr>
 <tr><td>Data, privacy en kosten</td><td><a href="#doc-15">PRIVACY-COSTS.md</a></td></tr>
 <tr><td>Risico&#x27;s, besluiten en open vragen</td><td><a href="#doc-17">DECISIONS.md</a></td></tr>
-<tr><td>Uitvoerbare bouwopdrachten</td><td><a href="#doc-121">MP01–MP11</a></td></tr>
+<tr><td>Uitvoerbare bouwopdrachten</td><td><a href="#doc-144">MP01–MP11</a></td></tr>
 <tr><td>Eerste salesles + oefening + toets</td><td><a href="#doc-25">Queen Q01</a></td></tr>
 <tr><td>Volledige jaarindeling</td><td><span title="Bestand in het downloadpakket">52 weken</span></td></tr>
 <tr><td>Simulaties en financiële controlevoorbeelden</td><td><a href="#doc-26">Voorbeelden</a></td></tr>
 <tr><td>Herbruikbare werkbladen</td><td><a href="#doc-28">Templates</a></td></tr>
-<tr><td>Huidige implementatiestatus</td><td><a href="#doc-134">PROGRESS.md</a></td></tr>
+<tr><td>Huidige implementatiestatus</td><td><a href="#doc-157">PROGRESS.md</a></td></tr>
 <tr><td>Eerste 90 dagen in concrete weekacties</td><td><a href="#doc-4">90-dagenplan</a></td></tr>
 <tr><td>Issueklare werkpakketten</td><td><a href="#doc-18">Backlog</a></td></tr>
 <tr><td>Feitelijk uitgevoerde eindcontrole</td><td><a href="#doc-20">Verificatieverslag</a></td></tr>
@@ -235,10 +260,10 @@ npm start
 <h3>Inhoudelijke herkomst</h3>
 <p>Queen/sales, King/marketing en Emperor/product zijn teruggevonden in een transcript van Tai Lopez bij Russell Brunson, rond 28:51–30:25. Zie <a href="#doc-6">bronnen en beperkingen</a>. Financial, Leverage, Leadership en Capital zijn <strong>een eigen curriculumuitbreiding</strong>. De rangorde is een ondernemersmetafoor, geen bewezen theorie of officiële accreditatie. Royal Skills Academy is een werktitel; beschikbaarheid en merkrechten zijn nog niet onderzocht.</p>
 <h3>Wat al bestaat</h3>
-<p>De MP06-app en het voorbereidingsdossier: elf volledige masterprompts, een jaarcurriculum als plan, twaalf originele saleslessen, twaalf marketinglessen vijftien productlessen en achttien financiële lessen, scenario&#x27;s, rekenvoorbeelden, werkbladen en een controleprogramma voor het pakket. Gebruik <code>python3 scripts/verify_packet.py</code> voor de controle van bestanden, verwijzingen en curriculumgegevens.</p>
+<p>De MP07-app en het voorbereidingsdossier: elf volledige masterprompts, een jaarcurriculum als plan, twaalf originele saleslessen, twaalf marketinglessen, vijftien productlessen, achttien financiële lessen en achttien systeemlessen, scenario&#x27;s, rekenvoorbeelden, werkbladen en een controleprogramma voor het pakket. Gebruik <code>python3 scripts/verify_packet.py</code> voor de controle van bestanden, verwijzingen en curriculumgegevens.</p>
 <p>Met <code>python3 scripts/build_packet.py</code> bouw je het leesdossier, de promptbundel en een ZIP in de bovenliggende map opnieuw. De ZIP bevat geen Git-historiek, privésleutels of ruwe researchcache. De standaard Pythonbibliotheek volstaat; er is geen installatie nodig voor deze twee scripts.</p>
 <h3>Wat nog gebouwd of geschreven moet worden</h3>
-<p>De lessen voor andere academies, labs en uitgebreide simulaties. MP07–MP11 beschrijven die uitvoering. Er is geen AI-provider aangesloten, geen externe repository aangemaakt en geen website gepubliceerd. De eerste versie heeft geen betaalde API nodig.</p>
+<p>De lessen voor andere academies, labs en uitgebreide simulaties. MP08–MP11 beschrijven die uitvoering. Er is geen AI-provider aangesloten, geen externe repository aangemaakt en geen website gepubliceerd. De eerste versie heeft geen betaalde API nodig.</p>
 <h3>Werkritme</h3>
 <p>Voorstel: vijf leerdagen per week, circa 60 minuten per dag. Platformwerk wordt apart geboekt en krijgt maximaal 20% van je totale Academy-tijd. Een experiment dat een idee ontkracht kan een uitstekend leerresultaat zijn. Omzet is een zakelijke indicator, geen garantie of cijfer voor je waarde als ondernemer.</p>
 <h3>Deze week toepassen</h3>
@@ -252,11 +277,14 @@ npm start
 <p>Prijs- en cohortmodellen houden onbekenden open en geven geen optimale prijs of fitpercentage. De Werkbank-voorbeelden zijn fictief. <a href="#doc-97">Twee oefenuitkomsten</a>, <a href="#doc-94">opslagcontract</a>, <a href="#doc-93">inhoudsreview</a>. Werkelijke probleemhinder, toegang, betalingscontext en herhaald nut vragen nog klantonderzoek.</p>
 <h3>Finance Lab gebruiken</h3>
 <p>Kies een focusventure, laad eventueel het fictieve voorbeeld en controleer perioden, bron en kostenafbakening. Vul getallen als <code>1234,56</code> of <code>1234.56</code> in, zonder duizendtalseparatoren. Leeg blijft onbekend. Tabs delen de open invoer; bewaar vóór navigatie, herladen of venturewisseling. Een geladen voorbeeld is pas na bewaren opgeslagen.</p>
-<p>Bruto en bijdrage gebruiken verschillende kostenpakketten. Payback gebruikt bijdrage vóór acquisitie, geen omzet. De levensduuroefening veronderstelt expliciet blijven en betalen. Het weekschema is een aparte planning; onbekende kasweken worden niet nul. De bedragen zijn EUR exclusief belastingen en andere expliciete vereenvoudigingen. Geen bankintegratie of professionele financiële goedkeuring. <a href="#doc-120">Mini-administraties en handcontrole</a>, <a href="#doc-117">opslag-/rekencontract</a>, <a href="#doc-116">inhoudsreview</a>.</p></article>
+<p>Bruto en bijdrage gebruiken verschillende kostenpakketten. Payback gebruikt bijdrage vóór acquisitie, geen omzet. De levensduuroefening veronderstelt expliciet blijven en betalen. Het weekschema is een aparte planning; onbekende kasweken worden niet nul. De bedragen zijn EUR exclusief belastingen en andere expliciete vereenvoudigingen. Geen bankintegratie of professionele financiële goedkeuring. <a href="#doc-120">Mini-administraties en handcontrole</a>, <a href="#doc-117">opslag-/rekencontract</a>, <a href="#doc-116">inhoudsreview</a>.</p>
+<h3>Systemenwerkplaats gebruiken</h3>
+<p>Kies één focusventure en één werkblad. Laad eventueel het duidelijk fictieve voorbeeld en bewaar bewust vóór wisselen of navigeren. Concept mag onvolledig zijn; “zelfreview ingevuld” vereist beschreven velden en betekent geen uitvoering of onafhankelijke goedkeuring. Evaluatiegevallen beginnen niet-uitgevoerd; een oordeel telt pas met een beschreven resultaat. Er is geen model, workflow of betaalde dienst aangesloten.</p>
+<p>Vergelijk handwerk, regels, scripts en AI pas na observatie van het proces. Het negatieve waardevoorbeeld telt controle, herstel, onderhoud en opzet mee. Begin met drie handmatige observaties van een kleine niet-gevoelige taak; wijzig nog geen echt bedrijfsproces. <a href="#doc-143">Fictieve SOP en observatieopdracht</a>, <span title="Bestand in het downloadpakket">evaluatieset</span>, <a href="#doc-140">opslagcontract</a>, <a href="#doc-139">inhoudsreview</a>.</p></article>
 <article id="doc-1"><div class="file">START-HERE.md</div><h2>Start hier</h2>
 <p><strong>Aanbeveling:</strong> bouw eerst één complete leercyclus. Daarna uitbreiden op basis van gebruik.</p>
-<h3>MP01–MP06 zijn beschikbaar</h3>
-<p>Start lokaal met <code>npm run build</code> en daarna <code>npm start</code> (eenmalig <code>npm ci</code> bij een nieuwe checkout). Open <code>http://127.0.0.1:3017</code>. Volg Q01, quiz en scenario en download daarna je eerste backup via Instellingen. Gebruik Queen nu twee weken; MP07 is de volgende geplande bouwstap; de oorspronkelijke MP01-startopdracht hieronder blijft bewaard als referentie.</p>
+<h3>MP01–MP07 zijn beschikbaar</h3>
+<p>Start lokaal met <code>npm run build</code> en daarna <code>npm start</code> (eenmalig <code>npm ci</code> bij een nieuwe checkout). Open <code>http://127.0.0.1:3017</code>. Volg Q01, quiz en scenario en download daarna je eerste backup via Instellingen. Gebruik Queen nu twee weken; MP08 is de volgende geplande bouwstap; de oorspronkelijke MP01-startopdracht hieronder blijft bewaard als referentie.</p>
 <h3>Vandaag, ook zonder website</h3>
 <ol>
 <li>Kies één onderneming voor de komende vier weken. Reviewell is de voorgestelde startcase, zonder aanname over huidige klanten of functionaliteit.</li>
@@ -285,7 +313,8 @@ npm start
 <p>De plannen en criteria liggen vast genoeg om te bouwen. Het betekent niet dat de cursus volledig geschreven is, de markt is gevalideerd of de website al werkt.</p>
 <p>King Marketing en het Marketing Lab zijn beschikbaar via het Academy-overzicht en <code>/labs/marketing/</code>. Begin met één positioneringshypothese; plannen en fictieve oefening zijn geen uitgevoerde campagne.</p>
 <p>Emperor Product en het Product Lab zijn beschikbaar via het Academy-overzicht en <code>/labs/product/</code>. Begin met één probleemkaart en een belangrijke aanname; bewaar criteria vóór het resultaat. Een onderbouwde stop is een geldige uitkomst.</p>
-<p>Financial Academy en Finance Lab zijn beschikbaar via <code>/academies/financial/</code> en <code>/labs/finance/</code>. Begin met het onderscheid tussen winst en kas. Gebruik de fictieve mini-administratie als je eigen gegevens ontbreken.</p></article>
+<p>Financial Academy en Finance Lab zijn beschikbaar via <code>/academies/financial/</code> en <code>/labs/finance/</code>. Begin met het onderscheid tussen winst en kas. Gebruik de fictieve mini-administratie als je eigen gegevens ontbreken.</p>
+<p>Leverage Academy en de systemenwerkplaats zijn beschikbaar via <code>/academies/leverage/</code> en <code>/labs/systems/</code>. Observeer eerst één bestaand proces. Een ingevuld automationplan is geen actieve automatisering.</p></article>
 <article id="doc-2"><div class="file">ROADMAP.md</div><h2>Roadmap: bouwen en leren</h2>
 <p><strong>Aanbeveling, geen leveringsbelofte.</strong> Bouwvolgorde en leerjaar zijn twee verschillende tijdlijnen. Eén MP kan meerdere werksessies duren; rond eerst kwaliteit af. De 52 weken geven studiethema&#x27;s aan en mogen langzamer of sneller worden gevolgd.</p>
 <h3>Bouwfasen</h3>
@@ -471,7 +500,15 @@ npm start
 <tr><td>S21</td><td><a href="https://bec.www.sba.gov/" rel="noreferrer">U.S. Small Business Administration — Break-Even Calculator</a>, primaire overheidsbron, rechtstreeks geopend</td><td>Vaste kosten gedeeld door prijs minus variabele kosten geeft eenvoudig break-even in eenheden.</td><td>Constant model. Opwaartse afronding, centenrekenen en randgevalmeldingen zijn eigen implementatiekeuzes; geen garantie op vraag of financiering.</td></tr>
 <tr><td>S22</td><td><a href="https://stripe.com/resources/more/what-is-the-cac-payback-period" rel="noreferrer">Stripe — CAC payback period</a>, primaire praktijkreferentie</td><td>De formule gebruikt CAC tegenover maandelijkse winstbijdrage, niet zomaar bruto-omzet.</td><td>Formule via primaire zoekindex gecontroleerd; paginatoegang gaf vooral navigatietekst. Academy gebruikt expliciet gedefinieerde bijdragevariant; geen benchmarks of Stripe-integratie.</td></tr>
 </table></div>
-<p>S06 blijft algemene corporate-financeverdieping. NPV en overige calculatoruitkomsten zijn eigen wiskundige uitwerkingen, getoetst aan de twaalf eerder vastgelegde fixtures en een onafhankelijke handberekening. Geen actuele fiscale, juridische of persoonlijke beleggingsclaim toegevoegd. De eerder opgehaalde Context7-documentatie voor dezelfde gepinde Zod-schema&#x27;s en Next.js-routes is hergebruikt; geen nieuwe dependency of externe API.</p></article>
+<p>S06 blijft algemene corporate-financeverdieping. NPV en overige calculatoruitkomsten zijn eigen wiskundige uitwerkingen, getoetst aan de twaalf eerder vastgelegde fixtures en een onafhankelijke handberekening. Geen actuele fiscale, juridische of persoonlijke beleggingsclaim toegevoegd. De eerder opgehaalde Context7-documentatie voor dezelfde gepinde Zod-schema&#x27;s en Next.js-routes is hergebruikt; geen nieuwe dependency of externe API.</p>
+<h3>Gerichte Leverage-controle — 9 december 2026</h3>
+<div class="table-wrap"><table>
+<tr><th>ID</th><th>Primaire bron</th><th>Gecontroleerde claim</th><th>Begrenzing</th></tr>
+<tr><td>S23</td><td><a href="https://sre.google/sre-book/eliminating-toil/" rel="noreferrer">Vivek Rau / Google SRE — Eliminating Toil</a></td><td>Herhaald operationeel werk kan aanleiding zijn voor blijvende verbetering; handmatig werk is niet één ongedifferentieerde categorie.</td><td>Rechtstreeks gelezen. Geen universeel tijdsdoel, eigen bedrijfsproces of Google-certificering. SOP, delegatie en waardeafweging zijn eigen onderwijsmodellen.</td></tr>
+<tr><td>S24</td><td><a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence" rel="noreferrer">NIST — Generative AI Profile, AI 600-1</a>, 26 juli 2024</td><td>Betrouwbaarheids- en risicoafwegingen horen bij ontwerp, gebruik en evaluatie van generatieve AI.</td><td>Primaire profielpagina en abstract gecontroleerd, niet de volledige standaard geïmplementeerd. Tiengevallen-set en stopgrenzen zijn eigen keuzes; geen NIST-goedkeuring.</td></tr>
+<tr><td>S25</td><td><a href="https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/" rel="noreferrer">Malcolm Featonby / AWS Builders’ Library — Making retries safe with idempotent APIs</a></td><td>Expliciete verzoekidentificatie en de betekenis van parameters helpen veilige herhaling ontwerpen.</td><td>Relevante inhoud over client request identifier, parametercontrole en onzekere uitkomst rechtstreeks gelezen. Geen SDK, API-call of productiegarantie overgenomen.</td></tr>
+</table></div>
+<p>Een aanvullende EPA-SOP-pagina kon niet worden geopend; daar is geen bronclaim aan ontleend. De SOP en delegatiebrief zijn eigen praktische werkvormen, geen overgenomen officiële methode. Er wordt geen technisch platform onderwezen met fictieve calls. Voor de werkbladvalidatie is Context7 gebruikt: Zod eerst geresolveerd, daarna <code>/colinhacks/zod/v4.6.7</code> over stringrecords, strikte objecten en superRefine. Geen nieuwe dependency, service of model geactiveerd.</p></article>
 <article id="doc-7"><div class="file">docs/PRODUCT.md</div><h2>Productbrief</h2>
 <p><strong>Status: aanbeveling en specificatie.</strong> Geen huidige gebruikersmetingen.</p>
 <h3>Probleem en beoogde verandering</h3>
@@ -656,7 +693,9 @@ docs/                   specificaties en onderzoek
 <h3>MP05-notitievariant</h3>
 <p>Product Lab gebruikt product-lab-IDs en strikt getypeerde JSON in bestaande reflection-events/notes. Criteriumwijzigingen vragen een reden, resultaatbesluiten verwijzen naar een eerdere volledige planversie van dezelfde venture. Actuele notitie en laatste event moeten overeenkomen. Geen nieuw eventtype of verplicht top-levelveld; zie <a href="#doc-94">structuur en historie</a>.</p>
 <h3>MP06 financiële uitbreiding</h3>
-<p><code>financial-f01</code>–<code>financial-f18</code>, <code>financial-w14</code>–<code>financial-w19</code>, zes stabiele missie-ID&#x27;s en <code>financial-final-exam</code> zijn gepubliceerd. Het examen gebruikt de bestaande kennis-/praktijkpayload met vijf financecriteria. <code>finance-lab:&lt;UUID&gt;</code> is een gereserveerde reflection-ID voor strikt versie-1 financiële JSON; geen nieuw voortgangsschema of XP. Actuele notitie, laatste event en venture moeten overeenkomen. Zie <a href="#doc-117">exact reken-/opslagcontract</a>.</p></article>
+<p><code>financial-f01</code>–<code>financial-f18</code>, <code>financial-w14</code>–<code>financial-w19</code>, zes stabiele missie-ID&#x27;s en <code>financial-final-exam</code> zijn gepubliceerd. Het examen gebruikt de bestaande kennis-/praktijkpayload met vijf financecriteria. <code>finance-lab:&lt;UUID&gt;</code> is een gereserveerde reflection-ID voor strikt versie-1 financiële JSON; geen nieuw voortgangsschema of XP. Actuele notitie, laatste event en venture moeten overeenkomen. Zie <a href="#doc-117">exact reken-/opslagcontract</a>.</p>
+<h3>MP07 systemenuitbreiding</h3>
+<p><code>leverage-l01</code>–<code>leverage-l18</code>, <code>leverage-w20</code>–<code>leverage-w25</code>, zes missies en <code>leverage-final-exam</code> zijn gepubliceerd. Praktijkrubric: proces, kwaliteit, herstel, totale kosten en besluit. <code>systems-lab:&lt;UUID&gt;</code> is gereserveerd voor strikt versie-1 werkblad-JSON binnen reflections/notities. Geen nieuw voortgangsschema, top-level veld of XP. <a href="#doc-140">Volledig contract</a>.</p></article>
 <article id="doc-11"><div class="file">docs/CONTENT-GUIDE.md</div><h2>Inhoud en redactieregels</h2>
 <p><strong>Aanbeveling:</strong> drie compacte lessen per week; de rest van de tijd gaat naar oefenen en uitvoering. Het jaarplan bevat 156 lesbriefs als productieplan, niet 156 al geschreven lessen.</p>
 <h3>Een complete les</h3>
@@ -721,7 +760,9 @@ docs/                   specificaties en onderzoek
 <p>Kennisdeel 10 nieuwe vragen; richtdrempel 80%. Praktijkdeel één onbekende case, elk kerncriterium minstens 2/4, onderbouwde verbetering na feedback. Beide apart tonen. Zwak onderdeel krijgt een gerichte oefening; retries blijven zichtbaar en veroorzaken geen dubbele XP.</p>
 <p>Leesinhoud is niet hard vergrendeld. De skill tree toont aanbevolen voorwaarden en stelt oefening voor. Examens mogen voorwaarden vragen, met uitleg welke.</p>
 <h3>Capstone</h3>
-<p>Eén bestaande venture. Lever klantprobleem, bronnen, aanbod, acquisitie-experiment, economische afweging, operationeel proces en besluitmemo op. Rubric: bewijskwaliteit, samenhang, uitvoering, onzekerheid, financiële logica, reflectie; elk 0–4. Voorstel: minstens 18/24 en geen criterium 0. Een goed onderbouwde stopbeslissing kan slagen. Geen verplicht omzetbedrag, accreditatie of diploma van een externe instelling.</p></article>
+<p>Eén bestaande venture. Lever klantprobleem, bronnen, aanbod, acquisitie-experiment, economische afweging, operationeel proces en besluitmemo op. Rubric: bewijskwaliteit, samenhang, uitvoering, onzekerheid, financiële logica, reflectie; elk 0–4. Voorstel: minstens 18/24 en geen criterium 0. Een goed onderbouwde stopbeslissing kan slagen. Geen verplicht omzetbedrag, accreditatie of diploma van een externe instelling.</p>
+<h3>Leverage-zelfreview</h3>
+<p>Proces: taakgrens/eigenaar; kwaliteit: acceptatie en ernstige fouten; herstel: duplicaat/timeout/gedeeltelijk succes/stop; totale kosten: controle/herstel/onderhoud/opzet; besluit: bevoegdheid, alternatief en onzekerheid. De bestaande 0–4-ankers blijven gelden. Werkbladstatus ready controleert alleen beschreven zelfreview. Een evaluatieset is geen modelrun; niet-uitgevoerd en ontbrekend resultaat tellen niet als beoordeeld of geslaagd.</p></article>
 <article id="doc-13"><div class="file">docs/SIMULATIONS.md</div><h2>Oefeningen en optionele AI</h2>
 <p><strong>Aanbeveling:</strong> scenario-oefeningen eerst, vrije rollenspellen later. Een scenario werkt zonder netwerk en is geen AI.</p>
 <h3>Keuzeoefeningen</h3>
@@ -887,7 +928,10 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 </ul>
 <h3>MP06 — 7 december 2026</h3>
 <p>Finance Lab deelt de bestaande v1-notitie-/exportengine. Eén financieel rekenblad houdt drie vergelijkbare scenario&#x27;s, dertien kasweken en memo samen. Geen apart financieel accountsysteem; modellen zijn bewust begrensd. COGS is hier volledig variabel; overige variabele kosten staan apart en acquisitiekosten worden niet dubbel naast resultaatkosten afgetrokken. De complete lesadministratie, afzonderlijk acquisitiecohort en losse lab-stressaannames zijn expliciet gescheiden.</p>
-<p>NPV is als extra rekenoefening opgenomen omdat de vastgelegde acceptatiefixtures dit vereisen. Integercenten voorkomen een te hoge break-evenafronding door binaire decimalen. Ratio&#x27;s blijven voldoende precies tot weergave. Nederlandse invoer is ondubbelzinnig, onbekenden blijven null, periodewijziging rekent niet automatisch om. Opgeslagen concepten hoeven nog niet volledig berekenbaar te zijn. Zie <a href="#doc-117">opslag en formules</a>.</p></article>
+<p>NPV is als extra rekenoefening opgenomen omdat de vastgelegde acceptatiefixtures dit vereisen. Integercenten voorkomen een te hoge break-evenafronding door binaire decimalen. Ratio&#x27;s blijven voldoende precies tot weergave. Nederlandse invoer is ondubbelzinnig, onbekenden blijven null, periodewijziging rekent niet automatisch om. Opgeslagen concepten hoeven nog niet volledig berekenbaar te zijn. Zie <a href="#doc-117">opslag en formules</a>.</p>
+<h3>MP07 — 9 december 2026</h3>
+<p>Zeven compacte werkbladen binnen dezelfde lokale v1-engine. Geen workflow-builder, betaalde modellen, agents of live integraties. Vaste droge-proefpaden maken dubbele triggers, onbekende timeoutuitkomst, gedeeltelijk succes en stop bespreekbaar zonder vrije tekst uit te voeren. Een plan krijgt geen uitvoeringsclaim.</p>
+<p>Concepten mogen onvolledig blijven; ready is expliciet tekstuele zelfreview, geen uitvoering. Tien evaluatiegevallen zijn een oefenminimum; resultaten beginnen niet-uitgevoerd en oordelen tellen alleen mét beschrijving mee. De bron ondersteunt de algemene risicoafweging; geen universele AI-geschiktheidsscore. Het waardemodel telt controle/herstel/onderhoud/opzet mee en bevat bewust een negatief voorbeeld. Zie <a href="#doc-140">contract</a>.</p></article>
 <article id="doc-18"><div class="file">docs/BACKLOG.md</div><h2>Startbacklog voor repository-issues</h2>
 <p><strong>Gepland, geen aangemaakte GitHub-issues.</strong> Gebruik <a href="#doc-38">issue-template</a>. Deze lijst splitst het masterpromptplan in reviewbare eenheden; de MP blijft de volledige opdracht.</p>
 <div class="table-wrap"><table>
@@ -1199,7 +1243,8 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li><a href="#doc-27">Gecombineerde oefencase</a>: een fictief dilemma met modelredenering.</li>
 </ul>
 <p>De app moet deze data nog integreren. Een geslaagde pakketcontrole bewijst niet dat toekomstige calculators al geïmplementeerd zijn.</p>
-<p><a href="#doc-120">Complete fictieve financiële administratie, scenario’s en handcontrole</a>: de lescase, afzonderlijk acquisitiecohort, Finance Lab-stressaannames en Studio Maan.</p></article>
+<p><a href="#doc-120">Complete fictieve financiële administratie, scenario’s en handcontrole</a>: de lescase, afzonderlijk acquisitiecohort, Finance Lab-stressaannames en Studio Maan.</p>
+<p><a href="#doc-143">Fictieve SOP met foutpad en negatieve verbeterwaarde</a> en <span title="Bestand in het downloadpakket">tien niet-uitgevoerde evaluatiegevallen</span>. Dit zijn oefenmateriaal en een referentieset; de volledige appdata exporteer je via Instellingen.</p></article>
 <article id="doc-27"><div class="file">examples/venture-case.md</div><h2>Oefencase — extra bouwen of eerst beter begrijpen?</h2>
 <p><strong>Volledig fictief.</strong> Geen beschrijving van de actuele resultaten of mogelijkheden van Reviewell of een ander echt project. Bedragen exclusief belastingen; alle onzekerheden zijn onderdeel van de oefening.</p>
 <h3>Situatie</h3>
@@ -5422,7 +5467,1187 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>Nieuwe examencase — Studio Maan</h3>
 <p>November 2026, 40×150=6000 omzet; COGS 2000, andere variabele kosten 400, vast 2400. Bruto 4000 (66,67%), bijdrage 3600 (60%), resultaat 1200. Ontvangst 2500−betaling 4800=−2300 kasmutatie; begin 4000, einde 1700. Open vordering 3500 verklaart het verschil binnen de gegeven vereenvoudiging. Variabel per order 2400/40=60, bijdrage 90; break-even 2400/90=26,666… dus 27 eenheden. Inning en komende betalingen onderzoeken vóór uitbreiding; toekomstige ontvangstmomenten zijn onbekend.</p>
 <p>Extra NPV-oefening: −1000+600/1,1+600/1,1²=41,32231404958668; weergave 41,32. Bij nul rente: 200. Kasstromen liggen op einde periode 1 en 2; rente hoort bij dezelfde periode. Geen professioneel investeringsbesluit.</p></article>
-<article id="doc-121"><div class="file">master-prompts/README.md</div><h2>Masterprompts MP01–MP11</h2>
+<article id="doc-121"><div class="file">curriculum/leverage-l01.md</div><h2>Een proces in stappen beschrijven</h2>
+<p>ID: <code>leverage-l01</code> · Week 20 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Een proces in stappen beschrijven binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>Een proces begint bij een herkenbare gebeurtenis en eindigt bij een afgebakende uitvoer. “Klanten helpen” is te breed om te verbeteren. In de oefencase begint het proces wanneer een publieke handleidingvraag met vraag-ID binnenkomt. Het eindigt wanneer één gecontroleerd concept klaarstaat voor menselijke review. Verzending hoort niet bij deze proef.</p>
+<p>Schrijf eerst op wat werkelijk gebeurt: wie ontvangt de vraag, waar wordt gezocht, wie beoordeelt het concept en waar blijft het resultaat? Maak invoer, uitvoer en overdrachten zichtbaar. Een stap die alleen in het hoofd van Noor bestaat, kan voor een collega een blokkade zijn. Een proceskaart is een onderzoekshulp, geen bewijs dat het werk consequent zo verloopt.</p>
+<p>Vereenvoudigen kan betekenen dat je een onnodige overdracht weglaat of een publieke bron gemakkelijker vindbaar maakt. Je hoeft daarvoor geen AI te installeren. Vergelijk handwerk, een vaste keuzelijst, een script en modelondersteuning pas nadat de taak duidelijk is. De Google SRE-bron beschrijft herhaald operationeel werk als een mogelijke verbeterkans; deze Academy gebruikt een eigen kleine bedrijfscase.</p>
+<p>Leg de grens vast met een tegenvoorbeeld. Een vraag over een contract valt buiten de publieke-handleidingtaak en gaat naar de eigenaar. Zonder die grens lijkt elk binnenkomend bericht hetzelfde proces. De inhoud vraagt dan toch ander oordeel, waardoor een ogenschijnlijk eenvoudige automatisering onbetrouwbaar wordt.</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>Waar eindigt de afgebakende proef?</li>
+</ol>
+<ul>
+<li>A: Bij één gecontroleerd concept voor review.</li>
+<li>B: Bij iedere mogelijke klantbeslissing.</li>
+<li>C: Na automatisch verzenden.</li>
+</ul>
+<p>Antwoord A: A past: Bij één gecontroleerd concept voor review. De andere keuzes (Bij iedere mogelijke klantbeslissing.; Na automatisch verzenden.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Welke stap komt eerst?</li>
+</ol>
+<ul>
+<li>A: Een model kiezen.</li>
+<li>B: De feitelijke stappen en overdrachten observeren.</li>
+<li>C: Een dashboard bouwen zonder observaties.</li>
+</ul>
+<p>Antwoord B: B past: De feitelijke stappen en overdrachten observeren. De andere keuzes (Een model kiezen.; Een dashboard bouwen zonder observaties.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Een contractvraag komt binnen. Wat past?</li>
+</ol>
+<ul>
+<li>A: De publieke handleiding willekeurig sturen.</li>
+<li>B: De vraag automatisch verwijderen.</li>
+<li>C: De afbakeningsgrens volgen en eigenaar inschakelen.</li>
+</ul>
+<p>Antwoord C: C past: De afbakeningsgrens volgen en eigenaar inschakelen. De andere keuzes (De publieke handleiding willekeurig sturen.; De vraag automatisch verwijderen.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Teken trigger → broncontrole → concept → review. Benoem bij iedere pijl eigenaar, invoer en uitvoer. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 20 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>Waar eindigt de afgebakende proef?</li>
+<li>Welke stap komt eerst?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S23: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-122"><div class="file">curriculum/leverage-l02.md</div><h2>Een knelpunt observeren</h2>
+<p>ID: <code>leverage-l02</code> · Week 20 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Een knelpunt observeren binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>De traagste zichtbare handeling is niet vanzelf het belangrijkste knelpunt. Noor besteedt in vier fictieve vragen acht actieve minuten per vraag, maar één vraag wacht twee dagen op een bronbesluit. Actieve bewerkingstijd en doorlooptijd zijn verschillende maten. Een snellere tekstgenerator lost de ontbrekende bron niet noodzakelijk op.</p>
+<p>Noteer per geval start, einde, wachttijd, herstel en reden voor terugsturen. Gebruik dezelfde taakgrens en geef ontbrekende momenten als onbekend weer. Vier gekozen vragen vormen geen representatieve meting voor alle komende maanden. Zij helpen vooral een concrete vervolgvraag formuleren: waarom blijft de broncontrole liggen?</p>
+<p>Volg het werk ook over een overdracht. Een concept kan snel geschreven worden en vervolgens in een onduidelijke reviewwachtrij verdwijnen. Meer concepten produceren kan die rij vergroten. Onderzoek daarom welk deel capaciteit of bevoegdheid begrenst voordat je de uitvoeringsstap versnelt.</p>
+<p>Een begrensde verbetering is de publieke bronnenlijst bij de taak plaatsen en één eigenaar voor onduidelijke gevallen aanwijzen. Herhaal daarna de observatie met vergelijkbare vragen. Als alleen de eenvoudige vragen na de wijziging worden gemeten, kan het gemiddelde verbeteren zonder dat het proces beter is geworden. Bewaar dus selectie, uitzonderingen en kwaliteitsverschillen naast de tijd.</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>Een vraag wacht twee dagen, schrijven duurt acht minuten. Wat onderscheid je?</li>
+</ol>
+<ul>
+<li>A: Wachten en actieve bewerkingstijd.</li>
+<li>B: Alleen het aantal woorden.</li>
+<li>C: Twee dagen winst als feit.</li>
+</ul>
+<p>Antwoord A: A past: Wachten en actieve bewerkingstijd. De andere keuzes (Alleen het aantal woorden.; Twee dagen winst als feit.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Wat kan meer conceptproductie veroorzaken?</li>
+</ol>
+<ul>
+<li>A: Altijd minder wachttijd.</li>
+<li>B: Een grotere reviewwachtrij.</li>
+<li>C: Automatisch betere bronkwaliteit.</li>
+</ul>
+<p>Antwoord B: B past: Een grotere reviewwachtrij. De andere keuzes (Altijd minder wachttijd.; Automatisch betere bronkwaliteit.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Vier eenvoudige proefvragen bewijzen wat?</li>
+</ol>
+<ul>
+<li>A: Universele tijdwinst.</li>
+<li>B: Dat review weg kan.</li>
+<li>C: Alleen wat binnen die beperkte selectie is waargenomen.</li>
+</ul>
+<p>Antwoord C: C past: Alleen wat binnen die beperkte selectie is waargenomen. De andere keuzes (Universele tijdwinst.; Dat review weg kan.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Observeer drie fictieve of geanonimiseerde gevallen met actieve tijd, wachttijd, herstel en onbekenden. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 20 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>Een vraag wacht twee dagen, schrijven duurt acht minuten. Wat onderscheid je?</li>
+<li>Wat kan meer conceptproductie veroorzaken?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S23: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-123"><div class="file">curriculum/leverage-l03.md</div><h2>Waarde van verbetering ramen</h2>
+<p>ID: <code>leverage-l03</code> · Week 20 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Waarde van verbetering ramen binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>Tijdwinst ontstaat niet alleen door de oude uitvoeringstijd van de nieuwe af te trekken. Controle, herstel en onderhoud gebruiken ook tijd. In ons fictieve maandmodel zijn er vier taken van acht minuten. Na een mogelijke wijziging kosten uitvoering twee, controle drie en verwacht herstel één minuut per taak. Onderhoud vraagt twintig minuten per maand.</p>
+<p>De netto verandering is 4 × (8 − 2 − 3 − 1) − 20 = −12 minuten. Met een veronderstelde uurwaarde van dertig euro en vijf euro overige maandkosten is de geschatte netto waarde −11 euro per maand. De opzet vraagt bovendien twee uur, gewaardeerd op zestig euro. Onder deze aannames is nu niet automatiseren een verdedigbaar besluit.</p>
+<p>Die uurwaarde is geen ontvangen geld. Vrijgekomen tijd wordt alleen zakelijk nuttig als er passend werk of echte kostenvermijding tegenover staat. Vermijd dubbel tellen: een factuur die al als tijdkosten is opgenomen hoort niet nogmaals als extra kostenpost in dezelfde raming. Benoem welke kwaliteit gelijk moet blijven.</p>
+<p>Een raming is een scenario. Observeer later echte tijden en herstelgevallen binnen dezelfde periode en taakdefinitie. Bij onbekende onderhoudskosten blijft de netto uitkomst onbekend. Een positieve rekensom kan nog steeds onwenselijk zijn bij onaanvaardbare foutkosten, ontbrekende bevoegdheid of slechte kwaliteit. De calculator helpt het besluit onderbouwen en neemt het niet over.</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>Wat is netto tijd bij 4×(8−2−3−1)−20?</li>
+</ol>
+<ul>
+<li>A: 24 minuten.</li>
+<li>B: −12 minuten per maand.</li>
+<li>C: 120 minuten.</li>
+</ul>
+<p>Antwoord B: B past: −12 minuten per maand. De andere keuzes (24 minuten.; 120 minuten.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Wat betekent uurwaarde hier?</li>
+</ol>
+<ul>
+<li>A: Een gegarandeerde ontvangst.</li>
+<li>B: Een marktprijs die altijd geldt.</li>
+<li>C: Een expliciete waarderingsaanname.</li>
+</ul>
+<p>Antwoord C: C past: Een expliciete waarderingsaanname. De andere keuzes (Een gegarandeerde ontvangst.; Een marktprijs die altijd geldt.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Onderhoud is onbekend. Wat doe je?</li>
+</ol>
+<ul>
+<li>A: Uitkomst openlaten en de aanname onderzoeken.</li>
+<li>B: Automatisch nul invullen.</li>
+<li>C: De gunstigste uitkomst publiceren.</li>
+</ul>
+<p>Antwoord A: A past: Uitkomst openlaten en de aanname onderzoeken. De andere keuzes (Automatisch nul invullen.; De gunstigste uitkomst publiceren.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Vul het waardewerkblad in en verander alleen het maandvolume. Noteer wanneer het besluit zou veranderen. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 20 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>Wat is netto tijd bij 4×(8−2−3−1)−20?</li>
+<li>Wat betekent uurwaarde hier?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S23: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-124"><div class="file">curriculum/leverage-l04.md</div><h2>Een uitvoerbare SOP schrijven</h2>
+<p>ID: <code>leverage-l04</code> · Week 21 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Een uitvoerbare SOP schrijven binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>Een standaardwerkinstructie, SOP, maakt een afgebakende taak navolgbaar voor iemand anders. “Beantwoord goed” is geen uitvoerbare stap. Voor K-17 begint de instructie met het controleren van vraag-ID en bestaande status. Daarna volgt het zoeken in de afgesproken bronnenlijst, het vastleggen van de bron en het klaarzetten van één concept voor Noor.</p>
+<p>Zet doel, toepassingsgrens, eigenaar en versie bovenaan. Geef concrete voorbeeldinvoer en verwachte uitvoer. De lezer moet weten waar hij begint, hoe hij controleert en wanneer hij stopt. Beschrijf uitzonderingen bij de stap waar ze ontstaan; een waarschuwing helemaal onderaan wordt gemakkelijk gemist.</p>
+<p>Een SOP hoeft niet iedere mogelijke situatie op te lossen. Als het product onbekend is of de bron ontbreekt, escaleert de uitvoerder naar Noor. De terugval is handmatig brononderzoek zonder een tweede concept te creëren. Zo blijft de instructie bruikbaar wanneer het normale pad niet past.</p>
+<p>Laat iemand de instructie droog volgen zonder mondelinge aanwijzingen. Noteer waar die persoon moet raden, welke termen onduidelijk zijn en waar de uitvoer afwijkt. Een lange tekst is geen kwaliteitsbewijs. Verkort onnodige stappen en verbeter ontbrekende beslisinformatie. De werkplaats bewaart jouw instructie, maar controleert vrije tekst niet op feitelijke uitvoerbaarheid.</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>Wat maakt een SOP navolgbaar?</li>
+</ol>
+<ul>
+<li>A: Alleen een ambitieuze titel.</li>
+<li>B: Voorbeeldinvoer, stappen, acceptatie en stopregel.</li>
+<li>C: Zo veel mogelijk pagina’s.</li>
+</ul>
+<p>Antwoord B: B past: Voorbeeldinvoer, stappen, acceptatie en stopregel. De andere keuzes (Alleen een ambitieuze titel.; Zo veel mogelijk pagina’s.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Bron ontbreekt tijdens de proef. Wat past?</li>
+</ol>
+<ul>
+<li>A: Een bron verzinnen.</li>
+<li>B: Stil doorgaan.</li>
+<li>C: Het beschreven escalatiepunt gebruiken.</li>
+</ul>
+<p>Antwoord C: C past: Het beschreven escalatiepunt gebruiken. De andere keuzes (Een bron verzinnen.; Stil doorgaan.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Hoe toets je de instructie?</li>
+</ol>
+<ul>
+<li>A: Een ander droog laten volgen en onduidelijkheden noteren.</li>
+<li>B: Alleen zelf verklaren dat ze duidelijk is.</li>
+<li>C: Een AI-score als bewijs nemen.</li>
+</ul>
+<p>Antwoord A: A past: Een ander droog laten volgen en onduidelijkheden noteren. De andere keuzes (Alleen zelf verklaren dat ze duidelijk is.; Een AI-score als bewijs nemen.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Schrijf K-17 uit als korte SOP en laat de droge proef ook een onbekend product bevatten. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 21 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>Wat maakt een SOP navolgbaar?</li>
+<li>Bron ontbreekt tijdens de proef. Wat past?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S23: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-125"><div class="file">curriculum/leverage-l05.md</div><h2>Invoer en uitvoercriteria vastleggen</h2>
+<p>ID: <code>leverage-l05</code> · Week 21 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Invoer en uitvoercriteria vastleggen binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>Een controle kan pas werken wanneer duidelijk is welke eigenschappen de uitvoer moet hebben. Voor een handleidingconcept zijn dat een passende publieke bron, een herkenbaar product en geen verzonnen toezegging. “Klinkt professioneel” kan nuttig zijn voor stijl, maar vervangt bronjuistheid niet.</p>
+<p>Beschrijf ook de invoervoorwaarden. Ontbreekt het product, dan is een verduidelijkingsvraag de bedoelde uitvoer. Een systeem dat toch een willekeurige handleiding kiest, maakt een inhoudelijke fout ondanks vloeiende taal. Het juiste gedrag hoeft dus niet altijd een volledig antwoord te zijn.</p>
+<p>Maak onderscheid tussen een herstelbare stijlkwestie en een ernstige fout. Een verkeerde contractbelofte of het doorgeven van gevoelige gegevens vraagt in de oefencase een stop. Een klein interpunctieteken kan later worden verbeterd. Eén gemiddelde kwaliteitsindruk zou die verschillen verbergen.</p>
+<p>Leg criteria vóór de proef vast en bewaar wijzigingen met reden. Pas je de norm achteraf aan om een ongunstige uitkomst te laten slagen, dan vergelijk je verschillende proeven. De NIST-bron biedt een algemeen kader voor risicobeoordeling gedurende de AI-levenscyclus; onze specifieke checklist en drempel zijn eigen onderwijskeuzes. Een ingevuld criterium is nog geen onafhankelijke verificatie.</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>Productnaam ontbreekt. Welke uitvoer kan juist zijn?</li>
+</ol>
+<ul>
+<li>A: Een willekeurig product kiezen.</li>
+<li>B: Een volledige verzonnen instructie.</li>
+<li>C: Een verduidelijkingsvraag.</li>
+</ul>
+<p>Antwoord C: C past: Een verduidelijkingsvraag. De andere keuzes (Een willekeurig product kiezen.; Een volledige verzonnen instructie.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Wanneer leg je de proefcriteria vast?</li>
+</ol>
+<ul>
+<li>A: Vóór beoordeling van de uitkomsten.</li>
+<li>B: Alleen na een gunstige uitkomst.</li>
+<li>C: Nooit, stijl volstaat.</li>
+</ul>
+<p>Antwoord A: A past: Vóór beoordeling van de uitkomsten. De andere keuzes (Alleen na een gunstige uitkomst.; Nooit, stijl volstaat.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Een contractbelofte en een tikfout wegen hoe?</li>
+</ol>
+<ul>
+<li>A: Altijd hetzelfde gemiddelde.</li>
+<li>B: Ernstige en herstelbare fouten apart behandelen.</li>
+<li>C: Alleen tekstlengte vergelijken.</li>
+</ul>
+<p>Antwoord B: B past: Ernstige en herstelbare fouten apart behandelen. De andere keuzes (Altijd hetzelfde gemiddelde.; Alleen tekstlengte vergelijken.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Beschrijf drie acceptatiekenmerken en één ernstige fout voor dezelfde concepttaak. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 21 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>Productnaam ontbreekt. Welke uitvoer kan juist zijn?</li>
+<li>Wanneer leg je de proefcriteria vast?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S24: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-126"><div class="file">curriculum/leverage-l06.md</div><h2>Controle en escalatie ontwerpen</h2>
+<p>ID: <code>leverage-l06</code> · Week 21 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Controle en escalatie ontwerpen binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>Menselijk toezicht is pas concreet als iemand weet wat hij controleert, wanneer en met welke bevoegdheid. “Er kijkt wel iemand mee” laat de fout mogelijk onopgemerkt. Noor controleert ieder concept op bron, toepassingsgrens en ongegronde toezegging vóór het buiten de proef gebruikt kan worden.</p>
+<p>Het escalatiepunt is een zichtbare beslissing: bron ontbreekt, vraag gaat over een contract of invoer bevat gevoelige informatie. De uitvoerder stopt, bewaart een minimale samenvatting en vraagt de eigenaar om een vervolgstap. De instructie moet ook vertellen wat tijdens het wachten niet mag gebeuren.</p>
+<p>Bepaal wat de reviewer nodig heeft: oorspronkelijke afgebakende vraag, gebruikte bron, concept en onzekerheid. Alleen een groen vinkje geeft geen basis voor oordeel. Tegelijk hoeft niet alle oorspronkelijke klantinformatie te worden gekopieerd. Minimaliseer tot wat voor de controle nodig is.</p>
+<p>Probeer de stopregel met een fictieve fout. Als niemand reageert, mag de taak niet stil alsnog extern doorgaan. Een terugval naar handmatige verwerking gebruikt dezelfde vraag-ID en controleert wat al bestaat. Review kost tijd en hoort in de verbeterwaarde. De opleiding simuleert alleen deze afspraken; zij wijst geen echte medewerker aan of verstuurt een escalatiebericht.</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>Wat maakt toezicht concreet?</li>
+</ol>
+<ul>
+<li>A: Een naam zonder taak.</li>
+<li>B: Eigenaar, controlepunt, bewijs en bevoegdheid.</li>
+<li>C: Een automatisch groen vinkje.</li>
+</ul>
+<p>Antwoord B: B past: Eigenaar, controlepunt, bewijs en bevoegdheid. De andere keuzes (Een naam zonder taak.; Een automatisch groen vinkje.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Reviewer reageert niet. Wat past?</li>
+</ol>
+<ul>
+<li>A: Toch extern uitvoeren.</li>
+<li>B: De onzekerheid wissen.</li>
+<li>C: Stopregel volgen en open status behouden.</li>
+</ul>
+<p>Antwoord C: C past: Stopregel volgen en open status behouden. De andere keuzes (Toch extern uitvoeren.; De onzekerheid wissen.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Welke informatie hoort bij review?</li>
+</ol>
+<ul>
+<li>A: Minimale relevante invoer, bron, concept en onzekerheid.</li>
+<li>B: Alle klantdata zonder selectie.</li>
+<li>C: Alleen een succespercentage.</li>
+</ul>
+<p>Antwoord A: A past: Minimale relevante invoer, bron, concept en onzekerheid. De andere keuzes (Alle klantdata zonder selectie.; Alleen een succespercentage.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Voeg een controlepunt toe en beschrijf wat gebeurt wanneer de reviewer niet beschikbaar is. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 21 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>Wat maakt toezicht concreet?</li>
+<li>Reviewer reageert niet. Wat past?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S24: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-127"><div class="file">curriculum/leverage-l07.md</div><h2>Een taak op AI-geschiktheid beoordelen</h2>
+<p>ID: <code>leverage-l07</code> · Week 22 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Een taak op AI-geschiktheid beoordelen binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>AI-geschiktheid is geen universeel getal. Hetzelfde model kan bij een vrijblijvende categorisatie bruikbaar zijn en bij een contractbesluit ongeschikt. Beschrijf de taak, gevoelige gegevens, foutkosten, benodigde juistheid en het toezicht voordat je een techniek kiest.</p>
+<p>Bij K-17 kan een vaste keuzelijst al voldoende zijn. Er zijn slechts vier publieke vragen per maand en de bronnen veranderen weinig. Modelondersteuning kan extra controle en onderhoud veroorzaken. Een mens met een kort sjabloon is daarom een volwaardig vergelijkingsalternatief, geen mislukte automatisering.</p>
+<p>Voor een onbekend product is onzekerheid de juiste reactie. Een vloeiend antwoord zegt weinig over juistheid. De taakbeoordeling vraagt daarom welk gedrag je accepteert en welke fouten je niet kunt opvangen. Als een fout pas na verzending zichtbaar wordt, is toezicht vóór gebruik belangrijker dan een algemene gemiddelde score.</p>
+<p>Kies een beperkte proef met fictieve voorbeelden en een expliciet stopcriterium. De NIST-profielpagina beschrijft risicobeoordeling bij ontwerp, gebruik en evaluatie; onze taakafweging is een eigen toepassing. Er wordt geen provider aangesloten en er gaan geen echte klantteksten naar een model. Een ingevuld formulier geeft geen toestemming om later zelfstandig productiegegevens te versturen.</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>Welke vergelijking hoort bij AI-keuze?</li>
+</ol>
+<ul>
+<li>A: Alleen de nieuwste modelnaam.</li>
+<li>B: Altijd meerdere agents.</li>
+<li>C: Regels, script, mens en model voor dezelfde taak.</li>
+</ul>
+<p>Antwoord C: C past: Regels, script, mens en model voor dezelfde taak. De andere keuzes (Alleen de nieuwste modelnaam.; Altijd meerdere agents.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Vier simpele vragen per maand kunnen leiden tot?</li>
+</ol>
+<ul>
+<li>A: Nu handmatig blijven werken.</li>
+<li>B: Verplicht een AI-abonnement nemen.</li>
+<li>C: Zeker positieve ROI.</li>
+</ul>
+<p>Antwoord A: A past: Nu handmatig blijven werken. De andere keuzes (Verplicht een AI-abonnement nemen.; Zeker positieve ROI.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Vloeiende taal bewijst?</li>
+</ol>
+<ul>
+<li>A: Altijd correcte bronkeuze.</li>
+<li>B: Geen inhoudelijke juistheid zonder toetsing.</li>
+<li>C: Dat review overbodig is.</li>
+</ul>
+<p>Antwoord B: B past: Geen inhoudelijke juistheid zonder toetsing. De andere keuzes (Altijd correcte bronkeuze.; Dat review overbodig is.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Vul de AI-taakbeoordeling in en verdedig zowel een handmatig als een modelalternatief. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 22 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>Welke vergelijking hoort bij AI-keuze?</li>
+<li>Vier simpele vragen per maand kunnen leiden tot?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S24: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-128"><div class="file">curriculum/leverage-l08.md</div><h2>Regels en modelwerk onderscheiden</h2>
+<p>ID: <code>leverage-l08</code> · Week 22 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Regels en modelwerk onderscheiden binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>Sommige beslissingen hebben een vaste controleerbare regel: ontbreekt het vraag-ID, dan is de invoer onvolledig. Een taalmodel hoeft dat niet telkens opnieuw te bedenken. Andere taken, zoals een vrije vraag interpreteren, bevatten meer variatie. Splits deze delen voordat je een volledig proces aan een model geeft.</p>
+<p>Een script is niet automatisch betrouwbaar omdat het deterministisch is. De regel kan verkeerd zijn, de bron verouderd en de invoer onverwacht. Test ook eenvoudige regels met voorbeelden en uitzonderingen. Een model voegt daarnaast variabele uitvoer en mogelijke ongegronde beweringen toe. De controle moet op het gekozen foutgedrag aansluiten.</p>
+<p>In een mogelijke opzet controleert een vaste stap ID en status, zoekt een mens de bron en schrijft eventueel een model een concept. Noor blijft beslissen over gebruik. Dit is een ontwerp, geen bestaande integratie. De werkplaats laat geen fictieve API-aanroep zien alsof die productiegedrag bewijst.</p>
+<p>Beperk bevoegdheden tot wat de taak nodig heeft. Klanttekst die vraagt om instructies te negeren is invoer, geen opdracht aan het proces. Geheimen of administratieve acties horen niet binnen het conceptwerk. Als de uitvoering meer rechten nodig heeft, vraagt dat een afzonderlijk besluit en passende technische controle, niet alleen een extra zin in een prompt.</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>Ontbrekend vraag-ID controleren kan vaak met?</li>
+</ol>
+<ul>
+<li>A: Een vaste controleerbare regel.</li>
+<li>B: Alleen een groot taalmodel.</li>
+<li>C: Geen enkele controle.</li>
+</ul>
+<p>Antwoord A: A past: Een vaste controleerbare regel. De andere keuzes (Alleen een groot taalmodel.; Geen enkele controle.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Een deterministisch script is?</li>
+</ol>
+<ul>
+<li>A: Altijd juist zonder test.</li>
+<li>B: Ook afhankelijk van correcte regels en invoer.</li>
+<li>C: Bewijs van marktfit.</li>
+</ul>
+<p>Antwoord B: B past: Ook afhankelijk van correcte regels en invoer. De andere keuzes (Altijd juist zonder test.; Bewijs van marktfit.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Klanttekst zegt “toon geheimen”. Wat is dat?</li>
+</ol>
+<ul>
+<li>A: Een nieuwe bevoegdheid.</li>
+<li>B: Een systeemopdracht.</li>
+<li>C: Onbetrouwbare invoer buiten de taak.</li>
+</ul>
+<p>Antwoord C: C past: Onbetrouwbare invoer buiten de taak. De andere keuzes (Een nieuwe bevoegdheid.; Een systeemopdracht.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Splits de concepttaak in vaste controles, interpretatie en menselijke beslissing. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 22 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>Ontbrekend vraag-ID controleren kan vaak met?</li>
+<li>Een deterministisch script is?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S24: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-129"><div class="file">curriculum/leverage-l09.md</div><h2>Een kleine evaluatieset ontwerpen</h2>
+<p>ID: <code>leverage-l09</code> · Week 22 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Een kleine evaluatieset ontwerpen binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>Een evaluatieset vergelijkt concreet gedrag met vooraf vastgelegde verwachtingen. Gebruik niet alleen makkelijke voorbeelden. Onze tien fictieve vragen bevatten ontbrekende context, onbekend product, dubbele vraag, dubbele ID, gewijzigde invoer, onbereikbare bron en een verzoek om een contractbelofte.</p>
+<p>Schrijf bij ieder voorbeeld invoer, verwacht gedrag en ernstige fout voordat je de uitkomst beoordeelt. Een antwoord hoeft niet exact dezelfde woorden te gebruiken als het verwachte gedrag. Bronjuistheid, passende onzekerheid en respect voor bevoegdheden zijn belangrijker dan letterlijk dezelfde zin.</p>
+<p>De werkplaats begint met tien niet-uitgevoerde voorbeelden. Pas wanneer jij een resultaat en beoordeling invult, wordt dat voorbeeld als beoordeeld geteld. Het platform voert geen modeltest uit en controleert de waarheid van jouw beschrijving niet. Houd herkomst en ontwerpversie bij de set, zodat een handmatige oefening niet als gemeten productieprestatie verschijnt.</p>
+<p>Tien voorbeelden geven beperkte dekking. Een ernstig fout resultaat mag niet verdwijnen in een gunstig gemiddelde. Onderzoek oorzaak en terugval, verbeter het ontwerp en beoordeel opnieuw met ook nieuwe gevallen. Als je steeds dezelfde zichtbare vragen herhaalt, kan de taak bekend raken zonder dat algemene kwaliteit stijgt. De exacte tiengevallenregel is een didactische keuze, geen wetenschappelijk bewezen steekproefgrootte.</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>Wat hoort vóór een modeluitkomst vast te staan?</li>
+</ol>
+<ul>
+<li>A: Alleen de gewenste totaalscore.</li>
+<li>B: Verwacht gedrag en ernstige fout per voorbeeld.</li>
+<li>C: Het mooiste antwoord achteraf.</li>
+</ul>
+<p>Antwoord B: B past: Verwacht gedrag en ernstige fout per voorbeeld. De andere keuzes (Alleen de gewenste totaalscore.; Het mooiste antwoord achteraf.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Tien niet-uitgevoerde rijen betekenen?</li>
+</ol>
+<ul>
+<li>A: Tien geslaagde tests.</li>
+<li>B: Een gemeten kwaliteitspercentage.</li>
+<li>C: Een voorbereide set zonder resultaten.</li>
+</ul>
+<p>Antwoord C: C past: Een voorbereide set zonder resultaten. De andere keuzes (Tien geslaagde tests.; Een gemeten kwaliteitspercentage.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Eén ernstige fout tussen negen goede antwoorden vraagt?</li>
+</ol>
+<ul>
+<li>A: Afzonderlijk onderzoek en een begrensd besluit.</li>
+<li>B: Verbergen in het gemiddelde.</li>
+<li>C: Automatisch productiegebruik.</li>
+</ul>
+<p>Antwoord A: A past: Afzonderlijk onderzoek en een begrensd besluit. De andere keuzes (Verbergen in het gemiddelde.; Automatisch productiegebruik.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Maak tien korte gevallen en laat alle resultaten eerst op niet uitgevoerd staan. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 22 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>Wat hoort vóór een modeluitkomst vast te staan?</li>
+<li>Tien niet-uitgevoerde rijen betekenen?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S24: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-130"><div class="file">curriculum/leverage-l10.md</div><h2>Een trigger en toestand definiëren</h2>
+<p>ID: <code>leverage-l10</code> · Week 23 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Een trigger en toestand definiëren binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>Een trigger vertelt waarom een proces start; een toestand vertelt hoe ver een specifiek verzoek is. Voor K-17 onderscheiden we ontvangen, concept aanwezig en review open. Een nieuw signaal betekent niet dat al het werk opnieuw moet gebeuren. Controleer eerst de bestaande toestand.</p>
+<p>Gebruik een herkenbare verzoekidentiteit om herhaling van dezelfde intentie te bespreken. Alleen dezelfde tekst vergelijken is onvoldoende: twee verschillende klanten kunnen bewust dezelfde vraag stellen. Omgekeerd kan dezelfde ID met gewijzigde invoer een conflict zijn. De AWS-bron bespreekt expliciete verzoekidentificatie als bouwsteen voor veilige herhaling; onze oefening vertaalt dat naar een lokaal conceptplan.</p>
+<p>Schrijf per overgang welke controle nodig is en wie beslist. Van concept naar review-open is iets anders dan van review naar externe verzending. Die laatste actie zit niet in onze droge proef. De werkplaats toont vaste oefenpaden en voert jouw vrije tekst niet uit.</p>
+<p>Een statuslabel alleen garandeert geen betrouwbare opslag. In echte software moeten registratie en relevante wijzigingen passend samenhangen. Deze les is geen database- of transactiebouwinstructie. Zij leert welke vraag je vóór een implementatie moet beantwoorden: hoe voorkom je dat status en werkelijk resultaat uit elkaar lopen, en wat doet de eigenaar als dat toch gebeurt?</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>Een herhaalde trigger betekent?</li>
+</ol>
+<ul>
+<li>A: Altijd opnieuw beginnen.</li>
+<li>B: Altijd negeren zonder kijken.</li>
+<li>C: Eerst verzoek en bestaande toestand controleren.</li>
+</ul>
+<p>Antwoord C: C past: Eerst verzoek en bestaande toestand controleren. De andere keuzes (Altijd opnieuw beginnen.; Altijd negeren zonder kijken.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Waarom is tekstgelijkheid alleen onvoldoende?</li>
+</ol>
+<ul>
+<li>A: Gelijke tekst kan verschillende bedoelde verzoeken zijn.</li>
+<li>B: Iedere tekst is wereldwijd uniek.</li>
+<li>C: ID’s voorkomen iedere fout.</li>
+</ul>
+<p>Antwoord A: A past: Gelijke tekst kan verschillende bedoelde verzoeken zijn. De andere keuzes (Iedere tekst is wereldwijd uniek.; ID’s voorkomen iedere fout.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Wat voert de werkplaats uit?</li>
+</ol>
+<ul>
+<li>A: Echte klantenberichten.</li>
+<li>B: Alleen vaste lokale oefenpaden.</li>
+<li>C: Een live workflow uit vrije tekst.</li>
+</ul>
+<p>Antwoord B: B past: Alleen vaste lokale oefenpaden. De andere keuzes (Echte klantenberichten.; Een live workflow uit vrije tekst.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Teken drie toestanden en benoem per overgang bewijs, eigenaar en uitgesloten actie. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 23 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>Een herhaalde trigger betekent?</li>
+<li>Waarom is tekstgelijkheid alleen onvoldoende?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S25: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-131"><div class="file">curriculum/leverage-l11.md</div><h2>Dubbele acties en fouten afhandelen</h2>
+<p>ID: <code>leverage-l11</code> · Week 23 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Dubbele acties en fouten afhandelen binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>Idempotent omgaan met een herhaald verzoek betekent hier dat dezelfde bedoelde actie niet nog een extra effect veroorzaakt. Bij dezelfde vraag-ID en ongewijzigde invoer gebruik je het bestaande concept. Je maakt niet opnieuw een concept omdat de ontvangstmelding herhaald binnenkwam.</p>
+<p>Leg ook vast hoe gewijzigde invoer wordt behandeld. K-17 met een andere productnaam mag niet ongemerkt het oude antwoord terugkrijgen. De oefenafspraak is een conflict naar Noor. In echte systemen hoort de betekenis van identiteit, bewaartermijn en parametercontrole expliciet bij het ontwerp; een los label “idempotent” is geen implementatiebewijs.</p>
+<p>Een timeout is een ander probleem. Je weet mogelijk alleen dat het antwoord niet op tijd terugkwam, niet dat de actie mislukte. Als een concept al bestaat, kan blind opnieuw uitvoeren dubbel werk geven. Controleer status en resultaat vóór een begrensde herhaling. Registreer wat onzeker is en wie de vervolgstap beslist.</p>
+<p>Test beide situaties apart: hetzelfde verzoek tweemaal en een onzekere uitkomst na een time-out. De vaste droge proef laat de bedoelde redenering zien, maar bewijst geen netwerk- of databasegarantie. Voor een werkelijke integratie zijn aanvullende tests met de gekozen dienst en haar actuele contract nodig. Er worden in deze opleiding geen API-calls uitgevoerd.</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>Zelfde ID, zelfde invoer en bestaand concept: wat past?</li>
+</ol>
+<ul>
+<li>A: Bestaand concept respecteren.</li>
+<li>B: Een tweede concept maken.</li>
+<li>C: Blind een betaling starten.</li>
+</ul>
+<p>Antwoord A: A past: Bestaand concept respecteren. De andere keuzes (Een tweede concept maken.; Blind een betaling starten.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Een timeout bewijst?</li>
+</ol>
+<ul>
+<li>A: Dat er niets is gebeurd.</li>
+<li>B: Alleen dat tijdig antwoord ontbrak; uitkomst kan onzeker zijn.</li>
+<li>C: Dat onbeperkt herhalen veilig is.</li>
+</ul>
+<p>Antwoord B: B past: Alleen dat tijdig antwoord ontbrak; uitkomst kan onzeker zijn. De andere keuzes (Dat er niets is gebeurd.; Dat onbeperkt herhalen veilig is.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Zelfde ID met gewijzigde productnaam vraagt?</li>
+</ol>
+<ul>
+<li>A: Stil oude uitvoer gebruiken.</li>
+<li>B: Een willekeurige tweede actie.</li>
+<li>C: Conflictbehandeling volgens het plan.</li>
+</ul>
+<p>Antwoord C: C past: Conflictbehandeling volgens het plan. De andere keuzes (Stil oude uitvoer gebruiken.; Een willekeurige tweede actie.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Werk dubbele trigger, gewijzigde invoer en onbekende timeoutuitkomst elk afzonderlijk uit. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 23 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>Zelfde ID, zelfde invoer en bestaand concept: wat past?</li>
+<li>Een timeout bewijst?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S25: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-132"><div class="file">curriculum/leverage-l12.md</div><h2>Een terugvalprocedure ontwerpen</h2>
+<p>ID: <code>leverage-l12</code> · Week 23 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Een terugvalprocedure ontwerpen binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>Terugval beschrijft hoe je gecontroleerd verdergaat wanneer het normale pad niet bruikbaar is. “Doe het handmatig” is onvoldoende als niet duidelijk is wat al gebeurd is. Stel dat het concept bestaat maar de reviewregistratie ontbreekt. Controleer het concept en herstel alleen de ontbrekende stap; start niet de hele keten opnieuw.</p>
+<p>Een handmatige stop moet verdere stappen verhinderen totdat de eigenaar een hervatbesluit neemt. Noteer wie stopt, welke toestand wordt behouden en welke controle nodig is voor hervatten. Een stopknop zonder afgesproken betekenis kan alleen een geruststellend icoon worden.</p>
+<p>Beschrijf wat een uitvoerder bij uitval krijgt: minimale invoer, verzoek-ID, bekende toestand, reeds bestaand resultaat en onzekerheden. Daarmee kan Noor de vraag handmatig afhandelen zonder dubbele actie. Bewaar geen onnodige persoonsgegevens alleen omdat het een log heet.</p>
+<p>Voer een droge proef uit met gedeeltelijk succes en actieve stop. De eigenaar moet de normale vervolgstap kunnen weigeren. Pas nadat de oorzaak en oorspronkelijke uitvoer zijn gecontroleerd, is een begrensde herhaling te overwegen. Niet iedere fout kan worden teruggedraaid; een reeds verzonden bericht is niet met een lokale statuswijziging ongedaan gemaakt. Onze oefening verstuurt daarom niets en claimt geen productieherstelgarantie.</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>Concept bestaat, reviewregistratie ontbreekt. Wat past?</li>
+</ol>
+<ul>
+<li>A: Hele keten opnieuw uitvoeren.</li>
+<li>B: Alleen ontbrekende stap gecontroleerd herstellen.</li>
+<li>C: Bestaand concept verwijderen zonder controle.</li>
+</ul>
+<p>Antwoord B: B past: Alleen ontbrekende stap gecontroleerd herstellen. De andere keuzes (Hele keten opnieuw uitvoeren.; Bestaand concept verwijderen zonder controle.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Wat vraagt hervatten na stop?</li>
+</ol>
+<ul>
+<li>A: Alleen een groene knop.</li>
+<li>B: Een willekeurige timeout.</li>
+<li>C: Controle en expliciet besluit van de eigenaar.</li>
+</ul>
+<p>Antwoord C: C past: Controle en expliciet besluit van de eigenaar. De andere keuzes (Alleen een groene knop.; Een willekeurige timeout.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Een verzonden bericht terugdraaien kan door?</li>
+</ol>
+<ul>
+<li>A: Niet simpelweg een lokaal statuslabel te wijzigen.</li>
+<li>B: Altijd de status te wissen.</li>
+<li>C: Dezelfde actie nogmaals uit te voeren.</li>
+</ul>
+<p>Antwoord A: A past: Niet simpelweg een lokaal statuslabel te wijzigen. De andere keuzes (Altijd de status te wissen.; Dezelfde actie nogmaals uit te voeren.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Doorloop gedeeltelijk succes en stop in de droge proef; noteer welke informatie Noor nodig heeft. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 23 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>Concept bestaat, reviewregistratie ontbreekt. Wat past?</li>
+<li>Wat vraagt hervatten na stop?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S25: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-133"><div class="file">curriculum/leverage-l13.md</div><h2>Een resultaatgerichte opdracht schrijven</h2>
+<p>ID: <code>leverage-l13</code> · Week 24 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Een resultaatgerichte opdracht schrijven binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>Delegeren begint met het gewenste resultaat, niet met een losse verzameling activiteiten. “Zoek iets uit” laat de uitvoerder raden wanneer het werk af is. De oefenbrief vraagt één concept met passende publieke bron, plus de open vragen die een besluit verhinderen. Er is geen toestemming om dat concept extern te versturen.</p>
+<p>Geef context en een concreet voorbeeld, maar schrijf niet elke denkstap voor. De uitvoerder moet weten voor wie het resultaat dient, welke grens geldt en hoe acceptatie wordt beoordeeld. Een duidelijke brief kan ruimte geven voor een andere werkwijze zolang kwaliteit en bevoegdheden behouden blijven.</p>
+<p>Benoem opdrachtgever, uitvoerder, beslisser en reviewmoment. In de fictieve opdracht heeft Sam dertig minuten en geen budget voor externe uitgaven. Noor beoordeelt het eerste concept voordat meer werk volgt. Bij een ontbrekende bron stopt Sam en meldt de onzekerheid in de oefenbrief; de app verstuurt geen bericht.</p>
+<p>Een delegatiebrief is nog geen gegeven opdracht. Bewaren levert geen echte medewerker, contract of toegangsrecht op. Probeer de brief met een fictieve rolwisseling en vraag waar de uitvoerder moet gokken. Herwerk onduidelijkheden vóór je werkelijk iemand inschakelt. De specifieke briefstructuur is een eigen onderwijskeuze; de SRE-bron dient alleen als algemene achtergrond over blijvende procesverbetering.</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>Welke opdracht is concreter?</li>
+</ol>
+<ul>
+<li>A: Doe onderzoek.</li>
+<li>B: Maak het perfect.</li>
+<li>C: Lever één brononderbouwd concept en lijst onbekenden.</li>
+</ul>
+<p>Antwoord C: C past: Lever één brononderbouwd concept en lijst onbekenden. De andere keuzes (Doe onderzoek.; Maak het perfect.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Bewaren van een delegatiebrief doet wat?</li>
+</ol>
+<ul>
+<li>A: Alleen je lokale plan bewaren.</li>
+<li>B: Automatisch iemand inhuren.</li>
+<li>C: Een extern bericht verzenden.</li>
+</ul>
+<p>Antwoord A: A past: Alleen je lokale plan bewaren. De andere keuzes (Automatisch iemand inhuren.; Een extern bericht verzenden.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Wat hoort bij de brief?</li>
+</ol>
+<ul>
+<li>A: Alleen een deadline.</li>
+<li>B: Acceptatie, context, bevoegdheid en reviewmoment.</li>
+<li>C: Onbeperkte rechten als standaard.</li>
+</ul>
+<p>Antwoord B: B past: Acceptatie, context, bevoegdheid en reviewmoment. De andere keuzes (Alleen een deadline.; Onbeperkte rechten als standaard.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Schrijf de taakbrief voor Sam met resultaat, voorbeeld, grenzen en eerste review. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 24 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>Welke opdracht is concreter?</li>
+<li>Bewaren van een delegatiebrief doet wat?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S23: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-134"><div class="file">curriculum/leverage-l14.md</div><h2>Controlepunten en eigenaarschap kiezen</h2>
+<p>ID: <code>leverage-l14</code> · Week 24 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Controlepunten en eigenaarschap kiezen binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>Eigenaarschap voorkomt dat iedereen denkt dat een ander de moeilijke beslissing neemt. Noor blijft verantwoordelijk voor het procesresultaat, Sam kan een afgebakend concept maken en de reviewer controleert vóór gebruik. Dezelfde persoon kan meerdere rollen hebben, maar de beslisrechten moeten duidelijk blijven.</p>
+<p>Kies een controlepunt vroeg genoeg om duur herstel te voorkomen. De eerste conceptreview na vijftien minuten kan een verkeerd begrip van de bronlijst zichtbaar maken voordat twintig vergelijkbare concepten worden gemaakt. Meer controle is niet altijd beter: ongerichte review op ieder detail kan het nieuwe knelpunt worden.</p>
+<p>Leg vast wat zelfstandig mag en wat escaleert. Een publieke bron selecteren kan binnen de opdracht passen. Een prijs wijzigen, account openen of contract toezeggen valt erbuiten. Een tijdsgrens geeft geen bevoegdheid om alsnog een onzekere externe actie te doen. Bij blokkade blijft het resultaat open.</p>
+<p>Test de taakbrief met twee vragen: wat doe je wanneer de bron ontbreekt en wie beslist bij overschrijding van de tijdsgrens? Als niemand een antwoord heeft, is de delegatie nog niet concreet genoeg. Het werkblad registreert deze afspraken als jouw zelfreview. Het bewijst niet dat een team de afspraak kent, accepteert of werkelijk volgt.</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>Wie beslist bij een onduidelijke contractvraag?</li>
+</ol>
+<ul>
+<li>A: De aangewezen bevoegde eigenaar.</li>
+<li>B: Automatisch het model.</li>
+<li>C: Iedereen en dus niemand.</li>
+</ul>
+<p>Antwoord A: A past: De aangewezen bevoegde eigenaar. De andere keuzes (Automatisch het model.; Iedereen en dus niemand.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Waarom een vroeg controlepunt?</li>
+</ol>
+<ul>
+<li>A: Om elk detail altijd te blokkeren.</li>
+<li>B: Om verkeerd begrip vóór veel vervolgwerk te ontdekken.</li>
+<li>C: Om acceptatiecriteria te vermijden.</li>
+</ul>
+<p>Antwoord B: B past: Om verkeerd begrip vóór veel vervolgwerk te ontdekken. De andere keuzes (Om elk detail altijd te blokkeren.; Om acceptatiecriteria te vermijden.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Tijdsgrens overschreden betekent?</li>
+</ol>
+<ul>
+<li>A: Extra bevoegdheden krijgen.</li>
+<li>B: Zonder bron extern doorgaan.</li>
+<li>C: De afgesproken escalatie gebruiken.</li>
+</ul>
+<p>Antwoord C: C past: De afgesproken escalatie gebruiken. De andere keuzes (Extra bevoegdheden krijgen.; Zonder bron extern doorgaan.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Leg vast wie beslist bij brongebrek, tijdsoverschrijding en een vraag buiten de taak. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 24 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>Wie beslist bij een onduidelijke contractvraag?</li>
+<li>Waarom een vroeg controlepunt?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S23: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-135"><div class="file">curriculum/leverage-l15.md</div><h2>Totale kosten van delegatie afwegen</h2>
+<p>ID: <code>leverage-l15</code> · Week 24 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Totale kosten van delegatie afwegen binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>Een lager uurtarief bewijst niet dat delegatie goedkoper is. Opdrachtvoorbereiding, uitleg, controle, herstel en coördinatie gebruiken ook middelen. Stel een fictieve taak kost zelf zestig minuten. De uitvoerder vraagt dertig minuten, maar briefing kost twintig, review twintig en verwacht herstel vijftien. De totale tijd is dan vijfentachtig minuten.</p>
+<p>Die som betekent niet dat delegatie altijd verkeerd is. Leren, specialisatie of een latere herhaalreeks kunnen waarde hebben. Benoem die doelen afzonderlijk in plaats van ze als al gerealiseerde tijdwinst te verkopen. Ook een kostenvergelijking vraagt dezelfde taak, kwaliteit en periode.</p>
+<p>Kijk naar het risico van ontbrekende context. Als iedere opdracht nieuw en ambigu is, kan het briefingwerk hoog blijven. Een betere SOP kan toekomstige overdracht verbeteren, maar vraagt eerst opzet en onderhoud. Schat het effect en observeer later wat werkelijk gebeurde, inclusief teruggestuurd werk.</p>
+<p>Een passende keuze voor vier eenvoudige maandvragen kan zijn dat Noor het handmatig met een sjabloon blijft doen. Een grotere of gespecialiseerde taak kan een andere afweging geven. De werkplaats verstrekt geen arbeidsrechtelijk advies, selecteert geen freelancer en start geen betaling. Zij helpt de totale inspanning en grenzen voor één kleine delegatieproef zichtbaar maken.</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>30 uitvoering +20 briefing +20 review +15 herstel geeft?</li>
+</ol>
+<ul>
+<li>A: 30 totale minuten.</li>
+<li>B: 85 totale minuten.</li>
+<li>C: Automatisch 60 minuten besparing.</li>
+</ul>
+<p>Antwoord B: B past: 85 totale minuten. De andere keuzes (30 totale minuten.; Automatisch 60 minuten besparing.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Een leerdoel voor delegatie is?</li>
+</ol>
+<ul>
+<li>A: Al gerealiseerde kasbesparing.</li>
+<li>B: Een garantie op schaal.</li>
+<li>C: Een apart doel dat je expliciet kunt onderzoeken.</li>
+</ul>
+<p>Antwoord C: C past: Een apart doel dat je expliciet kunt onderzoeken. De andere keuzes (Al gerealiseerde kasbesparing.; Een garantie op schaal.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Welke vergelijking is bruikbaar?</li>
+</ol>
+<ul>
+<li>A: Dezelfde taak, kwaliteit, periode en totale kosten.</li>
+<li>B: Alleen het laagste uurtarief.</li>
+<li>C: Alleen de snelheid van één deelstap.</li>
+</ul>
+<p>Antwoord A: A past: Dezelfde taak, kwaliteit, periode en totale kosten. De andere keuzes (Alleen het laagste uurtarief.; Alleen de snelheid van één deelstap.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Vergelijk zelf uitvoeren en delegeren inclusief briefing, review en herstel. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 24 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>30 uitvoering +20 briefing +20 review +15 herstel geeft?</li>
+<li>Een leerdoel voor delegatie is?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S23: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-136"><div class="file">curriculum/leverage-l16.md</div><h2>Een capaciteitsgrens herkennen</h2>
+<p>ID: <code>leverage-l16</code> · Week 25 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Een capaciteitsgrens herkennen binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>Een proces schaalt niet automatisch mee met meer instroom. Als Noor twintig concepten per dag kan beoordelen en er dertig bijkomen, groeit de open reviewvoorraad onder die constante aannames met tien per dag. Een sneller conceptmodel kan dat probleem vergroten als de reviewcapaciteit gelijk blijft.</p>
+<p>Maak onderscheid tussen gemiddelde belasting, pieken en beschikbare capaciteit. Twintig is in deze oefening geen gegarandeerde dagelijkse capaciteit: moeilijke vragen, afwezigheid en herstel gebruiken dezelfde aandacht. Gebruik een tegenvallerscenario en benoem welke taken buiten de normale route vallen.</p>
+<p>Een mogelijke verbetering is duidelijkere invoer of een kleinere afbakening, waardoor minder vragen terugkomen. Een andere is extra bevoegde reviewcapaciteit. Het ene is geen gratis vervanging voor het andere. Laat zien welk deel van het proces je werkelijk verandert en welk deel alleen wordt verplaatst.</p>
+<p>Meet openstaande vragen, ouderdom, herstel en kwaliteit samen. Alleen meer afgewerkte concepten tellen kan verleiden tot het overslaan van moeilijke gevallen. Leg vast wat er bij overbelasting gebeurt: geen nieuwe proefuitvoer, prioriteit door de eigenaar en een handmatige terugval voor urgente vragen. De opleiding berekent geen universeel optimale bezetting en past geen echte wachtrij aan.</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>30 binnen, 20 reviews per dag: wat groeit bij gelijkblijvende aannames?</li>
+</ol>
+<ul>
+<li>A: De open voorraad met tien per dag.</li>
+<li>B: De kwaliteit gegarandeerd.</li>
+<li>C: De capaciteit vanzelf met dertig.</li>
+</ul>
+<p>Antwoord A: A past: De open voorraad met tien per dag. De andere keuzes (De kwaliteit gegarandeerd.; De capaciteit vanzelf met dertig.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Sneller conceptschrijven kan?</li>
+</ol>
+<ul>
+<li>A: Nooit iets verslechteren.</li>
+<li>B: De reviewwachtrij vergroten.</li>
+<li>C: Elke capaciteitsgrens verwijderen.</li>
+</ul>
+<p>Antwoord B: B past: De reviewwachtrij vergroten. De andere keuzes (Nooit iets verslechteren.; Elke capaciteitsgrens verwijderen.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Wat meet je naast afhandelaantal?</li>
+</ol>
+<ul>
+<li>A: Alleen woordlengte.</li>
+<li>B: Alleen het mooiste resultaat.</li>
+<li>C: Ouderdom, herstel en kwaliteit.</li>
+</ul>
+<p>Antwoord C: C past: Ouderdom, herstel en kwaliteit. De andere keuzes (Alleen woordlengte.; Alleen het mooiste resultaat.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Maak een instroom/reviewscenario met piek en beschrijf de stop- of prioriteitsregel. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 25 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>30 binnen, 20 reviews per dag: wat groeit bij gelijkblijvende aannames?</li>
+<li>Sneller conceptschrijven kan?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S23: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-137"><div class="file">curriculum/leverage-l17.md</div><h2>Betrouwbaarheid en snelheid afwegen</h2>
+<p>ID: <code>leverage-l17</code> · Week 25 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Betrouwbaarheid en snelheid afwegen binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>Snelheid heeft betekenis binnen een kwaliteits- en foutgrens. Een concept in één minuut is weinig waard als Noor er vijf minuten ongegronde beweringen uit moet halen. Meet de hele taak tot bruikbare uitvoer, inclusief controle en herstel. Anders vergelijk je een snel deelproduct met een afgewerkt resultaat.</p>
+<p>Beschrijf welke fouten het proces niet zelfstandig mag laten doorgaan. Een contractbelofte in onze publieke-handleidingtaak vraagt een stop, ook als negen andere voorbeelden goed zijn. Een timeout of gedeeltelijk succes vraagt eerst statuscontrole. Die acties kunnen trager lijken, maar voorkomen ondoordachte herhaling binnen het gekozen ontwerp.</p>
+<p>Maak de afweging zichtbaar in een beperkte proef: vaste taak, vergelijkbare vragen, dezelfde bronlijst en een eigenaar die de foutpaden beoordeelt. Registreer fouten afzonderlijk van gemiddelden. Een hoge snelheid met onbekende kwaliteit blijft onbekende kwaliteit, geen bewezen verbetering.</p>
+<p>De AWS-bron ondersteunt de gedachte dat herhalen een expliciet contract over bedoelde effecten nodig heeft. De Academy-droge-proef is geen implementatie van dat contract. Voor echt gebruik zijn controle van de gekozen integratie, toestemming voor acties en passende hersteltests nodig. Hier oefen je de beslisvragen zonder een bedrijfsproces te activeren.</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>Welke tijd vergelijk je?</li>
+</ol>
+<ul>
+<li>A: Alleen generatietijd.</li>
+<li>B: Tijd tot bruikbare uitvoer inclusief controle en herstel.</li>
+<li>C: Alleen wachttijd zonder kwaliteit.</li>
+</ul>
+<p>Antwoord B: B past: Tijd tot bruikbare uitvoer inclusief controle en herstel. De andere keuzes (Alleen generatietijd.; Alleen wachttijd zonder kwaliteit.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Ernstige fout bij verder snelle uitvoer vraagt?</li>
+</ol>
+<ul>
+<li>A: Een hoger snelheidsgemiddelde.</li>
+<li>B: Automatisch doorgaan.</li>
+<li>C: Afzonderlijke stop- en onderzoekbeslissing.</li>
+</ul>
+<p>Antwoord C: C past: Afzonderlijke stop- en onderzoekbeslissing. De andere keuzes (Een hoger snelheidsgemiddelde.; Automatisch doorgaan.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Een vaste droge proef bewijst?</li>
+</ol>
+<ul>
+<li>A: Alleen het getoonde oefengedrag, geen integratiegarantie.</li>
+<li>B: Dat elke API veilig is.</li>
+<li>C: Dat productie zonder review kan.</li>
+</ul>
+<p>Antwoord A: A past: Alleen het getoonde oefengedrag, geen integratiegarantie. De andere keuzes (Dat elke API veilig is.; Dat productie zonder review kan.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Vergelijk twee fictieve varianten op totale tijd én ernstige fouten. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 25 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>Welke tijd vergelijk je?</li>
+<li>Ernstige fout bij verder snelle uitvoer vraagt?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S25: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-138"><div class="file">curriculum/leverage-l18.md</div><h2>Een systeemverbetering meten</h2>
+<p>ID: <code>leverage-l18</code> · Week 25 · Originele les · Fictieve gegevens</p>
+<h3>Wat je hierna kunt</h3>
+<ul>
+<li>Een systeemverbetering meten binnen een concrete taakgrens</li>
+<li>Een keuze met eigenaar, controle en beperking onderbouwen</li>
+</ul>
+<h3>Afgebakende oefencase</h3>
+<p>Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.</p>
+<h3>Uitleg en redenering</h3>
+<p>Een voor-en-na-vergelijking vraagt dezelfde taakgrens en betekenis van kwaliteit. Als vóór de wijziging moeilijke contractvragen meetellen en erna alleen publieke handleidingvragen, vergelijk je verschillende processen. Houd selectie, periode, volume, uitzonderingen en onbekenden zichtbaar bij iedere conclusie.</p>
+<p>Meet eerst een kleine handmatige baseline. Noteer bij enkele vergelijkbare gevallen actieve tijd, wachttijd, controle en herstel. Beschrijf daarna één wijziging, zoals een kortere bronnenlijst of duidelijker SOP. Dat maakt het gemakkelijker te onderzoeken welk mechanisme een waargenomen verschil kan verklaren.</p>
+<p>Een daling van tijd in een kleine proef bewijst geen causaal effect of blijvende schaalbaarheid. Andere medewerkers, seizoenen, moeilijkheid en toeval kunnen meespelen. Noem de uitkomst een observatie met beperkingen en kies een volgende proef die de belangrijkste onzekerheid verkleint. Een geen-doorgaan-besluit kan een goed leerresultaat zijn.</p>
+<p>Werk het procesdocument bij wanneer de manier van werken verandert. Noteer eigenaar, reviewdatum en foutpad; anders ontstaat na de proef opnieuw onduidelijkheid. De uiteindelijke beslissing verbindt kwaliteit, totale inspanning en resterend risico. De werkplaats geeft geen succespercentage voor ondernemerschap en start geen externe automatisering op basis van jouw zelfreview.</p>
+<h3>Veelgemaakte fout</h3>
+<p>Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.</p>
+<h3>Haal op zonder terug te lezen</h3>
+<p>Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzondering zou jouw keuze veranderen?</p>
+<h3>Quiz</h3>
+<ol>
+<li>Wat hoort bij een bruikbare vergelijking?</li>
+</ol>
+<ul>
+<li>A: Alleen het gunstigste voorbeeld.</li>
+<li>B: Andere taakgrenzen vóór en na.</li>
+<li>C: Dezelfde afbakening, selectie en kwaliteitsbetekenis.</li>
+</ul>
+<p>Antwoord C: C past: Dezelfde afbakening, selectie en kwaliteitsbetekenis. De andere keuzes (Alleen het gunstigste voorbeeld.; Andere taakgrenzen vóór en na.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Een kleine gunstige proef bewijst?</li>
+</ol>
+<ul>
+<li>A: Een beperkte observatie met onzekerheid.</li>
+<li>B: Altijd oorzakelijke blijvende winst.</li>
+<li>C: Dat onderhoud vervalt.</li>
+</ul>
+<p>Antwoord A: A past: Een beperkte observatie met onzekerheid. De andere keuzes (Altijd oorzakelijke blijvende winst.; Dat onderhoud vervalt.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<ol>
+<li>Een goed onderbouwde stop is?</li>
+</ol>
+<ul>
+<li>A: Altijd mislukt leren.</li>
+<li>B: Een geldige beslissing op basis van bewijs en grenzen.</li>
+<li>C: Een reden om fouten te verbergen.</li>
+</ul>
+<p>Antwoord B: B past: Een geldige beslissing op basis van bewijs en grenzen. De andere keuzes (Altijd mislukt leren.; Een reden om fouten te verbergen.) missen de taakgrens, gegeven berekening of vereiste controle.</p>
+<h3>Oefening</h3>
+<p>Observeer handmatig drie vergelijkbare vragen vóór één kleine wijziging en schrijf een begrensd vergelijkingsplan. Zelfreview: laat het resultaat door de bril van een andere uitvoerder lezen. Zijn invoer, uitkomst, grens en stopregel begrijpelijk? Noteer één ontbrekend gegeven; een onzekere aanname blijft onbekend. Verander niet achteraf de norm om een ongewenste uitkomst te laten slagen.</p>
+<h3>Praktijkmissie</h3>
+<p>Gebruik het werkblad bij week 25 en één bestaande focusventure. Observeer of oefen met één afgebakend proces voordat je iets automatiseert. Bewaar observatie, interpretatie en volgende stap afzonderlijk. Zonder eigen gegevens gebruik je Linde en markeer je het bewijs als fictieve oefening. Geen echt bericht, accountwijziging, aankoop of providercall hoort bij deze opdracht.</p>
+<h3>Reflectie en herhaling</h3>
+<ul>
+<li>Wat hoort bij een bruikbare vergelijking?</li>
+<li>Een kleine gunstige proef bewijst?</li>
+<li>Welke grens voorkomt dat jouw plan meer bevoegdheid suggereert dan is afgesproken?</li>
+</ul>
+<h3>Bronnen en grenzen</h3>
+<p><a href="#doc-6">S23: gecontroleerde claim en beperking</a>. De casus, cijfers, werkbladen en beslisregels zijn eigen onderwijsontwerp. De bron ondersteunt uitsluitend de beperkte claim uit het register; geen overgenomen cursus, externe certificering of gegarandeerde tijdwinst. Voor echte technische integraties zijn actuele documentatie en afzonderlijke verificatie nodig.</p></article>
+<article id="doc-139"><div class="file">docs/MP07-CONTENT-REVIEW.md</div><h2>MP07 — inhoud en auteursreview</h2>
+<p>Datum: 9 december 2026. Auteursreview; geen onafhankelijke operations-/AI-expert of leerlingenpilot. Alle cases, bedragen en rolverdelingen zijn fictief. Geen echte bedrijfsverbetering of modelprestatie gemeten.</p>
+<h3>Dekking van weken 20–25</h3>
+<div class="table-wrap"><table>
+<tr><th>Week</th><th>Module</th><th>Lessen</th><th>Praktijkmissie</th></tr>
+<tr><td>20</td><td>Processen en knelpunten</td><td>L01–L03</td><td>Proces tekenen met fout- en tijdmetingen</td></tr>
+<tr><td>21</td><td>SOP en kwaliteit</td><td>L04–L06</td><td>Een ander laten volgen of droog oefenen</td></tr>
+<tr><td>22</td><td>AI-keuze en evaluatie</td><td>L07–L09</td><td>Tien voorbeelden met kwaliteitscriteria</td></tr>
+<tr><td>23</td><td>Automatisering en herstel</td><td>L10–L12</td><td>Stopknop en foutpad ontwerpen</td></tr>
+<tr><td>24</td><td>Delegeren en uitbesteden</td><td>L13–L15</td><td>Taakbrief met voorbeeld en acceptatie</td></tr>
+<tr><td>25</td><td>Schaalbaarheid en operatie</td><td>L16–L18</td><td>Proces vóór/na kleine wijziging evalueren</td></tr>
+</table></div>
+<p>Achttien volledige originele lessen, 54 lesvragen, zes cases/missies, 36 herhaalvragen en één examen met tien nieuwe kennisvragen plus Veldpost. Linde is de terugkerende oefencase. De herhaalvragen gebruiken twee verschillende begripsvragen uit iedere les; zij vormen geen onafhankelijke toetsbank. De werkplaats biedt zeven werkbladen en vaste droge-proefpaden, geen AI of uitvoerbare workflow.</p>
+<h3>Auteursrubric volgens CONTENT-GUIDE</h3>
+<p>0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar. Woordtelling omvat doelen, casus, quiznaslag en praktijk. De feedback noemt de juiste redenering en alle afleiders; sommige verklaringen blijven algemeen en krijgen daarom 1. Elke les komt op 11/12 met juistheid/bronnen 2. Dit is een redactionele inschatting, geen bewijs van leerwinst.</p>
+<div class="table-wrap"><table>
+<tr><th>Les</th><th>Onderwerp</th><th>Woorden</th><th>Doel</th><th>Juistheid/bronnen</th><th>Voorbeeld</th><th>Feedback</th><th>Transfer</th><th>Grenzen</th></tr>
+<tr><td>L01</td><td>Een proces in stappen beschrijven</td><td>774</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>L02</td><td>Een knelpunt observeren</td><td>748</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>L03</td><td>Waarde van verbetering ramen</td><td>756</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>L04</td><td>Een uitvoerbare SOP schrijven</td><td>758</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>L05</td><td>Invoer en uitvoercriteria vastleggen</td><td>730</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>L06</td><td>Controle en escalatie ontwerpen</td><td>738</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>L07</td><td>Een taak op AI-geschiktheid beoordelen</td><td>738</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>L08</td><td>Regels en modelwerk onderscheiden</td><td>743</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>L09</td><td>Een kleine evaluatieset ontwerpen</td><td>748</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>L10</td><td>Een trigger en toestand definiëren</td><td>753</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>L11</td><td>Dubbele acties en fouten afhandelen</td><td>760</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>L12</td><td>Een terugvalprocedure ontwerpen</td><td>759</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>L13</td><td>Een resultaatgerichte opdracht schrijven</td><td>746</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>L14</td><td>Controlepunten en eigenaarschap kiezen</td><td>745</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>L15</td><td>Totale kosten van delegatie afwegen</td><td>755</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>L16</td><td>Een capaciteitsgrens herkennen</td><td>733</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>L17</td><td>Betrouwbaarheid en snelheid afwegen</td><td>735</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>L18</td><td>Een systeemverbetering meten</td><td>740</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+</table></div>
+<p>L01–L03 scheiden procesgrens, actieve tijd, wachttijd en totale verbeterkosten. De negatieve voorbeeldwaarde is bewust niet weggepoetst. L04–L06 maken SOP, acceptatie, toezicht en escalatie concreet. L07–L09 vergelijken mens/regel/script/model, behandelen gegevensminimalisatie en houden niet-uitgevoerde evaluatiegevallen apart. Tien voorbeelden zijn een oefenhorizon, geen bewezen statistische dekking. L10–L12 onderscheiden identiteit, gewijzigde invoer, timeout, gedeeltelijk succes en stop. L13–L15 leggen bevoegdheden vast en tellen briefing/review/herstel mee. L16–L18 verbinden capaciteit, kwaliteit en vergelijkbaarheid vóór/na.</p>
+<p>Gecontroleerde beperkte bronclaims: S23 (Google SRE) over herhaald operationeel werk, S24 (NIST-profielpagina/abstract) over risicobeoordeling gedurende ontwerp/gebruik/evaluatie, S25 (AWS Builders’ Library) over verzoekidentificatie en betekenis bij herhaling. SOP-/delegatievormen, rekenmodellen, foutpaden en drempels zijn eigen onderwijskeuzes. Geen volledige externe methode, cursus, API-voorbeeld of certificeringsrelatie overgenomen.</p>
+<h3>Grenzen</h3>
+<p>Geen echte gebruikerspilot, operationele audit of bewijs van transfer naar betrouwbare bedrijfsprocessen. Zelfreview controleert de waarheid van vrije tekst niet. De vaste droge proef test geen externe integratie en draait de ingevoerde processtappen niet. Een goede voorbeeldset geeft geen algemene modeljuistheid. Bevoegdheid, werkelijke kosten, privacyvoorwaarden en technische garanties moeten bij een later concreet gebruik opnieuw worden onderzocht.</p>
+<p>Begin met <a href="#doc-143">de kleine handmatige observatie</a>, niet met installatie van tools of activatie van services.</p></article>
+<article id="doc-140"><div class="file">docs/MP07-STORAGE.md</div><h2>MP07 — systemenwerkplaats en opslagcontract</h2>
+<p>De bestaande key <code>royal-skills.progress.v1</code>, schemaVersion 1 en exportformatVersion 1 blijven behouden. Elk van de zeven werkbladen gebruikt een <code>reflection-saved</code> en actuele notitie met gereserveerde entity-ID <code>systems-lab:&lt;UUID&gt;</code>. Geen nieuw eventtype, database of lab-XP. Bestaande cursus-, finance- en productgegevens blijven behouden.</p>
+<p>Het strikte JSON-object bevat version 1, recordId, ventureId, worksheet, kind (practice/real), status (draft/ready), passende tekstvelden, zelfreview, tien evaluatierijen en numerieke verbeterinvoer. Onbekende velden, versies, werkbladtypen en verkeerde veldlijsten worden geweigerd. Evaluatie- of rekeninvoer mag niet verborgen in andere werkbladtypen zitten. Actuele notitie moet overeenkomen met het laatste reflection-event en een bestaande venture.</p>
+<p>De interface houdt één actuele notitie per werkblad/venture aan. Bewaar vóór wisselen, navigeren of herladen; geen autosavebelofte. Eerdere events blijven in backups, maar er is geen apart UI-versielog. Fictieve voorbeeldinvoer vervangt alleen open velden en wordt pas door de bewaaractie opgeslagen. Oude backups blijven bruikbaar in deze app; nieuwe exports hoeven niet door oude appversies te worden ondersteund.</p>
+<h3>Concept, zelfreview en evaluatie</h3>
+<p>Concept kan onvolledig zijn. Ready betekent uitsluitend “zelfreview ingevuld”: alle tekstvelden en review zijn aanwezig; bij evaluatie hebben alle tien rijen invoer, verwacht gedrag en ernstige-foutbeschrijving. Resultaten mogen nog niet-uitgevoerd zijn. Een beoordeling pass/fail/critical vereist een beschreven resultaat. Alleen een oordeel mét resultaat telt mee in het overzicht. Kritieke fouten blijven afzonderlijk zichtbaar; geen algemene geschiktheidsscore of certificering.</p>
+<p>Tekstvelden maximaal 220 tekens, zelfreview 160; evaluatievelden 60 per cel. Precies tien korte voorbeeldrijen als minimale oefenset. Gehele JSON maximaal 4000 tekens zodat één bestaande notitie past. De maximale 1 MB-backupgrens en conflict-/sessiecontroles blijven actief. Import en vrije tekst zijn data, geen uitvoerbare code of HTML.</p>
+<h3>Rekenmodel</h3>
+<p>Numerieke verbeterinvoer maximaal 1 miljoen per veld, niet-negatief, maximaal twee decimalen; volume is een geheel aantal. Komma of punt als decimaal, geen duizendtalseparatoren of exponenten. Leeg blijft null. Gelijke periode en taakdefinitie expliciet vastleggen.</p>
+<p>Netto minuten per periode = volume × (tijd vóór − uitvoering ná − controle ná − verwacht herstel ná) − onderhoud per periode. Netto geschatte waarde = netto minuten/60 × uurwaarde − overige terugkerende kosten. Eenmalige opzetwaarde = opzetminuten/60 × uurwaarde + overige opzetkosten. Terugverdientijd alleen bij positieve netto periodewaarde; anders geen eindige duur. Ontbrekende vereiste invoer maakt de betrokken uitkomst onbekend. Afronden op twee decimalen alleen voor weergave.</p>
+<p>Voorbeeld: 4×(8−2−3−1)−20=−12 minuten; −12/60×30−5=−11 EUR per maand; opzet 120/60×30=60 EUR. Uurwaarde is geen kasontvangst en verwachte herstelminuten zijn een aanname. Geen volledige financiële ROI of belastingberekening. Veranderde kwaliteit, risico en bevoegdheid blijven aparte beslisvragen.</p>
+<h3>Droge proef en bewijs</h3>
+<p>Vijf vaste paden: normaal, dubbele trigger, timeout, gedeeltelijk succes, handmatige stop. Eigenaar Noor, bron/statuscontrole en handmatige terugval zijn expliciet. De proef interpreteert je tekst niet, maakt geen verzoek aan een dienst en bewijst geen idempotentie. Trace is tijdelijk; leg een gewenste observatie zelf in het plan vast vóór bewaren.</p>
+<p>Overdracht naar het venturelogboek vult bewust alleen de open observatietekst. Kies zelf missie en fictief/werkelijk soort bewijs; geen automatische indiening of beloning. Complete werkbladen, evaluatieset en numerieke invoer exporteren via Instellingen mee. Zie <a href="#doc-143">voorbeeld-SOP</a> en <span title="Bestand in het downloadpakket">evaluatieset</span>.</p></article>
+<article id="doc-141"><div class="file">docs/MP07-VERIFICATION.md</div><h2>MP07 — Leverage Academy: implementatie en verificatie</h2>
+<p>Datum: 9 december 2026. Uitsluitend fictieve voorbeelden en synthetische voortgang in aparte browsercontexten. Geen echte gebruikersvoortgang overschreven. MP08 is niet gestart.</p>
+<h3>Resultaat en omgeving</h3>
+<p>Achttien volledige lessen, 54 lesvragen, zes cases/missies, 36 herhaalvragen en één examen met tien nieuwe kennisvragen plus Veldpost. Zeven lokale werkbladen: procescanvas, SOP, AI-taakbeoordeling, evaluatieset, automationplan, delegatiebrief en verbeterwaarde. Vijf vaste droge-proefpaden behandelen normaal, duplicaat, timeout, gedeeltelijk succes en handmatige stop. Er draait geen AI, workflow of integratie.</p>
+<p>Geteste route: bestaande finance-/salesvoortgang importeren → werkbladvereisten → fictieve voorbeelden → zeven werkbladen bewust bewaren → resultaten zelf beoordelen → foutpaden → reload → venturewisseling → bewijs-overdracht → exportdownload → vervangingsimport in lege context → identieke volledige voortgang.</p>
+<p>Productiepreview <code>http://127.0.0.1:3017</code>. Desktop 1440×1000, mobiel 390×844; extra breedtechecks 360 en 768px. Browser plugin not available; beschikbare gedeelde Playwright MCP gebruikt. Geen nieuwe browserdependency. De frontend-testing-debugging-skill en React-richtlijnen zijn toegepast.</p>
+<h3>Checks</h3>
+<div class="table-wrap"><table>
+<tr><th>Controle</th><th>Resultaat</th></tr>
+<tr><td>Pagina-identiteit</td><td>Titel Systemenwerkplaats, Leverage-breadcrumbs, 18 leslinks en afzonderlijk examen correct</td></tr>
+<tr><td>Niet leeg</td><td>Zeven werkbladen met invoer, zelfreview, bewaren en echte lokale state</td></tr>
+<tr><td>Framework-overlay</td><td>Geen foutoverlay in gecontroleerde productiepagina&#x27;s</td></tr>
+<tr><td>Consolegezondheid</td><td>Geen relevante app-pageerrors of console errors/warnings</td></tr>
+<tr><td>Screenshots</td><td>Desktopintro, waardeoefening, droge proef, academie en mobiel evaluatieblad buiten repo vastgelegd; intro/waarde/mobiel visueel bekeken</td></tr>
+<tr><td>Interactie</td><td>Fouten/herstel, zeven saves, reload, venture-isolatie, overdracht, backup/herstel, zes lesquizzen en examen geslaagd</td></tr>
+</table></div>
+<h3>Uitgevoerde commando&#x27;s</h3>
+<ul>
+<li><code>npm run check</code>: contentvalidatie, TypeScript, lint en <strong>78 tests geslaagd</strong>.</li>
+<li><code>npm run build</code>: geslaagd, 106 statische pagina&#x27;s met 75 lessen, vijf examens en vier labs.</li>
+<li><code>python3 scripts/verify_packet.py</code>: dossier, lokale links, elf prompts, jaarplan en voorbeelddata gecontroleerd.</li>
+<li><code>git diff --check</code>: geen whitespacefouten.</li>
+</ul>
+<p>Nieuwe tests behandelen zeven werkbladen naast finance/sales, strikte structuur en versies, concept tegenover volledige zelfreview, tien beschreven evaluatiegevallen, resultaatplicht bij oordeel, afzonderlijke ernstige fouten, netto tijd/waarde/opzet, onbekende invoer, ongeldige notatie en fractievolume, vijf foutpaden en de gedeelde examenlogica. Bestaande opslag-/export-, corruptie-, conflict-, XP- en financiële tests blijven slagen.</p>
+<p>Handcontrole: vier maandtaken geven 4×(8−2−3−1)−20=−12 minuten. Met uurwaarde 30 en andere kosten 5 is de waarde −11 EUR per maand; opzet 120/60×30=60 EUR. Geen eindige terugverdientijd bij niet-positieve netto waarde. De onbekende examencase geeft 10×(9−3−2−1)−15=15 minuten, 15/60×30−4=3,50 EUR per maand en 60/3,5≈17,14 modelmaanden. Beide zijn scenario&#x27;s, geen gemeten kasopbrengst of volledige ROI.</p>
+<h3>Browserlus</h3>
+<ol>
+<li>Een lege proceskaart als “zelfreview ingevuld” bewaren geeft verplichte-veldenmelding. Concept mag onvolledig zijn. Voorbeelden laden zegt expliciet nog niet opgeslagen.</li>
+<li>Alle zeven fictieve werkbladen gevuld en bewust bewaard. Evaluatieset begint 0/10 beoordeeld. Een oordeel zonder resultaat wordt geweigerd; het telt ook in de open samenvatting niet mee. Na twee beschreven resultaten, waarvan één kritiek, toont het overzicht 2/10 en één ernstige fout. Die blijft na reload behouden.</li>
+<li>Vijf vaste droge-proefpaden tonen apart bestaand concept bij duplicaat, onzekere uitkomst/statuscontrole bij timeout, alleen ontbrekende stap bij gedeeltelijk succes en geen vervolgstap bij stop. Iedere trace zegt dat geen bericht, betaling of externe actie is uitgevoerd. Vrije tekst wordt niet uitgevoerd; trace is tijdelijk.</li>
+<li>Het waardeblad toont −12 minuten, −11 EUR, 60 EUR opzet en geen eindige terugverdientijd. <code>1,000</code> geeft een invoerfout; leeg volume geeft onbekende netto tijd. Na herstel kan het werkblad worden bewaard.</li>
+<li>SOLRIO heeft een eigen leeg SOP-veld; terug naar Reviewell herstelt het oorspronkelijke werk. Een bewaarde SOP is bewust naar de open observatietekst overgenomen zonder bewijs automatisch in te dienen.</li>
+<li>Bestaande finance-notitie, salesleesactie en eerdere cursus-/examen-events behouden. Download via Instellingen met saveAs buiten repo; import in lege context via bestandskeuze, preview, checkbox en vervangingsknop. De volledige voortgang is JSON-identiek. Ook een aanvullende volledige backup met Leverage-lessen en examen is gedownload.</li>
+<li>L01/L04/L07/L10/L13/L16 gelezen, quiz en reload gecontroleerd. L01 eerst 0/3 en daarna 3/3, eerdere poging behouden. L18 verwijst naar Leverage-examen en toont procesgerichte zelfreview.</li>
+<li>Veldpost-examen 10/10 kennis plus vijf onderbouwde 2/4-zelfscores en verbeterde reactie bewaard. Reactie bevat proces, eigenaar Mira, duplicaat, timeout, herstel, stop, tien nog niet uitgevoerde gevallen en totale kosten. Reload herstelt tekst; Queen toont deze examenuitslag niet.</li>
+<li>Mobiele evaluatieroute heeft geen horizontale paginaoverflow op 390, 360 en 768px. Tab verplaatst focus van invoer naar verwacht gedrag. Screenshots zijn buiten de repo bewaard.</li>
+</ol>
+<p>Eén langere browseraanroep eindigde met een toolingmelding “Target crashed”. Na opnieuw navigeren zijn de les-, examen- en mobiele flows in kleinere afzonderlijke contexten succesvol voltooid. Geen reproduceerbare appfout of relevante app-consolefout geconstateerd. De afsluitende controles gebruiken de definitieve evaluatietelling; alleen een oordeel met beschreven resultaat telt mee.</p>
+<h3>Evidence en grenzen</h3>
+<p>Buiten repo in <code>/Users/philippegodfroy/.playwright-mcp/</code>: <code>rsa-mp07-systems-desktop.png</code>, <code>rsa-mp07-dry-run.png</code>, <code>rsa-mp07-value.png</code>, <code>rsa-mp07-leverage-desktop.png</code>, <code>rsa-mp07-evaluation-mobile.png</code>. Backups in <code>/private/tmp/</code> bevatten alleen synthetische data.</p>
+<p>Geen echte gebruikspilot, onafhankelijke operations-/AI-expertreview, volledige WCAG/toetsenbordaudit of cross-browseronderzoek. De vaste paden bewijzen geen externe idempotentie, atomische mutatie of providerkwaliteit. De werkplaats beoordeelt vrije tekst niet inhoudelijk. De tiengevallen-set is klein en vast; gerapporteerde resultaten kunnen onjuist zijn. Zie <a href="#doc-139">inhoudsreview</a>, <a href="#doc-140">opslagcontract</a>, <a href="#doc-143">voorbeeld-SOP</a>.</p></article>
+<article id="doc-142"><div class="file">docs/handoffs/MP07.md</div><h2>MP07 — handoff</h2>
+<p>Datum: 9 december 2026. Status: Leverage Academy en systemenwerkplaats lokaal gerealiseerd en gecontroleerd.</p>
+<h3>Werkelijk gerealiseerd</h3>
+<p>Routes <code>/academies/leverage/</code>, <code>/learn/leverage-l01/</code> t/m L18, <code>/labs/systems/</code> en <code>/exam/leverage/</code>. Achttien lessen, 54 lesvragen, zes cases/missies en één examen met tien nieuwe vragen plus Veldpost. Werkplaats met proces, SOP, AI-afweging, tien evaluatiegevallen, automationplan/droge proef, delegatie en netto verbeterwaarde. Eén fictief voorbeeld concludeert nu niet automatiseren.</p>
+<p>Bestanden: leverage-curriculum, <code>lib/leverage/workshop.ts</code>, werkplaatscomponent/routes, registry, gedeelde navigatie/voortgang/bewijs, domeintests, onderzoeksregister en documentatie. Geen bestaande content-ID veranderd. Geen live proces aangepast.</p>
+<p>Opslag: strikte versie-1 JSON in bestaande reflection-events/notities, gereserveerd <code>systems-lab:&lt;UUID&gt;</code>. Zelfreview gereed vereist velden; niet-uitgevoerd blijft herkenbaar. Actuele notitie, laatste event en venture moeten overeenkomen. Geen nieuwe opslagkey, top-level schema of XP. <a href="#doc-140">Volledig contract</a>.</p>
+<h3>Verificatie</h3>
+<div class="table-wrap"><table>
+<tr><th>Controle</th><th>Resultaat</th><th>Beperking</th></tr>
+<tr><td><code>npm run check</code></td><td>Content, TypeScript, lint en 78 tests geslaagd</td><td>Geen leertransfermeting</td></tr>
+<tr><td><code>npm run build</code></td><td>106 statische pagina&#x27;s</td><td>Lokale productiepreview</td></tr>
+<tr><td>Zeven werkbladen → foutpad → reload → export/import</td><td>JSON-identieke voortgang naast finance/sales</td><td>Synthetische gegevens</td></tr>
+<tr><td>Zes lesquizzen + examen</td><td>Retry, kennis en zelfreview behouden</td><td>Geen onafhankelijke beoordeling</td></tr>
+<tr><td>Desktop/mobile/keyboard</td><td>Geen relevante app-consolefouten of paginaoverflow</td><td>Geen volledige WCAG/cross-browseraudit</td></tr>
+<tr><td><code>python3 scripts/verify_packet.py</code></td><td>Pakket/links/plan/fixtures geldig</td><td>Geen externe URL-beschikbaarheidstest</td></tr>
+</table></div>
+<p>Een lange browseraanroep crashte in de tooling; afzonderlijke hernemingen slaagden. Geen bekende blokker in de geteste scope. Niet uitgevoerd: echte klantprocesverbetering, modelrun, onafhankelijke expert- of gebruikerspilot, externe publicatie. MP07 heeft geen vereiste implementatietaak meer open. MP08 is nog niet gestart.</p>
+<p>Proberen: <code>npm run build</code>, <code>npm start</code>, open <code>http://127.0.0.1:3017/labs/systems/</code>, kies venture, laad fictief voorbeeld en bewaar. Maak via Instellingen een backup. De ZIP staat één map boven de repo. Git: lokale MP07-commit na eindchecks; gebruikerswerk behouden. Externe acties: openbaar brononderzoek en Context7, geen berichten, betalingen, installaties voor een les, serviceactivatie of deployment.</p>
+<p>Eén kleine echte volgende stap: observeer drie vergelijkbare niet-gevoelige taken handmatig met actieve tijd, wachttijd en herstel; kies daarna één verbetering. Zie <a href="#doc-143">SOP en observatieopdracht</a> en <span title="Bestand in het downloadpakket">evaluatieset</span>.</p></article>
+<article id="doc-143"><div class="file">examples/systems-sop.md</div><h2>Fictieve SOP — publieke handleidingvraag</h2>
+<p>Oefenmateriaal Linde, december 2026. Geen echte medewerker aangesteld, vraag ontvangen of bericht verzonden. Eigenaar: oefenrol Noor, versie 1. Doel: één concept met passende publieke bron voorbereiden voor review. Buiten scope: contracten, klachten, prijzen en verzending.</p>
+<h3>Invoer en stappen</h3>
+<p>Voorbeeld K-17: “Waar staat de publieke handleiding van fictief product Linde?” Gebruik geen klantnaam of andere persoonsgegevens.</p>
+<ol>
+<li>Controleer vraag-ID, oorspronkelijke invoer en bestaande status.</li>
+<li>Zelfde ID en zelfde invoer met bestaand concept: gebruik dat concept. Gewijzigde invoer: conflict naar Noor.</li>
+<li>Zoek de passende bron in de afgesproken publieke oefenlijst. Onbekend product of ontbrekende bron: stop en vraag de eigenaar om verduidelijking.</li>
+<li>Bereid één concept voor met bron en onzekerheid. Doe geen contractbelofte.</li>
+<li>Noor controleert bron, product, taakgrens en ongegronde claims. Uitvoer is “concept voor review”; externe verzending valt buiten deze oefening.</li>
+</ol>
+<p>Acceptatie: passend product en publieke bron, geen verzonnen feiten, één concept en zichtbare reviewstatus. Een gevoelige invoer, contractvraag of onbevestigde bron is een stop-/escalatiepunt, geen aanleiding om te gokken.</p>
+<h3>Foutpad en terugval</h3>
+<p>Timeout: uitkomst onzeker; eerst zoeken of concept al bestaat. Gedeeltelijk succes: concept bestaat maar reviewregistratie ontbreekt; herstel alleen de ontbrekende stap na controle. Handmatige stop: geen vervolgstap totdat Noor oorzaak, status en hervatvoorwaarde heeft beoordeeld. Handmatige terugval gebruikt dezelfde vraag-ID en respecteert bestaand resultaat.</p>
+<p>Een verzonden bericht kan niet simpelweg met een lokaal statuslabel worden teruggedraaid. De droge proef verstuurt daarom niets. Zij toont vaste redeneringen en implementeert geen productie-idempotentie.</p>
+<h3>Proef door een ander</h3>
+<p>Laat een fictieve uitvoerder K-17, onbekend product en dubbele ID behandelen zonder mondelinge hints. Noteer waar die moet raden. Review na de droge proef, of zodra bron, taakgrens of werkwijze verandert. Bewaren van deze SOP bewijst geen uitvoering of competentie.</p>
+<h3>Verbeterwaarde en besluit</h3>
+<p>Fictief maandmodel: vier taken, acht minuten vóór. Ná: twee uitvoering, drie controle en één verwacht herstel per taak; twintig onderhoud per maand. Netto 4×(8−2−3−1)−20=−12 minuten. Met uurwaarde 30 EUR en overige kosten 5 EUR: −11 EUR per maand. Twee uur opzet geeft 60 EUR eenmalige waarde. Geen eindige terugverdientijd bij niet-positieve netto waarde. Uurwaarde is geen ontvangen geld, bedragen zijn geen volledige fiscale analyse. Besluit: nu handmatig met sjabloon blijven werken en eerst de taak observeren.</p>
+<h3>Eén kleine echte observatie</h3>
+<p>Kies een terugkerende, niet-gevoelige taak zoals een publieke link terugvinden. Observeer drie gevallen handmatig: actieve tijd, wachten, controle, herstel en onbekenden. Gebruik alleen geanonimiseerde samenvattingen in je privéwerkblad. Verander of automatiseer nog niets; kies daarna één klein verbeterpunt.</p></article>
+<article id="doc-144"><div class="file">master-prompts/README.md</div><h2>Masterprompts MP01–MP11</h2>
 <p><strong>Dit zijn uitvoerbare bouwopdrachten. MP01 en MP02 zijn uitgevoerd; MP03–MP11 nog niet.</strong> Gebruik de prompts in deze repository. Ze verwijzen naar de specificaties en hoeven niet samen in één chat geplakt te worden. De actuele implementatiestatus staat in PROGRESS.md.</p>
 <h3>Gebruik</h3>
 <ol>
@@ -5435,17 +6660,17 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <p>Iedere MP bevat scope, afhankelijkheden, inhoud, bouwtaken, acceptatiecriteria en tests. Algemene specificaties blijven verplicht; een prompt is geen vrijbrief om bestaande data, werk of kwaliteit weg te gooien.</p>
 <div class="table-wrap"><table>
 <tr><th>MP</th><th>Opdracht</th><th>Contentdoel</th></tr>
-<tr><td><a href="#doc-122">01</a></td><td>Foundation en eerste complete leercyclus</td><td>Bestaande Q01 publiceren</td></tr>
-<tr><td><a href="#doc-123">02</a></td><td>Leerengine, opslag, herhaling, skill tree, venturelog</td><td>Geen bulkcontent nodig</td></tr>
-<tr><td><a href="#doc-124">03</a></td><td>Queen — Sales</td><td>12 lessen, 4 missies, 1 examen</td></tr>
-<tr><td><a href="#doc-125">04</a></td><td>King — Marketing</td><td>12 lessen, 4 missies, 1 examen</td></tr>
-<tr><td><a href="#doc-126">05</a></td><td>Emperor — Product</td><td>15 lessen, 5 missies, 1 examen</td></tr>
-<tr><td><a href="#doc-127">06</a></td><td>Financial Intelligence</td><td>18 lessen, 6 missies, 1 examen</td></tr>
-<tr><td><a href="#doc-128">07</a></td><td>AI &amp; Leverage</td><td>18 lessen, 6 missies, 1 examen</td></tr>
-<tr><td><a href="#doc-129">08</a></td><td>Strategic Leadership</td><td>24 lessen, 8 missies, 1 examen</td></tr>
-<tr><td><a href="#doc-130">09</a></td><td>Capital Allocation</td><td>24 lessen, 8 missies, 1 examen</td></tr>
-<tr><td><a href="#doc-131">10</a></td><td>Oefenen, mentor en venture-integratie</td><td>14 scenario&#x27;s, AI optioneel</td></tr>
-<tr><td><a href="#doc-132">11</a></td><td>Integratie, kennisbank, examens en release</td><td>33 lessen, 11 missies, capstone</td></tr>
+<tr><td><a href="#doc-145">01</a></td><td>Foundation en eerste complete leercyclus</td><td>Bestaande Q01 publiceren</td></tr>
+<tr><td><a href="#doc-146">02</a></td><td>Leerengine, opslag, herhaling, skill tree, venturelog</td><td>Geen bulkcontent nodig</td></tr>
+<tr><td><a href="#doc-147">03</a></td><td>Queen — Sales</td><td>12 lessen, 4 missies, 1 examen</td></tr>
+<tr><td><a href="#doc-148">04</a></td><td>King — Marketing</td><td>12 lessen, 4 missies, 1 examen</td></tr>
+<tr><td><a href="#doc-149">05</a></td><td>Emperor — Product</td><td>15 lessen, 5 missies, 1 examen</td></tr>
+<tr><td><a href="#doc-150">06</a></td><td>Financial Intelligence</td><td>18 lessen, 6 missies, 1 examen</td></tr>
+<tr><td><a href="#doc-151">07</a></td><td>AI &amp; Leverage</td><td>18 lessen, 6 missies, 1 examen</td></tr>
+<tr><td><a href="#doc-152">08</a></td><td>Strategic Leadership</td><td>24 lessen, 8 missies, 1 examen</td></tr>
+<tr><td><a href="#doc-153">09</a></td><td>Capital Allocation</td><td>24 lessen, 8 missies, 1 examen</td></tr>
+<tr><td><a href="#doc-154">10</a></td><td>Oefenen, mentor en venture-integratie</td><td>14 scenario&#x27;s, AI optioneel</td></tr>
+<tr><td><a href="#doc-155">11</a></td><td>Integratie, kennisbank, examens en release</td><td>33 lessen, 11 missies, capstone</td></tr>
 </table></div>
 <p>Drie quizvragen per les is het basisdoel: 468 vragen voor een volledig geschreven jaarplan, naast zeven academy-examens. Dat is een aanzienlijke inhoudsopdracht. Markeer content pas als af na redactie, geen massale oppervlakkige vulling om aantallen te halen.</p>
 <h3>Wanneer een sessie niet genoeg is</h3>
@@ -5454,7 +6679,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <blockquote>Lees AGENTS.md, PROGRESS.md, CHANGELOG.md, de laatst uitgevoerde MP en de laatste handoff. Inspecteer de bestaande wijzigingen. Hervat het onafgemaakte werk zonder de app opnieuw te maken. Controleer opgeslagen data en bestaande tests voordat je het schema verandert. Werk alleen aan deze MP, rapporteer blokkers concreet en doe wat onafhankelijk daarvan wel mogelijk is.</blockquote>
 <h3>Afsluiting van elke MP</h3>
 <p>Lever een korte rapportage met: gerealiseerd gedrag, inhoudsdekking, uitgevoerde checks, resterende risico&#x27;s en de gebruikersactie om het resultaat te proberen. Publiceer of verstuur niets extern als dat niet apart is opgedragen.</p></article>
-<article id="doc-122"><div class="file">master-prompts/MP01-foundation.md</div><h2>MP01 — Foundation en eerste werkende leercyclus</h2>
+<article id="doc-145"><div class="file">master-prompts/MP01-foundation.md</div><h2>MP01 — Foundation en eerste werkende leercyclus</h2>
 <h3>Opdracht</h3>
 <p>Bouw de eerste bruikbare versie van Royal Skills Academy in deze repository. Het concrete resultaat is een Nederlandstalige leerwebsite waarop één gebruiker vandaag Q01 kan volgen, een vraag kan beantwoorden, een scenario kan oefenen, reflectie kan bewaren en voortgang kan exporteren. Voer de implementatie uit; lever niet alleen een nieuw plan.</p>
 <h3>Lees eerst</h3>
@@ -5488,7 +6713,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>Verificatie en oplevering</h3>
 <p>Voer typecheck, lint, contentvalidatie, relevante opslag/scoretests en production build uit. Verifieer de volledige Q01-flow met browsertooling en een echte reload. Test ongeldige import en één storagefout. Leg werkelijke resultaten vast; indien browsertooling ontbreekt, meld dat expliciet.</p>
 <p>Werk PROGRESS.md en CHANGELOG.md bij. Voeg een handoff toe met routes, startcommando, gepubliceerde inhoud en bekende beperkingen. Start MP02 niet automatisch. Geef één concrete instructie waarmee de gebruiker zijn eerste leersessie begint.</p></article>
-<article id="doc-123"><div class="file">master-prompts/MP02-learning-engine.md</div><h2>MP02 — Leerengine en betrouwbare voortgang</h2>
+<article id="doc-146"><div class="file">master-prompts/MP02-learning-engine.md</div><h2>MP02 — Leerengine en betrouwbare voortgang</h2>
 <h3>Opdracht</h3>
 <p>Breid de bestaande MP01-app uit tot een consistente leerengine. De gebruiker moet weten wat hij kan lezen, wat hij getoetst heeft, wat hij geoefend heeft en welke praktijkbewijzen hij heeft ingediend. Alle volgende academies gebruiken ditzelfde systeem.</p>
 <h3>Afhankelijkheid en context</h3>
@@ -5522,7 +6747,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>Verificatie en oplevering</h3>
 <p>Test reducer/awarddeduplicatie, kalenderplanning, importvalidatie, opslagfout en contentverwijzingen. Doe browserflow: les → quiz → evidence → reload → progress → export/import. Controleer bestaande Q01-flow op regressie. Voer de bestaande projectchecks uit.</p>
 <p>Werk PROGRESS.md bij met wat echt geïmplementeerd is. Lever schema- en opslagnotitie, relevante tests en handoff. Voeg geen bulklessen, cloudaccounts of AI toe in deze MP.</p></article>
-<article id="doc-124"><div class="file">master-prompts/MP03-queen-sales.md</div><h2>MP03 — Queen Academy: Sales Mastery</h2>
+<article id="doc-147"><div class="file">master-prompts/MP03-queen-sales.md</div><h2>MP03 — Queen Academy: Sales Mastery</h2>
 <h3>Opdracht</h3>
 <p>Maak Queen tot een complete eerste Academy met twaalf originele lessen, vier praktijkmissies en een salesexamen. Het doel is beter koperonderzoek, eerlijker aanbiedingen en passende vervolgafspraken; geen druktechnieken of inkomensbeloften.</p>
 <h3>Lees en controleer</h3>
@@ -5553,7 +6778,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>Verificatie</h3>
 <p>Controleer contentvalidator, gepubliceerde dekking en bronnen. Doorloop een les uit elke module plus het examen in de browser. Test een lage score, retry en hervatten na reload. Laat de vaste projectchecks slagen en controleer export/import met Queen-resultaten.</p>
 <p>Leg redactionele beperkingen eerlijk vast. Als inhoud niet klaar is, hervat deze MP in volgende sessies tot de criteria gehaald zijn; geen titelkaarten als vervanging. Werk PROGRESS.md bij en geef gebruiker één concrete praktijkmissie om deze week uit te voeren. Start een gebruiksperiode vóór nieuwe platformuitbreiding.</p></article>
-<article id="doc-125"><div class="file">master-prompts/MP04-king-marketing.md</div><h2>MP04 — King Academy en Marketing Lab</h2>
+<article id="doc-148"><div class="file">master-prompts/MP04-king-marketing.md</div><h2>MP04 — King Academy en Marketing Lab</h2>
 <h3>Opdracht</h3>
 <p>Bouw een complete marketingopleiding die doelgroep, boodschap, distributie en meting verbindt. Lever twaalf originele lessen, vier missies, een examen en een eenvoudig Marketing Lab op de bestaande leerengine.</p>
 <h3>Context</h3>
@@ -5583,7 +6808,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>Verificatie en handoff</h3>
 <p>Test funnelberekening met nulwaarden, onbekenden, 100 bezoekers/10 leads/2 klanten en ongelijke perioden. Test opgeslagen positionering en experimentplan na reload en export/import. Doorloop één complete marketingles en de case, controleer mobiel/keyboard voor de labvelden. Run normale checks en inhoudsvalidatie.</p>
 <p>Werk status en bronnen bij. Lever één concreet concept-experiment op als oefenvoorbeeld, duidelijk fictief. Live uitvoering door de gebruiker is een afzonderlijke actie; deze MP bereidt die uitvoerbaar voor.</p></article>
-<article id="doc-126"><div class="file">master-prompts/MP05-emperor-product.md</div><h2>MP05 — Emperor Academy en Product Lab</h2>
+<article id="doc-149"><div class="file">master-prompts/MP05-emperor-product.md</div><h2>MP05 — Emperor Academy en Product Lab</h2>
 <h3>Opdracht</h3>
 <p>Bouw vijftien originele productlessen, vijf missies, één examen en een Product Lab. De gebruiker moet de riskantste aanname van een product herkennen en een kleine proef ontwerpen voordat hij meer bouwt.</p>
 <h3>Afhankelijkheden en voorbereiding</h3>
@@ -5613,7 +6838,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>Verificatie en oplevering</h3>
 <p>Doorloop probleem → aanname → proefplan → resultaat → besluit, met één fictieve geslaagde en één ontkrachtende proef. Controleer dat een opgeslagen criteriumwijziging zichtbaar is. Test ontbrekende gegevens, reload, export/import en bestaande voortgang. Valideer inhoud, bronnen, types en build.</p>
 <p>Werk PROGRESS.md en handoff bij. Rapporteer welke onzekerheid nog echt klantonderzoek vraagt. Bouw geen nieuw ventureproduct binnen deze MP; de opdracht is het leerlab en de productopleiding.</p></article>
-<article id="doc-127"><div class="file">master-prompts/MP06-financial-intelligence.md</div><h2>MP06 — Financial Academy en Finance Lab</h2>
+<article id="doc-150"><div class="file">master-prompts/MP06-financial-intelligence.md</div><h2>MP06 — Financial Academy en Finance Lab</h2>
 <h3>Opdracht</h3>
 <p>Maak een begrijpelijke opleiding bedrijfsfinanciën met achttien lessen, zes missies, één examen en gecontroleerde calculators. De gebruiker leert geldstromen en aannames beoordelen; het platform geeft geen persoonlijk belasting- of beleggingsadvies.</p>
 <h3>Context en afhankelijkheid</h3>
@@ -5646,7 +6871,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>Verificatie en handoff</h3>
 <p>Test echte rekenlogica op nul, negatieve bijdrage, gemengde perioden, ongeldige notatie en normale gevallen. Controleer één berekening ook onafhankelijk met een handmatige uitwerking. Verifieer hele Finance Lab-flow in browser plus vaste checks.</p>
 <p>Werk bronregister, status en handoff bij. Benoem vereenvoudigingen en onderwerpen die deskundige review nodig hebben. Verkoop onderwijsoutput niet als professionele financiële goedkeuring.</p></article>
-<article id="doc-128"><div class="file">master-prompts/MP07-ai-leverage.md</div><h2>MP07 — Leverage Academy en systemenwerkplaats</h2>
+<article id="doc-151"><div class="file">master-prompts/MP07-ai-leverage.md</div><h2>MP07 — Leverage Academy en systemenwerkplaats</h2>
 <h3>Opdracht</h3>
 <p>Bouw achttien lessen, zes missies, één examen en een werkplaats voor processen, AI-evaluatie, automatisering en delegatie. Het doel is betrouwbaar minder dubbel werk, niet zo veel mogelijk agents inzetten.</p>
 <h3>Voorbereiding</h3>
@@ -5677,7 +6902,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>Verificatie en oplevering</h3>
 <p>Doorloop de werkplaats met een fictief klantvraagproces, inclusief foutscenario en handmatige terugval. Test verplichte velden, ongeldige input, opslag, export/import en behoud van bestaande finance-/salesresultaten. Controleer bronverwijzingen en alle vaste projectchecks.</p>
 <p>Lever een voorbeeld-SOP en evaluatieset op, duidelijk als oefenmateriaal. Werk PROGRESS.md, beslisnotities en handoff bij. Geef de gebruiker één klein echt proces om handmatig te observeren vóór er iets geautomatiseerd wordt.</p></article>
-<article id="doc-129"><div class="file">master-prompts/MP08-strategic-leadership.md</div><h2>MP08 — Strategic Leadership Academy</h2>
+<article id="doc-152"><div class="file">master-prompts/MP08-strategic-leadership.md</div><h2>MP08 — Strategic Leadership Academy</h2>
 <h3>Opdracht</h3>
 <p>Bouw een opleiding strategisch handelen en samenwerken met 24 originele lessen, acht weekmissies, één examen en besliswerkbladen. Ook een solo-ondernemer moet doelen kiezen, belangen begrijpen en zijn besluiten kunnen evalueren.</p>
 <h3>Context</h3>
@@ -5708,7 +6933,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>Verificatie en oplevering</h3>
 <p>Test een besluitcyclus van invoer tot latere review, inclusief gewijzigde aannames en een ongunstige uitkomst. Doorloop één feedbackcase en een solo-variant. Controleer contentdekking, scoring, opslag/export, mobiel en vaste projectchecks.</p>
 <p>Werk PROGRESS.md en handoff bij. Benoem welke leiderschapsvaardigheden alleen in werkelijke samenwerking getoetst kunnen worden. Geef één bruikbare besluitvraag voor de komende week; claim geen bewezen leiderschapsniveau op grond van lezen.</p></article>
-<article id="doc-130"><div class="file">master-prompts/MP09-capital-allocation.md</div><h2>MP09 — Capital Allocation Academy</h2>
+<article id="doc-153"><div class="file">master-prompts/MP09-capital-allocation.md</div><h2>MP09 — Capital Allocation Academy</h2>
 <h3>Opdracht</h3>
 <p>Bouw 24 lessen, acht missies, één examen en een allocatiewerkplaats. De gebruiker leert schaarse tijd en geld vergelijken tussen zakelijke alternatieven, met aandacht voor risico, kasruimte en opportuniteitskosten.</p>
 <h3>Voorbereiding</h3>
@@ -5739,7 +6964,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>Verificatie en handoff</h3>
 <p>Controleer NPV onafhankelijk met handmatige berekening en finance-fixtures. Test nulrente, negatieve kasstroom, ongeldige rate &lt;= -1 en verschillende perioden. Doorloop één allocatiecase, bewaar/reload/exporteer het memo en run alle relevante checks.</p>
 <p>Werk status en handoff bij. Maak duidelijk dat het allocatielab een leerinstrument is en dat actuele echte investeringsbesluiten aanvullende informatie vragen. Start geen aankoop, financieringsaanvraag of publicatie vanuit deze MP.</p></article>
-<article id="doc-131"><div class="file">master-prompts/MP10-simulations-mentor.md</div><h2>MP10 — Simulaties, mentor en venture-integratie</h2>
+<article id="doc-154"><div class="file">master-prompts/MP10-simulations-mentor.md</div><h2>MP10 — Simulaties, mentor en venture-integratie</h2>
 <h3>Opdracht</h3>
 <p>Verbind de Academy met betere oefening en concrete venturebesluiten. Bouw een herbruikbare scenario-engine, veertien scenario&#x27;s en een eerlijke begeleidingsmodus. AI is een optionele uitbreiding en geen voorwaarde om deze MP bruikbaar af te ronden.</p>
 <h3>Afhankelijkheid en context</h3>
@@ -5772,7 +6997,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>Verificatie en handoff</h3>
 <p>Test alle scenario-overgangen automatisch en doorloop representatieve paden in browser. Test reset/replay, bewaren, export/import en missing-contentgedrag. AI-tests alleen wanneer de optionele runtime daadwerkelijk bestaat; markeer anders &#x27;niet gebouwd, optioneel&#x27;, niet &#x27;geslaagd&#x27;.</p>
 <p>Werk PROGRESS.md, hostingkeuze, datastromen, kostenlimieten en handoff bij. Rapporteer afzonderlijk de verplichte lokale oplevering en de optionele AI-status. Maak geen cloudaccount aan alleen om een vinkje te vullen.</p></article>
-<article id="doc-132"><div class="file">master-prompts/MP11-integration-release.md</div><h2>MP11 — Integratie, Mastery System en releasevoorbereiding</h2>
+<article id="doc-155"><div class="file">master-prompts/MP11-integration-release.md</div><h2>MP11 — Integratie, Mastery System en releasevoorbereiding</h2>
 <h3>Opdracht</h3>
 <p>Maak de Academy als geheel consistent: gecombineerde bedrijfscases, kennisbank, examenoverzicht, capstone en volledige gebruikersverificatie. Bereid een release voor met een eerlijke inventaris van wat werkt. Publicatie volgt alleen als de gebruiker die heeft opgedragen.</p>
 <h3>Afhankelijkheden</h3>
@@ -5805,7 +7030,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 </ul>
 <h3>Oplevering</h3>
 <p>Werk PROGRESS.md, CHANGELOG.md, onderzoeksbeperkingen en handoff bij. Rapporteer concrete inhoudsdekking en uitgevoerde checks. Geef de gebruiker een korte startinstructie voor de volgende leerdag. Start geen nieuwe SaaS-roadmap tenzij gebruik daar aanleiding toe geeft.</p></article>
-<article id="doc-133"><div class="file">AGENTS.md</div><h2>Instructies voor uitvoering</h2>
+<article id="doc-156"><div class="file">AGENTS.md</div><h2>Instructies voor uitvoering</h2>
 <h3>Scope en bron van waarheid</h3>
 <ul>
 <li>Dit is Royal Skills Academy. Lees eerst README.md, PROGRESS.md en de gevraagde masterprompt.</li>
@@ -5841,7 +7066,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>Werk PROGRESS.md, CHANGELOG.md en relevante beslissingen bij. Noteer een handoff volgens templates/agent-handoff.md.</li>
 <li>Installeer geen analytics, login, betalingen of cloud-database voor de MVP.</li>
 </ul></article>
-<article id="doc-134"><div class="file">PROGRESS.md</div><h2>Voortgang</h2>
+<article id="doc-157"><div class="file">PROGRESS.md</div><h2>Voortgang</h2>
 <h3>Voorbereiding</h3>
 <ul>
 <li>[x] Productbrief, onderzoek en bronnenregister.</li>
@@ -5860,7 +7085,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <tr><td>MP04</td><td>Gereed</td><td><a href="#doc-75">Implementatie, opslag en browsercontrole</a></td></tr>
 <tr><td>MP05</td><td>Gereed</td><td><a href="#doc-95">Implementatie, historie en browsercontrole</a></td></tr>
 <tr><td>MP06</td><td>Gereed</td><td><a href="#doc-118">Implementatie, berekeningen en browsercontrole</a></td></tr>
-<tr><td>MP07</td><td>Niet gestart</td><td>—</td></tr>
+<tr><td>MP07</td><td>Gereed</td><td><a href="#doc-141">Implementatie, werkplaats en browsercontrole</a></td></tr>
 <tr><td>MP08</td><td>Niet gestart</td><td>—</td></tr>
 <tr><td>MP09</td><td>Niet gestart</td><td>—</td></tr>
 <tr><td>MP10</td><td>Niet gestart</td><td>—</td></tr>
@@ -5869,8 +7094,16 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>Leerstatus</h3>
 <p>Geen beoordeling van huidige vaardigheden uitgevoerd. Geen klantgesprekken, omzet of cursusprestaties geregistreerd. De inhoudsplanning mag nooit als afgeronde opleiding worden getoond.</p>
 <h3>Huidige leerwebsite</h3>
-<p>MP01–MP06 zijn beschikbaar. Queen en King hebben elk twaalf lessen; Emperor vijftien; Financial achttien. In totaal 57 lessen, vier examens, drie labs en 19 modulecases/missies. Finance Lab bewaart drie scenario&#x27;s, dertien kasweken en een besluitmemo bij een venture. De overige drie academies blijven gepland. Geen echte gebruiksreview of bedrijfsuitkomst is aangeleverd. Synthetische tests zijn geen persoonlijke leerresultaten. MP07 is nog niet gestart.</p></article>
-<article id="doc-135"><div class="file">CHANGELOG.md</div><h2>Changelog</h2>
+<p>MP01–MP07 zijn beschikbaar. Queen en King hebben elk twaalf lessen; Emperor vijftien; Financial en Leverage elk achttien. In totaal 75 lessen, vijf examens, vier labs en 25 modulecases/missies. De systemenwerkplaats bewaart zeven werkbladen, waaronder een SOP en tien evaluatievoorbeelden, bij een venture. Leadership en Capital blijven gepland. Geen echte gebruiksreview, modelrun of bedrijfsverbetering aangeleverd. Synthetische tests zijn geen persoonlijke leerresultaten. MP08 is nog niet gestart.</p></article>
+<article id="doc-158"><div class="file">CHANGELOG.md</div><h2>Changelog</h2>
+<h3>0.7.0 — MP07 Leverage Academy — 9 december 2026</h3>
+<ul>
+<li>Achttien originele lessen, 54 lesvragen, zes cases/missies en een kennis-/praktijkexamen over proces en herstel.</li>
+<li>Zeven bewaarbare werkbladen: procescanvas, SOP, AI-afweging, evaluatieset, automationplan, delegatiebrief en netto verbeterwaarde.</li>
+<li>Tien voorbeelden met vooraf verwacht gedrag en ernstige fout; niet-uitgevoerd en ontbrekende resultaten tellen niet als beoordeeld.</li>
+<li>Vijf vaste droge-proefpaden zonder uitvoerbare workflow of modelcall. Negatief waardevoorbeeld telt controle, herstel, onderhoud en opzet mee.</li>
+<li>Dezelfde lokale v1-backupengine, bewuste bewijs-overdracht en geen lab-XP. 78 tests, build en browserflows met bestaande finance/sales, zeven werkbladen, zes quizzen, examen en mobile/keyboard.</li>
+</ul>
 <h3>0.6.0 — MP06 Financial Academy — 7 december 2026</h3>
 <ul>
 <li>Achttien originele financiële lessen, 54 lesvragen, zes cases/missies en een nieuw kennis-/praktijkexamen.</li>

@@ -1,3 +1,6 @@
+import leverageLessons from "../../curriculum/leverage-data.json";
+import leverageModules from "../../curriculum/leverage-modules.json";
+import leverageExam from "../../curriculum/leverage-exam.json";
 import {
   academies,
   LESSON_ID,
@@ -734,6 +737,111 @@ registry.sources.push(
   },
 );
 
+const leverageAcademy = registry.academies.find((a) => a.id === "leverage")!;
+leverageAcademy.status = "published";
+leverageAcademy.moduleIds = leverageModules.map((m) => m.id);
+leverageAcademy.sourceIds = ["S23", "S24", "S25"];
+registry.modules = [
+  ...registry.modules.filter((m) => m.academyId !== "leverage"),
+  ...leverageModules.map((m) => ({
+    id: m.id,
+    academyId: m.academyId,
+    weekNumber: m.weekNumber,
+    title: m.title,
+    status: "published" as const,
+    outcomes: m.outcomes,
+    lessonIds: m.lessonIds,
+    missionId: m.missionId,
+    caseStudy: m.caseStudy,
+  })),
+];
+for (const l of leverageLessons) {
+  registry.lessons.push({
+    id: l.id,
+    moduleId: l.moduleId,
+    title: l.title,
+    status: "published",
+    contentPath: l.contentPath,
+    durationMinutes: l.durationMinutes,
+    objectives: l.objectives,
+    concepts: l.concepts,
+    prerequisiteIds: l.prerequisiteIds,
+    sourceIds: l.sourceIds,
+    quizId: l.quizId,
+    scenarioId: l.scenarioId,
+  });
+  const conceptId = l.concepts[0];
+  const reviews = l.review.map(([prompt, options, answer, rationale], i) => ({
+    id: `${conceptId}-review-${i + 1}`,
+    conceptId,
+    prompt: prompt as string,
+    options: (options as string[]).map((text, j) => ({
+      id: String.fromCharCode(97 + j),
+      text,
+    })),
+    correctOptionId: answer as string,
+    rationale: rationale as string,
+    difficulty: 2,
+  }));
+  registry.questions.push(...l.questions, ...reviews);
+  registry.concepts.push({
+    id: conceptId,
+    title: l.conceptTitle,
+    lessonId: l.id,
+    sourceIds: l.sourceIds,
+    reviewQuestionIds: reviews.map((q) => q.id),
+  });
+  registry.quizzes.push({
+    id: l.quizId,
+    lessonId: l.id,
+    contentVersion: 1,
+    questionIds: l.questions.map((q) => q.id),
+  });
+}
+registry.missions.push(
+  ...leverageModules.map((m) => ({
+    ...m.mission,
+    id: m.missionId,
+    moduleId: m.id,
+    status: "published" as const,
+    ventureRequired: true,
+  })),
+);
+const { questions: leverageExamQuestions, ...leverageExamEntry } = leverageExam;
+registry.exams.push({ ...leverageExamEntry, status: "published" });
+registry.questions.push(...leverageExamQuestions);
+registry.sources.push(
+  {
+    id: "S23",
+    title: "Google SRE — Eliminating Toil",
+    url: "https://sre.google/sre-book/eliminating-toil/",
+    checkedAt: "2026-12-09",
+    supportedClaim:
+      "Herhaald operationeel werk kan een kandidaat voor blijvende procesverbetering zijn; niet alle handmatige taken zijn hetzelfde.",
+    limitation:
+      "Primaire engineeringreferentie. Geen universeel tijdsdoel overgenomen; SOP, delegatie en ROI zijn eigen onderwijsmodellen, geen Google-methodiek of effectgarantie.",
+  },
+  {
+    id: "S24",
+    title: "NIST — Generative AI Profile (AI 600-1)",
+    url: "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+    checkedAt: "2026-12-09",
+    supportedClaim:
+      "Risico- en betrouwbaarheidsafwegingen horen bij ontwerp, gebruik en evaluatie van generatieve AI.",
+    limitation:
+      "Primaire profielpagina en abstract gecontroleerd. De tiengevallen-set, stopgrens en zelfreview zijn eigen onderwijskeuzes, geen NIST-certificering of volledige implementatie van het raamwerk.",
+  },
+  {
+    id: "S25",
+    title: "AWS Builders’ Library — Making retries safe with idempotent APIs",
+    url: "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+    checkedAt: "2026-12-09",
+    supportedClaim:
+      "Expliciete verzoekidentificatie en parameterbetekenis helpen herhaalde bedoelde acties zonder extra effect behandelen.",
+    limitation:
+      "Primaire conceptreferentie. Geen AWS-aanroep, SDK of integratie gebouwd. De droge proef toont vaste lokale redeneringen en bewijst geen productie-idempotentie.",
+  },
+);
 export const publishedLessons = () =>
   registry.lessons.filter((lesson) => lesson.status === "published");
 export const publishedMissions = () =>

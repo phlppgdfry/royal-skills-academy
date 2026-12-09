@@ -1,0 +1,224 @@
+[
+  {
+    "id": "leverage-w20",
+    "academyId": "leverage",
+    "weekNumber": 20,
+    "title": "Processen en knelpunten",
+    "status": "published",
+    "outcomes": [
+      "Een proces in stappen beschrijven",
+      "Een knelpunt observeren",
+      "Waarde van verbetering ramen"
+    ],
+    "lessonIds": [
+      "leverage-l01",
+      "leverage-l02",
+      "leverage-l03"
+    ],
+    "missionId": "leverage-w20-mission",
+    "caseStudy": {
+      "title": "Linde — Processen en knelpunten",
+      "context": "Fictieve case. Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.",
+      "questions": [
+        "Waar eindigt de afgebakende proef?",
+        "Een vraag wacht twee dagen, schrijven duurt acht minuten. Wat onderscheid je?",
+        "Wat is netto tijd bij 4×(8−2−3−1)−20?"
+      ],
+      "reasoning": "Begin bij taakgrens, actieve tijd, wachten en herstel. Het fictieve waardemodel geeft −12 minuten en −11 EUR per maand; opzet 60 EUR. Niet automatiseren is hier verdedigbaar."
+    },
+    "mission": {
+      "title": "Eén bestaand proces tekenen met fout- en tijdmetingen",
+      "instructions": "Eén bestaand proces tekenen met fout- en tijdmetingen. Gebruik één bestaand proces of de expliciet fictieve Linde-case. Observatie: invoer, bron, taakgrens en onbekenden. Interpretatie: Begin bij taakgrens, actieve tijd, wachten en herstel. Het fictieve waardemodel geeft −12 minuten en −11 EUR per maand; opzet 60 EUR. Niet automatiseren is hier verdedigbaar. Volgende stap: één begrensde wijziging of handmatige observatie. Geen live automatisering activeren.",
+      "rubric": [
+        "Taak, bron en fictief/werkelijk label zijn expliciet",
+        "Eigenaar, kwaliteitscontrole, uitzondering en terugval zijn concreet",
+        "Besluit gebruikt totale inspanning en onzekerheid, geen onbewezen resultaatclaim"
+      ]
+    }
+  },
+  {
+    "id": "leverage-w21",
+    "academyId": "leverage",
+    "weekNumber": 21,
+    "title": "SOP en kwaliteit",
+    "status": "published",
+    "outcomes": [
+      "Een uitvoerbare SOP schrijven",
+      "Invoer en uitvoercriteria vastleggen",
+      "Controle en escalatie ontwerpen"
+    ],
+    "lessonIds": [
+      "leverage-l04",
+      "leverage-l05",
+      "leverage-l06"
+    ],
+    "missionId": "leverage-w21-mission",
+    "caseStudy": {
+      "title": "Linde — SOP en kwaliteit",
+      "context": "Fictieve case. Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.",
+      "questions": [
+        "Wat maakt een SOP navolgbaar?",
+        "Productnaam ontbreekt. Welke uitvoer kan juist zijn?",
+        "Wat maakt toezicht concreet?"
+      ],
+      "reasoning": "Een SOP geeft voorbeeldinvoer, uitvoerbare stappen, acceptatie en escalatie. Test ook ontbrekende bron. Een collega moet zonder mondelinge aanvulling kunnen aangeven wanneer te stoppen."
+    },
+    "mission": {
+      "title": "Een ander je werkinstructie laten volgen of een droge proef doen",
+      "instructions": "Een ander je werkinstructie laten volgen of een droge proef doen. Gebruik één bestaand proces of de expliciet fictieve Linde-case. Observatie: invoer, bron, taakgrens en onbekenden. Interpretatie: Een SOP geeft voorbeeldinvoer, uitvoerbare stappen, acceptatie en escalatie. Test ook ontbrekende bron. Een collega moet zonder mondelinge aanvulling kunnen aangeven wanneer te stoppen. Volgende stap: één begrensde wijziging of handmatige observatie. Geen live automatisering activeren.",
+      "rubric": [
+        "Taak, bron en fictief/werkelijk label zijn expliciet",
+        "Eigenaar, kwaliteitscontrole, uitzondering en terugval zijn concreet",
+        "Besluit gebruikt totale inspanning en onzekerheid, geen onbewezen resultaatclaim"
+      ]
+    }
+  },
+  {
+    "id": "leverage-w22",
+    "academyId": "leverage",
+    "weekNumber": 22,
+    "title": "AI-keuze en evaluatie",
+    "status": "published",
+    "outcomes": [
+      "Een taak op AI-geschiktheid beoordelen",
+      "Regels en modelwerk onderscheiden",
+      "Een kleine evaluatieset ontwerpen"
+    ],
+    "lessonIds": [
+      "leverage-l07",
+      "leverage-l08",
+      "leverage-l09"
+    ],
+    "missionId": "leverage-w22-mission",
+    "caseStudy": {
+      "title": "Linde — AI-keuze en evaluatie",
+      "context": "Fictieve case. Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.",
+      "questions": [
+        "Welke vergelijking hoort bij AI-keuze?",
+        "Ontbrekend vraag-ID controleren kan vaak met?",
+        "Wat hoort vóór een modeluitkomst vast te staan?"
+      ],
+      "reasoning": "Tien vooraf beschreven gevallen beginnen niet-uitgevoerd. Verwacht gedrag en ernstige fout staan vóór beoordeling vast. Resultaten zijn zelfgerapporteerd; een ernstige fout verdwijnt niet in een gemiddelde."
+    },
+    "mission": {
+      "title": "Tien voorbeelden met verwachte kwaliteitscriteria verzamelen",
+      "instructions": "Tien voorbeelden met verwachte kwaliteitscriteria verzamelen. Gebruik één bestaand proces of de expliciet fictieve Linde-case. Observatie: invoer, bron, taakgrens en onbekenden. Interpretatie: Tien vooraf beschreven gevallen beginnen niet-uitgevoerd. Verwacht gedrag en ernstige fout staan vóór beoordeling vast. Resultaten zijn zelfgerapporteerd; een ernstige fout verdwijnt niet in een gemiddelde. Volgende stap: één begrensde wijziging of handmatige observatie. Geen live automatisering activeren.",
+      "rubric": [
+        "Taak, bron en fictief/werkelijk label zijn expliciet",
+        "Eigenaar, kwaliteitscontrole, uitzondering en terugval zijn concreet",
+        "Besluit gebruikt totale inspanning en onzekerheid, geen onbewezen resultaatclaim"
+      ]
+    }
+  },
+  {
+    "id": "leverage-w23",
+    "academyId": "leverage",
+    "weekNumber": 23,
+    "title": "Automatisering en herstel",
+    "status": "published",
+    "outcomes": [
+      "Een trigger en toestand definiëren",
+      "Dubbele acties en fouten afhandelen",
+      "Een terugvalprocedure ontwerpen"
+    ],
+    "lessonIds": [
+      "leverage-l10",
+      "leverage-l11",
+      "leverage-l12"
+    ],
+    "missionId": "leverage-w23-mission",
+    "caseStudy": {
+      "title": "Linde — Automatisering en herstel",
+      "context": "Fictieve case. Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.",
+      "questions": [
+        "Een herhaalde trigger betekent?",
+        "Zelfde ID, zelfde invoer en bestaand concept: wat past?",
+        "Concept bestaat, reviewregistratie ontbreekt. Wat past?"
+      ],
+      "reasoning": "Zelfde ID en invoer: bestaand concept. Gewijzigde invoer: conflict. Timeout: uitkomst onzeker, eerst status. Gedeeltelijk succes: alleen ontbrekende stap. Stop: eigenaar beslist vóór hervatten."
+    },
+    "mission": {
+      "title": "Een automatiseringsontwerp met stopknop en foutpad maken",
+      "instructions": "Een automatiseringsontwerp met stopknop en foutpad maken. Gebruik één bestaand proces of de expliciet fictieve Linde-case. Observatie: invoer, bron, taakgrens en onbekenden. Interpretatie: Zelfde ID en invoer: bestaand concept. Gewijzigde invoer: conflict. Timeout: uitkomst onzeker, eerst status. Gedeeltelijk succes: alleen ontbrekende stap. Stop: eigenaar beslist vóór hervatten. Volgende stap: één begrensde wijziging of handmatige observatie. Geen live automatisering activeren.",
+      "rubric": [
+        "Taak, bron en fictief/werkelijk label zijn expliciet",
+        "Eigenaar, kwaliteitscontrole, uitzondering en terugval zijn concreet",
+        "Besluit gebruikt totale inspanning en onzekerheid, geen onbewezen resultaatclaim"
+      ]
+    }
+  },
+  {
+    "id": "leverage-w24",
+    "academyId": "leverage",
+    "weekNumber": 24,
+    "title": "Delegeren en uitbesteden",
+    "status": "published",
+    "outcomes": [
+      "Een resultaatgerichte opdracht schrijven",
+      "Controlepunten en eigenaarschap kiezen",
+      "Totale kosten van delegatie afwegen"
+    ],
+    "lessonIds": [
+      "leverage-l13",
+      "leverage-l14",
+      "leverage-l15"
+    ],
+    "missionId": "leverage-w24-mission",
+    "caseStudy": {
+      "title": "Linde — Delegeren en uitbesteden",
+      "context": "Fictieve case. Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten.",
+      "questions": [
+        "Welke opdracht is concreter?",
+        "Wie beslist bij een onduidelijke contractvraag?",
+        "30 uitvoering +20 briefing +20 review +15 herstel geeft?"
+      ],
+      "reasoning": "De brief geeft resultaat, context, bevoegdheden, tijd/budget en review. 30 uitvoering +20 briefing +20 review +15 herstel =85 minuten, tegenover 60 zelf; geen automatische kostenbesparing."
+    },
+    "mission": {
+      "title": "Een taakbrief met voorbeeld en acceptatiecriteria opstellen",
+      "instructions": "Een taakbrief met voorbeeld en acceptatiecriteria opstellen. Gebruik één bestaand proces of de expliciet fictieve Linde-case. Observatie: invoer, bron, taakgrens en onbekenden. Interpretatie: De brief geeft resultaat, context, bevoegdheden, tijd/budget en review. 30 uitvoering +20 briefing +20 review +15 herstel =85 minuten, tegenover 60 zelf; geen automatische kostenbesparing. Volgende stap: één begrensde wijziging of handmatige observatie. Geen live automatisering activeren.",
+      "rubric": [
+        "Taak, bron en fictief/werkelijk label zijn expliciet",
+        "Eigenaar, kwaliteitscontrole, uitzondering en terugval zijn concreet",
+        "Besluit gebruikt totale inspanning en onzekerheid, geen onbewezen resultaatclaim"
+      ]
+    }
+  },
+  {
+    "id": "leverage-w25",
+    "academyId": "leverage",
+    "weekNumber": 25,
+    "title": "Schaalbaarheid en operatie",
+    "status": "published",
+    "outcomes": [
+      "Een capaciteitsgrens herkennen",
+      "Betrouwbaarheid en snelheid afwegen",
+      "Een systeemverbetering meten"
+    ],
+    "lessonIds": [
+      "leverage-l16",
+      "leverage-l17",
+      "leverage-l18"
+    ],
+    "missionId": "leverage-w25-mission",
+    "caseStudy": {
+      "title": "Linde — Schaalbaarheid en operatie",
+      "context": "Fictieve case. Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegevens. Een bruikbare uitvoer is één concept met passende publieke bron, klaar voor menselijke review; niets wordt automatisch verzonden. Baseline is een schatting van acht actieve minuten per taak, geen echte meting. Een automatiseringsvariant raamt twee minuten uitvoering, drie controle en één herstel per taak, twintig minuten maandonderhoud en twee uur eenmalige opzet. Bij dubbele trigger, onbekende bron of onzekere status beslist Noor. Geen live klantproces, model of integratie is aangesloten. Extra variant: instroom 30 per dag, reviewcapaciteit 20; dit is een afzonderlijk schaalexperiment.",
+      "questions": [
+        "30 binnen, 20 reviews per dag: wat groeit bij gelijkblijvende aannames?",
+        "Welke tijd vergelijk je?",
+        "Wat hoort bij een bruikbare vergelijking?"
+      ],
+      "reasoning": "Instroom 30 en reviewcapaciteit 20 geven onder constante aannames +10 open per dag. Vergelijk totale tijd én kwaliteit voor dezelfde taak. Een kleine proef bewijst geen blijvend causaal effect."
+    },
+    "mission": {
+      "title": "Een proces vóór en na een kleine wijziging evalueren",
+      "instructions": "Een proces vóór en na een kleine wijziging evalueren. Gebruik één bestaand proces of de expliciet fictieve Linde-case. Observatie: invoer, bron, taakgrens en onbekenden. Interpretatie: Instroom 30 en reviewcapaciteit 20 geven onder constante aannames +10 open per dag. Vergelijk totale tijd én kwaliteit voor dezelfde taak. Een kleine proef bewijst geen blijvend causaal effect. Volgende stap: één begrensde wijziging of handmatige observatie. Geen live automatisering activeren.",
+      "rubric": [
+        "Taak, bron en fictief/werkelijk label zijn expliciet",
+        "Eigenaar, kwaliteitscontrole, uitzondering en terugval zijn concreet",
+        "Besluit gebruikt totale inspanning en onzekerheid, geen onbewezen resultaatclaim"
+      ]
+    }
+  }
+]

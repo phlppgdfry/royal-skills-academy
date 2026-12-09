@@ -94,6 +94,16 @@ export default async function AcademyPage({
               </Link>
             </p>
           )}
+          {academyId === "leverage" && (
+            <p className="button-row">
+              <Link className="button button-secondary" href="/labs/systems/">
+                Systemenwerkplaats
+              </Link>
+              <Link className="button button-primary" href="/exam/leverage/">
+                Leverage-examen
+              </Link>
+            </p>
+          )}
           {modules.map((entry) => (
             <section className="module-panel" key={entry.id}>
               <div className="section-heading">

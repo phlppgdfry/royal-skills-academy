@@ -107,9 +107,9 @@ export function nextAction(progress: Progress, today = localDate()) {
     };
   return {
     lessonId: undefined,
-    title: "Winst en kas naast elkaar",
-    label: "Werk aan je financiële besluit",
-    href: "/labs/finance/",
+    title: "Eén bestaand proces verbeteren",
+    label: "Werk aan je procesplan",
+    href: "/labs/systems/",
     reason:
       "Gebruik je hypotheses en leg werkelijke observaties apart vast van oefeningen.",
   };

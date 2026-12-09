@@ -1,3 +1,4 @@
+import { parseWorkshop, validWorkshop } from "../leverage/workshop";
 import { parseFinanceNote, validFinanceNote } from "../finance/draft";
 import { parseProductNote, validProductNote } from "../product/drafts";
 import { productHistoryErrors } from "../product/history";
@@ -232,6 +233,15 @@ export const eventSchema = z
         code: "custom",
         message: "Ongeldig gestructureerd financieel rekenblad.",
       });
+    if (
+      event.type === "reflection-saved" &&
+      event.entityId.startsWith("systems-lab:") &&
+      !validWorkshop(event.entityId, event.payload.text)
+    )
+      ctx.addIssue({
+        code: "custom",
+        message: "Ongeldig gestructureerd systemenwerkblad.",
+      });
     if (event.type === "review-answered") {
       const concept = registry.concepts.find((c) => c.id === event.entityId);
       if (concept) {
@@ -296,6 +306,11 @@ const noteSchema = z
         code: "custom",
         message: "Ongeldig financieel rekenblad.",
       });
+    if (
+      note.entityId.startsWith("systems-lab:") &&
+      !validWorkshop(note.entityId, note.text)
+    )
+      ctx.addIssue({ code: "custom", message: "Ongeldig systemenwerkblad." });
   });
 export const ventureSchema = z
   .object({
@@ -414,6 +429,33 @@ export const progressSchema = z
               "Financiële notitie en laatste bewaarde versie komen niet overeen.",
           });
       }
+    for (const note of data.notes)
+      if (
+        note.entityId.startsWith("systems-lab:") &&
+        validWorkshop(note.entityId, note.text)
+      ) {
+        const d = parseWorkshop(note.text);
+        if (!data.ventures.some((v) => v.id === d.ventureId))
+          ctx.addIssue({
+            code: "custom",
+            message: "Venture van systemenwerkblad ontbreekt.",
+          });
+        const latest = data.events
+          .filter(
+            (e) =>
+              e.type === "reflection-saved" && e.entityId === note.entityId,
+          )
+          .at(-1);
+        if (
+          !latest ||
+          latest.type !== "reflection-saved" ||
+          latest.payload.text !== note.text
+        )
+          ctx.addIssue({
+            code: "custom",
+            message: "Systemenwerkblad en laatste bewaarde versie verschillen.",
+          });
+      }
     for (const event of data.events) {
       if (event.type === "evidence-submitted") {
         const record = data.evidence.find(
@@ -511,7 +553,8 @@ export function orphanedIds(progress: Progress) {
           !known.has(value) &&
           !value.startsWith("marketing-lab:") &&
           !value.startsWith("product-lab:") &&
-          !value.startsWith("finance-lab:"),
+          !value.startsWith("finance-lab:") &&
+          !value.startsWith("systems-lab:"),
       ),
     ),
   ];

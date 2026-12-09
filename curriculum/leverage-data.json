@@ -1,0 +1,2054 @@
+[
+  {
+    "id": "leverage-l01",
+    "moduleId": "leverage-w20",
+    "title": "Een proces in stappen beschrijven",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l01.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een proces in stappen beschrijven binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-process"
+    ],
+    "prerequisiteIds": [
+      "financial-f18"
+    ],
+    "sourceIds": [
+      "S23"
+    ],
+    "quizId": "leverage-l01-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l01-1",
+        "conceptId": "leverage-process",
+        "prompt": "Waar eindigt de afgebakende proef?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bij één gecontroleerd concept voor review."
+          },
+          {
+            "id": "b",
+            "text": "Bij iedere mogelijke klantbeslissing."
+          },
+          {
+            "id": "c",
+            "text": "Na automatisch verzenden."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: Bij één gecontroleerd concept voor review. De andere keuzes (Bij iedere mogelijke klantbeslissing.; Na automatisch verzenden.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l01-2",
+        "conceptId": "leverage-process",
+        "prompt": "Welke stap komt eerst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een model kiezen."
+          },
+          {
+            "id": "b",
+            "text": "De feitelijke stappen en overdrachten observeren."
+          },
+          {
+            "id": "c",
+            "text": "Een dashboard bouwen zonder observaties."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: De feitelijke stappen en overdrachten observeren. De andere keuzes (Een model kiezen.; Een dashboard bouwen zonder observaties.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l01-3",
+        "conceptId": "leverage-process",
+        "prompt": "Een contractvraag komt binnen. Wat past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De publieke handleiding willekeurig sturen."
+          },
+          {
+            "id": "b",
+            "text": "De vraag automatisch verwijderen."
+          },
+          {
+            "id": "c",
+            "text": "De afbakeningsgrens volgen en eigenaar inschakelen."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: De afbakeningsgrens volgen en eigenaar inschakelen. De andere keuzes (De publieke handleiding willekeurig sturen.; De vraag automatisch verwijderen.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een proces in stappen beschrijven",
+    "review": [
+      [
+        "Waar eindigt de afgebakende proef?",
+        [
+          "Bij één gecontroleerd concept voor review.",
+          "Bij iedere mogelijke klantbeslissing.",
+          "Na automatisch verzenden."
+        ],
+        "a",
+        "A past: Bij één gecontroleerd concept voor review. De andere keuzes (Bij iedere mogelijke klantbeslissing.; Na automatisch verzenden.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Welke stap komt eerst?",
+        [
+          "Een model kiezen.",
+          "De feitelijke stappen en overdrachten observeren.",
+          "Een dashboard bouwen zonder observaties."
+        ],
+        "b",
+        "B past: De feitelijke stappen en overdrachten observeren. De andere keuzes (Een model kiezen.; Een dashboard bouwen zonder observaties.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  },
+  {
+    "id": "leverage-l02",
+    "moduleId": "leverage-w20",
+    "title": "Een knelpunt observeren",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l02.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een knelpunt observeren binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-bottleneck"
+    ],
+    "prerequisiteIds": [
+      "leverage-l01"
+    ],
+    "sourceIds": [
+      "S23"
+    ],
+    "quizId": "leverage-l02-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l02-1",
+        "conceptId": "leverage-bottleneck",
+        "prompt": "Een vraag wacht twee dagen, schrijven duurt acht minuten. Wat onderscheid je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Wachten en actieve bewerkingstijd."
+          },
+          {
+            "id": "b",
+            "text": "Alleen het aantal woorden."
+          },
+          {
+            "id": "c",
+            "text": "Twee dagen winst als feit."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: Wachten en actieve bewerkingstijd. De andere keuzes (Alleen het aantal woorden.; Twee dagen winst als feit.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l02-2",
+        "conceptId": "leverage-bottleneck",
+        "prompt": "Wat kan meer conceptproductie veroorzaken?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Altijd minder wachttijd."
+          },
+          {
+            "id": "b",
+            "text": "Een grotere reviewwachtrij."
+          },
+          {
+            "id": "c",
+            "text": "Automatisch betere bronkwaliteit."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: Een grotere reviewwachtrij. De andere keuzes (Altijd minder wachttijd.; Automatisch betere bronkwaliteit.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l02-3",
+        "conceptId": "leverage-bottleneck",
+        "prompt": "Vier eenvoudige proefvragen bewijzen wat?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Universele tijdwinst."
+          },
+          {
+            "id": "b",
+            "text": "Dat review weg kan."
+          },
+          {
+            "id": "c",
+            "text": "Alleen wat binnen die beperkte selectie is waargenomen."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: Alleen wat binnen die beperkte selectie is waargenomen. De andere keuzes (Universele tijdwinst.; Dat review weg kan.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een knelpunt observeren",
+    "review": [
+      [
+        "Een vraag wacht twee dagen, schrijven duurt acht minuten. Wat onderscheid je?",
+        [
+          "Wachten en actieve bewerkingstijd.",
+          "Alleen het aantal woorden.",
+          "Twee dagen winst als feit."
+        ],
+        "a",
+        "A past: Wachten en actieve bewerkingstijd. De andere keuzes (Alleen het aantal woorden.; Twee dagen winst als feit.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Wat kan meer conceptproductie veroorzaken?",
+        [
+          "Altijd minder wachttijd.",
+          "Een grotere reviewwachtrij.",
+          "Automatisch betere bronkwaliteit."
+        ],
+        "b",
+        "B past: Een grotere reviewwachtrij. De andere keuzes (Altijd minder wachttijd.; Automatisch betere bronkwaliteit.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  },
+  {
+    "id": "leverage-l03",
+    "moduleId": "leverage-w20",
+    "title": "Waarde van verbetering ramen",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l03.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Waarde van verbetering ramen binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-value"
+    ],
+    "prerequisiteIds": [
+      "leverage-l02"
+    ],
+    "sourceIds": [
+      "S23"
+    ],
+    "quizId": "leverage-l03-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l03-1",
+        "conceptId": "leverage-value",
+        "prompt": "Wat is netto tijd bij 4×(8−2−3−1)−20?",
+        "options": [
+          {
+            "id": "a",
+            "text": "24 minuten."
+          },
+          {
+            "id": "b",
+            "text": "−12 minuten per maand."
+          },
+          {
+            "id": "c",
+            "text": "120 minuten."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: −12 minuten per maand. De andere keuzes (24 minuten.; 120 minuten.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l03-2",
+        "conceptId": "leverage-value",
+        "prompt": "Wat betekent uurwaarde hier?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een gegarandeerde ontvangst."
+          },
+          {
+            "id": "b",
+            "text": "Een marktprijs die altijd geldt."
+          },
+          {
+            "id": "c",
+            "text": "Een expliciete waarderingsaanname."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: Een expliciete waarderingsaanname. De andere keuzes (Een gegarandeerde ontvangst.; Een marktprijs die altijd geldt.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l03-3",
+        "conceptId": "leverage-value",
+        "prompt": "Onderhoud is onbekend. Wat doe je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Uitkomst openlaten en de aanname onderzoeken."
+          },
+          {
+            "id": "b",
+            "text": "Automatisch nul invullen."
+          },
+          {
+            "id": "c",
+            "text": "De gunstigste uitkomst publiceren."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: Uitkomst openlaten en de aanname onderzoeken. De andere keuzes (Automatisch nul invullen.; De gunstigste uitkomst publiceren.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Waarde van verbetering ramen",
+    "review": [
+      [
+        "Wat is netto tijd bij 4×(8−2−3−1)−20?",
+        [
+          "24 minuten.",
+          "−12 minuten per maand.",
+          "120 minuten."
+        ],
+        "b",
+        "B past: −12 minuten per maand. De andere keuzes (24 minuten.; 120 minuten.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Wat betekent uurwaarde hier?",
+        [
+          "Een gegarandeerde ontvangst.",
+          "Een marktprijs die altijd geldt.",
+          "Een expliciete waarderingsaanname."
+        ],
+        "c",
+        "C past: Een expliciete waarderingsaanname. De andere keuzes (Een gegarandeerde ontvangst.; Een marktprijs die altijd geldt.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  },
+  {
+    "id": "leverage-l04",
+    "moduleId": "leverage-w21",
+    "title": "Een uitvoerbare SOP schrijven",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l04.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een uitvoerbare SOP schrijven binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-sop"
+    ],
+    "prerequisiteIds": [
+      "leverage-l03"
+    ],
+    "sourceIds": [
+      "S23"
+    ],
+    "quizId": "leverage-l04-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l04-1",
+        "conceptId": "leverage-sop",
+        "prompt": "Wat maakt een SOP navolgbaar?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen een ambitieuze titel."
+          },
+          {
+            "id": "b",
+            "text": "Voorbeeldinvoer, stappen, acceptatie en stopregel."
+          },
+          {
+            "id": "c",
+            "text": "Zo veel mogelijk pagina’s."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: Voorbeeldinvoer, stappen, acceptatie en stopregel. De andere keuzes (Alleen een ambitieuze titel.; Zo veel mogelijk pagina’s.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l04-2",
+        "conceptId": "leverage-sop",
+        "prompt": "Bron ontbreekt tijdens de proef. Wat past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een bron verzinnen."
+          },
+          {
+            "id": "b",
+            "text": "Stil doorgaan."
+          },
+          {
+            "id": "c",
+            "text": "Het beschreven escalatiepunt gebruiken."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: Het beschreven escalatiepunt gebruiken. De andere keuzes (Een bron verzinnen.; Stil doorgaan.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l04-3",
+        "conceptId": "leverage-sop",
+        "prompt": "Hoe toets je de instructie?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een ander droog laten volgen en onduidelijkheden noteren."
+          },
+          {
+            "id": "b",
+            "text": "Alleen zelf verklaren dat ze duidelijk is."
+          },
+          {
+            "id": "c",
+            "text": "Een AI-score als bewijs nemen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: Een ander droog laten volgen en onduidelijkheden noteren. De andere keuzes (Alleen zelf verklaren dat ze duidelijk is.; Een AI-score als bewijs nemen.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een uitvoerbare SOP schrijven",
+    "review": [
+      [
+        "Wat maakt een SOP navolgbaar?",
+        [
+          "Alleen een ambitieuze titel.",
+          "Voorbeeldinvoer, stappen, acceptatie en stopregel.",
+          "Zo veel mogelijk pagina’s."
+        ],
+        "b",
+        "B past: Voorbeeldinvoer, stappen, acceptatie en stopregel. De andere keuzes (Alleen een ambitieuze titel.; Zo veel mogelijk pagina’s.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Bron ontbreekt tijdens de proef. Wat past?",
+        [
+          "Een bron verzinnen.",
+          "Stil doorgaan.",
+          "Het beschreven escalatiepunt gebruiken."
+        ],
+        "c",
+        "C past: Het beschreven escalatiepunt gebruiken. De andere keuzes (Een bron verzinnen.; Stil doorgaan.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  },
+  {
+    "id": "leverage-l05",
+    "moduleId": "leverage-w21",
+    "title": "Invoer en uitvoercriteria vastleggen",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l05.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Invoer en uitvoercriteria vastleggen binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-criteria"
+    ],
+    "prerequisiteIds": [
+      "leverage-l04"
+    ],
+    "sourceIds": [
+      "S24"
+    ],
+    "quizId": "leverage-l05-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l05-1",
+        "conceptId": "leverage-criteria",
+        "prompt": "Productnaam ontbreekt. Welke uitvoer kan juist zijn?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een willekeurig product kiezen."
+          },
+          {
+            "id": "b",
+            "text": "Een volledige verzonnen instructie."
+          },
+          {
+            "id": "c",
+            "text": "Een verduidelijkingsvraag."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: Een verduidelijkingsvraag. De andere keuzes (Een willekeurig product kiezen.; Een volledige verzonnen instructie.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l05-2",
+        "conceptId": "leverage-criteria",
+        "prompt": "Wanneer leg je de proefcriteria vast?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Vóór beoordeling van de uitkomsten."
+          },
+          {
+            "id": "b",
+            "text": "Alleen na een gunstige uitkomst."
+          },
+          {
+            "id": "c",
+            "text": "Nooit, stijl volstaat."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: Vóór beoordeling van de uitkomsten. De andere keuzes (Alleen na een gunstige uitkomst.; Nooit, stijl volstaat.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l05-3",
+        "conceptId": "leverage-criteria",
+        "prompt": "Een contractbelofte en een tikfout wegen hoe?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Altijd hetzelfde gemiddelde."
+          },
+          {
+            "id": "b",
+            "text": "Ernstige en herstelbare fouten apart behandelen."
+          },
+          {
+            "id": "c",
+            "text": "Alleen tekstlengte vergelijken."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: Ernstige en herstelbare fouten apart behandelen. De andere keuzes (Altijd hetzelfde gemiddelde.; Alleen tekstlengte vergelijken.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Invoer en uitvoercriteria vastleggen",
+    "review": [
+      [
+        "Productnaam ontbreekt. Welke uitvoer kan juist zijn?",
+        [
+          "Een willekeurig product kiezen.",
+          "Een volledige verzonnen instructie.",
+          "Een verduidelijkingsvraag."
+        ],
+        "c",
+        "C past: Een verduidelijkingsvraag. De andere keuzes (Een willekeurig product kiezen.; Een volledige verzonnen instructie.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Wanneer leg je de proefcriteria vast?",
+        [
+          "Vóór beoordeling van de uitkomsten.",
+          "Alleen na een gunstige uitkomst.",
+          "Nooit, stijl volstaat."
+        ],
+        "a",
+        "A past: Vóór beoordeling van de uitkomsten. De andere keuzes (Alleen na een gunstige uitkomst.; Nooit, stijl volstaat.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  },
+  {
+    "id": "leverage-l06",
+    "moduleId": "leverage-w21",
+    "title": "Controle en escalatie ontwerpen",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l06.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Controle en escalatie ontwerpen binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-escalation"
+    ],
+    "prerequisiteIds": [
+      "leverage-l05"
+    ],
+    "sourceIds": [
+      "S24"
+    ],
+    "quizId": "leverage-l06-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l06-1",
+        "conceptId": "leverage-escalation",
+        "prompt": "Wat maakt toezicht concreet?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een naam zonder taak."
+          },
+          {
+            "id": "b",
+            "text": "Eigenaar, controlepunt, bewijs en bevoegdheid."
+          },
+          {
+            "id": "c",
+            "text": "Een automatisch groen vinkje."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: Eigenaar, controlepunt, bewijs en bevoegdheid. De andere keuzes (Een naam zonder taak.; Een automatisch groen vinkje.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l06-2",
+        "conceptId": "leverage-escalation",
+        "prompt": "Reviewer reageert niet. Wat past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Toch extern uitvoeren."
+          },
+          {
+            "id": "b",
+            "text": "De onzekerheid wissen."
+          },
+          {
+            "id": "c",
+            "text": "Stopregel volgen en open status behouden."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: Stopregel volgen en open status behouden. De andere keuzes (Toch extern uitvoeren.; De onzekerheid wissen.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l06-3",
+        "conceptId": "leverage-escalation",
+        "prompt": "Welke informatie hoort bij review?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Minimale relevante invoer, bron, concept en onzekerheid."
+          },
+          {
+            "id": "b",
+            "text": "Alle klantdata zonder selectie."
+          },
+          {
+            "id": "c",
+            "text": "Alleen een succespercentage."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: Minimale relevante invoer, bron, concept en onzekerheid. De andere keuzes (Alle klantdata zonder selectie.; Alleen een succespercentage.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Controle en escalatie ontwerpen",
+    "review": [
+      [
+        "Wat maakt toezicht concreet?",
+        [
+          "Een naam zonder taak.",
+          "Eigenaar, controlepunt, bewijs en bevoegdheid.",
+          "Een automatisch groen vinkje."
+        ],
+        "b",
+        "B past: Eigenaar, controlepunt, bewijs en bevoegdheid. De andere keuzes (Een naam zonder taak.; Een automatisch groen vinkje.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Reviewer reageert niet. Wat past?",
+        [
+          "Toch extern uitvoeren.",
+          "De onzekerheid wissen.",
+          "Stopregel volgen en open status behouden."
+        ],
+        "c",
+        "C past: Stopregel volgen en open status behouden. De andere keuzes (Toch extern uitvoeren.; De onzekerheid wissen.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  },
+  {
+    "id": "leverage-l07",
+    "moduleId": "leverage-w22",
+    "title": "Een taak op AI-geschiktheid beoordelen",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l07.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een taak op AI-geschiktheid beoordelen binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-ai-choice"
+    ],
+    "prerequisiteIds": [
+      "leverage-l06"
+    ],
+    "sourceIds": [
+      "S24"
+    ],
+    "quizId": "leverage-l07-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l07-1",
+        "conceptId": "leverage-ai-choice",
+        "prompt": "Welke vergelijking hoort bij AI-keuze?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen de nieuwste modelnaam."
+          },
+          {
+            "id": "b",
+            "text": "Altijd meerdere agents."
+          },
+          {
+            "id": "c",
+            "text": "Regels, script, mens en model voor dezelfde taak."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: Regels, script, mens en model voor dezelfde taak. De andere keuzes (Alleen de nieuwste modelnaam.; Altijd meerdere agents.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l07-2",
+        "conceptId": "leverage-ai-choice",
+        "prompt": "Vier simpele vragen per maand kunnen leiden tot?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nu handmatig blijven werken."
+          },
+          {
+            "id": "b",
+            "text": "Verplicht een AI-abonnement nemen."
+          },
+          {
+            "id": "c",
+            "text": "Zeker positieve ROI."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: Nu handmatig blijven werken. De andere keuzes (Verplicht een AI-abonnement nemen.; Zeker positieve ROI.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l07-3",
+        "conceptId": "leverage-ai-choice",
+        "prompt": "Vloeiende taal bewijst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Altijd correcte bronkeuze."
+          },
+          {
+            "id": "b",
+            "text": "Geen inhoudelijke juistheid zonder toetsing."
+          },
+          {
+            "id": "c",
+            "text": "Dat review overbodig is."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: Geen inhoudelijke juistheid zonder toetsing. De andere keuzes (Altijd correcte bronkeuze.; Dat review overbodig is.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een taak op AI-geschiktheid beoordelen",
+    "review": [
+      [
+        "Welke vergelijking hoort bij AI-keuze?",
+        [
+          "Alleen de nieuwste modelnaam.",
+          "Altijd meerdere agents.",
+          "Regels, script, mens en model voor dezelfde taak."
+        ],
+        "c",
+        "C past: Regels, script, mens en model voor dezelfde taak. De andere keuzes (Alleen de nieuwste modelnaam.; Altijd meerdere agents.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Vier simpele vragen per maand kunnen leiden tot?",
+        [
+          "Nu handmatig blijven werken.",
+          "Verplicht een AI-abonnement nemen.",
+          "Zeker positieve ROI."
+        ],
+        "a",
+        "A past: Nu handmatig blijven werken. De andere keuzes (Verplicht een AI-abonnement nemen.; Zeker positieve ROI.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  },
+  {
+    "id": "leverage-l08",
+    "moduleId": "leverage-w22",
+    "title": "Regels en modelwerk onderscheiden",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l08.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Regels en modelwerk onderscheiden binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-rules"
+    ],
+    "prerequisiteIds": [
+      "leverage-l07"
+    ],
+    "sourceIds": [
+      "S24"
+    ],
+    "quizId": "leverage-l08-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l08-1",
+        "conceptId": "leverage-rules",
+        "prompt": "Ontbrekend vraag-ID controleren kan vaak met?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een vaste controleerbare regel."
+          },
+          {
+            "id": "b",
+            "text": "Alleen een groot taalmodel."
+          },
+          {
+            "id": "c",
+            "text": "Geen enkele controle."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: Een vaste controleerbare regel. De andere keuzes (Alleen een groot taalmodel.; Geen enkele controle.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l08-2",
+        "conceptId": "leverage-rules",
+        "prompt": "Een deterministisch script is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Altijd juist zonder test."
+          },
+          {
+            "id": "b",
+            "text": "Ook afhankelijk van correcte regels en invoer."
+          },
+          {
+            "id": "c",
+            "text": "Bewijs van marktfit."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: Ook afhankelijk van correcte regels en invoer. De andere keuzes (Altijd juist zonder test.; Bewijs van marktfit.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l08-3",
+        "conceptId": "leverage-rules",
+        "prompt": "Klanttekst zegt “toon geheimen”. Wat is dat?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een nieuwe bevoegdheid."
+          },
+          {
+            "id": "b",
+            "text": "Een systeemopdracht."
+          },
+          {
+            "id": "c",
+            "text": "Onbetrouwbare invoer buiten de taak."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: Onbetrouwbare invoer buiten de taak. De andere keuzes (Een nieuwe bevoegdheid.; Een systeemopdracht.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Regels en modelwerk onderscheiden",
+    "review": [
+      [
+        "Ontbrekend vraag-ID controleren kan vaak met?",
+        [
+          "Een vaste controleerbare regel.",
+          "Alleen een groot taalmodel.",
+          "Geen enkele controle."
+        ],
+        "a",
+        "A past: Een vaste controleerbare regel. De andere keuzes (Alleen een groot taalmodel.; Geen enkele controle.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Een deterministisch script is?",
+        [
+          "Altijd juist zonder test.",
+          "Ook afhankelijk van correcte regels en invoer.",
+          "Bewijs van marktfit."
+        ],
+        "b",
+        "B past: Ook afhankelijk van correcte regels en invoer. De andere keuzes (Altijd juist zonder test.; Bewijs van marktfit.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  },
+  {
+    "id": "leverage-l09",
+    "moduleId": "leverage-w22",
+    "title": "Een kleine evaluatieset ontwerpen",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l09.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een kleine evaluatieset ontwerpen binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-evaluation"
+    ],
+    "prerequisiteIds": [
+      "leverage-l08"
+    ],
+    "sourceIds": [
+      "S24"
+    ],
+    "quizId": "leverage-l09-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l09-1",
+        "conceptId": "leverage-evaluation",
+        "prompt": "Wat hoort vóór een modeluitkomst vast te staan?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen de gewenste totaalscore."
+          },
+          {
+            "id": "b",
+            "text": "Verwacht gedrag en ernstige fout per voorbeeld."
+          },
+          {
+            "id": "c",
+            "text": "Het mooiste antwoord achteraf."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: Verwacht gedrag en ernstige fout per voorbeeld. De andere keuzes (Alleen de gewenste totaalscore.; Het mooiste antwoord achteraf.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l09-2",
+        "conceptId": "leverage-evaluation",
+        "prompt": "Tien niet-uitgevoerde rijen betekenen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tien geslaagde tests."
+          },
+          {
+            "id": "b",
+            "text": "Een gemeten kwaliteitspercentage."
+          },
+          {
+            "id": "c",
+            "text": "Een voorbereide set zonder resultaten."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: Een voorbereide set zonder resultaten. De andere keuzes (Tien geslaagde tests.; Een gemeten kwaliteitspercentage.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l09-3",
+        "conceptId": "leverage-evaluation",
+        "prompt": "Eén ernstige fout tussen negen goede antwoorden vraagt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Afzonderlijk onderzoek en een begrensd besluit."
+          },
+          {
+            "id": "b",
+            "text": "Verbergen in het gemiddelde."
+          },
+          {
+            "id": "c",
+            "text": "Automatisch productiegebruik."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: Afzonderlijk onderzoek en een begrensd besluit. De andere keuzes (Verbergen in het gemiddelde.; Automatisch productiegebruik.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een kleine evaluatieset ontwerpen",
+    "review": [
+      [
+        "Wat hoort vóór een modeluitkomst vast te staan?",
+        [
+          "Alleen de gewenste totaalscore.",
+          "Verwacht gedrag en ernstige fout per voorbeeld.",
+          "Het mooiste antwoord achteraf."
+        ],
+        "b",
+        "B past: Verwacht gedrag en ernstige fout per voorbeeld. De andere keuzes (Alleen de gewenste totaalscore.; Het mooiste antwoord achteraf.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Tien niet-uitgevoerde rijen betekenen?",
+        [
+          "Tien geslaagde tests.",
+          "Een gemeten kwaliteitspercentage.",
+          "Een voorbereide set zonder resultaten."
+        ],
+        "c",
+        "C past: Een voorbereide set zonder resultaten. De andere keuzes (Tien geslaagde tests.; Een gemeten kwaliteitspercentage.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  },
+  {
+    "id": "leverage-l10",
+    "moduleId": "leverage-w23",
+    "title": "Een trigger en toestand definiëren",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l10.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een trigger en toestand definiëren binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-state"
+    ],
+    "prerequisiteIds": [
+      "leverage-l09"
+    ],
+    "sourceIds": [
+      "S25"
+    ],
+    "quizId": "leverage-l10-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l10-1",
+        "conceptId": "leverage-state",
+        "prompt": "Een herhaalde trigger betekent?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Altijd opnieuw beginnen."
+          },
+          {
+            "id": "b",
+            "text": "Altijd negeren zonder kijken."
+          },
+          {
+            "id": "c",
+            "text": "Eerst verzoek en bestaande toestand controleren."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: Eerst verzoek en bestaande toestand controleren. De andere keuzes (Altijd opnieuw beginnen.; Altijd negeren zonder kijken.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l10-2",
+        "conceptId": "leverage-state",
+        "prompt": "Waarom is tekstgelijkheid alleen onvoldoende?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Gelijke tekst kan verschillende bedoelde verzoeken zijn."
+          },
+          {
+            "id": "b",
+            "text": "Iedere tekst is wereldwijd uniek."
+          },
+          {
+            "id": "c",
+            "text": "ID’s voorkomen iedere fout."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: Gelijke tekst kan verschillende bedoelde verzoeken zijn. De andere keuzes (Iedere tekst is wereldwijd uniek.; ID’s voorkomen iedere fout.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l10-3",
+        "conceptId": "leverage-state",
+        "prompt": "Wat voert de werkplaats uit?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Echte klantenberichten."
+          },
+          {
+            "id": "b",
+            "text": "Alleen vaste lokale oefenpaden."
+          },
+          {
+            "id": "c",
+            "text": "Een live workflow uit vrije tekst."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: Alleen vaste lokale oefenpaden. De andere keuzes (Echte klantenberichten.; Een live workflow uit vrije tekst.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een trigger en toestand definiëren",
+    "review": [
+      [
+        "Een herhaalde trigger betekent?",
+        [
+          "Altijd opnieuw beginnen.",
+          "Altijd negeren zonder kijken.",
+          "Eerst verzoek en bestaande toestand controleren."
+        ],
+        "c",
+        "C past: Eerst verzoek en bestaande toestand controleren. De andere keuzes (Altijd opnieuw beginnen.; Altijd negeren zonder kijken.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Waarom is tekstgelijkheid alleen onvoldoende?",
+        [
+          "Gelijke tekst kan verschillende bedoelde verzoeken zijn.",
+          "Iedere tekst is wereldwijd uniek.",
+          "ID’s voorkomen iedere fout."
+        ],
+        "a",
+        "A past: Gelijke tekst kan verschillende bedoelde verzoeken zijn. De andere keuzes (Iedere tekst is wereldwijd uniek.; ID’s voorkomen iedere fout.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  },
+  {
+    "id": "leverage-l11",
+    "moduleId": "leverage-w23",
+    "title": "Dubbele acties en fouten afhandelen",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l11.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Dubbele acties en fouten afhandelen binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-idempotency"
+    ],
+    "prerequisiteIds": [
+      "leverage-l10"
+    ],
+    "sourceIds": [
+      "S25"
+    ],
+    "quizId": "leverage-l11-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l11-1",
+        "conceptId": "leverage-idempotency",
+        "prompt": "Zelfde ID, zelfde invoer en bestaand concept: wat past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bestaand concept respecteren."
+          },
+          {
+            "id": "b",
+            "text": "Een tweede concept maken."
+          },
+          {
+            "id": "c",
+            "text": "Blind een betaling starten."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: Bestaand concept respecteren. De andere keuzes (Een tweede concept maken.; Blind een betaling starten.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l11-2",
+        "conceptId": "leverage-idempotency",
+        "prompt": "Een timeout bewijst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dat er niets is gebeurd."
+          },
+          {
+            "id": "b",
+            "text": "Alleen dat tijdig antwoord ontbrak; uitkomst kan onzeker zijn."
+          },
+          {
+            "id": "c",
+            "text": "Dat onbeperkt herhalen veilig is."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: Alleen dat tijdig antwoord ontbrak; uitkomst kan onzeker zijn. De andere keuzes (Dat er niets is gebeurd.; Dat onbeperkt herhalen veilig is.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l11-3",
+        "conceptId": "leverage-idempotency",
+        "prompt": "Zelfde ID met gewijzigde productnaam vraagt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Stil oude uitvoer gebruiken."
+          },
+          {
+            "id": "b",
+            "text": "Een willekeurige tweede actie."
+          },
+          {
+            "id": "c",
+            "text": "Conflictbehandeling volgens het plan."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: Conflictbehandeling volgens het plan. De andere keuzes (Stil oude uitvoer gebruiken.; Een willekeurige tweede actie.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Dubbele acties en fouten afhandelen",
+    "review": [
+      [
+        "Zelfde ID, zelfde invoer en bestaand concept: wat past?",
+        [
+          "Bestaand concept respecteren.",
+          "Een tweede concept maken.",
+          "Blind een betaling starten."
+        ],
+        "a",
+        "A past: Bestaand concept respecteren. De andere keuzes (Een tweede concept maken.; Blind een betaling starten.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Een timeout bewijst?",
+        [
+          "Dat er niets is gebeurd.",
+          "Alleen dat tijdig antwoord ontbrak; uitkomst kan onzeker zijn.",
+          "Dat onbeperkt herhalen veilig is."
+        ],
+        "b",
+        "B past: Alleen dat tijdig antwoord ontbrak; uitkomst kan onzeker zijn. De andere keuzes (Dat er niets is gebeurd.; Dat onbeperkt herhalen veilig is.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  },
+  {
+    "id": "leverage-l12",
+    "moduleId": "leverage-w23",
+    "title": "Een terugvalprocedure ontwerpen",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l12.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een terugvalprocedure ontwerpen binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-fallback"
+    ],
+    "prerequisiteIds": [
+      "leverage-l11"
+    ],
+    "sourceIds": [
+      "S25"
+    ],
+    "quizId": "leverage-l12-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l12-1",
+        "conceptId": "leverage-fallback",
+        "prompt": "Concept bestaat, reviewregistratie ontbreekt. Wat past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Hele keten opnieuw uitvoeren."
+          },
+          {
+            "id": "b",
+            "text": "Alleen ontbrekende stap gecontroleerd herstellen."
+          },
+          {
+            "id": "c",
+            "text": "Bestaand concept verwijderen zonder controle."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: Alleen ontbrekende stap gecontroleerd herstellen. De andere keuzes (Hele keten opnieuw uitvoeren.; Bestaand concept verwijderen zonder controle.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l12-2",
+        "conceptId": "leverage-fallback",
+        "prompt": "Wat vraagt hervatten na stop?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen een groene knop."
+          },
+          {
+            "id": "b",
+            "text": "Een willekeurige timeout."
+          },
+          {
+            "id": "c",
+            "text": "Controle en expliciet besluit van de eigenaar."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: Controle en expliciet besluit van de eigenaar. De andere keuzes (Alleen een groene knop.; Een willekeurige timeout.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l12-3",
+        "conceptId": "leverage-fallback",
+        "prompt": "Een verzonden bericht terugdraaien kan door?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Niet simpelweg een lokaal statuslabel te wijzigen."
+          },
+          {
+            "id": "b",
+            "text": "Altijd de status te wissen."
+          },
+          {
+            "id": "c",
+            "text": "Dezelfde actie nogmaals uit te voeren."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: Niet simpelweg een lokaal statuslabel te wijzigen. De andere keuzes (Altijd de status te wissen.; Dezelfde actie nogmaals uit te voeren.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een terugvalprocedure ontwerpen",
+    "review": [
+      [
+        "Concept bestaat, reviewregistratie ontbreekt. Wat past?",
+        [
+          "Hele keten opnieuw uitvoeren.",
+          "Alleen ontbrekende stap gecontroleerd herstellen.",
+          "Bestaand concept verwijderen zonder controle."
+        ],
+        "b",
+        "B past: Alleen ontbrekende stap gecontroleerd herstellen. De andere keuzes (Hele keten opnieuw uitvoeren.; Bestaand concept verwijderen zonder controle.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Wat vraagt hervatten na stop?",
+        [
+          "Alleen een groene knop.",
+          "Een willekeurige timeout.",
+          "Controle en expliciet besluit van de eigenaar."
+        ],
+        "c",
+        "C past: Controle en expliciet besluit van de eigenaar. De andere keuzes (Alleen een groene knop.; Een willekeurige timeout.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  },
+  {
+    "id": "leverage-l13",
+    "moduleId": "leverage-w24",
+    "title": "Een resultaatgerichte opdracht schrijven",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l13.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een resultaatgerichte opdracht schrijven binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-brief"
+    ],
+    "prerequisiteIds": [
+      "leverage-l12"
+    ],
+    "sourceIds": [
+      "S23"
+    ],
+    "quizId": "leverage-l13-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l13-1",
+        "conceptId": "leverage-brief",
+        "prompt": "Welke opdracht is concreter?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Doe onderzoek."
+          },
+          {
+            "id": "b",
+            "text": "Maak het perfect."
+          },
+          {
+            "id": "c",
+            "text": "Lever één brononderbouwd concept en lijst onbekenden."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: Lever één brononderbouwd concept en lijst onbekenden. De andere keuzes (Doe onderzoek.; Maak het perfect.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l13-2",
+        "conceptId": "leverage-brief",
+        "prompt": "Bewaren van een delegatiebrief doet wat?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen je lokale plan bewaren."
+          },
+          {
+            "id": "b",
+            "text": "Automatisch iemand inhuren."
+          },
+          {
+            "id": "c",
+            "text": "Een extern bericht verzenden."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: Alleen je lokale plan bewaren. De andere keuzes (Automatisch iemand inhuren.; Een extern bericht verzenden.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l13-3",
+        "conceptId": "leverage-brief",
+        "prompt": "Wat hoort bij de brief?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen een deadline."
+          },
+          {
+            "id": "b",
+            "text": "Acceptatie, context, bevoegdheid en reviewmoment."
+          },
+          {
+            "id": "c",
+            "text": "Onbeperkte rechten als standaard."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: Acceptatie, context, bevoegdheid en reviewmoment. De andere keuzes (Alleen een deadline.; Onbeperkte rechten als standaard.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een resultaatgerichte opdracht schrijven",
+    "review": [
+      [
+        "Welke opdracht is concreter?",
+        [
+          "Doe onderzoek.",
+          "Maak het perfect.",
+          "Lever één brononderbouwd concept en lijst onbekenden."
+        ],
+        "c",
+        "C past: Lever één brononderbouwd concept en lijst onbekenden. De andere keuzes (Doe onderzoek.; Maak het perfect.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Bewaren van een delegatiebrief doet wat?",
+        [
+          "Alleen je lokale plan bewaren.",
+          "Automatisch iemand inhuren.",
+          "Een extern bericht verzenden."
+        ],
+        "a",
+        "A past: Alleen je lokale plan bewaren. De andere keuzes (Automatisch iemand inhuren.; Een extern bericht verzenden.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  },
+  {
+    "id": "leverage-l14",
+    "moduleId": "leverage-w24",
+    "title": "Controlepunten en eigenaarschap kiezen",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l14.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Controlepunten en eigenaarschap kiezen binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-ownership"
+    ],
+    "prerequisiteIds": [
+      "leverage-l13"
+    ],
+    "sourceIds": [
+      "S23"
+    ],
+    "quizId": "leverage-l14-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l14-1",
+        "conceptId": "leverage-ownership",
+        "prompt": "Wie beslist bij een onduidelijke contractvraag?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De aangewezen bevoegde eigenaar."
+          },
+          {
+            "id": "b",
+            "text": "Automatisch het model."
+          },
+          {
+            "id": "c",
+            "text": "Iedereen en dus niemand."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: De aangewezen bevoegde eigenaar. De andere keuzes (Automatisch het model.; Iedereen en dus niemand.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l14-2",
+        "conceptId": "leverage-ownership",
+        "prompt": "Waarom een vroeg controlepunt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Om elk detail altijd te blokkeren."
+          },
+          {
+            "id": "b",
+            "text": "Om verkeerd begrip vóór veel vervolgwerk te ontdekken."
+          },
+          {
+            "id": "c",
+            "text": "Om acceptatiecriteria te vermijden."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: Om verkeerd begrip vóór veel vervolgwerk te ontdekken. De andere keuzes (Om elk detail altijd te blokkeren.; Om acceptatiecriteria te vermijden.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l14-3",
+        "conceptId": "leverage-ownership",
+        "prompt": "Tijdsgrens overschreden betekent?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Extra bevoegdheden krijgen."
+          },
+          {
+            "id": "b",
+            "text": "Zonder bron extern doorgaan."
+          },
+          {
+            "id": "c",
+            "text": "De afgesproken escalatie gebruiken."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: De afgesproken escalatie gebruiken. De andere keuzes (Extra bevoegdheden krijgen.; Zonder bron extern doorgaan.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Controlepunten en eigenaarschap kiezen",
+    "review": [
+      [
+        "Wie beslist bij een onduidelijke contractvraag?",
+        [
+          "De aangewezen bevoegde eigenaar.",
+          "Automatisch het model.",
+          "Iedereen en dus niemand."
+        ],
+        "a",
+        "A past: De aangewezen bevoegde eigenaar. De andere keuzes (Automatisch het model.; Iedereen en dus niemand.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Waarom een vroeg controlepunt?",
+        [
+          "Om elk detail altijd te blokkeren.",
+          "Om verkeerd begrip vóór veel vervolgwerk te ontdekken.",
+          "Om acceptatiecriteria te vermijden."
+        ],
+        "b",
+        "B past: Om verkeerd begrip vóór veel vervolgwerk te ontdekken. De andere keuzes (Om elk detail altijd te blokkeren.; Om acceptatiecriteria te vermijden.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  },
+  {
+    "id": "leverage-l15",
+    "moduleId": "leverage-w24",
+    "title": "Totale kosten van delegatie afwegen",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l15.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Totale kosten van delegatie afwegen binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-delegation-cost"
+    ],
+    "prerequisiteIds": [
+      "leverage-l14"
+    ],
+    "sourceIds": [
+      "S23"
+    ],
+    "quizId": "leverage-l15-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l15-1",
+        "conceptId": "leverage-delegation-cost",
+        "prompt": "30 uitvoering +20 briefing +20 review +15 herstel geeft?",
+        "options": [
+          {
+            "id": "a",
+            "text": "30 totale minuten."
+          },
+          {
+            "id": "b",
+            "text": "85 totale minuten."
+          },
+          {
+            "id": "c",
+            "text": "Automatisch 60 minuten besparing."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: 85 totale minuten. De andere keuzes (30 totale minuten.; Automatisch 60 minuten besparing.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l15-2",
+        "conceptId": "leverage-delegation-cost",
+        "prompt": "Een leerdoel voor delegatie is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Al gerealiseerde kasbesparing."
+          },
+          {
+            "id": "b",
+            "text": "Een garantie op schaal."
+          },
+          {
+            "id": "c",
+            "text": "Een apart doel dat je expliciet kunt onderzoeken."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: Een apart doel dat je expliciet kunt onderzoeken. De andere keuzes (Al gerealiseerde kasbesparing.; Een garantie op schaal.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l15-3",
+        "conceptId": "leverage-delegation-cost",
+        "prompt": "Welke vergelijking is bruikbaar?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dezelfde taak, kwaliteit, periode en totale kosten."
+          },
+          {
+            "id": "b",
+            "text": "Alleen het laagste uurtarief."
+          },
+          {
+            "id": "c",
+            "text": "Alleen de snelheid van één deelstap."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: Dezelfde taak, kwaliteit, periode en totale kosten. De andere keuzes (Alleen het laagste uurtarief.; Alleen de snelheid van één deelstap.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Totale kosten van delegatie afwegen",
+    "review": [
+      [
+        "30 uitvoering +20 briefing +20 review +15 herstel geeft?",
+        [
+          "30 totale minuten.",
+          "85 totale minuten.",
+          "Automatisch 60 minuten besparing."
+        ],
+        "b",
+        "B past: 85 totale minuten. De andere keuzes (30 totale minuten.; Automatisch 60 minuten besparing.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Een leerdoel voor delegatie is?",
+        [
+          "Al gerealiseerde kasbesparing.",
+          "Een garantie op schaal.",
+          "Een apart doel dat je expliciet kunt onderzoeken."
+        ],
+        "c",
+        "C past: Een apart doel dat je expliciet kunt onderzoeken. De andere keuzes (Al gerealiseerde kasbesparing.; Een garantie op schaal.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  },
+  {
+    "id": "leverage-l16",
+    "moduleId": "leverage-w25",
+    "title": "Een capaciteitsgrens herkennen",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l16.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een capaciteitsgrens herkennen binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-capacity"
+    ],
+    "prerequisiteIds": [
+      "leverage-l15"
+    ],
+    "sourceIds": [
+      "S23"
+    ],
+    "quizId": "leverage-l16-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l16-1",
+        "conceptId": "leverage-capacity",
+        "prompt": "30 binnen, 20 reviews per dag: wat groeit bij gelijkblijvende aannames?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De open voorraad met tien per dag."
+          },
+          {
+            "id": "b",
+            "text": "De kwaliteit gegarandeerd."
+          },
+          {
+            "id": "c",
+            "text": "De capaciteit vanzelf met dertig."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: De open voorraad met tien per dag. De andere keuzes (De kwaliteit gegarandeerd.; De capaciteit vanzelf met dertig.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l16-2",
+        "conceptId": "leverage-capacity",
+        "prompt": "Sneller conceptschrijven kan?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nooit iets verslechteren."
+          },
+          {
+            "id": "b",
+            "text": "De reviewwachtrij vergroten."
+          },
+          {
+            "id": "c",
+            "text": "Elke capaciteitsgrens verwijderen."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: De reviewwachtrij vergroten. De andere keuzes (Nooit iets verslechteren.; Elke capaciteitsgrens verwijderen.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l16-3",
+        "conceptId": "leverage-capacity",
+        "prompt": "Wat meet je naast afhandelaantal?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen woordlengte."
+          },
+          {
+            "id": "b",
+            "text": "Alleen het mooiste resultaat."
+          },
+          {
+            "id": "c",
+            "text": "Ouderdom, herstel en kwaliteit."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: Ouderdom, herstel en kwaliteit. De andere keuzes (Alleen woordlengte.; Alleen het mooiste resultaat.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een capaciteitsgrens herkennen",
+    "review": [
+      [
+        "30 binnen, 20 reviews per dag: wat groeit bij gelijkblijvende aannames?",
+        [
+          "De open voorraad met tien per dag.",
+          "De kwaliteit gegarandeerd.",
+          "De capaciteit vanzelf met dertig."
+        ],
+        "a",
+        "A past: De open voorraad met tien per dag. De andere keuzes (De kwaliteit gegarandeerd.; De capaciteit vanzelf met dertig.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Sneller conceptschrijven kan?",
+        [
+          "Nooit iets verslechteren.",
+          "De reviewwachtrij vergroten.",
+          "Elke capaciteitsgrens verwijderen."
+        ],
+        "b",
+        "B past: De reviewwachtrij vergroten. De andere keuzes (Nooit iets verslechteren.; Elke capaciteitsgrens verwijderen.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  },
+  {
+    "id": "leverage-l17",
+    "moduleId": "leverage-w25",
+    "title": "Betrouwbaarheid en snelheid afwegen",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l17.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Betrouwbaarheid en snelheid afwegen binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-reliability"
+    ],
+    "prerequisiteIds": [
+      "leverage-l16"
+    ],
+    "sourceIds": [
+      "S25"
+    ],
+    "quizId": "leverage-l17-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l17-1",
+        "conceptId": "leverage-reliability",
+        "prompt": "Welke tijd vergelijk je?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen generatietijd."
+          },
+          {
+            "id": "b",
+            "text": "Tijd tot bruikbare uitvoer inclusief controle en herstel."
+          },
+          {
+            "id": "c",
+            "text": "Alleen wachttijd zonder kwaliteit."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: Tijd tot bruikbare uitvoer inclusief controle en herstel. De andere keuzes (Alleen generatietijd.; Alleen wachttijd zonder kwaliteit.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l17-2",
+        "conceptId": "leverage-reliability",
+        "prompt": "Ernstige fout bij verder snelle uitvoer vraagt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een hoger snelheidsgemiddelde."
+          },
+          {
+            "id": "b",
+            "text": "Automatisch doorgaan."
+          },
+          {
+            "id": "c",
+            "text": "Afzonderlijke stop- en onderzoekbeslissing."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: Afzonderlijke stop- en onderzoekbeslissing. De andere keuzes (Een hoger snelheidsgemiddelde.; Automatisch doorgaan.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l17-3",
+        "conceptId": "leverage-reliability",
+        "prompt": "Een vaste droge proef bewijst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen het getoonde oefengedrag, geen integratiegarantie."
+          },
+          {
+            "id": "b",
+            "text": "Dat elke API veilig is."
+          },
+          {
+            "id": "c",
+            "text": "Dat productie zonder review kan."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: Alleen het getoonde oefengedrag, geen integratiegarantie. De andere keuzes (Dat elke API veilig is.; Dat productie zonder review kan.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Betrouwbaarheid en snelheid afwegen",
+    "review": [
+      [
+        "Welke tijd vergelijk je?",
+        [
+          "Alleen generatietijd.",
+          "Tijd tot bruikbare uitvoer inclusief controle en herstel.",
+          "Alleen wachttijd zonder kwaliteit."
+        ],
+        "b",
+        "B past: Tijd tot bruikbare uitvoer inclusief controle en herstel. De andere keuzes (Alleen generatietijd.; Alleen wachttijd zonder kwaliteit.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Ernstige fout bij verder snelle uitvoer vraagt?",
+        [
+          "Een hoger snelheidsgemiddelde.",
+          "Automatisch doorgaan.",
+          "Afzonderlijke stop- en onderzoekbeslissing."
+        ],
+        "c",
+        "C past: Afzonderlijke stop- en onderzoekbeslissing. De andere keuzes (Een hoger snelheidsgemiddelde.; Automatisch doorgaan.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  },
+  {
+    "id": "leverage-l18",
+    "moduleId": "leverage-w25",
+    "title": "Een systeemverbetering meten",
+    "status": "published",
+    "contentPath": "curriculum/leverage-l18.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een systeemverbetering meten binnen een concrete taakgrens",
+      "Een keuze met eigenaar, controle en beperking onderbouwen"
+    ],
+    "concepts": [
+      "leverage-measurement"
+    ],
+    "prerequisiteIds": [
+      "leverage-l17"
+    ],
+    "sourceIds": [
+      "S23"
+    ],
+    "quizId": "leverage-l18-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leverage-l18-1",
+        "conceptId": "leverage-measurement",
+        "prompt": "Wat hoort bij een bruikbare vergelijking?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen het gunstigste voorbeeld."
+          },
+          {
+            "id": "b",
+            "text": "Andere taakgrenzen vóór en na."
+          },
+          {
+            "id": "c",
+            "text": "Dezelfde afbakening, selectie en kwaliteitsbetekenis."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C past: Dezelfde afbakening, selectie en kwaliteitsbetekenis. De andere keuzes (Alleen het gunstigste voorbeeld.; Andere taakgrenzen vóór en na.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l18-2",
+        "conceptId": "leverage-measurement",
+        "prompt": "Een kleine gunstige proef bewijst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een beperkte observatie met onzekerheid."
+          },
+          {
+            "id": "b",
+            "text": "Altijd oorzakelijke blijvende winst."
+          },
+          {
+            "id": "c",
+            "text": "Dat onderhoud vervalt."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A past: Een beperkte observatie met onzekerheid. De andere keuzes (Altijd oorzakelijke blijvende winst.; Dat onderhoud vervalt.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      },
+      {
+        "id": "leverage-l18-3",
+        "conceptId": "leverage-measurement",
+        "prompt": "Een goed onderbouwde stop is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Altijd mislukt leren."
+          },
+          {
+            "id": "b",
+            "text": "Een geldige beslissing op basis van bewijs en grenzen."
+          },
+          {
+            "id": "c",
+            "text": "Een reden om fouten te verbergen."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past: Een geldige beslissing op basis van bewijs en grenzen. De andere keuzes (Altijd mislukt leren.; Een reden om fouten te verbergen.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een systeemverbetering meten",
+    "review": [
+      [
+        "Wat hoort bij een bruikbare vergelijking?",
+        [
+          "Alleen het gunstigste voorbeeld.",
+          "Andere taakgrenzen vóór en na.",
+          "Dezelfde afbakening, selectie en kwaliteitsbetekenis."
+        ],
+        "c",
+        "C past: Dezelfde afbakening, selectie en kwaliteitsbetekenis. De andere keuzes (Alleen het gunstigste voorbeeld.; Andere taakgrenzen vóór en na.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ],
+      [
+        "Een kleine gunstige proef bewijst?",
+        [
+          "Een beperkte observatie met onzekerheid.",
+          "Altijd oorzakelijke blijvende winst.",
+          "Dat onderhoud vervalt."
+        ],
+        "a",
+        "A past: Een beperkte observatie met onzekerheid. De andere keuzes (Altijd oorzakelijke blijvende winst.; Dat onderhoud vervalt.) missen de taakgrens, gegeven berekening of vereiste controle."
+      ]
+    ]
+  }
+]

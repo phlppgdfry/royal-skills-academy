@@ -7,3 +7,5 @@
 De app moet deze data nog integreren. Een geslaagde pakketcontrole bewijst niet dat toekomstige calculators al geïmplementeerd zijn.
 
 [Complete fictieve financiële administratie, scenario’s en handcontrole](finance-administration.md): de lescase, afzonderlijk acquisitiecohort, Finance Lab-stressaannames en Studio Maan.
+
+[Fictieve SOP met foutpad en negatieve verbeterwaarde](systems-sop.md) en [tien niet-uitgevoerde evaluatiegevallen](systems-evaluation.json). Dit zijn oefenmateriaal en een referentieset; de volledige appdata exporteer je via Instellingen.
