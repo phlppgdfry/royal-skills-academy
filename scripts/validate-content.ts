@@ -28,7 +28,14 @@ for (const entry of publishedLessons()) {
       `${entry.id}: broncontrole ontbreekt.`,
     );
 }
-for (const academyId of ["queen", "king", "emperor", "financial", "leverage"]) {
+for (const academyId of [
+  "queen",
+  "king",
+  "emperor",
+  "financial",
+  "leverage",
+  "leadership",
+]) {
   const entries = publishedLessons().filter((l) =>
     registry.modules.some(
       (m) => m.id === l.moduleId && m.academyId === academyId,
@@ -36,11 +43,13 @@ for (const academyId of ["queen", "king", "emperor", "financial", "leverage"]) {
   );
   assert.equal(
     entries.length,
-    ["financial", "leverage"].includes(academyId)
-      ? 18
-      : academyId === "emperor"
-        ? 15
-        : 12,
+    academyId === "leadership"
+      ? 24
+      : ["financial", "leverage"].includes(academyId)
+        ? 18
+        : academyId === "emperor"
+          ? 15
+          : 12,
   );
   assert.equal(
     new Set(
@@ -48,22 +57,26 @@ for (const academyId of ["queen", "king", "emperor", "financial", "leverage"]) {
         (l) => registry.quizzes.find((q) => q.id === l.quizId)!.questionIds,
       ),
     ).size,
-    ["financial", "leverage"].includes(academyId)
-      ? 54
-      : academyId === "emperor"
-        ? 45
-        : 36,
+    academyId === "leadership"
+      ? 72
+      : ["financial", "leverage"].includes(academyId)
+        ? 54
+        : academyId === "emperor"
+          ? 45
+          : 36,
   );
   const modules = registry.modules.filter(
     (m) => m.academyId === academyId && m.status === "published",
   );
   assert.equal(
     modules.length,
-    ["financial", "leverage"].includes(academyId)
-      ? 6
-      : academyId === "emperor"
-        ? 5
-        : 4,
+    academyId === "leadership"
+      ? 8
+      : ["financial", "leverage"].includes(academyId)
+        ? 6
+        : academyId === "emperor"
+          ? 5
+          : 4,
   );
   for (const learningModule of modules) {
     assert.ok(learningModule.weekNumber);
@@ -98,5 +111,5 @@ assert.equal(
   4,
 );
 console.log(
-  `Content geldig: Queen/King elk 12 lessen; Emperor 15 lessen, 45 lesvragen en 5 modules/cases/missies. Elk 1 examen met 10 nieuwe vragen; ${registry.concepts.length} concepten. Financial: 18 lessen, 54 vragen en 6 modules/cases/missies. Leverage: 18 lessen, 54 vragen en 6 modules/cases/missies. Twee academies blijven gepland.`,
+  `Content geldig: Queen/King elk 12 lessen; Emperor 15 lessen, 45 lesvragen en 5 modules/cases/missies. Elk 1 examen met 10 nieuwe vragen; ${registry.concepts.length} concepten. Financial: 18 lessen, 54 vragen en 6 modules/cases/missies. Leverage: 18 lessen, 54 vragen en 6 modules/cases/missies. Leadership: 24 lessen, 72 vragen en 8 modules/cases/missies. Alleen Capital blijft gepland.`,
 );

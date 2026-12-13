@@ -73,3 +73,7 @@ Product Lab gebruikt product-lab-IDs en strikt getypeerde JSON in bestaande refl
 ## MP07 systemenuitbreiding
 
 `leverage-l01`–`leverage-l18`, `leverage-w20`–`leverage-w25`, zes missies en `leverage-final-exam` zijn gepubliceerd. Praktijkrubric: proces, kwaliteit, herstel, totale kosten en besluit. `systems-lab:<UUID>` is gereserveerd voor strikt versie-1 werkblad-JSON binnen reflections/notities. Geen nieuw voortgangsschema, top-level veld of XP. [Volledig contract](MP07-STORAGE.md).
+
+## MP08 leiderschapsuitbreiding
+
+`leadership-s01`–`leadership-s24`, `leadership-w26`–`leadership-w33`, acht missies en `leadership-final-exam` zijn gepubliceerd. Praktijkrubric: doel/focus, bewijs/onzekerheid, belangen/rollen, risico/signalen en besluit/review. `leadership-lab:<UUID>` is gereserveerd voor strikte versie-1 snapshots binnen reflections/notities. Behoud originele tekst; review verwijst naar een eerder volledig besluit van dezelfde venture/bewijssoort. [Volledig contract](MP08-STORAGE.md).

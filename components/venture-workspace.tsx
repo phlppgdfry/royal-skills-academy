@@ -1,5 +1,10 @@
 "use client";
 import {
+  leadershipHistory,
+  leadershipSummary,
+  leadershipSheets,
+} from "@/lib/leadership/journal";
+import {
   workshopNotes,
   parseWorkshop,
   workshopSummary,
@@ -169,6 +174,7 @@ function EvidenceForm({ venture }: { venture: Venture }) {
   const { progress } = useProgress();
   const financeLabNotes = financeNotes(progress.notes, venture.id);
   const systemsNotes = workshopNotes(progress.notes, venture.id);
+  const decisions = leadershipHistory(progress.events, venture.id);
   const labNotes = getMarketingNotes(progress.notes, venture.id);
   const productLabNotes = productNotes(progress.notes, venture.id);
   const productPlans = productHistory(progress.events, venture.id).filter(
@@ -281,6 +287,33 @@ function EvidenceForm({ venture }: { venture: Venture }) {
                   .find((s) => s.id === parseMarketingNote(n.text).worksheet)!
                   .title.toLowerCase()}{" "}
                 als observatie
+              </button>
+            ))}
+          </div>
+        )}
+        {decisions.length > 0 && (
+          <div className="note-box">
+            <p>
+              Neem één bewaard leiderschapswerkblad over. Dit vervangt alleen de
+              open observatietekst. Kies zelf missie en soort bewijs; een
+              besluit is geen uitgevoerde actie.
+            </p>
+            {decisions.map((h, i) => (
+              <button
+                type="button"
+                className="button button-secondary"
+                key={h.eventId}
+                onClick={() => {
+                  if (observationRef.current)
+                    observationRef.current.value = leadershipSummary(h.draft);
+                  setMessage("");
+                }}
+              >
+                Gebruik{" "}
+                {leadershipSheets
+                  .find((s) => s.id === h.draft.worksheet)!
+                  .title.toLowerCase()}{" "}
+                {i + 1} als observatie
               </button>
             ))}
           </div>

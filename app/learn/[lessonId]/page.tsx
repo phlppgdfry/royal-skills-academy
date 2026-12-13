@@ -107,7 +107,9 @@ export default async function LessonPage({
               ? "Zelfbeoordeling: kloppen formule, eenheid, kostenafbakening en periode? Welke invoer is onzeker en wat verandert daardoor aan je besluit?"
               : academy.id === "leverage"
                 ? "Zelfbeoordeling: zijn taakgrens, eigenaar, kwaliteitscontrole, kosten en terugval concreet? Welke observatie ontbreekt nog?"
-                : "Zelfbeoordeling: stelde je een concrete vraag, onderzocht je de kopercontext en vermeed je onbewezen claims? Wat zou je anders doen?"}
+                : academy.id === "leadership"
+                  ? "Zelfbeoordeling: welk doel, bewijs, belang en alternatief heb je afgewogen? Houd oorspronkelijke aannames en latere uitkomst apart."
+                  : "Zelfbeoordeling: stelde je een concrete vraag, onderzocht je de kopercontext en vermeed je onbewezen claims? Wat zou je anders doen?"}
           </p>
         </details>
       </section>
@@ -123,7 +125,9 @@ export default async function LessonPage({
                   ? "/labs/finance/"
                   : academy.id === "leverage"
                     ? "/labs/systems/"
-                    : "/worksheets/"
+                    : academy.id === "leadership"
+                      ? "/labs/leadership/"
+                      : "/worksheets/"
           }
         >
           Werkbladen

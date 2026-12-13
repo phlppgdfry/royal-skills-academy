@@ -2,9 +2,9 @@
 
 **Aanbeveling:** bouw eerst één complete leercyclus. Daarna uitbreiden op basis van gebruik.
 
-## MP01–MP07 zijn beschikbaar
+## MP01–MP08 zijn beschikbaar
 
-Start lokaal met `npm run build` en daarna `npm start` (eenmalig `npm ci` bij een nieuwe checkout). Open `http://127.0.0.1:3017`. Volg Q01, quiz en scenario en download daarna je eerste backup via Instellingen. Gebruik Queen nu twee weken; MP08 is de volgende geplande bouwstap; de oorspronkelijke MP01-startopdracht hieronder blijft bewaard als referentie.
+Start lokaal met `npm run build` en daarna `npm start` (eenmalig `npm ci` bij een nieuwe checkout). Open `http://127.0.0.1:3017`. Volg Q01, quiz en scenario en download daarna je eerste backup via Instellingen. Gebruik Queen nu twee weken; MP09 is de volgende geplande bouwstap; de oorspronkelijke MP01-startopdracht hieronder blijft bewaard als referentie.
 
 ## Vandaag, ook zonder website
 
@@ -51,3 +51,5 @@ Emperor Product en het Product Lab zijn beschikbaar via het Academy-overzicht en
 Financial Academy en Finance Lab zijn beschikbaar via `/academies/financial/` en `/labs/finance/`. Begin met het onderscheid tussen winst en kas. Gebruik de fictieve mini-administratie als je eigen gegevens ontbreken.
 
 Leverage Academy en de systemenwerkplaats zijn beschikbaar via `/academies/leverage/` en `/labs/systems/`. Observeer eerst één bestaand proces. Een ingevuld automationplan is geen actieve automatisering.
+
+Leadership Academy en besliswerkplaats zijn beschikbaar via `/academies/leadership/` en `/labs/leadership/`. Leg een begrensd besluit vóór de uitkomst vast; voeg later een aparte review toe. Lezen geeft geen bewezen leiderschapsniveau.

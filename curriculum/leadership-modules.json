@@ -1,0 +1,298 @@
+[
+  {
+    "id": "leadership-w26",
+    "academyId": "leadership",
+    "weekNumber": 26,
+    "title": "Doelen en focus",
+    "status": "published",
+    "outcomes": [
+      "Een uitkomst van activiteit onderscheiden",
+      "Beperkingen en prioriteiten kiezen",
+      "Een klein doelensysteem maken"
+    ],
+    "lessonIds": [
+      "leadership-s01",
+      "leadership-s02",
+      "leadership-s03"
+    ],
+    "missionId": "leadership-w26-mission",
+    "caseStudy": {
+      "title": "Havenlicht — Doelen en focus",
+      "context": "Fictieve case. Fictief Havenlicht, solo, kwartaal 1. Er zijn drie uur per week naast bestaande levering. Er zijn twee vraagnotities, geen bewezen koopgedrag. De eigenaar wil niet blind groeien. Mogelijke uitkomst is beter inzicht in een terugkerend probleem met betalingscontext. Drie voorbereide gesprekken zijn een activiteit, geen aangetoonde klantvraag. Er is geen budget voor advertenties of aanwerving. Een prototype zou twee beschikbare weken gebruiken. Bij bestaande leverproblemen moet het leerwerk wijken. Alle aantallen en grenzen zijn fictieve oefenkeuzes, geen voorgeschreven targets voor de gebruiker.",
+      "questions": [
+        "Wat is hier een activiteit?",
+        "Wat volgt uit drie beschikbare uren?",
+        "Wat verbindt kwartaal en week?"
+      ],
+      "reasoning": "Een doel helpt alleen wanneer de meetbetekenis duidelijk is. Noteer wat een observatie zou bevestigen en wat nog onbekend blijft. Het doel is niet dat een formulier vol staat. Een beperkte keuze kan een betere uitkomst geven dan meer parallel werk. De eigenaar houdt de levering, tijdsgrens en ontbrekende toegang expliciet naast de leerambitie. Een andere capaciteit of betalingscontext kan tot een andere afweging leiden."
+    },
+    "mission": {
+      "title": "Eén kwartaaldoel naar weekbesluiten vertalen",
+      "instructions": "Eén kwartaaldoel naar weekbesluiten vertalen. Kies één bestaande venture of de fictieve Havenlicht-case. Beschrijf bewijs en onzekerheid. Bewaar een begrensde keuze, eigenaar, signaal en reviewmoment; voer niets automatisch uit. Beoordeel proces en uitkomst apart.",
+      "rubric": [
+        "Doel, context en bron zijn concreet",
+        "Alternatieven, grenzen en onbekenden blijven zichtbaar",
+        "De volgende stap past bij bevoegdheid en gevolgen"
+      ]
+    }
+  },
+  {
+    "id": "leadership-w27",
+    "academyId": "leadership",
+    "weekNumber": 27,
+    "title": "Beslissen onder onzekerheid",
+    "status": "published",
+    "outcomes": [
+      "Feit en aanname scheiden",
+      "Reversibiliteit beoordelen",
+      "Een beslislogboek gebruiken"
+    ],
+    "lessonIds": [
+      "leadership-s04",
+      "leadership-s05",
+      "leadership-s06"
+    ],
+    "missionId": "leadership-w27-mission",
+    "caseStudy": {
+      "title": "Havenlicht — Beslissen onder onzekerheid",
+      "context": "Fictieve case. Fictief Havenlicht kan zes uur gebruiken voor gesprekken voorbereiden, een klein prototype of bestaande levering verbeteren. Betalingsbereidheid is onbekend. Twee signalen lijken positief, maar zijn geen onafhankelijke steekproef. De keuze wordt vóór de uitkomst vastgelegd. Een review over twee weken bekijkt zowel de redenering als wat er gebeurde. Toegang tot passende deelnemers kan tegenvallen. Een vaste externe toezegging is minder eenvoudig te herstellen dan een intern concept. Er zijn geen echte toezeggingen of uitgaven geautoriseerd.",
+      "questions": [
+        "Wat is een gegeven in de case?",
+        "Wat is relatief eenvoudig te pauzeren?",
+        "Wanneer leg je het uitgangspunt vast?"
+      ],
+      "reasoning": "Een keuze onder onzekerheid hoeft niet zeker te eindigen om zorgvuldig te zijn. Beoordeel eerst welke informatie toen beschikbaar was, welke alternatieven serieus zijn bekeken en wat niet bekend was. Beoordeel daarna de uitkomst met haar bron en beperking. Geluk of pech is niet automatisch bewijs voor goede of slechte proceskwaliteit. Een toekomstig besluit kan wel veranderen door nieuw bewijs."
+    },
+    "mission": {
+      "title": "Een besluitmemo vóór de uitkomst schrijven",
+      "instructions": "Een besluitmemo vóór de uitkomst schrijven. Kies één bestaande venture of de fictieve Havenlicht-case. Beschrijf bewijs en onzekerheid. Bewaar een begrensde keuze, eigenaar, signaal en reviewmoment; voer niets automatisch uit. Beoordeel proces en uitkomst apart.",
+      "rubric": [
+        "Doel, context en bron zijn concreet",
+        "Alternatieven, grenzen en onbekenden blijven zichtbaar",
+        "De volgende stap past bij bevoegdheid en gevolgen"
+      ]
+    }
+  },
+  {
+    "id": "leadership-w28",
+    "academyId": "leadership",
+    "weekNumber": 28,
+    "title": "Strategie en concurrentie",
+    "status": "published",
+    "outcomes": [
+      "Een keuze en trade-off formuleren",
+      "Concurrentie en substituten onderzoeken",
+      "Een strategie op samenhang toetsen"
+    ],
+    "lessonIds": [
+      "leadership-s07",
+      "leadership-s08",
+      "leadership-s09"
+    ],
+    "missionId": "leadership-w28-mission",
+    "caseStudy": {
+      "title": "Havenlicht — Strategie en concurrentie",
+      "context": "Fictieve case. Fictief Havenlicht kan kiezen voor een smalle dienst voor één bereikbaar klanttype of een breder generiek product. De smalle variant vraagt contextkennis en begrensde levering; de brede variant vraagt meer ondersteuning en distributie. Beide kunnen verdedigbaar zijn onder andere aannames. Er is geen marktmeting beschikbaar. Niets veranderen is eveneens een optie. De eigenaar heeft beperkte tijd en wil geen vaste kosten toevoegen voordat de vraag beter bekend is.",
+      "questions": [
+        "Welke formulering bevat een trade-off?",
+        "Wat kan een substituut zijn?",
+        "Wat toets je op samenhang?"
+      ],
+      "reasoning": "De HBS-bron benadrukt dat strategie keuzes tussen onverenigbare activiteiten bevat. De Academy past alleen die beperkte gedachte toe, zonder bekende bedrijfscases of een volledige methode over te nemen. Een gekozen richting moet passen bij levering, bereik en tijd. Een expliciete trade-off maakt zichtbaar welke aantrekkelijke mogelijkheid voorlopig buiten scope blijft. De keuze blijft toetsbaar aan nieuwe informatie."
+    },
+    "mission": {
+      "title": "Een strategische keuze met uitgesloten alternatieven vastleggen",
+      "instructions": "Een strategische keuze met uitgesloten alternatieven vastleggen. Kies één bestaande venture of de fictieve Havenlicht-case. Beschrijf bewijs en onzekerheid. Bewaar een begrensde keuze, eigenaar, signaal en reviewmoment; voer niets automatisch uit. Beoordeel proces en uitkomst apart.",
+      "rubric": [
+        "Doel, context en bron zijn concreet",
+        "Alternatieven, grenzen en onbekenden blijven zichtbaar",
+        "De volgende stap past bij bevoegdheid en gevolgen"
+      ]
+    }
+  },
+  {
+    "id": "leadership-w29",
+    "academyId": "leadership",
+    "weekNumber": 29,
+    "title": "Rollen en verantwoordelijkheid",
+    "status": "published",
+    "outcomes": [
+      "Een rol op resultaat beschrijven",
+      "Beslisrechten verduidelijken",
+      "Afhankelijkheden zichtbaar maken"
+    ],
+    "lessonIds": [
+      "leadership-s10",
+      "leadership-s11",
+      "leadership-s12"
+    ],
+    "missionId": "leadership-w29-mission",
+    "caseStudy": {
+      "title": "Havenlicht — Rollen en verantwoordelijkheid",
+      "context": "Fictieve case. Fictief Havenlicht wordt alleen bestuurd, maar bevat onderzoeks-, leverings- en beslisserrollen. In een samenwerkingsvariant kan Sam één concept voorbereiden; Noor beslist over extern gebruik. Niemand krijgt via de app een echte opdracht of bevoegdheid. Een overdracht vraagt bron, open vragen en acceptatie. Bij ontbrekende context stopt de uitvoerder. De solo-variant gebruikt een eigen reviewmoment in plaats van een fictief team.",
+      "questions": [
+        "Welke rolomschrijving is concreter?",
+        "Conceptrecht geeft ook?",
+        "Wat hoort bij een overdracht?"
+      ],
+      "reasoning": "Rollen zijn afspraken over resultaat en beslissingen, geen ranglijst van personen. Eenzelfde eigenaar kan meerdere rollen dragen, maar moet conflicterende doelen herkennen. Een overdracht die alleen werk verschuift zonder benodigde informatie maakt een nieuw knelpunt. De werkbladen zijn eigen praktische onderwijskeuzes, niet een gevalideerd organisatiemodel of advies over arbeidsrecht."
+    },
+    "mission": {
+      "title": "Een rollen- en overdrachtsblad opstellen",
+      "instructions": "Een rollen- en overdrachtsblad opstellen. Kies één bestaande venture of de fictieve Havenlicht-case. Beschrijf bewijs en onzekerheid. Bewaar een begrensde keuze, eigenaar, signaal en reviewmoment; voer niets automatisch uit. Beoordeel proces en uitkomst apart.",
+      "rubric": [
+        "Doel, context en bron zijn concreet",
+        "Alternatieven, grenzen en onbekenden blijven zichtbaar",
+        "De volgende stap past bij bevoegdheid en gevolgen"
+      ]
+    }
+  },
+  {
+    "id": "leadership-w30",
+    "academyId": "leadership",
+    "weekNumber": 30,
+    "title": "Feedback en communicatie",
+    "status": "published",
+    "outcomes": [
+      "Concreet gedrag bespreken",
+      "Een moeilijk gesprek voorbereiden",
+      "Feedback in een actie omzetten"
+    ],
+    "lessonIds": [
+      "leadership-s13",
+      "leadership-s14",
+      "leadership-s15"
+    ],
+    "missionId": "leadership-w30-mission",
+    "caseStudy": {
+      "title": "Havenlicht — Feedback en communicatie",
+      "context": "Fictieve case. Fictief Sam leverde maandag een concept zonder bronvermelding. De reviewer besteedde extra tijd aan opnieuw zoeken. Sams bedoeling en omstandigheden zijn onbekend. Er is geen reden om karakter of motivatie als feit te presenteren. Een rustig gesprek kan passend zijn, maar ook eerst schriftelijk de concrete ontbrekende informatie vragen is verdedigbaar. Er is geen echte medewerker beoordeeld of bericht verstuurd.",
+      "questions": [
+        "Welke opening is concreter?",
+        "Wat bereid je voor?",
+        "Welke vervolgstap is toetsbaar?"
+      ],
+      "reasoning": "CCL beschrijft situatie, observeerbaar gedrag en impact, met ruimte om intentie te onderzoeken. De Academy gebruikt eigen voorbeelden en neemt geen effectpercentages over. Dit is een gespreksstructuur, geen garantie op vertrouwen of oplossing. Macht, timing, veiligheid en de context van de ander blijven van belang. Vrije tekst wordt uitsluitend met zelfreview behandeld."
+    },
+    "mission": {
+      "title": "Een fictief feedbackgesprek met rubric oefenen",
+      "instructions": "Een fictief feedbackgesprek met rubric oefenen. Kies één bestaande venture of de fictieve Havenlicht-case. Beschrijf bewijs en onzekerheid. Bewaar een begrensde keuze, eigenaar, signaal en reviewmoment; voer niets automatisch uit. Beoordeel proces en uitkomst apart.",
+      "rubric": [
+        "Doel, context en bron zijn concreet",
+        "Alternatieven, grenzen en onbekenden blijven zichtbaar",
+        "De volgende stap past bij bevoegdheid en gevolgen"
+      ]
+    }
+  },
+  {
+    "id": "leadership-w31",
+    "academyId": "leadership",
+    "weekNumber": 31,
+    "title": "Onderhandelen en belangen",
+    "status": "published",
+    "outcomes": [
+      "Standpunten van belangen onderscheiden",
+      "Een alternatief en grens bepalen",
+      "Een wederzijds werkbare afspraak zoeken"
+    ],
+    "lessonIds": [
+      "leadership-s16",
+      "leadership-s17",
+      "leadership-s18"
+    ],
+    "missionId": "leadership-w31-mission",
+    "caseStudy": {
+      "title": "Havenlicht — Onderhandelen en belangen",
+      "context": "Fictieve case. Fictief vraagt een samenwerkingspartner dagelijks overleg; jij wilt minder onderbrekingen. Haar zorg kan leverzekerheid, bereikbaarheid of iets anders zijn. Er is nog geen bevestigd belang. Een schriftelijke update met escalatiepunt, kort vast overleg of tijdelijk dezelfde routine houden zijn opties. Een afwijzing is toegestaan. Geen contract, teambericht of overeenkomst wordt door de werkplaats uitgevoerd.",
+      "questions": [
+        "Wat is een standpunt?",
+        "Wat is een alternatief zonder akkoord?",
+        "Wanneer kan een update werken?"
+      ],
+      "reasoning": "Een standpunt benoemt wat iemand vraagt; een belang gaat over wat die vraag voor die persoon moet beschermen. Vraag dit na in plaats van de zorg te verzinnen. Een alternatief zonder akkoord helpt een grens beoordelen, maar is geen dreigement dat je moet fabriceren. De BATNA-bron ondersteunt alleen dat beperkte alternatiefbegrip. De concrete gespreksvormen hieronder zijn eigen oefeningen."
+    },
+    "mission": {
+      "title": "Een onderhandelingsmemo met grenzen en opties schrijven",
+      "instructions": "Een onderhandelingsmemo met grenzen en opties schrijven. Kies één bestaande venture of de fictieve Havenlicht-case. Beschrijf bewijs en onzekerheid. Bewaar een begrensde keuze, eigenaar, signaal en reviewmoment; voer niets automatisch uit. Beoordeel proces en uitkomst apart.",
+      "rubric": [
+        "Doel, context en bron zijn concreet",
+        "Alternatieven, grenzen en onbekenden blijven zichtbaar",
+        "De volgende stap past bij bevoegdheid en gevolgen"
+      ]
+    }
+  },
+  {
+    "id": "leadership-w32",
+    "academyId": "leadership",
+    "weekNumber": 32,
+    "title": "Risico en premortem",
+    "status": "published",
+    "outcomes": [
+      "Een mislukking vooraf verkennen",
+      "Waarschuwingssignalen kiezen",
+      "Een reactie en eigenaar toewijzen"
+    ],
+    "lessonIds": [
+      "leadership-s19",
+      "leadership-s20",
+      "leadership-s21"
+    ],
+    "missionId": "leadership-w32-mission",
+    "caseStudy": {
+      "title": "Havenlicht — Risico en premortem",
+      "context": "Fictieve case. Fictief is Havenlichts kleine leerproef mislukt: bestaande levering kwam in de knel en bruikbaar inzicht bleef uit. Dit is een denkbeeldige situatie vóór uitvoering. Mogelijke oorzaken zijn ontbrekende toegang, te veel bouwtijd, onduidelijke bronnen, overbelasting en uitgestelde review. Er zijn geen gemeten kansen. De eigenaar kan een signaal kiezen en een beperkte maatregel voorbereiden, zonder een sluitende veiligheidsgarantie te claimen.",
+      "questions": [
+        "Een denkbeeldige mislukking is?",
+        "Welk signaal kan vroeg zijn?",
+        "Wat hoort bij een maatregel?"
+      ],
+      "reasoning": "Een risicoverkenning is een manier om kwetsbaarheden zichtbaar te maken, geen voorspelling van het precieze verloop. Onderscheid de ongewenste gebeurtenis, mogelijke gevolgen en wat je vroeg zou kunnen zien. Kans blijft een kwalitatieve inschatting of onbekend. Een willekeurige schaal vermenigvuldigen met een andere schaal maakt de kennis niet nauwkeuriger. De vijf eigen oefenrisico’s krijgen daarom geen totaalscore."
+    },
+    "mission": {
+      "title": "Een premortem met vijf concrete risico’s maken",
+      "instructions": "Een premortem met vijf concrete risico’s maken. Kies één bestaande venture of de fictieve Havenlicht-case. Beschrijf bewijs en onzekerheid. Bewaar een begrensde keuze, eigenaar, signaal en reviewmoment; voer niets automatisch uit. Beoordeel proces en uitkomst apart.",
+      "rubric": [
+        "Doel, context en bron zijn concreet",
+        "Alternatieven, grenzen en onbekenden blijven zichtbaar",
+        "De volgende stap past bij bevoegdheid en gevolgen"
+      ]
+    }
+  },
+  {
+    "id": "leadership-w33",
+    "academyId": "leadership",
+    "weekNumber": 33,
+    "title": "Cultuur en uitvoering",
+    "status": "published",
+    "outcomes": [
+      "Gedrag en prikkels verbinden",
+      "Een vergaderritme beoordelen",
+      "Een besluit achteraf eerlijk evalueren"
+    ],
+    "lessonIds": [
+      "leadership-s22",
+      "leadership-s23",
+      "leadership-s24"
+    ],
+    "missionId": "leadership-w33-mission",
+    "caseStudy": {
+      "title": "Havenlicht — Cultuur en uitvoering",
+      "context": "Fictieve case. Fictief Havenlicht wil zorgvuldig leren maar beloont zichzelf vooral voor veel opgeleverde concepten. Daardoor verdwijnen lastige vragen naar achteren. In een latere review blijkt een gunstige uitkomst toevallig en een andere goed voorbereide keuze ongunstig. De eigenaar wil proceskwaliteit, uitkomst en gewijzigde aannames afzonderlijk bespreken. Er is geen bewezen teamcultuur of leiderschapsniveau uit deze cursus af te leiden.",
+      "questions": [
+        "Alleen aantallen belonen kan?",
+        "Wat rechtvaardigt een overlegmoment?",
+        "Wat lees je eerst?"
+      ],
+      "reasoning": "Uitvoering vraagt terugkerend gedrag en concrete afspraken, ook zonder team. Een reviewritme moet een beslissing helpen en niet alleen meer overleg creëren. Wat mensen of rollen merken van fouten melden, uitstellen en grenzen stellen beïnvloedt wat zij zichtbaar maken. De Academy gebruikt eigen scenario’s; echte samenwerking, vertrouwen en effecten van macht zijn hier niet onafhankelijk gemeten."
+    },
+    "mission": {
+      "title": "Een operationele review en leerbesluit opleveren",
+      "instructions": "Een operationele review en leerbesluit opleveren. Kies één bestaande venture of de fictieve Havenlicht-case. Beschrijf bewijs en onzekerheid. Bewaar een begrensde keuze, eigenaar, signaal en reviewmoment; voer niets automatisch uit. Beoordeel proces en uitkomst apart.",
+      "rubric": [
+        "Doel, context en bron zijn concreet",
+        "Alternatieven, grenzen en onbekenden blijven zichtbaar",
+        "De volgende stap past bij bevoegdheid en gevolgen"
+      ]
+    }
+  }
+]

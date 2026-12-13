@@ -1,0 +1,276 @@
+{
+  "id": "leadership-final-exam",
+  "academyId": "leadership",
+  "title": "Leadership — kennis en praktijk",
+  "contentVersion": 1,
+  "questionIds": [
+    "leadership-exam-01",
+    "leadership-exam-02",
+    "leadership-exam-03",
+    "leadership-exam-04",
+    "leadership-exam-05",
+    "leadership-exam-06",
+    "leadership-exam-07",
+    "leadership-exam-08",
+    "leadership-exam-09",
+    "leadership-exam-10"
+  ],
+  "caseId": "leadership-exam-case-v1",
+  "caseTitle": "Fictieve nieuwe case: Kadezicht",
+  "caseText": "Kadezicht is een solo-onderneming met vier vrije uren per week naast bestaande levering. Een partner wil een brede lancering volgende maand. Twee vraagnotities lijken gunstig; koopgedrag en toegang tot deelnemers zijn onbekend. Een concept zonder bron veroorzaakte herstelwerk; de bedoeling van de maker is onbekend. Opties: beperkt klantonderzoek, eerst leverkwaliteit verbeteren of een klein prototype. Een brede vaste belofte past nog niet aantoonbaar bij de capaciteit. In een later fictief scenario blijkt toegang onmogelijk en valt de opbrengst van de gekozen leerproef tegen.",
+  "task": "Kies een kwartaaluitkomst en weekactie met niet-doenlijst. Weeg minstens twee opties, inclusief niet groeien, af op bewijs, reversibiliteit en capaciteit. Maak beslisrechten en een respectvolle feedbackopening concreet. Ontwerp een risico met kwalitatieve kans, impact, signaal, maatregel en eigenaar. Beschrijf hoe je later proceskwaliteit en ongunstige uitkomst apart reviewt zonder het origineel te wijzigen. Meerdere keuzes kunnen verdedigbaar zijn; onderbouw jouw grenzen.",
+  "rubric": [
+    {
+      "id": "goal",
+      "title": "Doel en focus",
+      "guide": "Scheid uitkomst, activiteit en expliciet niet doen.",
+      "practiceLessonId": "leadership-s03"
+    },
+    {
+      "id": "evidence",
+      "title": "Bewijs en onzekerheid",
+      "guide": "Onderscheid gegevens, aannames en alternatieven.",
+      "practiceLessonId": "leadership-s04"
+    },
+    {
+      "id": "people",
+      "title": "Belangen en rollen",
+      "guide": "Respecteer context, beslisrechten en hoor wederhoor.",
+      "practiceLessonId": "leadership-s13"
+    },
+    {
+      "id": "risk",
+      "title": "Risico en signalen",
+      "guide": "Maak een kwalitatieve risicoafweging zonder schijnscore.",
+      "practiceLessonId": "leadership-s21"
+    },
+    {
+      "id": "review",
+      "title": "Besluit en review",
+      "guide": "Bewaar oorspronkelijke keuze en beoordeel proces/uitkomst apart.",
+      "practiceLessonId": "leadership-s24"
+    }
+  ],
+  "questions": [
+    {
+      "id": "leadership-exam-01",
+      "conceptId": "leadership-concept-01",
+      "prompt": "Twaalf berichten versturen is ten opzichte van klantinzicht?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een activiteit, nog geen bewezen uitkomst."
+        },
+        {
+          "id": "b",
+          "text": "Altijd bewezen klantvraag."
+        },
+        {
+          "id": "c",
+          "text": "Zeker twaalf betalende klanten."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A: Een activiteit, nog geen bewezen uitkomst. De andere opties nemen onbewezen zekerheid of bevoegdheid aan.",
+      "difficulty": 3
+    },
+    {
+      "id": "leadership-exam-02",
+      "conceptId": "leadership-concept-02",
+      "prompt": "Een solo-eigenaar heeft vier uur en zes uur plannen. Wat past?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Beide ongewijzigd beloven."
+        },
+        {
+          "id": "b",
+          "text": "Kiezen wat past en expliciet uitstellen."
+        },
+        {
+          "id": "c",
+          "text": "Eigen uren dubbel tellen."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B: Kiezen wat past en expliciet uitstellen. De andere opties nemen onbewezen zekerheid of bevoegdheid aan.",
+      "difficulty": 3
+    },
+    {
+      "id": "leadership-exam-03",
+      "conceptId": "leadership-concept-06",
+      "prompt": "Nieuwe informatie na vastlegging hoort?",
+      "options": [
+        {
+          "id": "a",
+          "text": "In stil gewijzigde oude aannames."
+        },
+        {
+          "id": "b",
+          "text": "Nergens meer."
+        },
+        {
+          "id": "c",
+          "text": "In een aparte review of nieuwe keuze."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C: In een aparte review of nieuwe keuze. De andere opties nemen onbewezen zekerheid of bevoegdheid aan.",
+      "difficulty": 3
+    },
+    {
+      "id": "leadership-exam-04",
+      "conceptId": "leadership-concept-05",
+      "prompt": "Een interne proef stoppen is vergeleken met een vaste belofte?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mogelijk eenvoudiger te herstellen, maar niet kosteloos."
+        },
+        {
+          "id": "b",
+          "text": "Altijd volledig gratis."
+        },
+        {
+          "id": "c",
+          "text": "Nooit omkeerbaar."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A: Mogelijk eenvoudiger te herstellen, maar niet kosteloos. De andere opties nemen onbewezen zekerheid of bevoegdheid aan.",
+      "difficulty": 3
+    },
+    {
+      "id": "leadership-exam-05",
+      "conceptId": "leadership-concept-07",
+      "prompt": "Strategie vraagt naast een aantrekkelijke belofte?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Iedere optie tegelijk."
+        },
+        {
+          "id": "b",
+          "text": "Samenhangende keuzes en uitgesloten alternatieven."
+        },
+        {
+          "id": "c",
+          "text": "Alleen een logo."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B: Samenhangende keuzes en uitgesloten alternatieven. De andere opties nemen onbewezen zekerheid of bevoegdheid aan.",
+      "difficulty": 3
+    },
+    {
+      "id": "leadership-exam-06",
+      "conceptId": "leadership-concept-11",
+      "prompt": "Een concept voorbereiden geeft?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Automatisch contractbevoegdheid."
+        },
+        {
+          "id": "b",
+          "text": "Altijd betaalrechten."
+        },
+        {
+          "id": "c",
+          "text": "Geen automatisch recht om extern toe te zeggen."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C: Geen automatisch recht om extern toe te zeggen. De andere opties nemen onbewezen zekerheid of bevoegdheid aan.",
+      "difficulty": 3
+    },
+    {
+      "id": "leadership-exam-07",
+      "conceptId": "leadership-concept-13",
+      "prompt": "Een collega mist een bronveld; intentie onbekend. Wat past?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gedrag/effect concreet maken en context onderzoeken."
+        },
+        {
+          "id": "b",
+          "text": "Karakter veroordelen."
+        },
+        {
+          "id": "c",
+          "text": "Motief als feit verzinnen."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A: Gedrag/effect concreet maken en context onderzoeken. De andere opties nemen onbewezen zekerheid of bevoegdheid aan.",
+      "difficulty": 3
+    },
+    {
+      "id": "leadership-exam-08",
+      "conceptId": "leadership-concept-16",
+      "prompt": "Dagelijks overleg is een gevraagde vorm. De onderliggende zorg?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Is zeker controlezucht."
+        },
+        {
+          "id": "b",
+          "text": "Moet worden onderzocht."
+        },
+        {
+          "id": "c",
+          "text": "Is altijd leverzekerheid."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B: Moet worden onderzocht. De andere opties nemen onbewezen zekerheid of bevoegdheid aan.",
+      "difficulty": 3
+    },
+    {
+      "id": "leadership-exam-09",
+      "conceptId": "leadership-concept-20",
+      "prompt": "Vijf kwalitatieve risico-inschattingen geven?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een exacte kans na vermenigvuldiging."
+        },
+        {
+          "id": "b",
+          "text": "Een objectieve teamscore."
+        },
+        {
+          "id": "c",
+          "text": "Geen nauwkeurige totaalkans zonder passende gegevens."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C: Geen nauwkeurige totaalkans zonder passende gegevens. De andere opties nemen onbewezen zekerheid of bevoegdheid aan.",
+      "difficulty": 3
+    },
+    {
+      "id": "leadership-exam-10",
+      "conceptId": "leadership-concept-24",
+      "prompt": "Een goed voorbereid besluit loopt ongunstig af. Wat doe je?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Proces en uitkomst apart onderzoeken."
+        },
+        {
+          "id": "b",
+          "text": "Origineel mooier maken."
+        },
+        {
+          "id": "c",
+          "text": "Automatisch onbekwaamheid vaststellen."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A: Proces en uitkomst apart onderzoeken. De andere opties nemen onbewezen zekerheid of bevoegdheid aan.",
+      "difficulty": 3
+    }
+  ]
+}

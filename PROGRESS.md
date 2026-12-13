@@ -20,7 +20,7 @@
 | MP05 | Gereed | [Implementatie, historie en browsercontrole](docs/MP05-VERIFICATION.md) |
 | MP06 | Gereed | [Implementatie, berekeningen en browsercontrole](docs/MP06-VERIFICATION.md) |
 | MP07 | Gereed | [Implementatie, werkplaats en browsercontrole](docs/MP07-VERIFICATION.md) |
-| MP08 | Niet gestart | — |
+| MP08 | Gereed | [Implementatie, besluitcyclus en browsercontrole](docs/MP08-VERIFICATION.md) |
 | MP09 | Niet gestart | — |
 | MP10 | Niet gestart | — |
 | MP11 | Niet gestart | — |
@@ -31,4 +31,4 @@ Geen beoordeling van huidige vaardigheden uitgevoerd. Geen klantgesprekken, omze
 
 ## Huidige leerwebsite
 
-MP01–MP07 zijn beschikbaar. Queen en King hebben elk twaalf lessen; Emperor vijftien; Financial en Leverage elk achttien. In totaal 75 lessen, vijf examens, vier labs en 25 modulecases/missies. De systemenwerkplaats bewaart zeven werkbladen, waaronder een SOP en tien evaluatievoorbeelden, bij een venture. Leadership en Capital blijven gepland. Geen echte gebruiksreview, modelrun of bedrijfsverbetering aangeleverd. Synthetische tests zijn geen persoonlijke leerresultaten. MP08 is nog niet gestart.
+MP01–MP08 zijn beschikbaar. Queen en King hebben elk twaalf lessen; Emperor vijftien; Financial en Leverage elk achttien; Leadership 24. In totaal 99 lessen, zes examens, vijf labs en 33 modulecases/missies. Besluiten, oorspronkelijke bewijsversies en latere reviews blijven afzonderlijk bewaard. Alleen Capital blijft gepland. Geen echte samenwerkingsproef, modelrun of bedrijfsverbetering aangeleverd. Synthetische tests zijn geen persoonlijke leerresultaten. MP09 is nog niet gestart.

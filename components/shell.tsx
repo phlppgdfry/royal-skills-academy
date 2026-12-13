@@ -16,6 +16,7 @@ const links = [
   { href: "/labs/product/", label: "Product Lab", icon: "compass" },
   { href: "/labs/finance/", label: "Finance Lab", icon: "chart" },
   { href: "/labs/systems/", label: "Systemen", icon: "compass" },
+  { href: "/labs/leadership/", label: "Besluiten", icon: "compass" },
   { href: "/ventures/", label: "Venturelogboek", icon: "compass" },
   { href: "/sources/", label: "Bronnen", icon: "sources" },
   { href: "/settings/", label: "Instellingen", icon: "settings" },

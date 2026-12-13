@@ -1,0 +1,2738 @@
+[
+  {
+    "id": "leadership-s01",
+    "moduleId": "leadership-w26",
+    "title": "Een uitkomst van activiteit onderscheiden",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s01.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een uitkomst van activiteit onderscheiden",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-01"
+    ],
+    "prerequisiteIds": [
+      "leverage-l18"
+    ],
+    "sourceIds": [
+      "S27"
+    ],
+    "quizId": "leadership-s01-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s01-1",
+        "conceptId": "leadership-concept-01",
+        "prompt": "Wat is hier een activiteit?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een geverifieerd terugkerend probleem."
+          },
+          {
+            "id": "b",
+            "text": "Drie gesprekken voorbereiden."
+          },
+          {
+            "id": "c",
+            "text": "Bewezen betalingsbereidheid."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Drie gesprekken voorbereiden. De andere opties (Bewezen betalingsbereidheid. / Een geverifieerd terugkerend probleem.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s01-2",
+        "conceptId": "leadership-concept-01",
+        "prompt": "Welke baseline is gegeven?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Honderd betalende klanten."
+          },
+          {
+            "id": "b",
+            "text": "Een omzetgroei van 20%."
+          },
+          {
+            "id": "c",
+            "text": "Geen gemeten baseline."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Geen gemeten baseline. De andere opties (Honderd betalende klanten. / Een omzetgroei van 20%.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s01-3",
+        "conceptId": "leadership-concept-01",
+        "prompt": "Wat kan een waardevolle uitkomst zijn?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Onderbouwd ontdekken dat de hypothese niet past."
+          },
+          {
+            "id": "b",
+            "text": "Alleen veel pagina’s schrijven."
+          },
+          {
+            "id": "c",
+            "text": "Aannames als feiten herhalen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Onderbouwd ontdekken dat de hypothese niet past. De andere opties (Alleen veel pagina’s schrijven. / Aannames als feiten herhalen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een uitkomst van activiteit onderscheiden",
+    "review": [
+      [
+        "Wat is hier een activiteit?",
+        [
+          "Een geverifieerd terugkerend probleem.",
+          "Drie gesprekken voorbereiden.",
+          "Bewezen betalingsbereidheid."
+        ],
+        "b",
+        "B: Drie gesprekken voorbereiden. De andere opties (Bewezen betalingsbereidheid. / Een geverifieerd terugkerend probleem.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Welke baseline is gegeven?",
+        [
+          "Honderd betalende klanten.",
+          "Een omzetgroei van 20%.",
+          "Geen gemeten baseline."
+        ],
+        "c",
+        "C: Geen gemeten baseline. De andere opties (Honderd betalende klanten. / Een omzetgroei van 20%.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s02",
+    "moduleId": "leadership-w26",
+    "title": "Beperkingen en prioriteiten kiezen",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s02.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Beperkingen en prioriteiten kiezen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-02"
+    ],
+    "prerequisiteIds": [
+      "leadership-s01"
+    ],
+    "sourceIds": [
+      "S27"
+    ],
+    "quizId": "leadership-s02-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s02-1",
+        "conceptId": "leadership-concept-02",
+        "prompt": "Wat volgt uit drie beschikbare uren?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Zes uur toezeggen zonder wijziging."
+          },
+          {
+            "id": "b",
+            "text": "Geen rekening houden met levering."
+          },
+          {
+            "id": "c",
+            "text": "Een beperkte keuze en expliciet uitstel."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Een beperkte keuze en expliciet uitstel. De andere opties (Zes uur toezeggen zonder wijziging. / Geen rekening houden met levering.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s02-2",
+        "conceptId": "leadership-concept-02",
+        "prompt": "Wat betekent niet doen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een bewuste grens met reden."
+          },
+          {
+            "id": "b",
+            "text": "Voor altijd ieder experiment verbieden."
+          },
+          {
+            "id": "c",
+            "text": "Een taak onzichtbaar vergeten."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Een bewuste grens met reden. De andere opties (Voor altijd ieder experiment verbieden. / Een taak onzichtbaar vergeten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s02-3",
+        "conceptId": "leadership-concept-02",
+        "prompt": "Bij een nieuw leverprobleem past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een automatische groeibelofte."
+          },
+          {
+            "id": "b",
+            "text": "Prioriteiten opnieuw afwegen."
+          },
+          {
+            "id": "c",
+            "text": "De oude capaciteit dubbel tellen."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Prioriteiten opnieuw afwegen. De andere opties (De oude capaciteit dubbel tellen. / Een automatische groeibelofte.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Beperkingen en prioriteiten kiezen",
+    "review": [
+      [
+        "Wat volgt uit drie beschikbare uren?",
+        [
+          "Zes uur toezeggen zonder wijziging.",
+          "Geen rekening houden met levering.",
+          "Een beperkte keuze en expliciet uitstel."
+        ],
+        "c",
+        "C: Een beperkte keuze en expliciet uitstel. De andere opties (Zes uur toezeggen zonder wijziging. / Geen rekening houden met levering.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Wat betekent niet doen?",
+        [
+          "Een bewuste grens met reden.",
+          "Voor altijd ieder experiment verbieden.",
+          "Een taak onzichtbaar vergeten."
+        ],
+        "a",
+        "A: Een bewuste grens met reden. De andere opties (Voor altijd ieder experiment verbieden. / Een taak onzichtbaar vergeten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s03",
+    "moduleId": "leadership-w26",
+    "title": "Een klein doelensysteem maken",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s03.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een klein doelensysteem maken",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-03"
+    ],
+    "prerequisiteIds": [
+      "leadership-s02"
+    ],
+    "sourceIds": [
+      "S27"
+    ],
+    "quizId": "leadership-s03-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s03-1",
+        "conceptId": "leadership-concept-03",
+        "prompt": "Wat verbindt kwartaal en week?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een gerichte kleine stap met review."
+          },
+          {
+            "id": "b",
+            "text": "Een gegarandeerde omzetformule."
+          },
+          {
+            "id": "c",
+            "text": "Alleen een lange takenlijst."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Een gerichte kleine stap met review. De andere opties (Een gegarandeerde omzetformule. / Alleen een lange takenlijst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s03-2",
+        "conceptId": "leadership-concept-03",
+        "prompt": "Veel indicatoren kunnen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Onbekenden automatisch oplossen."
+          },
+          {
+            "id": "b",
+            "text": "De aandacht van de beslissing afleiden."
+          },
+          {
+            "id": "c",
+            "text": "Altijd kwaliteit bewijzen."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: De aandacht van de beslissing afleiden. De andere opties (Altijd kwaliteit bewijzen. / Onbekenden automatisch oplossen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s03-3",
+        "conceptId": "leadership-concept-03",
+        "prompt": "Wat noteer je naast aantallen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen gunstige voorbeelden."
+          },
+          {
+            "id": "b",
+            "text": "Alleen bestede uren."
+          },
+          {
+            "id": "c",
+            "text": "Selectie, bron en tegenbewijs."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Selectie, bron en tegenbewijs. De andere opties (Alleen gunstige voorbeelden. / Alleen bestede uren.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een klein doelensysteem maken",
+    "review": [
+      [
+        "Wat verbindt kwartaal en week?",
+        [
+          "Een gerichte kleine stap met review.",
+          "Een gegarandeerde omzetformule.",
+          "Alleen een lange takenlijst."
+        ],
+        "a",
+        "A: Een gerichte kleine stap met review. De andere opties (Een gegarandeerde omzetformule. / Alleen een lange takenlijst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Veel indicatoren kunnen?",
+        [
+          "Onbekenden automatisch oplossen.",
+          "De aandacht van de beslissing afleiden.",
+          "Altijd kwaliteit bewijzen."
+        ],
+        "b",
+        "B: De aandacht van de beslissing afleiden. De andere opties (Altijd kwaliteit bewijzen. / Onbekenden automatisch oplossen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s04",
+    "moduleId": "leadership-w27",
+    "title": "Feit en aanname scheiden",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s04.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Feit en aanname scheiden",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-04"
+    ],
+    "prerequisiteIds": [
+      "leadership-s03"
+    ],
+    "sourceIds": [
+      "S27"
+    ],
+    "quizId": "leadership-s04-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s04-1",
+        "conceptId": "leadership-concept-04",
+        "prompt": "Wat is een gegeven in de case?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De markt is bewezen."
+          },
+          {
+            "id": "b",
+            "text": "Twee fictieve notities bestaan."
+          },
+          {
+            "id": "c",
+            "text": "Alle klanten gaan betalen."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Twee fictieve notities bestaan. De andere opties (Alle klanten gaan betalen. / De markt is bewezen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s04-2",
+        "conceptId": "leadership-concept-04",
+        "prompt": "Wat is een aanname?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De genoemde tijdsgrens van zes uur."
+          },
+          {
+            "id": "b",
+            "text": "Dat er drie besproken opties zijn."
+          },
+          {
+            "id": "c",
+            "text": "Bereikbaarheid van passende deelnemers."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Bereikbaarheid van passende deelnemers. De andere opties (De genoemde tijdsgrens van zes uur. / Dat er drie besproken opties zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s04-3",
+        "conceptId": "leadership-concept-04",
+        "prompt": "Wat maakt onzekerheid bruikbaar?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Benoemen wat de interpretatie zou weerleggen."
+          },
+          {
+            "id": "b",
+            "text": "Een willekeurig percentage kiezen."
+          },
+          {
+            "id": "c",
+            "text": "Tegenbewijs verwijderen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Benoemen wat de interpretatie zou weerleggen. De andere opties (Een willekeurig percentage kiezen. / Tegenbewijs verwijderen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Feit en aanname scheiden",
+    "review": [
+      [
+        "Wat is een gegeven in de case?",
+        [
+          "De markt is bewezen.",
+          "Twee fictieve notities bestaan.",
+          "Alle klanten gaan betalen."
+        ],
+        "b",
+        "B: Twee fictieve notities bestaan. De andere opties (Alle klanten gaan betalen. / De markt is bewezen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Wat is een aanname?",
+        [
+          "De genoemde tijdsgrens van zes uur.",
+          "Dat er drie besproken opties zijn.",
+          "Bereikbaarheid van passende deelnemers."
+        ],
+        "c",
+        "C: Bereikbaarheid van passende deelnemers. De andere opties (De genoemde tijdsgrens van zes uur. / Dat er drie besproken opties zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s05",
+    "moduleId": "leadership-w27",
+    "title": "Reversibiliteit beoordelen",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s05.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Reversibiliteit beoordelen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-05"
+    ],
+    "prerequisiteIds": [
+      "leadership-s04"
+    ],
+    "sourceIds": [
+      "S27"
+    ],
+    "quizId": "leadership-s05-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s05-1",
+        "conceptId": "leadership-concept-05",
+        "prompt": "Wat is relatief eenvoudig te pauzeren?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een reeds gedane vaste belofte zonder kosten."
+          },
+          {
+            "id": "b",
+            "text": "Ieder contract altijd."
+          },
+          {
+            "id": "c",
+            "text": "Een intern concept."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Een intern concept. De andere opties (Een reeds gedane vaste belofte zonder kosten. / Ieder contract altijd.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s05-2",
+        "conceptId": "leadership-concept-05",
+        "prompt": "Omkeerbaar betekent?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Niet noodzakelijk kosteloos."
+          },
+          {
+            "id": "b",
+            "text": "Altijd zonder reputatie-effect."
+          },
+          {
+            "id": "c",
+            "text": "Geen eigenaar nodig."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Niet noodzakelijk kosteloos. De andere opties (Altijd zonder reputatie-effect. / Geen eigenaar nodig.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s05-3",
+        "conceptId": "leadership-concept-05",
+        "prompt": "Wat bepaalt onderzoeksdiepte mee?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen enthousiasme."
+          },
+          {
+            "id": "b",
+            "text": "Gevolgen en herstelmogelijkheden."
+          },
+          {
+            "id": "c",
+            "text": "Alleen snelheid."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Gevolgen en herstelmogelijkheden. De andere opties (Alleen snelheid. / Alleen enthousiasme.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Reversibiliteit beoordelen",
+    "review": [
+      [
+        "Wat is relatief eenvoudig te pauzeren?",
+        [
+          "Een reeds gedane vaste belofte zonder kosten.",
+          "Ieder contract altijd.",
+          "Een intern concept."
+        ],
+        "c",
+        "C: Een intern concept. De andere opties (Een reeds gedane vaste belofte zonder kosten. / Ieder contract altijd.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Omkeerbaar betekent?",
+        [
+          "Niet noodzakelijk kosteloos.",
+          "Altijd zonder reputatie-effect.",
+          "Geen eigenaar nodig."
+        ],
+        "a",
+        "A: Niet noodzakelijk kosteloos. De andere opties (Altijd zonder reputatie-effect. / Geen eigenaar nodig.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s06",
+    "moduleId": "leadership-w27",
+    "title": "Een beslislogboek gebruiken",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s06.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een beslislogboek gebruiken",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-06"
+    ],
+    "prerequisiteIds": [
+      "leadership-s05"
+    ],
+    "sourceIds": [
+      "S27"
+    ],
+    "quizId": "leadership-s06-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s06-1",
+        "conceptId": "leadership-concept-06",
+        "prompt": "Wanneer leg je het uitgangspunt vast?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Vóór de uitkomst."
+          },
+          {
+            "id": "b",
+            "text": "Na succes met aangepast verhaal."
+          },
+          {
+            "id": "c",
+            "text": "Alleen wanneer het goed afloopt."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Vóór de uitkomst. De andere opties (Na succes met aangepast verhaal. / Alleen wanneer het goed afloopt.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s06-2",
+        "conceptId": "leadership-concept-06",
+        "prompt": "Wat doe je met gewijzigde aannames?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Oude onzekerheid wissen."
+          },
+          {
+            "id": "b",
+            "text": "Aparte review of nieuw besluit."
+          },
+          {
+            "id": "c",
+            "text": "Origineel stil overschrijven."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Aparte review of nieuw besluit. De andere opties (Origineel stil overschrijven. / Oude onzekerheid wissen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s06-3",
+        "conceptId": "leadership-concept-06",
+        "prompt": "Een lokaal log bewijst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een externe certificering."
+          },
+          {
+            "id": "b",
+            "text": "Een vast leiderschapsniveau."
+          },
+          {
+            "id": "c",
+            "text": "Niet onafhankelijk dat alle feiten waar zijn."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Niet onafhankelijk dat alle feiten waar zijn. De andere opties (Een externe certificering. / Een vast leiderschapsniveau.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een beslislogboek gebruiken",
+    "review": [
+      [
+        "Wanneer leg je het uitgangspunt vast?",
+        [
+          "Vóór de uitkomst.",
+          "Na succes met aangepast verhaal.",
+          "Alleen wanneer het goed afloopt."
+        ],
+        "a",
+        "A: Vóór de uitkomst. De andere opties (Na succes met aangepast verhaal. / Alleen wanneer het goed afloopt.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Wat doe je met gewijzigde aannames?",
+        [
+          "Oude onzekerheid wissen.",
+          "Aparte review of nieuw besluit.",
+          "Origineel stil overschrijven."
+        ],
+        "b",
+        "B: Aparte review of nieuw besluit. De andere opties (Origineel stil overschrijven. / Oude onzekerheid wissen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s07",
+    "moduleId": "leadership-w28",
+    "title": "Een keuze en trade-off formuleren",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s07.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een keuze en trade-off formuleren",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-07"
+    ],
+    "prerequisiteIds": [
+      "leadership-s06"
+    ],
+    "sourceIds": [
+      "S27"
+    ],
+    "quizId": "leadership-s07-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s07-1",
+        "conceptId": "leadership-concept-07",
+        "prompt": "Welke formulering bevat een trade-off?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen meer kwaliteit beloven."
+          },
+          {
+            "id": "b",
+            "text": "Smalle levering kiezen en brede lancering uitstellen."
+          },
+          {
+            "id": "c",
+            "text": "Alles voor iedereen tegelijk."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Smalle levering kiezen en brede lancering uitstellen. De andere opties (Alles voor iedereen tegelijk. / Alleen meer kwaliteit beloven.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s07-2",
+        "conceptId": "leadership-concept-07",
+        "prompt": "Wat blijft nodig na een keuze?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Geen review meer."
+          },
+          {
+            "id": "b",
+            "text": "Een gegarandeerde marktpositie."
+          },
+          {
+            "id": "c",
+            "text": "Passende uitvoering en toetsbare aannames."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Passende uitvoering en toetsbare aannames. De andere opties (Geen review meer. / Een gegarandeerde marktpositie.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s07-3",
+        "conceptId": "leadership-concept-07",
+        "prompt": "Niet groeien kan?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een passende keuze bij capaciteit of onzekerheid zijn."
+          },
+          {
+            "id": "b",
+            "text": "Nooit strategisch zijn."
+          },
+          {
+            "id": "c",
+            "text": "Alleen uit luiheid volgen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Een passende keuze bij capaciteit of onzekerheid zijn. De andere opties (Nooit strategisch zijn. / Alleen uit luiheid volgen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een keuze en trade-off formuleren",
+    "review": [
+      [
+        "Welke formulering bevat een trade-off?",
+        [
+          "Alleen meer kwaliteit beloven.",
+          "Smalle levering kiezen en brede lancering uitstellen.",
+          "Alles voor iedereen tegelijk."
+        ],
+        "b",
+        "B: Smalle levering kiezen en brede lancering uitstellen. De andere opties (Alles voor iedereen tegelijk. / Alleen meer kwaliteit beloven.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Wat blijft nodig na een keuze?",
+        [
+          "Geen review meer.",
+          "Een gegarandeerde marktpositie.",
+          "Passende uitvoering en toetsbare aannames."
+        ],
+        "c",
+        "C: Passende uitvoering en toetsbare aannames. De andere opties (Geen review meer. / Een gegarandeerde marktpositie.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s08",
+    "moduleId": "leadership-w28",
+    "title": "Concurrentie en substituten onderzoeken",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s08.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Concurrentie en substituten onderzoeken",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-08"
+    ],
+    "prerequisiteIds": [
+      "leadership-s07"
+    ],
+    "sourceIds": [
+      "S27"
+    ],
+    "quizId": "leadership-s08-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s08-1",
+        "conceptId": "leadership-concept-08",
+        "prompt": "Wat kan een substituut zijn?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen een identiek product."
+          },
+          {
+            "id": "b",
+            "text": "Alleen een groter bedrijf."
+          },
+          {
+            "id": "c",
+            "text": "Handmatig werk of niets veranderen."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Handmatig werk of niets veranderen. De andere opties (Alleen een identiek product. / Alleen een groter bedrijf.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s08-2",
+        "conceptId": "leadership-concept-08",
+        "prompt": "Wat vraagt overstappen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ook aandacht voor veranderlast."
+          },
+          {
+            "id": "b",
+            "text": "Alleen een nieuw logo."
+          },
+          {
+            "id": "c",
+            "text": "Geen bewijs van nut."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Ook aandacht voor veranderlast. De andere opties (Alleen een nieuw logo. / Geen bewijs van nut.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s08-3",
+        "conceptId": "leadership-concept-08",
+        "prompt": "Een concurrentielijst bewijst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Zeker concurrentievoordeel."
+          },
+          {
+            "id": "b",
+            "text": "Geen daadwerkelijke keuze van klanten."
+          },
+          {
+            "id": "c",
+            "text": "Alle betalingscontext."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Geen daadwerkelijke keuze van klanten. De andere opties (Alle betalingscontext. / Zeker concurrentievoordeel.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Concurrentie en substituten onderzoeken",
+    "review": [
+      [
+        "Wat kan een substituut zijn?",
+        [
+          "Alleen een identiek product.",
+          "Alleen een groter bedrijf.",
+          "Handmatig werk of niets veranderen."
+        ],
+        "c",
+        "C: Handmatig werk of niets veranderen. De andere opties (Alleen een identiek product. / Alleen een groter bedrijf.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Wat vraagt overstappen?",
+        [
+          "Ook aandacht voor veranderlast.",
+          "Alleen een nieuw logo.",
+          "Geen bewijs van nut."
+        ],
+        "a",
+        "A: Ook aandacht voor veranderlast. De andere opties (Alleen een nieuw logo. / Geen bewijs van nut.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s09",
+    "moduleId": "leadership-w28",
+    "title": "Een strategie op samenhang toetsen",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s09.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een strategie op samenhang toetsen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-09"
+    ],
+    "prerequisiteIds": [
+      "leadership-s08"
+    ],
+    "sourceIds": [
+      "S27"
+    ],
+    "quizId": "leadership-s09-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s09-1",
+        "conceptId": "leadership-concept-09",
+        "prompt": "Wat toets je op samenhang?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Belofte, bereik, levering en middelen."
+          },
+          {
+            "id": "b",
+            "text": "Alleen huisstijl."
+          },
+          {
+            "id": "c",
+            "text": "Alleen een missie op papier."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Belofte, bereik, levering en middelen. De andere opties (Alleen huisstijl. / Alleen een missie op papier.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s09-2",
+        "conceptId": "leadership-concept-09",
+        "prompt": "Onbeperkt maatwerk bij weinig tijd vraagt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Stil controles overslaan."
+          },
+          {
+            "id": "b",
+            "text": "Een expliciete grens of andere inrichting."
+          },
+          {
+            "id": "c",
+            "text": "Dubbel tellen van uren."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Een expliciete grens of andere inrichting. De andere opties (Dubbel tellen van uren. / Stil controles overslaan.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s09-3",
+        "conceptId": "leadership-concept-09",
+        "prompt": "Een samenhangend plan is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Automatisch winstgevend."
+          },
+          {
+            "id": "b",
+            "text": "Vrijgesteld van onderzoek."
+          },
+          {
+            "id": "c",
+            "text": "Nog geen bewezen klantvraag."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Nog geen bewezen klantvraag. De andere opties (Automatisch winstgevend. / Vrijgesteld van onderzoek.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een strategie op samenhang toetsen",
+    "review": [
+      [
+        "Wat toets je op samenhang?",
+        [
+          "Belofte, bereik, levering en middelen.",
+          "Alleen huisstijl.",
+          "Alleen een missie op papier."
+        ],
+        "a",
+        "A: Belofte, bereik, levering en middelen. De andere opties (Alleen huisstijl. / Alleen een missie op papier.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Onbeperkt maatwerk bij weinig tijd vraagt?",
+        [
+          "Stil controles overslaan.",
+          "Een expliciete grens of andere inrichting.",
+          "Dubbel tellen van uren."
+        ],
+        "b",
+        "B: Een expliciete grens of andere inrichting. De andere opties (Dubbel tellen van uren. / Stil controles overslaan.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s10",
+    "moduleId": "leadership-w29",
+    "title": "Een rol op resultaat beschrijven",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s10.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een rol op resultaat beschrijven",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-10"
+    ],
+    "prerequisiteIds": [
+      "leadership-s09"
+    ],
+    "sourceIds": [
+      "S23"
+    ],
+    "quizId": "leadership-s10-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s10-1",
+        "conceptId": "leadership-concept-10",
+        "prompt": "Welke rolomschrijving is concreter?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Doe alles wat nodig is."
+          },
+          {
+            "id": "b",
+            "text": "Lever een probleemoverzicht met bronnen en onbekenden."
+          },
+          {
+            "id": "c",
+            "text": "Regel groei."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Lever een probleemoverzicht met bronnen en onbekenden. De andere opties (Regel groei. / Doe alles wat nodig is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s10-2",
+        "conceptId": "leadership-concept-10",
+        "prompt": "Kan één persoon meerdere rollen dragen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nee, altijd een team nodig."
+          },
+          {
+            "id": "b",
+            "text": "Alleen zonder controle."
+          },
+          {
+            "id": "c",
+            "text": "Ja, met expliciete grenzen en review."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Ja, met expliciete grenzen en review. De andere opties (Nee, altijd een team nodig. / Alleen zonder controle.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s10-3",
+        "conceptId": "leadership-concept-10",
+        "prompt": "Wat hoort naast resultaat?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bevoegdheid en uitgesloten acties."
+          },
+          {
+            "id": "b",
+            "text": "Alleen functietitel."
+          },
+          {
+            "id": "c",
+            "text": "Alleen status in een organigram."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Bevoegdheid en uitgesloten acties. De andere opties (Alleen functietitel. / Alleen status in een organigram.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een rol op resultaat beschrijven",
+    "review": [
+      [
+        "Welke rolomschrijving is concreter?",
+        [
+          "Doe alles wat nodig is.",
+          "Lever een probleemoverzicht met bronnen en onbekenden.",
+          "Regel groei."
+        ],
+        "b",
+        "B: Lever een probleemoverzicht met bronnen en onbekenden. De andere opties (Regel groei. / Doe alles wat nodig is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Kan één persoon meerdere rollen dragen?",
+        [
+          "Nee, altijd een team nodig.",
+          "Alleen zonder controle.",
+          "Ja, met expliciete grenzen en review."
+        ],
+        "c",
+        "C: Ja, met expliciete grenzen en review. De andere opties (Nee, altijd een team nodig. / Alleen zonder controle.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s11",
+    "moduleId": "leadership-w29",
+    "title": "Beslisrechten verduidelijken",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s11.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Beslisrechten verduidelijken",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-11"
+    ],
+    "prerequisiteIds": [
+      "leadership-s10"
+    ],
+    "sourceIds": [
+      "S23"
+    ],
+    "quizId": "leadership-s11-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s11-1",
+        "conceptId": "leadership-concept-11",
+        "prompt": "Conceptrecht geeft ook?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alle betaalbevoegdheid."
+          },
+          {
+            "id": "b",
+            "text": "Onbeperkte accounttoegang."
+          },
+          {
+            "id": "c",
+            "text": "Geen automatisch recht op externe beloften."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Geen automatisch recht op externe beloften. De andere opties (Alle betaalbevoegdheid. / Onbeperkte accounttoegang.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s11-2",
+        "conceptId": "leadership-concept-11",
+        "prompt": "Een onbereikbare beslisser vraagt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een expliciete escalatie of stopregel."
+          },
+          {
+            "id": "b",
+            "text": "Stil extra bevoegdheid nemen."
+          },
+          {
+            "id": "c",
+            "text": "Een status groen maken."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Een expliciete escalatie of stopregel. De andere opties (Stil extra bevoegdheid nemen. / Een status groen maken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s11-3",
+        "conceptId": "leadership-concept-11",
+        "prompt": "De app wijst iemand werkelijk aan?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen bij een hoge zelfscore."
+          },
+          {
+            "id": "b",
+            "text": "Nee, het werkblad is een lokale oefening."
+          },
+          {
+            "id": "c",
+            "text": "Ja, na iedere save."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Nee, het werkblad is een lokale oefening. De andere opties (Ja, na iedere save. / Alleen bij een hoge zelfscore.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Beslisrechten verduidelijken",
+    "review": [
+      [
+        "Conceptrecht geeft ook?",
+        [
+          "Alle betaalbevoegdheid.",
+          "Onbeperkte accounttoegang.",
+          "Geen automatisch recht op externe beloften."
+        ],
+        "c",
+        "C: Geen automatisch recht op externe beloften. De andere opties (Alle betaalbevoegdheid. / Onbeperkte accounttoegang.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Een onbereikbare beslisser vraagt?",
+        [
+          "Een expliciete escalatie of stopregel.",
+          "Stil extra bevoegdheid nemen.",
+          "Een status groen maken."
+        ],
+        "a",
+        "A: Een expliciete escalatie of stopregel. De andere opties (Stil extra bevoegdheid nemen. / Een status groen maken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s12",
+    "moduleId": "leadership-w29",
+    "title": "Afhankelijkheden zichtbaar maken",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s12.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Afhankelijkheden zichtbaar maken",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-12"
+    ],
+    "prerequisiteIds": [
+      "leadership-s11"
+    ],
+    "sourceIds": [
+      "S23"
+    ],
+    "quizId": "leadership-s12-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s12-1",
+        "conceptId": "leadership-concept-12",
+        "prompt": "Wat hoort bij een overdracht?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Benodigde invoer, resultaat en open vragen."
+          },
+          {
+            "id": "b",
+            "text": "Alleen het woord klaar."
+          },
+          {
+            "id": "c",
+            "text": "Alleen een deadline."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Benodigde invoer, resultaat en open vragen. De andere opties (Alleen het woord klaar. / Alleen een deadline.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s12-2",
+        "conceptId": "leadership-concept-12",
+        "prompt": "Wat kan wachten veroorzaken?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Altijd een te langzaam model."
+          },
+          {
+            "id": "b",
+            "text": "Een ontbrekend besluit of bron."
+          },
+          {
+            "id": "c",
+            "text": "Alleen gebrek aan motivatie."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Een ontbrekend besluit of bron. De andere opties (Alleen gebrek aan motivatie. / Altijd een te langzaam model.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s12-3",
+        "conceptId": "leadership-concept-12",
+        "prompt": "Een solo-overdracht kan zijn?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een verzonnen teamvergadering."
+          },
+          {
+            "id": "b",
+            "text": "Een automatische klantmail."
+          },
+          {
+            "id": "c",
+            "text": "Een notitie voor het volgende eigen werkmoment."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Een notitie voor het volgende eigen werkmoment. De andere opties (Een verzonnen teamvergadering. / Een automatische klantmail.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Afhankelijkheden zichtbaar maken",
+    "review": [
+      [
+        "Wat hoort bij een overdracht?",
+        [
+          "Benodigde invoer, resultaat en open vragen.",
+          "Alleen het woord klaar.",
+          "Alleen een deadline."
+        ],
+        "a",
+        "A: Benodigde invoer, resultaat en open vragen. De andere opties (Alleen het woord klaar. / Alleen een deadline.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Wat kan wachten veroorzaken?",
+        [
+          "Altijd een te langzaam model.",
+          "Een ontbrekend besluit of bron.",
+          "Alleen gebrek aan motivatie."
+        ],
+        "b",
+        "B: Een ontbrekend besluit of bron. De andere opties (Alleen gebrek aan motivatie. / Altijd een te langzaam model.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s13",
+    "moduleId": "leadership-w30",
+    "title": "Concreet gedrag bespreken",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s13.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Concreet gedrag bespreken",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-13"
+    ],
+    "prerequisiteIds": [
+      "leadership-s12"
+    ],
+    "sourceIds": [
+      "S26"
+    ],
+    "quizId": "leadership-s13-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s13-1",
+        "conceptId": "leadership-concept-13",
+        "prompt": "Welke opening is concreter?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Je doet altijd alles fout."
+          },
+          {
+            "id": "b",
+            "text": "Bij het concept van maandag ontbrak de bron; ik moest opnieuw zoeken."
+          },
+          {
+            "id": "c",
+            "text": "Je bent lui."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Bij het concept van maandag ontbrak de bron; ik moest opnieuw zoeken. De andere opties (Je bent lui. / Je doet altijd alles fout.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s13-2",
+        "conceptId": "leadership-concept-13",
+        "prompt": "Wat is nog onbekend?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dat de bron ontbrak in de fictieve case."
+          },
+          {
+            "id": "b",
+            "text": "Dat herstelwerk werd beschreven."
+          },
+          {
+            "id": "c",
+            "text": "Sams bedoeling en omstandigheden."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Sams bedoeling en omstandigheden. De andere opties (Dat de bron ontbrak in de fictieve case. / Dat herstelwerk werd beschreven.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s13-3",
+        "conceptId": "leadership-concept-13",
+        "prompt": "Wat houdt gesprek open?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Naar context vragen en luisteren."
+          },
+          {
+            "id": "b",
+            "text": "Intentie als feit invullen."
+          },
+          {
+            "id": "c",
+            "text": "Een algemene karakterdiagnose."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Naar context vragen en luisteren. De andere opties (Intentie als feit invullen. / Een algemene karakterdiagnose.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Concreet gedrag bespreken",
+    "review": [
+      [
+        "Welke opening is concreter?",
+        [
+          "Je doet altijd alles fout.",
+          "Bij het concept van maandag ontbrak de bron; ik moest opnieuw zoeken.",
+          "Je bent lui."
+        ],
+        "b",
+        "B: Bij het concept van maandag ontbrak de bron; ik moest opnieuw zoeken. De andere opties (Je bent lui. / Je doet altijd alles fout.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Wat is nog onbekend?",
+        [
+          "Dat de bron ontbrak in de fictieve case.",
+          "Dat herstelwerk werd beschreven.",
+          "Sams bedoeling en omstandigheden."
+        ],
+        "c",
+        "C: Sams bedoeling en omstandigheden. De andere opties (Dat de bron ontbrak in de fictieve case. / Dat herstelwerk werd beschreven.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s14",
+    "moduleId": "leadership-w30",
+    "title": "Een moeilijk gesprek voorbereiden",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s14.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een moeilijk gesprek voorbereiden",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-14"
+    ],
+    "prerequisiteIds": [
+      "leadership-s13"
+    ],
+    "sourceIds": [
+      "S26"
+    ],
+    "quizId": "leadership-s14-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s14-1",
+        "conceptId": "leadership-concept-14",
+        "prompt": "Wat bereid je voor?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een gedwongen bekentenis."
+          },
+          {
+            "id": "b",
+            "text": "Een sanctie buiten je bevoegdheid."
+          },
+          {
+            "id": "c",
+            "text": "Concrete observatie, doel en open vraag."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Concrete observatie, doel en open vraag. De andere opties (Een gedwongen bekentenis. / Een sanctie buiten je bevoegdheid.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s14-2",
+        "conceptId": "leadership-concept-14",
+        "prompt": "Bij onzekere feiten kan passen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Eerst rustig context onderzoeken."
+          },
+          {
+            "id": "b",
+            "text": "Zekerheid veinzen."
+          },
+          {
+            "id": "c",
+            "text": "Publiek beschuldigen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Eerst rustig context onderzoeken. De andere opties (Zekerheid veinzen. / Publiek beschuldigen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s14-3",
+        "conceptId": "leadership-concept-14",
+        "prompt": "Welke uitkomst is niet gegarandeerd?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dat jij jouw vraag kunt opschrijven."
+          },
+          {
+            "id": "b",
+            "text": "Dat de ander jouw uitleg deelt."
+          },
+          {
+            "id": "c",
+            "text": "Dat er een gesprek gepland kan worden."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Dat de ander jouw uitleg deelt. De andere opties (Dat er een gesprek gepland kan worden. / Dat jij jouw vraag kunt opschrijven.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een moeilijk gesprek voorbereiden",
+    "review": [
+      [
+        "Wat bereid je voor?",
+        [
+          "Een gedwongen bekentenis.",
+          "Een sanctie buiten je bevoegdheid.",
+          "Concrete observatie, doel en open vraag."
+        ],
+        "c",
+        "C: Concrete observatie, doel en open vraag. De andere opties (Een gedwongen bekentenis. / Een sanctie buiten je bevoegdheid.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Bij onzekere feiten kan passen?",
+        [
+          "Eerst rustig context onderzoeken.",
+          "Zekerheid veinzen.",
+          "Publiek beschuldigen."
+        ],
+        "a",
+        "A: Eerst rustig context onderzoeken. De andere opties (Zekerheid veinzen. / Publiek beschuldigen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s15",
+    "moduleId": "leadership-w30",
+    "title": "Feedback in een actie omzetten",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s15.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Feedback in een actie omzetten",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-15"
+    ],
+    "prerequisiteIds": [
+      "leadership-s14"
+    ],
+    "sourceIds": [
+      "S26"
+    ],
+    "quizId": "leadership-s15-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s15-1",
+        "conceptId": "leadership-concept-15",
+        "prompt": "Welke vervolgstap is toetsbaar?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Volgend concept bevat bron en open vragen; daarna review."
+          },
+          {
+            "id": "b",
+            "text": "Wees voortaan perfect."
+          },
+          {
+            "id": "c",
+            "text": "Werk onbeperkt extra uren."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Volgend concept bevat bron en open vragen; daarna review. De andere opties (Wees voortaan perfect. / Werk onbeperkt extra uren.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s15-2",
+        "conceptId": "leadership-concept-15",
+        "prompt": "Een afspraak vraagt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Geen controlepunt."
+          },
+          {
+            "id": "b",
+            "text": "Haalbaarheid en duidelijk eigenaarschap."
+          },
+          {
+            "id": "c",
+            "text": "Alleen een dominante formulering."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Haalbaarheid en duidelijk eigenaarschap. De andere opties (Alleen een dominante formulering. / Geen controlepunt.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s15-3",
+        "conceptId": "leadership-concept-15",
+        "prompt": "Bij opnieuw ontbrekende bron past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Automatisch motivatie veroordelen."
+          },
+          {
+            "id": "b",
+            "text": "De fout verbergen."
+          },
+          {
+            "id": "c",
+            "text": "Oorzaak en uitvoerbaarheid onderzoeken."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Oorzaak en uitvoerbaarheid onderzoeken. De andere opties (Automatisch motivatie veroordelen. / De fout verbergen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Feedback in een actie omzetten",
+    "review": [
+      [
+        "Welke vervolgstap is toetsbaar?",
+        [
+          "Volgend concept bevat bron en open vragen; daarna review.",
+          "Wees voortaan perfect.",
+          "Werk onbeperkt extra uren."
+        ],
+        "a",
+        "A: Volgend concept bevat bron en open vragen; daarna review. De andere opties (Wees voortaan perfect. / Werk onbeperkt extra uren.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Een afspraak vraagt?",
+        [
+          "Geen controlepunt.",
+          "Haalbaarheid en duidelijk eigenaarschap.",
+          "Alleen een dominante formulering."
+        ],
+        "b",
+        "B: Haalbaarheid en duidelijk eigenaarschap. De andere opties (Alleen een dominante formulering. / Geen controlepunt.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s16",
+    "moduleId": "leadership-w31",
+    "title": "Standpunten van belangen onderscheiden",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s16.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Standpunten van belangen onderscheiden",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-16"
+    ],
+    "prerequisiteIds": [
+      "leadership-s15"
+    ],
+    "sourceIds": [
+      "S14"
+    ],
+    "quizId": "leadership-s16-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s16-1",
+        "conceptId": "leadership-concept-16",
+        "prompt": "Wat is een standpunt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Iedere verborgen zorg kennen."
+          },
+          {
+            "id": "b",
+            "text": "Dagelijks overleg willen."
+          },
+          {
+            "id": "c",
+            "text": "Een nog onbekende behoefte als bewezen feit."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Dagelijks overleg willen. De andere opties (Een nog onbekende behoefte als bewezen feit. / Iedere verborgen zorg kennen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s16-2",
+        "conceptId": "leadership-concept-16",
+        "prompt": "Hoe onderzoek je het belang?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Motieven verzinnen."
+          },
+          {
+            "id": "b",
+            "text": "Direct een ultimatum stellen."
+          },
+          {
+            "id": "c",
+            "text": "Vragen welk probleem de vorm oplost."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Vragen welk probleem de vorm oplost. De andere opties (Motieven verzinnen. / Direct een ultimatum stellen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s16-3",
+        "conceptId": "leadership-concept-16",
+        "prompt": "Een mogelijke zorg is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een hypothese totdat die is onderzocht."
+          },
+          {
+            "id": "b",
+            "text": "Altijd leverzekerheid."
+          },
+          {
+            "id": "c",
+            "text": "Automatisch een zwakte om uit te buiten."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Een hypothese totdat die is onderzocht. De andere opties (Altijd leverzekerheid. / Automatisch een zwakte om uit te buiten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Standpunten van belangen onderscheiden",
+    "review": [
+      [
+        "Wat is een standpunt?",
+        [
+          "Iedere verborgen zorg kennen.",
+          "Dagelijks overleg willen.",
+          "Een nog onbekende behoefte als bewezen feit."
+        ],
+        "b",
+        "B: Dagelijks overleg willen. De andere opties (Een nog onbekende behoefte als bewezen feit. / Iedere verborgen zorg kennen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Hoe onderzoek je het belang?",
+        [
+          "Motieven verzinnen.",
+          "Direct een ultimatum stellen.",
+          "Vragen welk probleem de vorm oplost."
+        ],
+        "c",
+        "C: Vragen welk probleem de vorm oplost. De andere opties (Motieven verzinnen. / Direct een ultimatum stellen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s17",
+    "moduleId": "leadership-w31",
+    "title": "Een alternatief en grens bepalen",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s17.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een alternatief en grens bepalen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-17"
+    ],
+    "prerequisiteIds": [
+      "leadership-s16"
+    ],
+    "sourceIds": [
+      "S14"
+    ],
+    "quizId": "leadership-s17-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s17-1",
+        "conceptId": "leadership-concept-17",
+        "prompt": "Wat is een alternatief zonder akkoord?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een verzonnen bod."
+          },
+          {
+            "id": "b",
+            "text": "Een zekere overwinning."
+          },
+          {
+            "id": "c",
+            "text": "Een werkelijk beschikbare andere route."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Een werkelijk beschikbare andere route. De andere opties (Een verzonnen bod. / Een zekere overwinning.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s17-2",
+        "conceptId": "leadership-concept-17",
+        "prompt": "Wat helpt een grens onderbouwen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Kosten, haalbaarheid en bestaande afspraken."
+          },
+          {
+            "id": "b",
+            "text": "Alleen bluf."
+          },
+          {
+            "id": "c",
+            "text": "De ander geen keuze laten."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Kosten, haalbaarheid en bestaande afspraken. De andere opties (Alleen bluf. / De ander geen keuze laten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s17-3",
+        "conceptId": "leadership-concept-17",
+        "prompt": "Een afwijzing betekent?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dat een akkoord al bestaat."
+          },
+          {
+            "id": "b",
+            "text": "Niet automatisch dat manipulatie nodig is."
+          },
+          {
+            "id": "c",
+            "text": "Altijd verder druk zetten."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Niet automatisch dat manipulatie nodig is. De andere opties (Altijd verder druk zetten. / Dat een akkoord al bestaat.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een alternatief en grens bepalen",
+    "review": [
+      [
+        "Wat is een alternatief zonder akkoord?",
+        [
+          "Een verzonnen bod.",
+          "Een zekere overwinning.",
+          "Een werkelijk beschikbare andere route."
+        ],
+        "c",
+        "C: Een werkelijk beschikbare andere route. De andere opties (Een verzonnen bod. / Een zekere overwinning.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Wat helpt een grens onderbouwen?",
+        [
+          "Kosten, haalbaarheid en bestaande afspraken.",
+          "Alleen bluf.",
+          "De ander geen keuze laten."
+        ],
+        "a",
+        "A: Kosten, haalbaarheid en bestaande afspraken. De andere opties (Alleen bluf. / De ander geen keuze laten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s18",
+    "moduleId": "leadership-w31",
+    "title": "Een wederzijds werkbare afspraak zoeken",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s18.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een wederzijds werkbare afspraak zoeken",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-18"
+    ],
+    "prerequisiteIds": [
+      "leadership-s17"
+    ],
+    "sourceIds": [
+      "S14"
+    ],
+    "quizId": "leadership-s18-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s18-1",
+        "conceptId": "leadership-concept-18",
+        "prompt": "Wanneer kan een update werken?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Als zij de onderzochte zorg binnen haalbare grenzen afdekt."
+          },
+          {
+            "id": "b",
+            "text": "Altijd zonder overleg."
+          },
+          {
+            "id": "c",
+            "text": "Alleen om contact te vermijden."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Als zij de onderzochte zorg binnen haalbare grenzen afdekt. De andere opties (Altijd zonder overleg. / Alleen om contact te vermijden.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s18-2",
+        "conceptId": "leadership-concept-18",
+        "prompt": "Wat hoort bij een proefafspraak?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Automatische instemming."
+          },
+          {
+            "id": "b",
+            "text": "Reviewmoment en escalatie."
+          },
+          {
+            "id": "c",
+            "text": "Een onbeperkte onduidelijke belofte."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Reviewmoment en escalatie. De andere opties (Een onbeperkte onduidelijke belofte. / Automatische instemming.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s18-3",
+        "conceptId": "leadership-concept-18",
+        "prompt": "Geen akkoord kan?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nooit toegestaan zijn."
+          },
+          {
+            "id": "b",
+            "text": "Bewijs van persoonlijk falen zijn."
+          },
+          {
+            "id": "c",
+            "text": "Een verdedigbare uitkomst zijn."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Een verdedigbare uitkomst zijn. De andere opties (Nooit toegestaan zijn. / Bewijs van persoonlijk falen zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een wederzijds werkbare afspraak zoeken",
+    "review": [
+      [
+        "Wanneer kan een update werken?",
+        [
+          "Als zij de onderzochte zorg binnen haalbare grenzen afdekt.",
+          "Altijd zonder overleg.",
+          "Alleen om contact te vermijden."
+        ],
+        "a",
+        "A: Als zij de onderzochte zorg binnen haalbare grenzen afdekt. De andere opties (Altijd zonder overleg. / Alleen om contact te vermijden.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Wat hoort bij een proefafspraak?",
+        [
+          "Automatische instemming.",
+          "Reviewmoment en escalatie.",
+          "Een onbeperkte onduidelijke belofte."
+        ],
+        "b",
+        "B: Reviewmoment en escalatie. De andere opties (Een onbeperkte onduidelijke belofte. / Automatische instemming.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s19",
+    "moduleId": "leadership-w32",
+    "title": "Een mislukking vooraf verkennen",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s19.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een mislukking vooraf verkennen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-19"
+    ],
+    "prerequisiteIds": [
+      "leadership-s18"
+    ],
+    "sourceIds": [
+      "S28"
+    ],
+    "quizId": "leadership-s19-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s19-1",
+        "conceptId": "leadership-concept-19",
+        "prompt": "Een denkbeeldige mislukking is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een reden om ieder plan te verbieden."
+          },
+          {
+            "id": "b",
+            "text": "Een onderzoekshypothese, geen voorspeld feit."
+          },
+          {
+            "id": "c",
+            "text": "Een gegarandeerde uitkomst."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Een onderzoekshypothese, geen voorspeld feit. De andere opties (Een gegarandeerde uitkomst. / Een reden om ieder plan te verbieden.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s19-2",
+        "conceptId": "leadership-concept-19",
+        "prompt": "Een concrete mogelijke oorzaak is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alles gaat misschien fout."
+          },
+          {
+            "id": "b",
+            "text": "Een willekeurig risicogetal."
+          },
+          {
+            "id": "c",
+            "text": "Deelnemertoegang ontbreekt."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Deelnemertoegang ontbreekt. De andere opties (Alles gaat misschien fout. / Een willekeurig risicogetal.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s19-3",
+        "conceptId": "leadership-concept-19",
+        "prompt": "Voor solo-werk kan helpen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Apart de kritische reviewerrol aannemen."
+          },
+          {
+            "id": "b",
+            "text": "Een echt team verzinnen."
+          },
+          {
+            "id": "c",
+            "text": "Kritiek altijd onderdrukken."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Apart de kritische reviewerrol aannemen. De andere opties (Een echt team verzinnen. / Kritiek altijd onderdrukken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een mislukking vooraf verkennen",
+    "review": [
+      [
+        "Een denkbeeldige mislukking is?",
+        [
+          "Een reden om ieder plan te verbieden.",
+          "Een onderzoekshypothese, geen voorspeld feit.",
+          "Een gegarandeerde uitkomst."
+        ],
+        "b",
+        "B: Een onderzoekshypothese, geen voorspeld feit. De andere opties (Een gegarandeerde uitkomst. / Een reden om ieder plan te verbieden.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Een concrete mogelijke oorzaak is?",
+        [
+          "Alles gaat misschien fout.",
+          "Een willekeurig risicogetal.",
+          "Deelnemertoegang ontbreekt."
+        ],
+        "c",
+        "C: Deelnemertoegang ontbreekt. De andere opties (Alles gaat misschien fout. / Een willekeurig risicogetal.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s20",
+    "moduleId": "leadership-w32",
+    "title": "Waarschuwingssignalen kiezen",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s20.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Waarschuwingssignalen kiezen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-20"
+    ],
+    "prerequisiteIds": [
+      "leadership-s19"
+    ],
+    "sourceIds": [
+      "S28"
+    ],
+    "quizId": "leadership-s20-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s20-1",
+        "conceptId": "leadership-concept-20",
+        "prompt": "Welk signaal kan vroeg zijn?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen de eindmislukking achteraf."
+          },
+          {
+            "id": "b",
+            "text": "Een precies maar ongefundeerd percentage."
+          },
+          {
+            "id": "c",
+            "text": "Nog geen toegang binnen het afgesproken eerste venster."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Nog geen toegang binnen het afgesproken eerste venster. De andere opties (Alleen de eindmislukking achteraf. / Een precies maar ongefundeerd percentage.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s20-2",
+        "conceptId": "leadership-concept-20",
+        "prompt": "Een signaal bewijst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Niet automatisch de oorzaak."
+          },
+          {
+            "id": "b",
+            "text": "Altijd de volledige verklaring."
+          },
+          {
+            "id": "c",
+            "text": "Dat maatregelen overbodig zijn."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Niet automatisch de oorzaak. De andere opties (Altijd de volledige verklaring. / Dat maatregelen overbodig zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s20-3",
+        "conceptId": "leadership-concept-20",
+        "prompt": "Wat maakt monitoring concreet?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een onbeperkte takenlijst."
+          },
+          {
+            "id": "b",
+            "text": "Bron, moment en heroverwegingsregel."
+          },
+          {
+            "id": "c",
+            "text": "Alleen een rood icoon."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Bron, moment en heroverwegingsregel. De andere opties (Alleen een rood icoon. / Een onbeperkte takenlijst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Waarschuwingssignalen kiezen",
+    "review": [
+      [
+        "Welk signaal kan vroeg zijn?",
+        [
+          "Alleen de eindmislukking achteraf.",
+          "Een precies maar ongefundeerd percentage.",
+          "Nog geen toegang binnen het afgesproken eerste venster."
+        ],
+        "c",
+        "C: Nog geen toegang binnen het afgesproken eerste venster. De andere opties (Alleen de eindmislukking achteraf. / Een precies maar ongefundeerd percentage.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Een signaal bewijst?",
+        [
+          "Niet automatisch de oorzaak.",
+          "Altijd de volledige verklaring.",
+          "Dat maatregelen overbodig zijn."
+        ],
+        "a",
+        "A: Niet automatisch de oorzaak. De andere opties (Altijd de volledige verklaring. / Dat maatregelen overbodig zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s21",
+    "moduleId": "leadership-w32",
+    "title": "Een reactie en eigenaar toewijzen",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s21.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een reactie en eigenaar toewijzen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-21"
+    ],
+    "prerequisiteIds": [
+      "leadership-s20"
+    ],
+    "sourceIds": [
+      "S28"
+    ],
+    "quizId": "leadership-s21-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s21-1",
+        "conceptId": "leadership-concept-21",
+        "prompt": "Wat hoort bij een maatregel?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Eigenaar, grens en heroverweging."
+          },
+          {
+            "id": "b",
+            "text": "Alleen “opletten”."
+          },
+          {
+            "id": "c",
+            "text": "Een automatische externe opdracht."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Eigenaar, grens en heroverweging. De andere opties (Alleen “opletten”. / Een automatische externe opdracht.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s21-2",
+        "conceptId": "leadership-concept-21",
+        "prompt": "Pauzeren kan?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alle risico’s definitief oplossen."
+          },
+          {
+            "id": "b",
+            "text": "Een passende reactie op capaciteitsdruk zijn."
+          },
+          {
+            "id": "c",
+            "text": "Nooit verstandig zijn."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Een passende reactie op capaciteitsdruk zijn. De andere opties (Nooit verstandig zijn. / Alle risico’s definitief oplossen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s21-3",
+        "conceptId": "leadership-concept-21",
+        "prompt": "Een genoemde eigenaar bewijst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een getekend contract."
+          },
+          {
+            "id": "b",
+            "text": "Dat monitoring al plaatsvond."
+          },
+          {
+            "id": "c",
+            "text": "Geen echte aanvaarding van de rol."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Geen echte aanvaarding van de rol. De andere opties (Een getekend contract. / Dat monitoring al plaatsvond.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een reactie en eigenaar toewijzen",
+    "review": [
+      [
+        "Wat hoort bij een maatregel?",
+        [
+          "Eigenaar, grens en heroverweging.",
+          "Alleen “opletten”.",
+          "Een automatische externe opdracht."
+        ],
+        "a",
+        "A: Eigenaar, grens en heroverweging. De andere opties (Alleen “opletten”. / Een automatische externe opdracht.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Pauzeren kan?",
+        [
+          "Alle risico’s definitief oplossen.",
+          "Een passende reactie op capaciteitsdruk zijn.",
+          "Nooit verstandig zijn."
+        ],
+        "b",
+        "B: Een passende reactie op capaciteitsdruk zijn. De andere opties (Nooit verstandig zijn. / Alle risico’s definitief oplossen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s22",
+    "moduleId": "leadership-w33",
+    "title": "Gedrag en prikkels verbinden",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s22.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Gedrag en prikkels verbinden",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-22"
+    ],
+    "prerequisiteIds": [
+      "leadership-s21"
+    ],
+    "sourceIds": [
+      "S23"
+    ],
+    "quizId": "leadership-s22-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s22-1",
+        "conceptId": "leadership-concept-22",
+        "prompt": "Alleen aantallen belonen kan?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Review overbodig maken."
+          },
+          {
+            "id": "b",
+            "text": "Moeilijke gevallen onzichtbaar maken."
+          },
+          {
+            "id": "c",
+            "text": "Altijd kwaliteit verbeteren."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Moeilijke gevallen onzichtbaar maken. De andere opties (Altijd kwaliteit verbeteren. / Review overbodig maken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s22-2",
+        "conceptId": "leadership-concept-22",
+        "prompt": "Wat helpt als tegengewicht?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen meer volume eisen."
+          },
+          {
+            "id": "b",
+            "text": "Fouten verbergen."
+          },
+          {
+            "id": "c",
+            "text": "Kwaliteit, herstel en selectie apart bespreken."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Kwaliteit, herstel en selectie apart bespreken. De andere opties (Alleen meer volume eisen. / Fouten verbergen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s22-3",
+        "conceptId": "leadership-concept-22",
+        "prompt": "Dit geldt voor solo-werk?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ook daar kunnen prikkels aandacht sturen."
+          },
+          {
+            "id": "b",
+            "text": "Nooit."
+          },
+          {
+            "id": "c",
+            "text": "Alleen bij grote teams."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Ook daar kunnen prikkels aandacht sturen. De andere opties (Nooit. / Alleen bij grote teams.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Gedrag en prikkels verbinden",
+    "review": [
+      [
+        "Alleen aantallen belonen kan?",
+        [
+          "Review overbodig maken.",
+          "Moeilijke gevallen onzichtbaar maken.",
+          "Altijd kwaliteit verbeteren."
+        ],
+        "b",
+        "B: Moeilijke gevallen onzichtbaar maken. De andere opties (Altijd kwaliteit verbeteren. / Review overbodig maken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Wat helpt als tegengewicht?",
+        [
+          "Alleen meer volume eisen.",
+          "Fouten verbergen.",
+          "Kwaliteit, herstel en selectie apart bespreken."
+        ],
+        "c",
+        "C: Kwaliteit, herstel en selectie apart bespreken. De andere opties (Alleen meer volume eisen. / Fouten verbergen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s23",
+    "moduleId": "leadership-w33",
+    "title": "Een vergaderritme beoordelen",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s23.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een vergaderritme beoordelen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-23"
+    ],
+    "prerequisiteIds": [
+      "leadership-s22"
+    ],
+    "sourceIds": [
+      "S23"
+    ],
+    "quizId": "leadership-s23-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s23-1",
+        "conceptId": "leadership-concept-23",
+        "prompt": "Wat rechtvaardigt een overlegmoment?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen gewoonte."
+          },
+          {
+            "id": "b",
+            "text": "Een drukke agenda als doel."
+          },
+          {
+            "id": "c",
+            "text": "Een concrete informatie- of beslisbehoefte."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Een concrete informatie- of beslisbehoefte. De andere opties (Alleen gewoonte. / Een drukke agenda als doel.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s23-2",
+        "conceptId": "leadership-concept-23",
+        "prompt": "Een solo-alternatief kan zijn?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een korte eigen reviewnotitie."
+          },
+          {
+            "id": "b",
+            "text": "Een verzonnen team verplichten."
+          },
+          {
+            "id": "c",
+            "text": "Geen besluiten ooit bekijken."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Een korte eigen reviewnotitie. De andere opties (Een verzonnen team verplichten. / Geen besluiten ooit bekijken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s23-3",
+        "conceptId": "leadership-concept-23",
+        "prompt": "Wat bepaalt het ritme mee?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen de titel van de eigenaar."
+          },
+          {
+            "id": "b",
+            "text": "Veranderingssnelheid en benodigde reactie."
+          },
+          {
+            "id": "c",
+            "text": "Altijd dagelijks contact."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Veranderingssnelheid en benodigde reactie. De andere opties (Altijd dagelijks contact. / Alleen de titel van de eigenaar.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een vergaderritme beoordelen",
+    "review": [
+      [
+        "Wat rechtvaardigt een overlegmoment?",
+        [
+          "Alleen gewoonte.",
+          "Een drukke agenda als doel.",
+          "Een concrete informatie- of beslisbehoefte."
+        ],
+        "c",
+        "C: Een concrete informatie- of beslisbehoefte. De andere opties (Alleen gewoonte. / Een drukke agenda als doel.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Een solo-alternatief kan zijn?",
+        [
+          "Een korte eigen reviewnotitie.",
+          "Een verzonnen team verplichten.",
+          "Geen besluiten ooit bekijken."
+        ],
+        "a",
+        "A: Een korte eigen reviewnotitie. De andere opties (Een verzonnen team verplichten. / Geen besluiten ooit bekijken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "leadership-s24",
+    "moduleId": "leadership-w33",
+    "title": "Een besluit achteraf eerlijk evalueren",
+    "status": "published",
+    "contentPath": "curriculum/leadership-s24.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een besluit achteraf eerlijk evalueren",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "leadership-concept-24"
+    ],
+    "prerequisiteIds": [
+      "leadership-s23"
+    ],
+    "sourceIds": [
+      "S23"
+    ],
+    "quizId": "leadership-s24-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "leadership-s24-1",
+        "conceptId": "leadership-concept-24",
+        "prompt": "Wat lees je eerst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De oorspronkelijke afweging."
+          },
+          {
+            "id": "b",
+            "text": "Een achteraf gunstig gemaakt verhaal."
+          },
+          {
+            "id": "c",
+            "text": "Alleen de uitkomstscore."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: De oorspronkelijke afweging. De andere opties (Een achteraf gunstig gemaakt verhaal. / Alleen de uitkomstscore.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s24-2",
+        "conceptId": "leadership-concept-24",
+        "prompt": "Een slechte uitkomst bewijst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dat alle opties verkeerd waren."
+          },
+          {
+            "id": "b",
+            "text": "Niet op zichzelf een slecht besluitproces."
+          },
+          {
+            "id": "c",
+            "text": "Altijd onbekwaamheid."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Niet op zichzelf een slecht besluitproces. De andere opties (Altijd onbekwaamheid. / Dat alle opties verkeerd waren.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "leadership-s24-3",
+        "conceptId": "leadership-concept-24",
+        "prompt": "Wat doe je met nieuwe kennis?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Origineel stil herschrijven."
+          },
+          {
+            "id": "b",
+            "text": "Alle tegenbewijs vergeten."
+          },
+          {
+            "id": "c",
+            "text": "Aparte review en volgende keuze vastleggen."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Aparte review en volgende keuze vastleggen. De andere opties (Origineel stil herschrijven. / Alle tegenbewijs vergeten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een besluit achteraf eerlijk evalueren",
+    "review": [
+      [
+        "Wat lees je eerst?",
+        [
+          "De oorspronkelijke afweging.",
+          "Een achteraf gunstig gemaakt verhaal.",
+          "Alleen de uitkomstscore."
+        ],
+        "a",
+        "A: De oorspronkelijke afweging. De andere opties (Een achteraf gunstig gemaakt verhaal. / Alleen de uitkomstscore.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Een slechte uitkomst bewijst?",
+        [
+          "Dat alle opties verkeerd waren.",
+          "Niet op zichzelf een slecht besluitproces.",
+          "Altijd onbekwaamheid."
+        ],
+        "b",
+        "B: Niet op zichzelf een slecht besluitproces. De andere opties (Altijd onbekwaamheid. / Dat alle opties verkeerd waren.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  }
+]

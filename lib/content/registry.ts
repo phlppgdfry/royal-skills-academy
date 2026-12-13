@@ -1,3 +1,6 @@
+import leadershipLessons from "../../curriculum/leadership-data.json";
+import leadershipModules from "../../curriculum/leadership-modules.json";
+import leadershipExam from "../../curriculum/leadership-exam.json";
 import leverageLessons from "../../curriculum/leverage-data.json";
 import leverageModules from "../../curriculum/leverage-modules.json";
 import leverageExam from "../../curriculum/leverage-exam.json";
@@ -840,6 +843,114 @@ registry.sources.push(
       "Expliciete verzoekidentificatie en parameterbetekenis helpen herhaalde bedoelde acties zonder extra effect behandelen.",
     limitation:
       "Primaire conceptreferentie. Geen AWS-aanroep, SDK of integratie gebouwd. De droge proef toont vaste lokale redeneringen en bewijst geen productie-idempotentie.",
+  },
+);
+const leadershipAcademy = registry.academies.find(
+  (a) => a.id === "leadership",
+)!;
+leadershipAcademy.status = "published";
+leadershipAcademy.moduleIds = leadershipModules.map((m) => m.id);
+leadershipAcademy.sourceIds = ["S26", "S27", "S28", "S14", "S23"];
+registry.modules = [
+  ...registry.modules.filter((m) => m.academyId !== "leadership"),
+  ...leadershipModules.map((m) => ({
+    id: m.id,
+    academyId: m.academyId,
+    weekNumber: m.weekNumber,
+    title: m.title,
+    status: "published" as const,
+    outcomes: m.outcomes,
+    lessonIds: m.lessonIds,
+    missionId: m.missionId,
+    caseStudy: m.caseStudy,
+  })),
+];
+for (const l of leadershipLessons) {
+  registry.lessons.push({
+    id: l.id,
+    moduleId: l.moduleId,
+    title: l.title,
+    status: "published",
+    contentPath: l.contentPath,
+    durationMinutes: l.durationMinutes,
+    objectives: l.objectives,
+    concepts: l.concepts,
+    prerequisiteIds: l.prerequisiteIds,
+    sourceIds: l.sourceIds,
+    quizId: l.quizId,
+    scenarioId: l.scenarioId,
+  });
+  const conceptId = l.concepts[0];
+  const reviews = l.review.map(([prompt, options, answer, rationale], i) => ({
+    id: `${conceptId}-review-${i + 1}`,
+    conceptId,
+    prompt: prompt as string,
+    options: (options as string[]).map((text, j) => ({
+      id: String.fromCharCode(97 + j),
+      text,
+    })),
+    correctOptionId: answer as string,
+    rationale: rationale as string,
+    difficulty: 2,
+  }));
+  registry.questions.push(...l.questions, ...reviews);
+  registry.concepts.push({
+    id: conceptId,
+    title: l.conceptTitle,
+    lessonId: l.id,
+    sourceIds: l.sourceIds,
+    reviewQuestionIds: reviews.map((q) => q.id),
+  });
+  registry.quizzes.push({
+    id: l.quizId,
+    lessonId: l.id,
+    contentVersion: 1,
+    questionIds: l.questions.map((q) => q.id),
+  });
+}
+registry.missions.push(
+  ...leadershipModules.map((m) => ({
+    ...m.mission,
+    id: m.missionId,
+    moduleId: m.id,
+    status: "published" as const,
+    ventureRequired: true,
+  })),
+);
+const { questions: leadershipExamQuestions, ...leadershipExamEntry } =
+  leadershipExam;
+registry.exams.push({ ...leadershipExamEntry, status: "published" });
+registry.questions.push(...leadershipExamQuestions);
+registry.sources.push(
+  {
+    id: "S26",
+    title: "CCL — Situation–Behavior–Impact and inquiry about intent",
+    url: "https://www.ccl.org/articles/leading-effectively-articles/closing-the-gap-between-intent-vs-impact-sbii/",
+    checkedAt: "2026-12-13",
+    supportedClaim:
+      "Feedback kan situatie, observeerbaar gedrag en impact onderscheiden en intentie onderzoeken in plaats van invullen.",
+    limitation:
+      "Primaire aanbiederspagina. Alleen begripsreferentie; geen effectpercentages, externe cases of volledige methode gekopieerd. Eigen oefeningen, geen CCL-certificering.",
+  },
+  {
+    id: "S27",
+    title: "Harvard ISC — Making Strategic Trade-offs",
+    url: "https://www.isc.hbs.edu/strategy/creating-a-successful-strategy/Pages/making-strategic-trade-offs.aspx",
+    checkedAt: "2026-12-13",
+    supportedClaim:
+      "Strategie bevat keuzes tussen activiteiten die niet onbeperkt tegelijk verenigbaar zijn.",
+    limitation:
+      "Primaire conceptpagina. Eigen fictieve afwegingen, doelen- en besliswerkbladen; geen overgenomen bedrijfsvoorbeelden, volledige strategiemethode of effectgarantie.",
+  },
+  {
+    id: "S28",
+    title: "Gary Klein — Pre-mortem Method of Risk Assessment",
+    url: "https://www.gary-klein.com/premortem",
+    checkedAt: "2026-12-13",
+    supportedClaim:
+      "Een premortem onderzoekt mogelijke kwetsbaarheden vanuit een denkbeeldige mislukking van een voorstel.",
+    limitation:
+      "Primaire auteurspagina geopend. De vijf eigen risico’s, kwalitatieve kansvelden en signaal-/maatregelbladen zijn eigen onderwijskeuzes, geen nauwkeurige voorspelling of gevalideerde risicoscore.",
   },
 );
 export const publishedLessons = () =>

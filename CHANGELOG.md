@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.8.0 — MP08 Strategic Leadership — 13 december 2026
+
+- 24 originele lessen, 72 lesvragen, acht cases/missies en een kennis-/praktijkexamen met Kadezicht.
+- Besliswerkplaats met onveranderlijke snapshots, aparte review, kwartaaldoel, solo-rollen en vijf kwalitatieve premortemrisico’s.
+- Koppeling aan oorspronkelijke marketing-/product-/financeversies, ook na latere bronwijziging leesbaar.
+- Vier vaste keuzeoefeningen met meerdere voorwaardelijk verdedigbare keuzes; geen AI-score, lab-XP of teamberichten.
+- Bestaande v1-backupengine behouden. 86 tests, build en browserflows met ongunstige review, oude bewijsversie, acht quizzen, examen, mobile/keyboard en identieke export/import.
+
 ## 0.7.0 — MP07 Leverage Academy — 9 december 2026
 
 - Achttien originele lessen, 54 lesvragen, zes cases/missies en een kennis-/praktijkexamen over proces en herstel.

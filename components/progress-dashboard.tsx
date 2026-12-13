@@ -1,4 +1,5 @@
 "use client";
+import { leadershipHistory } from "@/lib/leadership/journal";
 import { workshopNotes } from "@/lib/leverage/workshop";
 
 import Link from "next/link";
@@ -128,6 +129,22 @@ export function ProgressDashboard() {
         </p>
         <Link className="text-link" href="/labs/systems/">
           Naar proces, SOP en evaluatie
+        </Link>
+      </section>
+      <section className="module-panel">
+        <h2>Besliswerkplaats</h2>
+        <p>
+          {
+            leadershipHistory(
+              progress.events,
+              progress.profile.activeVentureId ?? "",
+            ).length
+          }{" "}
+          vastleggingen voor je focusventure. Oorspronkelijke afweging en latere
+          review blijven afzonderlijk; dit meet geen leiderschapsniveau.
+        </p>
+        <Link className="text-link" href="/labs/leadership/">
+          Naar besluiten en reviewlog
         </Link>
       </section>
       <div className="section-heading">

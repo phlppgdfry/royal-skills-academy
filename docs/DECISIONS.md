@@ -76,3 +76,9 @@ NPV is als extra rekenoefening opgenomen omdat de vastgelegde acceptatiefixtures
 Zeven compacte werkbladen binnen dezelfde lokale v1-engine. Geen workflow-builder, betaalde modellen, agents of live integraties. Vaste droge-proefpaden maken dubbele triggers, onbekende timeoutuitkomst, gedeeltelijk succes en stop bespreekbaar zonder vrije tekst uit te voeren. Een plan krijgt geen uitvoeringsclaim.
 
 Concepten mogen onvolledig blijven; ready is expliciet tekstuele zelfreview, geen uitvoering. Tien evaluatiegevallen zijn een oefenminimum; resultaten beginnen niet-uitgevoerd en oordelen tellen alleen mét beschrijving mee. De bron ondersteunt de algemene risicoafweging; geen universele AI-geschiktheidsscore. Het waardemodel telt controle/herstel/onderhoud/opzet mee en bevat bewust een negatief voorbeeld. Zie [contract](MP07-STORAGE.md).
+
+## MP08 — 13 december 2026
+
+Leiderschapswerkbladen zijn onveranderlijke snapshots binnen dezelfde v1-engine. Dit geldt ook voor concepten: nieuwe informatie vraagt een nieuw werkblad of review, zodat de interface geen latere aannames als oorspronkelijk presenteert. Een review koppelt één eerder volledig besluit; proceskwaliteit en uitkomst staan apart. De lokale geschiedenis bewijst geen onafhankelijke waarheid.
+
+Bewijslinks gebruiken oorspronkelijke marketing-/product-/finance-eventversies en tonen een leesbare samenvatting. Vijf kwalitatieve premortemrisico's krijgen geen schijnscore. Vier vaste keuzeoefeningen ondersteunen meerdere verdedigbare keuzes zonder AI. Een solo-variant en niet-groeien zijn volwaardige routes. [Exact contract](MP08-STORAGE.md).

@@ -1,3 +1,8 @@
+import {
+  parseLeadership,
+  validLeadership,
+  leadershipHistoryErrors,
+} from "../leadership/journal";
 import { parseWorkshop, validWorkshop } from "../leverage/workshop";
 import { parseFinanceNote, validFinanceNote } from "../finance/draft";
 import { parseProductNote, validProductNote } from "../product/drafts";
@@ -242,6 +247,15 @@ export const eventSchema = z
         code: "custom",
         message: "Ongeldig gestructureerd systemenwerkblad.",
       });
+    if (
+      event.type === "reflection-saved" &&
+      event.entityId.startsWith("leadership-lab:") &&
+      !validLeadership(event.entityId, event.payload.text)
+    )
+      ctx.addIssue({
+        code: "custom",
+        message: "Ongeldig gestructureerd leiderschapswerkblad.",
+      });
     if (event.type === "review-answered") {
       const concept = registry.concepts.find((c) => c.id === event.entityId);
       if (concept) {
@@ -311,6 +325,14 @@ const noteSchema = z
       !validWorkshop(note.entityId, note.text)
     )
       ctx.addIssue({ code: "custom", message: "Ongeldig systemenwerkblad." });
+    if (
+      note.entityId.startsWith("leadership-lab:") &&
+      !validLeadership(note.entityId, note.text)
+    )
+      ctx.addIssue({
+        code: "custom",
+        message: "Ongeldig leiderschapswerkblad.",
+      });
   });
 export const ventureSchema = z
   .object({
@@ -456,6 +478,36 @@ export const progressSchema = z
             message: "Systemenwerkblad en laatste bewaarde versie verschillen.",
           });
       }
+    for (const message of leadershipHistoryErrors(data.events))
+      ctx.addIssue({ code: "custom", message });
+    for (const note of data.notes)
+      if (
+        note.entityId.startsWith("leadership-lab:") &&
+        validLeadership(note.entityId, note.text)
+      ) {
+        const d = parseLeadership(note.text);
+        if (!data.ventures.some((v) => v.id === d.ventureId))
+          ctx.addIssue({
+            code: "custom",
+            message: "Venture van leiderschapswerkblad ontbreekt.",
+          });
+        const latest = data.events
+          .filter(
+            (e) =>
+              e.type === "reflection-saved" && e.entityId === note.entityId,
+          )
+          .at(-1);
+        if (
+          !latest ||
+          latest.type !== "reflection-saved" ||
+          latest.payload.text !== note.text
+        )
+          ctx.addIssue({
+            code: "custom",
+            message:
+              "Leiderschapsnotitie en oorspronkelijke vastlegging verschillen.",
+          });
+      }
     for (const event of data.events) {
       if (event.type === "evidence-submitted") {
         const record = data.evidence.find(
@@ -554,7 +606,8 @@ export function orphanedIds(progress: Progress) {
           !value.startsWith("marketing-lab:") &&
           !value.startsWith("product-lab:") &&
           !value.startsWith("finance-lab:") &&
-          !value.startsWith("systems-lab:"),
+          !value.startsWith("systems-lab:") &&
+          !value.startsWith("leadership-lab:"),
       ),
     ),
   ];

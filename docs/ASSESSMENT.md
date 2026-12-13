@@ -48,3 +48,7 @@ Eén bestaande venture. Lever klantprobleem, bronnen, aanbod, acquisitie-experim
 ## Leverage-zelfreview
 
 Proces: taakgrens/eigenaar; kwaliteit: acceptatie en ernstige fouten; herstel: duplicaat/timeout/gedeeltelijk succes/stop; totale kosten: controle/herstel/onderhoud/opzet; besluit: bevoegdheid, alternatief en onzekerheid. De bestaande 0–4-ankers blijven gelden. Werkbladstatus ready controleert alleen beschreven zelfreview. Een evaluatieset is geen modelrun; niet-uitgevoerd en ontbrekend resultaat tellen niet als beoordeeld of geslaagd.
+
+## Leadership-zelfreview
+
+Doel/focus, bewijs/onzekerheid, belangen/rollen, risico/signalen en besluit/review gebruiken de bestaande 0–4-ankers. Een ongunstige uitkomst bewijst niet zelfstandig een slecht besluitproces; een gunstige uitkomst evenmin goede onderbouwing. Keuzeoefeningen hebben voorwaardelijke feedback, geen vrije-tekstscore of XP. Samenwerking, vertrouwen en werkelijk gedrag blijven buiten een onafhankelijke appmeting.

@@ -107,9 +107,9 @@ export function nextAction(progress: Progress, today = localDate()) {
     };
   return {
     lessonId: undefined,
-    title: "Eén bestaand proces verbeteren",
-    label: "Werk aan je procesplan",
-    href: "/labs/systems/",
+    title: "Een keuze met grenzen onderbouwen",
+    label: "Werk aan je besluitreview",
+    href: "/labs/leadership/",
     reason:
       "Gebruik je hypotheses en leg werkelijke observaties apart vast van oefeningen.",
   };
