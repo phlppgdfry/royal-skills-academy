@@ -21,7 +21,7 @@
 | MP06 | Gereed | [Implementatie, berekeningen en browsercontrole](docs/MP06-VERIFICATION.md) |
 | MP07 | Gereed | [Implementatie, werkplaats en browsercontrole](docs/MP07-VERIFICATION.md) |
 | MP08 | Gereed | [Implementatie, besluitcyclus en browsercontrole](docs/MP08-VERIFICATION.md) |
-| MP09 | Niet gestart | — |
+| MP09 | Gereed | [Implementatie, rekenmodel en browsercontrole](docs/MP09-VERIFICATION.md) |
 | MP10 | Niet gestart | — |
 | MP11 | Niet gestart | — |
 
@@ -31,4 +31,4 @@ Geen beoordeling van huidige vaardigheden uitgevoerd. Geen klantgesprekken, omze
 
 ## Huidige leerwebsite
 
-MP01–MP08 zijn beschikbaar. Queen en King hebben elk twaalf lessen; Emperor vijftien; Financial en Leverage elk achttien; Leadership 24. In totaal 99 lessen, zes examens, vijf labs en 33 modulecases/missies. Besluiten, oorspronkelijke bewijsversies en latere reviews blijven afzonderlijk bewaard. Alleen Capital blijft gepland. Geen echte samenwerkingsproef, modelrun of bedrijfsverbetering aangeleverd. Synthetische tests zijn geen persoonlijke leerresultaten. MP09 is nog niet gestart.
+MP01–MP09 zijn beschikbaar. Queen en King hebben elk twaalf lessen; Emperor vijftien; Financial en Leverage elk achttien; Leadership en Capital elk 24. In totaal 123 lessen, zeven examens, zes labs en 41 modulecases/missies. Oorspronkelijke besluiten en latere reviews blijven afzonderlijk; allocatiememo’s zijn wijzigbaar met eerdere bewaarde events in de backup. Geen echte samenwerking, investeringsactie, modelrun of bedrijfsverbetering aangeleverd. Synthetische tests zijn geen persoonlijke leerresultaten. MP10 en MP11 blijven niet gestart; weken 42–52 blijven plan.

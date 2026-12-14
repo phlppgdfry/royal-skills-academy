@@ -1,0 +1,298 @@
+[
+  {
+    "id": "capital-w34",
+    "academyId": "capital",
+    "weekNumber": 34,
+    "title": "Opportuniteitskosten",
+    "status": "published",
+    "outcomes": [
+      "Schaarse middelen inventariseren",
+      "Een alternatief rendement afwegen",
+      "Tijd en geld samen beoordelen"
+    ],
+    "lessonIds": [
+      "capital-c01",
+      "capital-c02",
+      "capital-c03"
+    ],
+    "missionId": "capital-w34-mission",
+    "caseStudy": {
+      "title": "Bronhaven — Opportuniteitskosten",
+      "context": "Fictieve case. Fictief Bronhaven heeft 2500 EUR startkas en kiest zelf 2000 als minimale kasgrens. Dit is geen professionele buffernorm. Vier exclusieve alternatieven voor dezelfde middelen: nieuwe proef, bestaande levering verbeteren, kas reserveren of uitstellen/stoppen. De proef kost 1000 EUR en twintig opzeturen, de verbetering 300 EUR en zes opzeturen. Toekomstige vraag en kasstromen zijn aannames. Er worden geen echte aandelen, ondernemingen of producten gekocht. Alle bedragen zijn EUR exclusief belastingen.",
+      "questions": [
+        "Wat blijft na 2500−1000?",
+        "Wat hoort bij opportuniteitskosten?",
+        "Twintig uren zijn?"
+      ],
+      "reasoning": "Middelen zijn schaars, dus een keuze sluit andere inzet voorlopig uit. Vergelijk niet alleen één aantrekkelijk project met een lege pagina, maar ook wat je opgeeft. Dezelfde euro en hetzelfde uur zijn niet gelijktijdig voor alle opties beschikbaar. Een buffer kan ruimte voor onzekerheid behouden zonder in dit model een rendement op te leveren. Een keuze die op papier waarde toevoegt kan toch niet uitvoerbaar zijn binnen kas of tijd."
+    },
+    "mission": {
+      "title": "Drie bestedingsopties voor een fictief budget vergelijken",
+      "instructions": "Drie bestedingsopties voor een fictief budget vergelijken. Kies één bestaande venture of de fictieve Bronhaven-case. Beschrijf bewijs en onzekerheid. Bewaar een begrensde keuze, eigenaar, signaal en reviewmoment; voer niets automatisch uit. Beoordeel proces en uitkomst apart.",
+      "rubric": [
+        "Doel, context en bron zijn concreet",
+        "Alternatieven, grenzen en onbekenden blijven zichtbaar",
+        "De volgende stap past bij bevoegdheid en gevolgen"
+      ]
+    }
+  },
+  {
+    "id": "capital-w35",
+    "academyId": "capital",
+    "weekNumber": 35,
+    "title": "Waarde van geld door de tijd",
+    "status": "published",
+    "outcomes": [
+      "Kasstromen in perioden structureren",
+      "Discontering met aannames uitleggen",
+      "NPV in eenvoudige situaties berekenen"
+    ],
+    "lessonIds": [
+      "capital-c04",
+      "capital-c05",
+      "capital-c06"
+    ],
+    "missionId": "capital-w35-mission",
+    "caseStudy": {
+      "title": "Bronhaven — Waarde van geld door de tijd",
+      "context": "Fictieve case. Fictieve proef: 1000 EUR op t=0, daarna netto kasstromen 600 en 600 op einde van jaar 1 en 2. Discontovoet 10% per jaar is uitsluitend een oefenaanname, geen actuele marktrente of aanbevolen rendement. Upside gebruikt 800 en 800; downside 300 en 300. Belastingen en restwaarde zijn buiten dit expliciete model. Geld ontvangen is niet hetzelfde als boekhoudwinst. Er is geen echte investering uitgevoerd.",
+      "questions": [
+        "Wanneer ligt de initiële inzet?",
+        "Wat doet discontering?",
+        "De NPV bij 10% is ongeveer?"
+      ],
+      "reasoning": "NPV trekt de initiële inzet af van de contante waarde van latere kasstromen. De tijdstippen en rente moeten dezelfde periodebetekenis hebben. Het lab rekent nooit automatisch een maandrente om naar een jaarrente. Ontbrekende stromen blijven onbekend. Een positieve NPV binnen deze aannames bewijst geen vraag, beschikbare kas of professionele goedkeuring. Alle scenario’s zijn ingevoerde mogelijkheden, geen voorspelde uitkomsten."
+    },
+    "mission": {
+      "title": "Een investeringscase met alternatieve discontovoeten maken",
+      "instructions": "Een investeringscase met alternatieve discontovoeten maken. Kies één bestaande venture of de fictieve Bronhaven-case. Beschrijf bewijs en onzekerheid. Bewaar een begrensde keuze, eigenaar, signaal en reviewmoment; voer niets automatisch uit. Beoordeel proces en uitkomst apart.",
+      "rubric": [
+        "Doel, context en bron zijn concreet",
+        "Alternatieven, grenzen en onbekenden blijven zichtbaar",
+        "De volgende stap past bij bevoegdheid en gevolgen"
+      ]
+    }
+  },
+  {
+    "id": "capital-w36",
+    "academyId": "capital",
+    "weekNumber": 36,
+    "title": "Herinvesteren in de onderneming",
+    "status": "published",
+    "outcomes": [
+      "Groei en rendement onderscheiden",
+      "Marginale opbrengst beoordelen",
+      "Herinvestering tegenover reserve afwegen"
+    ],
+    "lessonIds": [
+      "capital-c07",
+      "capital-c08",
+      "capital-c09"
+    ],
+    "missionId": "capital-w36-mission",
+    "caseStudy": {
+      "title": "Bronhaven — Herinvesteren in de onderneming",
+      "context": "Fictieve case. Fictieve bestaande-leveringsverbetering kost 300 EUR en zes opzeturen. Base netto extra kasstromen zijn 250 en 250 per jaar; upside 350 en 350; downside 50 en 50. Het zijn alleen extra stromen tegenover niets wijzigen. Een nieuwe proef kost 1000 en vraagt meer uren. Beide kunnen vraag- en uitvoeringsrisico hebben. Er zijn geen gemeten echte bedrijfsresultaten beschikbaar.",
+      "questions": [
+        "Omzetgroei bewijst?",
+        "Marginaal gaat hier over?",
+        "Een reserve kan bijdragen aan?"
+      ],
+      "reasoning": "Groei in omzet is geen volledige maat voor waardecreatie. Extra levering, onderhoud, controle en werkkapitaal kunnen meer geld en tijd vragen. Vergelijk de aanvullende inzet met aanvullende kasstromen, zonder bestaande opbrengsten opnieuw aan de verbetering toe te schrijven. Ook reserveren of uitstel kan passen wanneer bewijs of verliesruimte ontbreekt. Geen model voert een herinvestering uit."
+    },
+    "mission": {
+      "title": "Een herinvesteringsmemo schrijven",
+      "instructions": "Een herinvesteringsmemo schrijven. Kies één bestaande venture of de fictieve Bronhaven-case. Beschrijf bewijs en onzekerheid. Bewaar een begrensde keuze, eigenaar, signaal en reviewmoment; voer niets automatisch uit. Beoordeel proces en uitkomst apart.",
+      "rubric": [
+        "Doel, context en bron zijn concreet",
+        "Alternatieven, grenzen en onbekenden blijven zichtbaar",
+        "De volgende stap past bij bevoegdheid en gevolgen"
+      ]
+    }
+  },
+  {
+    "id": "capital-w37",
+    "academyId": "capital",
+    "weekNumber": 37,
+    "title": "Waardering en scenario’s",
+    "status": "published",
+    "outcomes": [
+      "Prijs en waarde onderscheiden",
+      "Een waarderingsrange vormen",
+      "Terminalaannames kritisch onderzoeken"
+    ],
+    "lessonIds": [
+      "capital-c10",
+      "capital-c11",
+      "capital-c12"
+    ],
+    "missionId": "capital-w37-mission",
+    "caseStudy": {
+      "title": "Bronhaven — Waardering en scenario’s",
+      "context": "Fictieve case. Voor dezelfde fictieve proef variëren twee jaarlijkse kasstromen: downside 300/300, base 600/600 en upside 800/800. Bij de fictieve 10% is de contante waarde van die stromen ongeveer 520,66 tot 1388,43 EUR. Na de initiële 1000 ligt de NPV-band ongeveer tussen −479,34 en 388,43. Geen terminalwaarde is opgenomen. Dit is een band van drie aannames, geen betrouwbaarheidsinterval of volledige bedrijfswaardering.",
+      "questions": [
+        "Vraagprijs is?",
+        "De scenarioband toont?",
+        "Terminalwaarde is?"
+      ],
+      "reasoning": "Prijs is wat iemand vraagt of betaalt; waarde komt uit een model en zijn aannames. De band laat zien dat een precies schermgetal naast grote onzekerheid kan bestaan. Houd horizon, cashflowdefinitie en discontovoet consistent. Voeg een restwaarde niet als gratis sluitpost toe om een ongunstige conclusie te veranderen. Het lab eindigt bewust bij de ingevoerde perioden."
+    },
+    "mission": {
+      "title": "Een fictieve waardering onder drie scenario’s tonen",
+      "instructions": "Een fictieve waardering onder drie scenario’s tonen. Kies één bestaande venture of de fictieve Bronhaven-case. Beschrijf bewijs en onzekerheid. Bewaar een begrensde keuze, eigenaar, signaal en reviewmoment; voer niets automatisch uit. Beoordeel proces en uitkomst apart.",
+      "rubric": [
+        "Doel, context en bron zijn concreet",
+        "Alternatieven, grenzen en onbekenden blijven zichtbaar",
+        "De volgende stap past bij bevoegdheid en gevolgen"
+      ]
+    }
+  },
+  {
+    "id": "capital-w38",
+    "academyId": "capital",
+    "weekNumber": 38,
+    "title": "Overnames en due diligence",
+    "status": "published",
+    "outcomes": [
+      "Een overnamethese afbakenen",
+      "Operationele en financiële vragen formuleren",
+      "Integratierisico beoordelen"
+    ],
+    "lessonIds": [
+      "capital-c13",
+      "capital-c14",
+      "capital-c15"
+    ],
+    "missionId": "capital-w38-mission",
+    "caseStudy": {
+      "title": "Bronhaven — Overnames en due diligence",
+      "context": "Fictieve case. Fictief biedt een verkoper een kleine onderneming aan. Er zijn samenvattingen, geen geverifieerde documenten. Kasstromen, klantconcentratie, afhankelijkheid van de eigenaar en verplichtingen zijn onzeker. De koper heeft beperkt integratievermogen. De opdracht is een diligencecanvas voorbereiden, geen echte stukken opvragen of accounts benaderen. Bedragen of multiples uit echte transacties worden niet gebruikt.",
+      "questions": [
+        "Een overnamethese vraagt?",
+        "Omzet is automatisch vrije kas?",
+        "Integratie vraagt?"
+      ],
+      "reasoning": "Diligence is gericht onderzoek naar beweringen, ontbrekende informatie en mogelijke redenen om niet door te gaan. Een complete checklist is geen afgeronde controle. Benoem per vraag gewenst bewijs, ontbrekend gegeven, rode vlag, stopcriterium en eigenaar. Bij juridische, fiscale of contractuele consequenties blijft passende deskundigheid nodig. Het lab voert geen aankoop, aanvraag of contactactie uit."
+    },
+    "mission": {
+      "title": "Een diligence-vragenlijst en stopcriteria maken",
+      "instructions": "Een diligence-vragenlijst en stopcriteria maken. Kies één bestaande venture of de fictieve Bronhaven-case. Beschrijf bewijs en onzekerheid. Bewaar een begrensde keuze, eigenaar, signaal en reviewmoment; voer niets automatisch uit. Beoordeel proces en uitkomst apart.",
+      "rubric": [
+        "Doel, context en bron zijn concreet",
+        "Alternatieven, grenzen en onbekenden blijven zichtbaar",
+        "De volgende stap past bij bevoegdheid en gevolgen"
+      ]
+    }
+  },
+  {
+    "id": "capital-w39",
+    "academyId": "capital",
+    "weekNumber": 39,
+    "title": "Financiering en risico",
+    "status": "published",
+    "outcomes": [
+      "Eigen en vreemd vermogen vergelijken",
+      "Looptijd en kasdruk beoordelen",
+      "Verliescapaciteit en buffers bespreken"
+    ],
+    "lessonIds": [
+      "capital-c16",
+      "capital-c17",
+      "capital-c18"
+    ],
+    "missionId": "capital-w39-mission",
+    "caseStudy": {
+      "title": "Bronhaven — Financiering en risico",
+      "context": "Fictieve case. Fictief kan een project eigen middelen of geleend geld gebruiken. Er zijn geen echte financieringsvoorwaarden beschikbaar. Een kasstroom kan later binnenkomen dan een betaling. De eigen kasgrens en verliescapaciteit zijn onzeker en vragen context. Het lab haalt geen rente op, vraagt geen lening aan en adviseert geen persoonlijk financieringsproduct.",
+      "questions": [
+        "Geleend geld verwijdert projectrisico?",
+        "Positieve NPV voorkomt elk kastekort?",
+        "Verliescapaciteit gaat over?"
+      ],
+      "reasoning": "Financiering verandert wie welke aanspraak heeft en welke kasdruk ontstaat. Het risico van een project verdwijnt niet omdat een ander geld verstrekt. Vergelijk looptijd, betaalmomenten en ruimte voor een tegenvaller. Een gemiddeld positief scenario kan tussentijdse tekorten verbergen. De beperkte periode-eindencontrole in het lab is daarom geen volledig liquiditeitsplan."
+    },
+    "mission": {
+      "title": "Een fictieve financieringsvergelijking schrijven",
+      "instructions": "Een fictieve financieringsvergelijking schrijven. Kies één bestaande venture of de fictieve Bronhaven-case. Beschrijf bewijs en onzekerheid. Bewaar een begrensde keuze, eigenaar, signaal en reviewmoment; voer niets automatisch uit. Beoordeel proces en uitkomst apart.",
+      "rubric": [
+        "Doel, context en bron zijn concreet",
+        "Alternatieven, grenzen en onbekenden blijven zichtbaar",
+        "De volgende stap past bij bevoegdheid en gevolgen"
+      ]
+    }
+  },
+  {
+    "id": "capital-w40",
+    "academyId": "capital",
+    "weekNumber": 40,
+    "title": "Portfolio en concentratie",
+    "status": "published",
+    "outcomes": [
+      "Samenhang tussen projecten beoordelen",
+      "Concentratie en diversificatie afwegen",
+      "Een allocatieregel vastleggen"
+    ],
+    "lessonIds": [
+      "capital-c19",
+      "capital-c20",
+      "capital-c21"
+    ],
+    "missionId": "capital-w40-mission",
+    "caseStudy": {
+      "title": "Bronhaven — Portfolio en concentratie",
+      "context": "Fictieve case. Fictief heeft een eigenaar meerdere projecten die dezelfde klantgroep, advertentiebron en eigen uitvoeringsuren gebruiken. Vier projectnamen betekenen daardoor niet vanzelf vier onafhankelijke risico’s. Een nieuwe allocatie wordt met bestaande levering en kasruimte vergeleken. Geen correlaties, actuele rendementen of marktprijzen zijn gemeten. Niet groeien en stoppen blijven opties.",
+      "questions": [
+        "Vier namen betekenen vier onafhankelijke risico’s?",
+        "Diversificatie kan ook kosten?",
+        "Een allocatieregel helpt door?"
+      ],
+      "reasoning": "Beoordeel samenhang in middelen en mogelijke tegenvallers. Spreiding kan afhankelijkheid verminderen, maar voegt coördinatie en onbekende uitvoering toe. Concentratie kan focus ondersteunen en tegelijk kwetsbaarheid vergroten. Het lab berekent geen optimaal portfolio. Een allocatieregel is een eigen afspraak over bewijs, inzet en heroverweging, geen voorspeller van rendement."
+    },
+    "mission": {
+      "title": "Een projectportfolio op middelen en risico vergelijken",
+      "instructions": "Een projectportfolio op middelen en risico vergelijken. Kies één bestaande venture of de fictieve Bronhaven-case. Beschrijf bewijs en onzekerheid. Bewaar een begrensde keuze, eigenaar, signaal en reviewmoment; voer niets automatisch uit. Beoordeel proces en uitkomst apart.",
+      "rubric": [
+        "Doel, context en bron zijn concreet",
+        "Alternatieven, grenzen en onbekenden blijven zichtbaar",
+        "De volgende stap past bij bevoegdheid en gevolgen"
+      ]
+    }
+  },
+  {
+    "id": "capital-w41",
+    "academyId": "capital",
+    "weekNumber": 41,
+    "title": "Allocatiebesluit en review",
+    "status": "published",
+    "outcomes": [
+      "Alternatieven consequent vergelijken",
+      "Een premortem koppelen aan middelen",
+      "Een besluit opvolgbaar formuleren"
+    ],
+    "lessonIds": [
+      "capital-c22",
+      "capital-c23",
+      "capital-c24"
+    ],
+    "missionId": "capital-w41-mission",
+    "caseStudy": {
+      "title": "Bronhaven — Allocatiebesluit en review",
+      "context": "Fictieve case. Fictief Bronhaven vergelijkt proef, verbetering, reserve en uitstel op dezelfde horizon. De proef heeft bij 10% ongeveer 41,32 EUR base-NPV, maar verlaagt onmiddellijke kas tot 1500 bij eigen grens 2000. De verbetering heeft andere inzet en aannames. Een memo kan daarom reserveren of een beperkte verbetering kiezen met onderbouwing. Een ongunstige latere uitkomst moet apart worden bekeken van de oorspronkelijke redenering.",
+      "questions": [
+        "Wat moet consistent zijn?",
+        "Een denkbeeldige mislukking helpt?",
+        "Wat hoort in het memo?"
+      ],
+      "reasoning": "Een allocatiememo verbindt cijfers, bewijs, capaciteit en een keuze. Benoem afgewezen opties en opportuniteitskosten. Bewaar aannames en een signaal dat herziening vraagt. De werkplaats koppelt een eerder Leadership-besluit van dezelfde venture, zonder het te herschrijven. Er is geen automatische opdracht, transactie of financieringsaanvraag. De export bevat jouw redenering, geen professionele goedkeuring."
+    },
+    "mission": {
+      "title": "Een allocatiememo met scenario, grens en reviewdatum verdedigen",
+      "instructions": "Een allocatiememo met scenario, grens en reviewdatum verdedigen. Kies één bestaande venture of de fictieve Bronhaven-case. Beschrijf bewijs en onzekerheid. Bewaar een begrensde keuze, eigenaar, signaal en reviewmoment; voer niets automatisch uit. Beoordeel proces en uitkomst apart.",
+      "rubric": [
+        "Doel, context en bron zijn concreet",
+        "Alternatieven, grenzen en onbekenden blijven zichtbaar",
+        "De volgende stap past bij bevoegdheid en gevolgen"
+      ]
+    }
+  }
+]

@@ -35,6 +35,7 @@ for (const academyId of [
   "financial",
   "leverage",
   "leadership",
+  "capital",
 ]) {
   const entries = publishedLessons().filter((l) =>
     registry.modules.some(
@@ -43,7 +44,7 @@ for (const academyId of [
   );
   assert.equal(
     entries.length,
-    academyId === "leadership"
+    ["leadership", "capital"].includes(academyId)
       ? 24
       : ["financial", "leverage"].includes(academyId)
         ? 18
@@ -57,7 +58,7 @@ for (const academyId of [
         (l) => registry.quizzes.find((q) => q.id === l.quizId)!.questionIds,
       ),
     ).size,
-    academyId === "leadership"
+    ["leadership", "capital"].includes(academyId)
       ? 72
       : ["financial", "leverage"].includes(academyId)
         ? 54
@@ -70,7 +71,7 @@ for (const academyId of [
   );
   assert.equal(
     modules.length,
-    academyId === "leadership"
+    ["leadership", "capital"].includes(academyId)
       ? 8
       : ["financial", "leverage"].includes(academyId)
         ? 6
@@ -111,5 +112,5 @@ assert.equal(
   4,
 );
 console.log(
-  `Content geldig: Queen/King elk 12 lessen; Emperor 15 lessen, 45 lesvragen en 5 modules/cases/missies. Elk 1 examen met 10 nieuwe vragen; ${registry.concepts.length} concepten. Financial: 18 lessen, 54 vragen en 6 modules/cases/missies. Leverage: 18 lessen, 54 vragen en 6 modules/cases/missies. Leadership: 24 lessen, 72 vragen en 8 modules/cases/missies. Alleen Capital blijft gepland.`,
+  `Content geldig: Queen/King elk 12 lessen; Emperor 15 lessen, 45 lesvragen en 5 modules/cases/missies. Elk 1 examen met 10 nieuwe vragen; ${registry.concepts.length} concepten. Financial: 18 lessen, 54 vragen en 6 modules/cases/missies. Leverage: 18 lessen, 54 vragen en 6 modules/cases/missies. Leadership: 24 lessen, 72 vragen en 8 modules/cases/missies. Capital: 24 lessen, 72 vragen en 8 modules/cases/missies. Alle zeven academies hebben gepubliceerde inhoud.`,
 );

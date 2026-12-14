@@ -92,3 +92,25 @@ Een aanvullende EPA-SOP-pagina kon niet worden geopend; daar is geen bronclaim a
 | S28 | [Gary Klein — Pre-mortem Method of Risk Assessment](https://www.gary-klein.com/premortem) | Een denkbeeldige mislukking kan vertrekpunt zijn om kwetsbaarheden te verkennen. | Primaire auteurspagina geopend. Eigen vijf risico's, kwalitatieve kansvelden en maatregelen; geen effectgarantie, exacte voorspelling of risicoscore. |
 
 Kleins HBR-verwijzing uit september 2007 is als bibliografische oriëntatie bekeken; daaruit is geen volledige methode of effectclaim overgenomen. S14 blijft de bestaande beperkte BATNA-referentie. S23 biedt algemene procesachtergrond. Alle besluitlog-, doel-, rollen-, cultuur- en reviewwerkvormen zijn eigen onderwijskeuzes. Eerdere Context7-documentatie voor dezelfde gepinde Zod-/React-/Next.js-API's is hergebruikt; geen nieuwe dependency of service toegevoegd.
+
+## MP09 — gerichte financiële bronnen (gecontroleerd 2026-12-13)
+
+### S29 — OpenStax, Net Present Value (NPV) Method
+
+- URL: https://openstax.org/books/principles-finance/pages/16-2-net-present-value-npv-method
+- Primaire onderwijsbron; ondersteunt contante netto kasstromen over een consistente tijdlijn en aftrek van initiële inzet.
+- Gebruikt voor de eenvoudige vaste-periodenformule, originele handcontrole en uitleg over timing. Geen overgenomen boekcase, actueel rendement of zekerheid over aannames.
+
+### S30 — Aswath Damodaran, First Principles
+
+- URL: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/cfin2E/firstprin.htm
+- Primaire conceptpagina, gerichte aanvulling op startbron S06. Ondersteunt aandacht voor kasstromen, timing/neveneffecten en afstemming van vereiste vergoeding op risico/financiering.
+- De oefenvoet van 10%, buffers, allocatieregels en concrete werkbladen zijn eigen fictieve onderwijskeuzes. Geen risicokalibratie, actuele financieringskeuze, fiscale methode of volledige bedrijfswaardering afgeleid uit deze pagina.
+
+### S31 — U.S. Small Business Administration, Plan your business
+
+- URL: https://www.sba.gov/counseling/plan-your-business/
+- De eerdere pagina `business-guide/plan-your-business/buy-existing-business-or-franchise` verwijst bij controle naar deze officiële verzamelpagina. Relevante onderdelen bespreken middelen/ervaring bij bestaande bedrijven en gerichte diligence met passende expertise.
+- Alleen dat beperkte concept gebruikt; geen Amerikaanse wetgeving, programma’s, actuele voorwaarden of financieringspercentages overgenomen. Het canvas voert geen echte diligence uit en vraagt geen documenten op.
+
+Bronhaven, Duinbrug, kasgrenzen en keuzevarianten zijn origineel fictief onderwijsontwerp. Controle van de formule staat los van controle van toekomstige kasstromen. Onderzoek maakt geen persoonlijke investeringsaanbeveling.

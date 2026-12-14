@@ -1,4 +1,5 @@
 "use client";
+import { capitalNotes } from "@/lib/capital/drafts";
 import { leadershipHistory } from "@/lib/leadership/journal";
 import { workshopNotes } from "@/lib/leverage/workshop";
 
@@ -145,6 +146,20 @@ export function ProgressDashboard() {
         </p>
         <Link className="text-link" href="/labs/leadership/">
           Naar besluiten en reviewlog
+        </Link>
+      </section>
+      <section className="module-panel">
+        <h2>Allocatiewerkplaats</h2>
+        <p>
+          {
+            capitalNotes(progress.notes, progress.profile.activeVentureId ?? "")
+              .length
+          }{" "}
+          werkbladen voor je focusventure. Scenario’s zijn aannames; positieve
+          NPV is geen professionele goedkeuring.
+        </p>
+        <Link className="text-link" href="/labs/capital/">
+          Naar alternatieven en memo
         </Link>
       </section>
       <div className="section-heading">

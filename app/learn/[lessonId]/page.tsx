@@ -109,7 +109,9 @@ export default async function LessonPage({
                 ? "Zelfbeoordeling: zijn taakgrens, eigenaar, kwaliteitscontrole, kosten en terugval concreet? Welke observatie ontbreekt nog?"
                 : academy.id === "leadership"
                   ? "Zelfbeoordeling: welk doel, bewijs, belang en alternatief heb je afgewogen? Houd oorspronkelijke aannames en latere uitkomst apart."
-                  : "Zelfbeoordeling: stelde je een concrete vraag, onderzocht je de kopercontext en vermeed je onbewezen claims? Wat zou je anders doen?"}
+                  : academy.id === "capital"
+                    ? "Zelfbeoordeling: zijn perioden, kasstromen, inzet, tijd en alternatieven expliciet? Welke aanname of kasgrens verandert de keuze?"
+                    : "Zelfbeoordeling: stelde je een concrete vraag, onderzocht je de kopercontext en vermeed je onbewezen claims? Wat zou je anders doen?"}
           </p>
         </details>
       </section>
@@ -127,7 +129,9 @@ export default async function LessonPage({
                     ? "/labs/systems/"
                     : academy.id === "leadership"
                       ? "/labs/leadership/"
-                      : "/worksheets/"
+                      : academy.id === "capital"
+                        ? "/labs/capital/"
+                        : "/worksheets/"
           }
         >
           Werkbladen

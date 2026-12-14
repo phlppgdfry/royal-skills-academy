@@ -82,3 +82,9 @@ Concepten mogen onvolledig blijven; ready is expliciet tekstuele zelfreview, gee
 Leiderschapswerkbladen zijn onveranderlijke snapshots binnen dezelfde v1-engine. Dit geldt ook voor concepten: nieuwe informatie vraagt een nieuw werkblad of review, zodat de interface geen latere aannames als oorspronkelijk presenteert. Een review koppelt één eerder volledig besluit; proceskwaliteit en uitkomst staan apart. De lokale geschiedenis bewijst geen onafhankelijke waarheid.
 
 Bewijslinks gebruiken oorspronkelijke marketing-/product-/finance-eventversies en tonen een leesbare samenvatting. Vijf kwalitatieve premortemrisico's krijgen geen schijnscore. Vier vaste keuzeoefeningen ondersteunen meerdere verdedigbare keuzes zonder AI. Een solo-variant en niet-groeien zijn volwaardige routes. [Exact contract](MP08-STORAGE.md).
+
+## 2026-12-14 — MP09: beperkte projectallocatie
+
+Hergebruik van de gecontroleerde NPV-functie met expliciete periodevergelijking; geen automatische renteomzetting, IRR of terminalwaarde. Vier exclusieve keuzes en drie scenario’s, horizon 1–3 perioden. PV-range is projectwaarde binnen die horizon, geen volledige bedrijfswaardering of kansband. Eén fictieve voet is geen risicokalibratie. Kascontrole omvat t=0 en periode-einden; tijd blijft apart.
+
+Capital-werkbladen zijn wijzigbaar met eerdere reflection-events in de backup; definitieve onveranderlijke besluiten blijven een aparte bewuste Leadership-handeling. Optionele verwijzing naar eerder volledig besluit, geen nieuw top-level opslagschema. Standalone memo-TXT bevat huidige geldige invoer; volledige JSON-backup dient voor herstel. Geen automatische rangschikking of zakelijke uitvoering. MP10 blijft afzonderlijk gepland.

@@ -11,3 +11,5 @@ De app moet deze data nog integreren. Een geslaagde pakketcontrole bewijst niet 
 [Fictieve SOP met foutpad en negatieve verbeterwaarde](systems-sop.md) en [tien niet-uitgevoerde evaluatiegevallen](systems-evaluation.json). Dit zijn oefenmateriaal en een referentieset; de volledige appdata exporteer je via Instellingen.
 
 [Fictieve besluitcyclus Havenlicht](leadership-decision-cycle.md): origineel vóór uitkomst, ongunstige review, solo-rollen, vijf risico's en een bruikbare vraag voor komende week.
+
+- [Capital: drie allocatiekeuzes, handcontrole en Duinbrug](capital-allocation.md) — fictieve projectstromen, kasruimte, tijd en herziening.

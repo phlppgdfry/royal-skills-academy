@@ -77,3 +77,7 @@ Product Lab gebruikt product-lab-IDs en strikt getypeerde JSON in bestaande refl
 ## MP08 leiderschapsuitbreiding
 
 `leadership-s01`–`leadership-s24`, `leadership-w26`–`leadership-w33`, acht missies en `leadership-final-exam` zijn gepubliceerd. Praktijkrubric: doel/focus, bewijs/onzekerheid, belangen/rollen, risico/signalen en besluit/review. `leadership-lab:<UUID>` is gereserveerd voor strikte versie-1 snapshots binnen reflections/notities. Behoud originele tekst; review verwijst naar een eerder volledig besluit van dezelfde venture/bewijssoort. [Volledig contract](MP08-STORAGE.md).
+
+## MP09 — Capital
+
+`capital-c01`–`capital-c24`, `capital-w34`–`capital-w41` en `capital-final-exam` zijn gepubliceerd. Werkbladen gebruiken `capital-lab:<UUID>` binnen bestaande reflection-events/notities, strikt v1-JSON. Geen opslagmigratie of nieuw XP-type. Wijzigbare actuele werkbladen, bewaarde eventhistorie, vier exclusieve alternatieven en drie scenario’s; besluitreferentie alleen naar een eerder volledig Leadership-besluit van dezelfde venture. Onbekend blijft null. Zie [volledig contract](MP09-STORAGE.md).

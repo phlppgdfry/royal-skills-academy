@@ -1,3 +1,4 @@
+import { parseCapital, validCapital } from "../capital/drafts";
 import {
   parseLeadership,
   validLeadership,
@@ -256,6 +257,15 @@ export const eventSchema = z
         code: "custom",
         message: "Ongeldig gestructureerd leiderschapswerkblad.",
       });
+    if (
+      event.type === "reflection-saved" &&
+      event.entityId.startsWith("capital-lab:") &&
+      !validCapital(event.entityId, event.payload.text)
+    )
+      ctx.addIssue({
+        code: "custom",
+        message: "Ongeldig gestructureerd allocatiewerkblad.",
+      });
     if (event.type === "review-answered") {
       const concept = registry.concepts.find((c) => c.id === event.entityId);
       if (concept) {
@@ -333,6 +343,11 @@ const noteSchema = z
         code: "custom",
         message: "Ongeldig leiderschapswerkblad.",
       });
+    if (
+      note.entityId.startsWith("capital-lab:") &&
+      !validCapital(note.entityId, note.text)
+    )
+      ctx.addIssue({ code: "custom", message: "Ongeldig allocatiewerkblad." });
   });
 export const ventureSchema = z
   .object({
@@ -508,6 +523,69 @@ export const progressSchema = z
               "Leiderschapsnotitie en oorspronkelijke vastlegging verschillen.",
           });
       }
+    for (const note of data.notes)
+      if (
+        note.entityId.startsWith("capital-lab:") &&
+        validCapital(note.entityId, note.text)
+      ) {
+        const d = parseCapital(note.text);
+        if (!data.ventures.some((v) => v.id === d.ventureId))
+          ctx.addIssue({
+            code: "custom",
+            message: "Venture van allocatiewerkblad ontbreekt.",
+          });
+        const latest = data.events
+          .filter(
+            (e) =>
+              e.type === "reflection-saved" && e.entityId === note.entityId,
+          )
+          .at(-1);
+        if (
+          !latest ||
+          latest.type !== "reflection-saved" ||
+          latest.payload.text !== note.text
+        )
+          ctx.addIssue({
+            code: "custom",
+            message: "Allocatienotitie en laatste bewaarde versie verschillen.",
+          });
+      }
+    data.events.forEach((event, index) => {
+      if (
+        event.type !== "reflection-saved" ||
+        !event.entityId.startsWith("capital-lab:") ||
+        !validCapital(event.entityId, event.payload.text)
+      )
+        return;
+      const d = parseCapital(event.payload.text);
+      if (!d.decisionEventId) return;
+      const ref = data.events
+        .slice(0, index)
+        .find((e) => e.id === d.decisionEventId);
+      let linked;
+      try {
+        linked =
+          ref?.type === "reflection-saved" &&
+          ref.entityId.startsWith("leadership-lab:")
+            ? parseLeadership(ref.payload.text)
+            : undefined;
+      } catch {
+        /* Invalid reference is rejected below. */
+      }
+      if (
+        !linked ||
+        linked.worksheet !== "decision" ||
+        linked.status !== "ready" ||
+        linked.ventureId !== d.ventureId ||
+        !ref ||
+        ref.occurredAt > event.occurredAt
+      )
+        ctx.addIssue({
+          code: "custom",
+          message:
+            "Kies een eerder volledig Leadership-besluit van dezelfde venture.",
+        });
+    });
     for (const event of data.events) {
       if (event.type === "evidence-submitted") {
         const record = data.evidence.find(
@@ -607,7 +685,8 @@ export function orphanedIds(progress: Progress) {
           !value.startsWith("product-lab:") &&
           !value.startsWith("finance-lab:") &&
           !value.startsWith("systems-lab:") &&
-          !value.startsWith("leadership-lab:"),
+          !value.startsWith("leadership-lab:") &&
+          !value.startsWith("capital-lab:"),
       ),
     ),
   ];

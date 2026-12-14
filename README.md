@@ -1,6 +1,6 @@
 # Royal Skills Academy
 
-**Status: MP01–MP08 gebouwd en gecontroleerd.** Queen Sales en King Marketing hebben elk twaalf lessen; Emperor Product heeft vijftien lessen. Elk heeft cases, weekmissies en een kennis-/praktijkexamen. Queen heeft vier scenario's; Marketing Lab en Product Lab bewaren lokaal werk bij één focusventure. Herhaling, skill tree, venturebewijs en backup/herstel gebruiken dezelfde engine. Financial heeft achttien lessen, zes cases/missies en een vierde examen. Finance Lab bewaart drie scenario’s, dertien kasweken en een besluitmemo. Leverage heeft achttien lessen, zes cases/missies, een vijfde examen en een systemenwerkplaats. Leadership heeft 24 lessen, acht cases/missies, een zesde examen en een besliswerkplaats. Alleen Capital blijft gepland. Taal: Nederlands (België).
+**Status: MP01–MP09 gebouwd en gecontroleerd.** Queen Sales en King Marketing hebben elk twaalf lessen; Emperor Product heeft vijftien lessen. Elk heeft cases, weekmissies en een kennis-/praktijkexamen. Queen heeft vier scenario's; Marketing Lab en Product Lab bewaren lokaal werk bij één focusventure. Herhaling, skill tree, venturebewijs en backup/herstel gebruiken dezelfde engine. Financial heeft achttien lessen, zes cases/missies en een vierde examen. Finance Lab bewaart drie scenario’s, dertien kasweken en een besluitmemo. Leverage heeft achttien lessen, zes cases/missies, een vijfde examen en een systemenwerkplaats. Leadership heeft 24 lessen, acht cases/missies, een zesde examen en een besliswerkplaats. Capital heeft 24 lessen, acht cases/missies, een zevende examen en een allocatiewerkplaats. Alle zeven academies hebben gepubliceerde lessen; integratie en eindproject blijven gepland. Taal: Nederlands (België).
 
 ## De leerwebsite starten
 
@@ -22,6 +22,9 @@ Voortgang blijft alleen in het huidige browserprofiel en op hetzelfde adres. Geb
 - `/progress/`: afzonderlijke kennis-, oefen- en praktijkstatus, skill tree en lijstalternatief.
 - `/review/`: herhaalkaarten met feedback en kalenderplanning.
 - `/ventures/`: focusventure, hypotheses, onbekende baselinegegevens, praktijkbewijs en weekreview.
+- `/academies/capital/`: 24 lessen voor weken 34–41, acht cases/missies en Capital-examen.
+- `/labs/capital/`: vier alternatieven, NPV/scenario’s, tijd/kasruimte, diligence en exporteerbaar allocatiememo.
+- `/exam/capital/`: tien nieuwe vragen en Duinbrug met afzonderlijke praktijkzelfreview.
 - `/academies/leadership/`: 24 lessen voor weken 26–33, acht cases/missies en Leadership-examen.
 - `/labs/leadership/`: onveranderlijke besluiten, aparte reviews, kwartaaldoelen, rollen/overdracht en kwalitatieve premortem; vier keuzeoefeningen.
 - `/academies/leverage/`: achttien lessen voor weken 20–25, zes cases/missies en Leverage-examen.
@@ -42,7 +45,7 @@ Voortgang blijft alleen in het huidige browserprofiel en op hetzelfde adres. Geb
 
 ## Controles
 
-`npm run check` voert contentvalidatie, TypeScript, lint en 86 domein-/opslagtests uit. `npm run build` valideert en bouwt zonder secrets. Zie [MP08-verslag](docs/MP08-VERIFICATION.md), [MP07-verslag](docs/MP07-VERIFICATION.md), [MP06-verslag](docs/MP06-VERIFICATION.md), [MP05-verslag](docs/MP05-VERIFICATION.md), [MP04-verslag](docs/MP04-VERIFICATION.md), [MP03-verslag](docs/MP03-VERIFICATION.md), [MP02-verslag](docs/MP02-VERIFICATION.md) en [MP01-verslag](docs/MP01-VERIFICATION.md) voor de uitgevoerde browserflows en beperkingen.
+`npm run check` voert contentvalidatie, TypeScript, lint en 97 domein-/opslagtests uit. `npm run build` valideert en bouwt zonder secrets. Zie [MP09-verslag](docs/MP09-VERIFICATION.md), [MP08-verslag](docs/MP08-VERIFICATION.md), [MP07-verslag](docs/MP07-VERIFICATION.md), [MP06-verslag](docs/MP06-VERIFICATION.md), [MP05-verslag](docs/MP05-VERIFICATION.md), [MP04-verslag](docs/MP04-VERIFICATION.md), [MP03-verslag](docs/MP03-VERIFICATION.md), [MP02-verslag](docs/MP02-VERIFICATION.md) en [MP01-verslag](docs/MP01-VERIFICATION.md) voor de uitgevoerde browserflows en beperkingen.
 
 Gepinde stack: Next.js 16.5.0, React 19.3.1, Tailwind 4.3.5, Zod 4.6.7 en TypeScript 5.9.3; de lockfile bevat de volledige reproduceerbare dependencyset. Vertrouwde Markdown blijft in de repo; interactieve quiz- en scenarioonderdelen gebruiken expliciete componenten.
 
@@ -55,7 +58,7 @@ Lees alles in het zelfstandige [DOSSIER.html](DOSSIER.html), ook zonder internet
 1. Lees [START-HERE.md](START-HERE.md).
 2. Bekijk [ROADMAP.md](ROADMAP.md) en [CURRICULUM.md](CURRICULUM.md).
 3. Open [master-prompts/README.md](master-prompts/README.md).
-4. Gebruik eerst de werkende leercyclus. Neem nu een gebruiksperiode van twee weken: tien leersessies en drie praktijkverslagen als voorgestelde evaluatie. MP09 is de volgende geplande uitbreiding.
+4. Gebruik eerst de werkende leercyclus. Neem nu een gebruiksperiode van twee weken: tien leersessies en drie praktijkverslagen als voorgestelde evaluatie. MP10 is de volgende geplande uitbreiding.
 
 ## Het pakket
 
@@ -90,13 +93,13 @@ Queen/sales, King/marketing en Emperor/product zijn teruggevonden in een transcr
 
 ## Wat al bestaat
 
-De MP08-app en het voorbereidingsdossier: elf volledige masterprompts, een jaarcurriculum als plan, twaalf originele saleslessen, twaalf marketinglessen, vijftien productlessen, achttien financiële lessen achttien systeemlessen en 24 leiderschapslessen, scenario's, rekenvoorbeelden, werkbladen en een controleprogramma voor het pakket. Gebruik `python3 scripts/verify_packet.py` voor de controle van bestanden, verwijzingen en curriculumgegevens.
+De MP09-app en het voorbereidingsdossier: elf volledige masterprompts, een jaarcurriculum als plan, twaalf originele saleslessen, twaalf marketinglessen, vijftien productlessen, achttien financiële lessen, achttien systeemlessen, 24 leiderschapslessen en 24 allocatielessen, scenario's, rekenvoorbeelden, werkbladen en een controleprogramma voor het pakket. Gebruik `python3 scripts/verify_packet.py` voor de controle van bestanden, verwijzingen en curriculumgegevens.
 
 Met `python3 scripts/build_packet.py` bouw je het leesdossier, de promptbundel en een ZIP in de bovenliggende map opnieuw. De ZIP bevat geen Git-historiek, privésleutels of ruwe researchcache. De standaard Pythonbibliotheek volstaat; er is geen installatie nodig voor deze twee scripts.
 
 ## Wat nog gebouwd of geschreven moet worden
 
-De lessen voor andere academies, labs en uitgebreide simulaties. MP09–MP11 beschrijven die uitvoering. Er is geen AI-provider aangesloten, geen externe repository aangemaakt en geen website gepubliceerd. De eerste versie heeft geen betaalde API nodig.
+De uitgebreidere scenario-engine, begeleide reflectie, integratielessen en eindproject. MP10–MP11 beschrijven die uitvoering. Er is geen AI-provider aangesloten, geen externe repository aangemaakt en geen website gepubliceerd. De eerste versie heeft geen betaalde API nodig.
 
 ## Werkritme
 
@@ -137,3 +140,9 @@ Vergelijk handwerk, regels, scripts en AI pas na observatie van het proces. Het 
 Leg een kleine keuze vóór de uitkomst vast met doel, opties, bewijs, aannames, trade-off, signalen en reviewdatum. Een bewaard werkblad is onveranderlijk; nieuwe informatie komt in een nieuwe snapshot of aparte review. Een concept kan onvolledig zijn; een review vraagt een eerder volledig besluit. Ready is zelfreview, geen onafhankelijke goedkeuring.
 
 Koppel eventueel eerder bewaarde marketing-/product-/financeversies van dezelfde venture. De oorspronkelijke bronversie blijft leesbaar als het lab later verandert. Bespreek in de review proceskwaliteit en uitkomst apart. Gebruik solo-rollen en expliciet niet-groeien wanneer passend. Een bereikte reviewdatum toont alleen lokaal een label. [Besluitcyclus en weekvraag](examples/leadership-decision-cycle.md), [opslagcontract](docs/MP08-STORAGE.md), [inhoudsreview](docs/MP08-CONTENT-REVIEW.md).
+
+## Allocatiewerkplaats gebruiken
+
+Kies een focusventure, laad één van de drie fictieve varianten en vergelijk vier exclusieve alternatieven op extra netto kasstromen, tijd en kasruimte. Geef rente en kasstromen dezelfde periode. Eén tot drie perioden, geen IRR of terminalwaarde. De NPV-/PV-band omvat alleen de drie ingevulde scenario’s en is geen volledige bedrijfswaardering of kansband. Kascontrole ziet t=0 en periode-einden, geen tussentijdse tekorten.
+
+Bewaar memo of diligencecanvas bewust vóór wisselen. Koppel eventueel een eerder volledig Leadership-besluit. De actuele allocatie-invoer is wijzigbaar; eerdere bewaarde events blijven in de JSON-backup. Tekstdownload bevat huidige geldige invoer en is geen herstelbestand. Neem een memo bewust over als ventureobservatie; geen lab-XP of automatische investering. [Drie keuzes en handcontrole](examples/capital-allocation.md), [model-/opslagcontract](docs/MP09-STORAGE.md), [inhoudsreview](docs/MP09-CONTENT-REVIEW.md).

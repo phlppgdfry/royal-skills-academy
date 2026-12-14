@@ -1,0 +1,2738 @@
+[
+  {
+    "id": "capital-c01",
+    "moduleId": "capital-w34",
+    "title": "Schaarse middelen inventariseren",
+    "status": "published",
+    "contentPath": "curriculum/capital-c01.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Schaarse middelen inventariseren",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-01"
+    ],
+    "prerequisiteIds": [
+      "leadership-s24"
+    ],
+    "sourceIds": [
+      "S30"
+    ],
+    "quizId": "capital-c01-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c01-1",
+        "conceptId": "capital-concept-01",
+        "prompt": "Wat blijft na 2500−1000?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een gegarandeerde winst."
+          },
+          {
+            "id": "b",
+            "text": "1500 EUR."
+          },
+          {
+            "id": "c",
+            "text": "3500 EUR."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: 1500 EUR. De andere opties (3500 EUR. / Een gegarandeerde winst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c01-2",
+        "conceptId": "capital-concept-01",
+        "prompt": "Startkas is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Altijd vrij van verplichtingen."
+          },
+          {
+            "id": "b",
+            "text": "Gelijk aan omzet."
+          },
+          {
+            "id": "c",
+            "text": "Niet automatisch volledig vrij besteedbaar."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Niet automatisch volledig vrij besteedbaar. De andere opties (Altijd vrij van verplichtingen. / Gelijk aan omzet.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c01-3",
+        "conceptId": "capital-concept-01",
+        "prompt": "De grens van 2000 is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een fictieve eigen keuze, geen universele norm."
+          },
+          {
+            "id": "b",
+            "text": "Een wettelijke norm in deze les."
+          },
+          {
+            "id": "c",
+            "text": "Een gegarandeerde veilige buffer."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Een fictieve eigen keuze, geen universele norm. De andere opties (Een wettelijke norm in deze les. / Een gegarandeerde veilige buffer.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Schaarse middelen inventariseren",
+    "review": [
+      [
+        "Wat blijft na 2500−1000?",
+        [
+          "Een gegarandeerde winst.",
+          "1500 EUR.",
+          "3500 EUR."
+        ],
+        "b",
+        "B: 1500 EUR. De andere opties (3500 EUR. / Een gegarandeerde winst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Startkas is?",
+        [
+          "Altijd vrij van verplichtingen.",
+          "Gelijk aan omzet.",
+          "Niet automatisch volledig vrij besteedbaar."
+        ],
+        "c",
+        "C: Niet automatisch volledig vrij besteedbaar. De andere opties (Altijd vrij van verplichtingen. / Gelijk aan omzet.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c02",
+    "moduleId": "capital-w34",
+    "title": "Een alternatief rendement afwegen",
+    "status": "published",
+    "contentPath": "curriculum/capital-c02.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een alternatief rendement afwegen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-02"
+    ],
+    "prerequisiteIds": [
+      "capital-c01"
+    ],
+    "sourceIds": [
+      "S30"
+    ],
+    "quizId": "capital-c02-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c02-1",
+        "conceptId": "capital-concept-02",
+        "prompt": "Wat hoort bij opportuniteitskosten?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen de factuurprijs."
+          },
+          {
+            "id": "b",
+            "text": "Een gegarandeerd marktrendement."
+          },
+          {
+            "id": "c",
+            "text": "De opgegeven beschikbare alternatiefwaarde."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: De opgegeven beschikbare alternatiefwaarde. De andere opties (Alleen de factuurprijs. / Een gegarandeerd marktrendement.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c02-2",
+        "conceptId": "capital-concept-02",
+        "prompt": "Wat is een geldig alternatief?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Geld reserveren of uitstellen."
+          },
+          {
+            "id": "b",
+            "text": "Alleen meer technologie bouwen."
+          },
+          {
+            "id": "c",
+            "text": "Een verzonnen opbrengst als feit."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Geld reserveren of uitstellen. De andere opties (Alleen meer technologie bouwen. / Een verzonnen opbrengst als feit.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c02-3",
+        "conceptId": "capital-concept-02",
+        "prompt": "Technische interesse bewijst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dat tijd onbeperkt is."
+          },
+          {
+            "id": "b",
+            "text": "Geen zakelijke prioriteit op zichzelf."
+          },
+          {
+            "id": "c",
+            "text": "Zeker positieve waarde."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Geen zakelijke prioriteit op zichzelf. De andere opties (Zeker positieve waarde. / Dat tijd onbeperkt is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een alternatief rendement afwegen",
+    "review": [
+      [
+        "Wat hoort bij opportuniteitskosten?",
+        [
+          "Alleen de factuurprijs.",
+          "Een gegarandeerd marktrendement.",
+          "De opgegeven beschikbare alternatiefwaarde."
+        ],
+        "c",
+        "C: De opgegeven beschikbare alternatiefwaarde. De andere opties (Alleen de factuurprijs. / Een gegarandeerd marktrendement.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Wat is een geldig alternatief?",
+        [
+          "Geld reserveren of uitstellen.",
+          "Alleen meer technologie bouwen.",
+          "Een verzonnen opbrengst als feit."
+        ],
+        "a",
+        "A: Geld reserveren of uitstellen. De andere opties (Alleen meer technologie bouwen. / Een verzonnen opbrengst als feit.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c03",
+    "moduleId": "capital-w34",
+    "title": "Tijd en geld samen beoordelen",
+    "status": "published",
+    "contentPath": "curriculum/capital-c03.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Tijd en geld samen beoordelen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-03"
+    ],
+    "prerequisiteIds": [
+      "capital-c02"
+    ],
+    "sourceIds": [
+      "S30"
+    ],
+    "quizId": "capital-c03-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c03-1",
+        "conceptId": "capital-concept-03",
+        "prompt": "Twintig uren zijn?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een afzonderlijke inzet, geen automatische kasuitgave."
+          },
+          {
+            "id": "b",
+            "text": "Altijd twintig euro."
+          },
+          {
+            "id": "c",
+            "text": "Gratis omdat ze intern zijn."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Een afzonderlijke inzet, geen automatische kasuitgave. De andere opties (Altijd twintig euro. / Gratis omdat ze intern zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c03-2",
+        "conceptId": "capital-concept-03",
+        "prompt": "Wat voorkom je bij uurwaardering?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een capaciteitsgrens."
+          },
+          {
+            "id": "b",
+            "text": "Dubbel tellen en schijnkasopbrengst."
+          },
+          {
+            "id": "c",
+            "text": "Alle onzekerheid."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Dubbel tellen en schijnkasopbrengst. De andere opties (Alle onzekerheid. / Een capaciteitsgrens.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c03-3",
+        "conceptId": "capital-concept-03",
+        "prompt": "De hoogste NPV betekent?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Verplicht investeren."
+          },
+          {
+            "id": "b",
+            "text": "Dat eigen tijd niet telt."
+          },
+          {
+            "id": "c",
+            "text": "Niet automatisch de uitvoerbaarste keuze."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Niet automatisch de uitvoerbaarste keuze. De andere opties (Verplicht investeren. / Dat eigen tijd niet telt.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Tijd en geld samen beoordelen",
+    "review": [
+      [
+        "Twintig uren zijn?",
+        [
+          "Een afzonderlijke inzet, geen automatische kasuitgave.",
+          "Altijd twintig euro.",
+          "Gratis omdat ze intern zijn."
+        ],
+        "a",
+        "A: Een afzonderlijke inzet, geen automatische kasuitgave. De andere opties (Altijd twintig euro. / Gratis omdat ze intern zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Wat voorkom je bij uurwaardering?",
+        [
+          "Een capaciteitsgrens.",
+          "Dubbel tellen en schijnkasopbrengst.",
+          "Alle onzekerheid."
+        ],
+        "b",
+        "B: Dubbel tellen en schijnkasopbrengst. De andere opties (Alle onzekerheid. / Een capaciteitsgrens.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c04",
+    "moduleId": "capital-w35",
+    "title": "Kasstromen in perioden structureren",
+    "status": "published",
+    "contentPath": "curriculum/capital-c04.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Kasstromen in perioden structureren",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-04"
+    ],
+    "prerequisiteIds": [
+      "capital-c03"
+    ],
+    "sourceIds": [
+      "S29"
+    ],
+    "quizId": "capital-c04-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c04-1",
+        "conceptId": "capital-concept-04",
+        "prompt": "Wanneer ligt de initiële inzet?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Op een onbekend moment zonder gevolg."
+          },
+          {
+            "id": "b",
+            "text": "Op t=0."
+          },
+          {
+            "id": "c",
+            "text": "Automatisch op einde jaar twee."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Op t=0. De andere opties (Automatisch op einde jaar twee. / Op een onbekend moment zonder gevolg.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c04-2",
+        "conceptId": "capital-concept-04",
+        "prompt": "Wat moet in de tijdlijn staan?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen omzetlabels."
+          },
+          {
+            "id": "b",
+            "text": "Alleen de gewenste eindwaarde."
+          },
+          {
+            "id": "c",
+            "text": "Periode, moment en netto kasstromen."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Periode, moment en netto kasstromen. De andere opties (Alleen omzetlabels. / Alleen de gewenste eindwaarde.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c04-3",
+        "conceptId": "capital-concept-04",
+        "prompt": "Maandstromen met jaarrente delen is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Zonder passende omzetting inconsistent."
+          },
+          {
+            "id": "b",
+            "text": "Altijd correct."
+          },
+          {
+            "id": "c",
+            "text": "Een andere valuta."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Zonder passende omzetting inconsistent. De andere opties (Altijd correct. / Een andere valuta.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Kasstromen in perioden structureren",
+    "review": [
+      [
+        "Wanneer ligt de initiële inzet?",
+        [
+          "Op een onbekend moment zonder gevolg.",
+          "Op t=0.",
+          "Automatisch op einde jaar twee."
+        ],
+        "b",
+        "B: Op t=0. De andere opties (Automatisch op einde jaar twee. / Op een onbekend moment zonder gevolg.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Wat moet in de tijdlijn staan?",
+        [
+          "Alleen omzetlabels.",
+          "Alleen de gewenste eindwaarde.",
+          "Periode, moment en netto kasstromen."
+        ],
+        "c",
+        "C: Periode, moment en netto kasstromen. De andere opties (Alleen omzetlabels. / Alleen de gewenste eindwaarde.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c05",
+    "moduleId": "capital-w35",
+    "title": "Discontering met aannames uitleggen",
+    "status": "published",
+    "contentPath": "curriculum/capital-c05.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Discontering met aannames uitleggen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-05"
+    ],
+    "prerequisiteIds": [
+      "capital-c04"
+    ],
+    "sourceIds": [
+      "S29"
+    ],
+    "quizId": "capital-c05-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c05-1",
+        "conceptId": "capital-concept-05",
+        "prompt": "Wat doet discontering?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Zekerheid over betaling creëren."
+          },
+          {
+            "id": "b",
+            "text": "Een ontbrekende kasstroom meten."
+          },
+          {
+            "id": "c",
+            "text": "Stromen naar een gemeenschappelijk waarderingsmoment brengen."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Stromen naar een gemeenschappelijk waarderingsmoment brengen. De andere opties (Zekerheid over betaling creëren. / Een ontbrekende kasstroom meten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c05-2",
+        "conceptId": "capital-concept-05",
+        "prompt": "Waar komt 10% vandaan?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Uit de fictieve oefenaanname."
+          },
+          {
+            "id": "b",
+            "text": "Uit live marktdata."
+          },
+          {
+            "id": "c",
+            "text": "Uit persoonlijk advies."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Uit de fictieve oefenaanname. De andere opties (Uit live marktdata. / Uit persoonlijk advies.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c05-3",
+        "conceptId": "capital-concept-05",
+        "prompt": "Een hogere voet verlaagt altijd elke gemengde NPV?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen bij nul rente."
+          },
+          {
+            "id": "b",
+            "text": "Nee, het teken en moment van stromen doen ertoe."
+          },
+          {
+            "id": "c",
+            "text": "Ja, ongeacht stromen."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Nee, het teken en moment van stromen doen ertoe. De andere opties (Ja, ongeacht stromen. / Alleen bij nul rente.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Discontering met aannames uitleggen",
+    "review": [
+      [
+        "Wat doet discontering?",
+        [
+          "Zekerheid over betaling creëren.",
+          "Een ontbrekende kasstroom meten.",
+          "Stromen naar een gemeenschappelijk waarderingsmoment brengen."
+        ],
+        "c",
+        "C: Stromen naar een gemeenschappelijk waarderingsmoment brengen. De andere opties (Zekerheid over betaling creëren. / Een ontbrekende kasstroom meten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Waar komt 10% vandaan?",
+        [
+          "Uit de fictieve oefenaanname.",
+          "Uit live marktdata.",
+          "Uit persoonlijk advies."
+        ],
+        "a",
+        "A: Uit de fictieve oefenaanname. De andere opties (Uit live marktdata. / Uit persoonlijk advies.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c06",
+    "moduleId": "capital-w35",
+    "title": "NPV in eenvoudige situaties berekenen",
+    "status": "published",
+    "contentPath": "curriculum/capital-c06.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "NPV in eenvoudige situaties berekenen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-06"
+    ],
+    "prerequisiteIds": [
+      "capital-c05"
+    ],
+    "sourceIds": [
+      "S29"
+    ],
+    "quizId": "capital-c06-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c06-1",
+        "conceptId": "capital-concept-06",
+        "prompt": "De NPV bij 10% is ongeveer?",
+        "options": [
+          {
+            "id": "a",
+            "text": "41,32 EUR."
+          },
+          {
+            "id": "b",
+            "text": "2000 EUR."
+          },
+          {
+            "id": "c",
+            "text": "Een zekere winst van 1200."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: 41,32 EUR. De andere opties (2000 EUR. / Een zekere winst van 1200.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c06-2",
+        "conceptId": "capital-concept-06",
+        "prompt": "Bij nul rente geeft −1000+600+600?",
+        "options": [
+          {
+            "id": "a",
+            "text": "−1000 EUR."
+          },
+          {
+            "id": "b",
+            "text": "200 EUR."
+          },
+          {
+            "id": "c",
+            "text": "0 EUR."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: 200 EUR. De andere opties (0 EUR. / −1000 EUR.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c06-3",
+        "conceptId": "capital-concept-06",
+        "prompt": "Wat bij rente ≤−100%?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Infinity als rendement tonen."
+          },
+          {
+            "id": "b",
+            "text": "Een onbekende rente stil nul maken."
+          },
+          {
+            "id": "c",
+            "text": "Geen geldige formule-uitkomst tonen."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Geen geldige formule-uitkomst tonen. De andere opties (Infinity als rendement tonen. / Een onbekende rente stil nul maken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "NPV in eenvoudige situaties berekenen",
+    "review": [
+      [
+        "De NPV bij 10% is ongeveer?",
+        [
+          "41,32 EUR.",
+          "2000 EUR.",
+          "Een zekere winst van 1200."
+        ],
+        "a",
+        "A: 41,32 EUR. De andere opties (2000 EUR. / Een zekere winst van 1200.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Bij nul rente geeft −1000+600+600?",
+        [
+          "−1000 EUR.",
+          "200 EUR.",
+          "0 EUR."
+        ],
+        "b",
+        "B: 200 EUR. De andere opties (0 EUR. / −1000 EUR.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c07",
+    "moduleId": "capital-w36",
+    "title": "Groei en rendement onderscheiden",
+    "status": "published",
+    "contentPath": "curriculum/capital-c07.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Groei en rendement onderscheiden",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-07"
+    ],
+    "prerequisiteIds": [
+      "capital-c06"
+    ],
+    "sourceIds": [
+      "S30"
+    ],
+    "quizId": "capital-c07-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c07-1",
+        "conceptId": "capital-concept-07",
+        "prompt": "Omzetgroei bewijst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dat financiering overbodig is."
+          },
+          {
+            "id": "b",
+            "text": "Niet automatisch rendabele extra inzet."
+          },
+          {
+            "id": "c",
+            "text": "Altijd vrije kasgroei."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Niet automatisch rendabele extra inzet. De andere opties (Altijd vrije kasgroei. / Dat financiering overbodig is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c07-2",
+        "conceptId": "capital-concept-07",
+        "prompt": "Wat kan groei vragen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Geen middelen."
+          },
+          {
+            "id": "b",
+            "text": "Alleen een groter logo."
+          },
+          {
+            "id": "c",
+            "text": "Extra werkkapitaal en capaciteit."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Extra werkkapitaal en capaciteit. De andere opties (Geen middelen. / Alleen een groter logo.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c07-3",
+        "conceptId": "capital-concept-07",
+        "prompt": "Welke vergelijking helpt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Extra inzet tegenover extra kasstromen."
+          },
+          {
+            "id": "b",
+            "text": "Alleen totale omzet."
+          },
+          {
+            "id": "c",
+            "text": "Alleen de nieuwste techniek."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Extra inzet tegenover extra kasstromen. De andere opties (Alleen totale omzet. / Alleen de nieuwste techniek.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Groei en rendement onderscheiden",
+    "review": [
+      [
+        "Omzetgroei bewijst?",
+        [
+          "Dat financiering overbodig is.",
+          "Niet automatisch rendabele extra inzet.",
+          "Altijd vrije kasgroei."
+        ],
+        "b",
+        "B: Niet automatisch rendabele extra inzet. De andere opties (Altijd vrije kasgroei. / Dat financiering overbodig is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Wat kan groei vragen?",
+        [
+          "Geen middelen.",
+          "Alleen een groter logo.",
+          "Extra werkkapitaal en capaciteit."
+        ],
+        "c",
+        "C: Extra werkkapitaal en capaciteit. De andere opties (Geen middelen. / Alleen een groter logo.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c08",
+    "moduleId": "capital-w36",
+    "title": "Marginale opbrengst beoordelen",
+    "status": "published",
+    "contentPath": "curriculum/capital-c08.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Marginale opbrengst beoordelen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-08"
+    ],
+    "prerequisiteIds": [
+      "capital-c07"
+    ],
+    "sourceIds": [
+      "S30"
+    ],
+    "quizId": "capital-c08-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c08-1",
+        "conceptId": "capital-concept-08",
+        "prompt": "Marginaal gaat hier over?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alle historische omzet."
+          },
+          {
+            "id": "b",
+            "text": "Een gegarandeerde vaste opbrengst."
+          },
+          {
+            "id": "c",
+            "text": "Aanvullende inzet en uitkomst van een extra stap."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Aanvullende inzet en uitkomst van een extra stap. De andere opties (Alle historische omzet. / Een gegarandeerde vaste opbrengst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c08-2",
+        "conceptId": "capital-concept-08",
+        "prompt": "Bestaande kasopbrengst opnieuw meetellen veroorzaakt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een te gunstige projecttoerekening."
+          },
+          {
+            "id": "b",
+            "text": "Meer zekerheid."
+          },
+          {
+            "id": "c",
+            "text": "Een betere steekproef."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Een te gunstige projecttoerekening. De andere opties (Meer zekerheid. / Een betere steekproef.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c08-3",
+        "conceptId": "capital-concept-08",
+        "prompt": "Een geslaagde eerste stap bewijst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dat onderhoud vervalt."
+          },
+          {
+            "id": "b",
+            "text": "Niet hetzelfde rendement voor alle latere stappen."
+          },
+          {
+            "id": "c",
+            "text": "Onbeperkte schaal."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Niet hetzelfde rendement voor alle latere stappen. De andere opties (Onbeperkte schaal. / Dat onderhoud vervalt.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Marginale opbrengst beoordelen",
+    "review": [
+      [
+        "Marginaal gaat hier over?",
+        [
+          "Alle historische omzet.",
+          "Een gegarandeerde vaste opbrengst.",
+          "Aanvullende inzet en uitkomst van een extra stap."
+        ],
+        "c",
+        "C: Aanvullende inzet en uitkomst van een extra stap. De andere opties (Alle historische omzet. / Een gegarandeerde vaste opbrengst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Bestaande kasopbrengst opnieuw meetellen veroorzaakt?",
+        [
+          "Een te gunstige projecttoerekening.",
+          "Meer zekerheid.",
+          "Een betere steekproef."
+        ],
+        "a",
+        "A: Een te gunstige projecttoerekening. De andere opties (Meer zekerheid. / Een betere steekproef.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c09",
+    "moduleId": "capital-w36",
+    "title": "Herinvestering tegenover reserve afwegen",
+    "status": "published",
+    "contentPath": "curriculum/capital-c09.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Herinvestering tegenover reserve afwegen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-09"
+    ],
+    "prerequisiteIds": [
+      "capital-c08"
+    ],
+    "sourceIds": [
+      "S30"
+    ],
+    "quizId": "capital-c09-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c09-1",
+        "conceptId": "capital-concept-09",
+        "prompt": "Een reserve kan bijdragen aan?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Beschikbare ruimte voor onzekerheid."
+          },
+          {
+            "id": "b",
+            "text": "Een gegarandeerd rendement."
+          },
+          {
+            "id": "c",
+            "text": "Geen opportuniteitskosten."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Beschikbare ruimte voor onzekerheid. De andere opties (Een gegarandeerd rendement. / Geen opportuniteitskosten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c09-2",
+        "conceptId": "capital-concept-09",
+        "prompt": "Een bufferkeuze is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Altijd waardeloos."
+          },
+          {
+            "id": "b",
+            "text": "Een afweging met gemiste kansen en risico."
+          },
+          {
+            "id": "c",
+            "text": "Altijd de beste keuze."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Een afweging met gemiste kansen en risico. De andere opties (Altijd de beste keuze. / Altijd waardeloos.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c09-3",
+        "conceptId": "capital-concept-09",
+        "prompt": "Een beperkte herinvestering kan passen als?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen techniek interessant is."
+          },
+          {
+            "id": "b",
+            "text": "Een calculator groen is."
+          },
+          {
+            "id": "c",
+            "text": "Bewijs, uitvoering en verliesruimte dat ondersteunen."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Bewijs, uitvoering en verliesruimte dat ondersteunen. De andere opties (Alleen techniek interessant is. / Een calculator groen is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Herinvestering tegenover reserve afwegen",
+    "review": [
+      [
+        "Een reserve kan bijdragen aan?",
+        [
+          "Beschikbare ruimte voor onzekerheid.",
+          "Een gegarandeerd rendement.",
+          "Geen opportuniteitskosten."
+        ],
+        "a",
+        "A: Beschikbare ruimte voor onzekerheid. De andere opties (Een gegarandeerd rendement. / Geen opportuniteitskosten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Een bufferkeuze is?",
+        [
+          "Altijd waardeloos.",
+          "Een afweging met gemiste kansen en risico.",
+          "Altijd de beste keuze."
+        ],
+        "b",
+        "B: Een afweging met gemiste kansen en risico. De andere opties (Altijd de beste keuze. / Altijd waardeloos.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c10",
+    "moduleId": "capital-w37",
+    "title": "Prijs en waarde onderscheiden",
+    "status": "published",
+    "contentPath": "curriculum/capital-c10.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Prijs en waarde onderscheiden",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-10"
+    ],
+    "prerequisiteIds": [
+      "capital-c09"
+    ],
+    "sourceIds": [
+      "S29"
+    ],
+    "quizId": "capital-c10-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c10-1",
+        "conceptId": "capital-concept-10",
+        "prompt": "Vraagprijs is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een zekere toekomstige opbrengst."
+          },
+          {
+            "id": "b",
+            "text": "Een gevraagde vergoeding, geen objectieve waarde."
+          },
+          {
+            "id": "c",
+            "text": "Altijd gelijk aan modelwaarde."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Een gevraagde vergoeding, geen objectieve waarde. De andere opties (Altijd gelijk aan modelwaarde. / Een zekere toekomstige opbrengst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c10-2",
+        "conceptId": "capital-concept-10",
+        "prompt": "PV van twee stromen is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Altijd een aankoopprijs."
+          },
+          {
+            "id": "b",
+            "text": "Een gegarandeerde marktwaarde."
+          },
+          {
+            "id": "c",
+            "text": "Geen volledige bedrijfswaardering op zichzelf."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Geen volledige bedrijfswaardering op zichzelf. De andere opties (Altijd een aankoopprijs. / Een gegarandeerde marktwaarde.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c10-3",
+        "conceptId": "capital-concept-10",
+        "prompt": "Wat controleer je bij vergelijking?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Rechten, verplichtingen en kasstroomdefinitie."
+          },
+          {
+            "id": "b",
+            "text": "Alleen het grootste getal."
+          },
+          {
+            "id": "c",
+            "text": "Alleen een multiple uit geheugen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Rechten, verplichtingen en kasstroomdefinitie. De andere opties (Alleen het grootste getal. / Alleen een multiple uit geheugen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Prijs en waarde onderscheiden",
+    "review": [
+      [
+        "Vraagprijs is?",
+        [
+          "Een zekere toekomstige opbrengst.",
+          "Een gevraagde vergoeding, geen objectieve waarde.",
+          "Altijd gelijk aan modelwaarde."
+        ],
+        "b",
+        "B: Een gevraagde vergoeding, geen objectieve waarde. De andere opties (Altijd gelijk aan modelwaarde. / Een zekere toekomstige opbrengst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "PV van twee stromen is?",
+        [
+          "Altijd een aankoopprijs.",
+          "Een gegarandeerde marktwaarde.",
+          "Geen volledige bedrijfswaardering op zichzelf."
+        ],
+        "c",
+        "C: Geen volledige bedrijfswaardering op zichzelf. De andere opties (Altijd een aankoopprijs. / Een gegarandeerde marktwaarde.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c11",
+    "moduleId": "capital-w37",
+    "title": "Een waarderingsrange vormen",
+    "status": "published",
+    "contentPath": "curriculum/capital-c11.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een waarderingsrange vormen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-11"
+    ],
+    "prerequisiteIds": [
+      "capital-c10"
+    ],
+    "sourceIds": [
+      "S29"
+    ],
+    "quizId": "capital-c11-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c11-1",
+        "conceptId": "capital-concept-11",
+        "prompt": "De scenarioband toont?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een zekere statistische kansband."
+          },
+          {
+            "id": "b",
+            "text": "Alle mogelijke toekomsten."
+          },
+          {
+            "id": "c",
+            "text": "Het bereik van de ingevoerde varianten."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Het bereik van de ingevoerde varianten. De andere opties (Een zekere statistische kansband. / Alle mogelijke toekomsten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c11-2",
+        "conceptId": "capital-concept-11",
+        "prompt": "Onbekend downside-scenario vraagt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De band onbekend laten."
+          },
+          {
+            "id": "b",
+            "text": "Stil nul invullen."
+          },
+          {
+            "id": "c",
+            "text": "Alleen upside rapporteren."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: De band onbekend laten. De andere opties (Stil nul invullen. / Alleen upside rapporteren.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c11-3",
+        "conceptId": "capital-concept-11",
+        "prompt": "Eén-inputgevoeligheid helpt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alle risico’s wegwerken."
+          },
+          {
+            "id": "b",
+            "text": "Een mechanisme van de modeluitkomst begrijpen."
+          },
+          {
+            "id": "c",
+            "text": "Toekomstige vraag bewijzen."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Een mechanisme van de modeluitkomst begrijpen. De andere opties (Toekomstige vraag bewijzen. / Alle risico’s wegwerken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een waarderingsrange vormen",
+    "review": [
+      [
+        "De scenarioband toont?",
+        [
+          "Een zekere statistische kansband.",
+          "Alle mogelijke toekomsten.",
+          "Het bereik van de ingevoerde varianten."
+        ],
+        "c",
+        "C: Het bereik van de ingevoerde varianten. De andere opties (Een zekere statistische kansband. / Alle mogelijke toekomsten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Onbekend downside-scenario vraagt?",
+        [
+          "De band onbekend laten.",
+          "Stil nul invullen.",
+          "Alleen upside rapporteren."
+        ],
+        "a",
+        "A: De band onbekend laten. De andere opties (Stil nul invullen. / Alleen upside rapporteren.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c12",
+    "moduleId": "capital-w37",
+    "title": "Terminalaannames kritisch onderzoeken",
+    "status": "published",
+    "contentPath": "curriculum/capital-c12.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Terminalaannames kritisch onderzoeken",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-12"
+    ],
+    "prerequisiteIds": [
+      "capital-c11"
+    ],
+    "sourceIds": [
+      "S29"
+    ],
+    "quizId": "capital-c12-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c12-1",
+        "conceptId": "capital-concept-12",
+        "prompt": "Terminalwaarde is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een onderbouwingsplichtige aanname over na de horizon."
+          },
+          {
+            "id": "b",
+            "text": "Een gratis gegarandeerd extra bedrag."
+          },
+          {
+            "id": "c",
+            "text": "Een gemeten ontvangst."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Een onderbouwingsplichtige aanname over na de horizon. De andere opties (Een gratis gegarandeerd extra bedrag. / Een gemeten ontvangst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c12-2",
+        "conceptId": "capital-concept-12",
+        "prompt": "Dit lab gebruikt terminalwaarde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Altijd als sluitpost."
+          },
+          {
+            "id": "b",
+            "text": "Nee, alleen expliciete stromen."
+          },
+          {
+            "id": "c",
+            "text": "Ja, verborgen in elke uitkomst."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Nee, alleen expliciete stromen. De andere opties (Ja, verborgen in elke uitkomst. / Altijd als sluitpost.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c12-3",
+        "conceptId": "capital-concept-12",
+        "prompt": "Geen restwaarde modelleren betekent?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dat het bedrijf ophoudt te bestaan."
+          },
+          {
+            "id": "b",
+            "text": "Dat de koopprijs exact bekend is."
+          },
+          {
+            "id": "c",
+            "text": "Dat het model beperkt is, niet dat de toekomst zeker nul is."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Dat het model beperkt is, niet dat de toekomst zeker nul is. De andere opties (Dat het bedrijf ophoudt te bestaan. / Dat de koopprijs exact bekend is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Terminalaannames kritisch onderzoeken",
+    "review": [
+      [
+        "Terminalwaarde is?",
+        [
+          "Een onderbouwingsplichtige aanname over na de horizon.",
+          "Een gratis gegarandeerd extra bedrag.",
+          "Een gemeten ontvangst."
+        ],
+        "a",
+        "A: Een onderbouwingsplichtige aanname over na de horizon. De andere opties (Een gratis gegarandeerd extra bedrag. / Een gemeten ontvangst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Dit lab gebruikt terminalwaarde?",
+        [
+          "Altijd als sluitpost.",
+          "Nee, alleen expliciete stromen.",
+          "Ja, verborgen in elke uitkomst."
+        ],
+        "b",
+        "B: Nee, alleen expliciete stromen. De andere opties (Ja, verborgen in elke uitkomst. / Altijd als sluitpost.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c13",
+    "moduleId": "capital-w38",
+    "title": "Een overnamethese afbakenen",
+    "status": "published",
+    "contentPath": "curriculum/capital-c13.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een overnamethese afbakenen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-13"
+    ],
+    "prerequisiteIds": [
+      "capital-c12"
+    ],
+    "sourceIds": [
+      "S31"
+    ],
+    "quizId": "capital-c13-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c13-1",
+        "conceptId": "capital-concept-13",
+        "prompt": "Een overnamethese vraagt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een echte koopopdracht in de app."
+          },
+          {
+            "id": "b",
+            "text": "Reden, alternatieven en toetsbare aannames."
+          },
+          {
+            "id": "c",
+            "text": "Alleen enthousiasme over groei."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Reden, alternatieven en toetsbare aannames. De andere opties (Alleen enthousiasme over groei. / Een echte koopopdracht in de app.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c13-2",
+        "conceptId": "capital-concept-13",
+        "prompt": "Synergie zonder bewijs is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een gegarandeerde opbrengst."
+          },
+          {
+            "id": "b",
+            "text": "Reeds ontvangen geld."
+          },
+          {
+            "id": "c",
+            "text": "Een te onderzoeken aanname."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Een te onderzoeken aanname. De andere opties (Een gegarandeerde opbrengst. / Reeds ontvangen geld.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c13-3",
+        "conceptId": "capital-concept-13",
+        "prompt": "Wat blijft een alternatief?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Zelf bouwen, samenwerken of afzien."
+          },
+          {
+            "id": "b",
+            "text": "Alleen kopen."
+          },
+          {
+            "id": "c",
+            "text": "Altijd maximaal lenen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Zelf bouwen, samenwerken of afzien. De andere opties (Alleen kopen. / Altijd maximaal lenen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een overnamethese afbakenen",
+    "review": [
+      [
+        "Een overnamethese vraagt?",
+        [
+          "Een echte koopopdracht in de app.",
+          "Reden, alternatieven en toetsbare aannames.",
+          "Alleen enthousiasme over groei."
+        ],
+        "b",
+        "B: Reden, alternatieven en toetsbare aannames. De andere opties (Alleen enthousiasme over groei. / Een echte koopopdracht in de app.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Synergie zonder bewijs is?",
+        [
+          "Een gegarandeerde opbrengst.",
+          "Reeds ontvangen geld.",
+          "Een te onderzoeken aanname."
+        ],
+        "c",
+        "C: Een te onderzoeken aanname. De andere opties (Een gegarandeerde opbrengst. / Reeds ontvangen geld.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c14",
+    "moduleId": "capital-w38",
+    "title": "Operationele en financiële vragen formuleren",
+    "status": "published",
+    "contentPath": "curriculum/capital-c14.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Operationele en financiële vragen formuleren",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-14"
+    ],
+    "prerequisiteIds": [
+      "capital-c13"
+    ],
+    "sourceIds": [
+      "S31"
+    ],
+    "quizId": "capital-c14-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c14-1",
+        "conceptId": "capital-concept-14",
+        "prompt": "Omzet is automatisch vrije kas?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ja, zonder correcties."
+          },
+          {
+            "id": "b",
+            "text": "Alleen als de verkoper dat zegt."
+          },
+          {
+            "id": "c",
+            "text": "Nee, timing en kosten blijven relevant."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Nee, timing en kosten blijven relevant. De andere opties (Ja, zonder correcties. / Alleen als de verkoper dat zegt.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c14-2",
+        "conceptId": "capital-concept-14",
+        "prompt": "Welke operationele vraag past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Afhankelijkheid van een vertrekkende eigenaar."
+          },
+          {
+            "id": "b",
+            "text": "Alleen de kleur van het merk."
+          },
+          {
+            "id": "c",
+            "text": "Een onbevoegd account openen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Afhankelijkheid van een vertrekkende eigenaar. De andere opties (Alleen de kleur van het merk. / Een onbevoegd account openen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c14-3",
+        "conceptId": "capital-concept-14",
+        "prompt": "Een ingevuld canvas bewijst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een gegarandeerd probleemloze overname."
+          },
+          {
+            "id": "b",
+            "text": "Geen afgeronde diligence."
+          },
+          {
+            "id": "c",
+            "text": "Dat alle stukken zijn geverifieerd."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Geen afgeronde diligence. De andere opties (Dat alle stukken zijn geverifieerd. / Een gegarandeerd probleemloze overname.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Operationele en financiële vragen formuleren",
+    "review": [
+      [
+        "Omzet is automatisch vrije kas?",
+        [
+          "Ja, zonder correcties.",
+          "Alleen als de verkoper dat zegt.",
+          "Nee, timing en kosten blijven relevant."
+        ],
+        "c",
+        "C: Nee, timing en kosten blijven relevant. De andere opties (Ja, zonder correcties. / Alleen als de verkoper dat zegt.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Welke operationele vraag past?",
+        [
+          "Afhankelijkheid van een vertrekkende eigenaar.",
+          "Alleen de kleur van het merk.",
+          "Een onbevoegd account openen."
+        ],
+        "a",
+        "A: Afhankelijkheid van een vertrekkende eigenaar. De andere opties (Alleen de kleur van het merk. / Een onbevoegd account openen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c15",
+    "moduleId": "capital-w38",
+    "title": "Integratierisico beoordelen",
+    "status": "published",
+    "contentPath": "curriculum/capital-c15.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Integratierisico beoordelen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-15"
+    ],
+    "prerequisiteIds": [
+      "capital-c14"
+    ],
+    "sourceIds": [
+      "S31"
+    ],
+    "quizId": "capital-c15-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c15-1",
+        "conceptId": "capital-concept-15",
+        "prompt": "Integratie vraagt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Mensen, processen, bevoegdheden en middelen."
+          },
+          {
+            "id": "b",
+            "text": "Alleen een som geld."
+          },
+          {
+            "id": "c",
+            "text": "Geen planning na de handtekening."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Mensen, processen, bevoegdheden en middelen. De andere opties (Alleen een som geld. / Geen planning na de handtekening.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c15-2",
+        "conceptId": "capital-concept-15",
+        "prompt": "Onduidelijke verplichtingen kunnen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Automatisch verdwijnen."
+          },
+          {
+            "id": "b",
+            "text": "Een stop- of uitstelcriterium zijn."
+          },
+          {
+            "id": "c",
+            "text": "Altijd genegeerd worden."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Een stop- of uitstelcriterium zijn. De andere opties (Altijd genegeerd worden. / Automatisch verdwijnen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c15-3",
+        "conceptId": "capital-concept-15",
+        "prompt": "Een spreadsheet voert integratie uit?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ja, na bewaren."
+          },
+          {
+            "id": "b",
+            "text": "Alleen bij positieve NPV."
+          },
+          {
+            "id": "c",
+            "text": "Nee, het blijft een plan en analyse."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Nee, het blijft een plan en analyse. De andere opties (Ja, na bewaren. / Alleen bij positieve NPV.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Integratierisico beoordelen",
+    "review": [
+      [
+        "Integratie vraagt?",
+        [
+          "Mensen, processen, bevoegdheden en middelen.",
+          "Alleen een som geld.",
+          "Geen planning na de handtekening."
+        ],
+        "a",
+        "A: Mensen, processen, bevoegdheden en middelen. De andere opties (Alleen een som geld. / Geen planning na de handtekening.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Onduidelijke verplichtingen kunnen?",
+        [
+          "Automatisch verdwijnen.",
+          "Een stop- of uitstelcriterium zijn.",
+          "Altijd genegeerd worden."
+        ],
+        "b",
+        "B: Een stop- of uitstelcriterium zijn. De andere opties (Altijd genegeerd worden. / Automatisch verdwijnen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c16",
+    "moduleId": "capital-w39",
+    "title": "Eigen en vreemd vermogen vergelijken",
+    "status": "published",
+    "contentPath": "curriculum/capital-c16.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Eigen en vreemd vermogen vergelijken",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-16"
+    ],
+    "prerequisiteIds": [
+      "capital-c15"
+    ],
+    "sourceIds": [
+      "S30"
+    ],
+    "quizId": "capital-c16-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c16-1",
+        "conceptId": "capital-concept-16",
+        "prompt": "Geleend geld verwijdert projectrisico?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen bij een mooi plan."
+          },
+          {
+            "id": "b",
+            "text": "Nee, aanspraken en kasdruk veranderen."
+          },
+          {
+            "id": "c",
+            "text": "Ja, volledig."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Nee, aanspraken en kasdruk veranderen. De andere opties (Ja, volledig. / Alleen bij een mooi plan.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c16-2",
+        "conceptId": "capital-concept-16",
+        "prompt": "Eigen middelen zijn altijd gratis?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ja, zonder enige afweging."
+          },
+          {
+            "id": "b",
+            "text": "Alleen binnen je eigen bedrijf."
+          },
+          {
+            "id": "c",
+            "text": "Nee, ze hebben alternatieve inzet."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Nee, ze hebben alternatieve inzet. De andere opties (Ja, zonder enige afweging. / Alleen binnen je eigen bedrijf.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c16-3",
+        "conceptId": "capital-concept-16",
+        "prompt": "Een echte financieringskeuze vraagt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Voorwaarden, timing en passende beoordeling."
+          },
+          {
+            "id": "b",
+            "text": "Alleen een fictief rentegetal."
+          },
+          {
+            "id": "c",
+            "text": "Een automatische aanvraag."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Voorwaarden, timing en passende beoordeling. De andere opties (Alleen een fictief rentegetal. / Een automatische aanvraag.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Eigen en vreemd vermogen vergelijken",
+    "review": [
+      [
+        "Geleend geld verwijdert projectrisico?",
+        [
+          "Alleen bij een mooi plan.",
+          "Nee, aanspraken en kasdruk veranderen.",
+          "Ja, volledig."
+        ],
+        "b",
+        "B: Nee, aanspraken en kasdruk veranderen. De andere opties (Ja, volledig. / Alleen bij een mooi plan.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Eigen middelen zijn altijd gratis?",
+        [
+          "Ja, zonder enige afweging.",
+          "Alleen binnen je eigen bedrijf.",
+          "Nee, ze hebben alternatieve inzet."
+        ],
+        "c",
+        "C: Nee, ze hebben alternatieve inzet. De andere opties (Ja, zonder enige afweging. / Alleen binnen je eigen bedrijf.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c17",
+    "moduleId": "capital-w39",
+    "title": "Looptijd en kasdruk beoordelen",
+    "status": "published",
+    "contentPath": "curriculum/capital-c17.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Looptijd en kasdruk beoordelen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-17"
+    ],
+    "prerequisiteIds": [
+      "capital-c16"
+    ],
+    "sourceIds": [
+      "S30"
+    ],
+    "quizId": "capital-c17-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c17-1",
+        "conceptId": "capital-concept-17",
+        "prompt": "Positieve NPV voorkomt elk kastekort?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ja, altijd."
+          },
+          {
+            "id": "b",
+            "text": "Alleen bij drie scenario’s."
+          },
+          {
+            "id": "c",
+            "text": "Nee, timing kan toch knellen."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Nee, timing kan toch knellen. De andere opties (Ja, altijd. / Alleen bij drie scenario’s.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c17-2",
+        "conceptId": "capital-concept-17",
+        "prompt": "Een periode-eindencontrole mist mogelijk?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tussentijdse betaalpieken."
+          },
+          {
+            "id": "b",
+            "text": "Alle bekende eindstanden."
+          },
+          {
+            "id": "c",
+            "text": "De ingevoerde startkas."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Tussentijdse betaalpieken. De andere opties (Alle bekende eindstanden. / De ingevoerde startkas.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c17-3",
+        "conceptId": "capital-concept-17",
+        "prompt": "Wat moet je expliciet maken?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen de gewenste lening."
+          },
+          {
+            "id": "b",
+            "text": "Looptijd, momenten en eenmalige posten."
+          },
+          {
+            "id": "c",
+            "text": "Alleen het gemiddelde resultaat."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Looptijd, momenten en eenmalige posten. De andere opties (Alleen het gemiddelde resultaat. / Alleen de gewenste lening.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Looptijd en kasdruk beoordelen",
+    "review": [
+      [
+        "Positieve NPV voorkomt elk kastekort?",
+        [
+          "Ja, altijd.",
+          "Alleen bij drie scenario’s.",
+          "Nee, timing kan toch knellen."
+        ],
+        "c",
+        "C: Nee, timing kan toch knellen. De andere opties (Ja, altijd. / Alleen bij drie scenario’s.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Een periode-eindencontrole mist mogelijk?",
+        [
+          "Tussentijdse betaalpieken.",
+          "Alle bekende eindstanden.",
+          "De ingevoerde startkas."
+        ],
+        "a",
+        "A: Tussentijdse betaalpieken. De andere opties (Alle bekende eindstanden. / De ingevoerde startkas.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c18",
+    "moduleId": "capital-w39",
+    "title": "Verliescapaciteit en buffers bespreken",
+    "status": "published",
+    "contentPath": "curriculum/capital-c18.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Verliescapaciteit en buffers bespreken",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-18"
+    ],
+    "prerequisiteIds": [
+      "capital-c17"
+    ],
+    "sourceIds": [
+      "S30"
+    ],
+    "quizId": "capital-c18-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c18-1",
+        "conceptId": "capital-concept-18",
+        "prompt": "Verliescapaciteit gaat over?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Wat feitelijk gedragen kan worden."
+          },
+          {
+            "id": "b",
+            "text": "Alleen zin in risico."
+          },
+          {
+            "id": "c",
+            "text": "Een gegarandeerd reservepercentage."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Wat feitelijk gedragen kan worden. De andere opties (Alleen zin in risico. / Een gegarandeerd reservepercentage.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c18-2",
+        "conceptId": "capital-concept-18",
+        "prompt": "Een buffergrens in de case is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een wettelijke zekerheid."
+          },
+          {
+            "id": "b",
+            "text": "Een expliciete aanname."
+          },
+          {
+            "id": "c",
+            "text": "Persoonlijk advies voor iedereen."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Een expliciete aanname. De andere opties (Persoonlijk advies voor iedereen. / Een wettelijke zekerheid.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c18-3",
+        "conceptId": "capital-concept-18",
+        "prompt": "Reserveren bij onzekerheid kan?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nooit waarde hebben."
+          },
+          {
+            "id": "b",
+            "text": "Alle risico’s uitsluiten."
+          },
+          {
+            "id": "c",
+            "text": "Een verdedigbare zakelijke keuze zijn."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Een verdedigbare zakelijke keuze zijn. De andere opties (Nooit waarde hebben. / Alle risico’s uitsluiten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Verliescapaciteit en buffers bespreken",
+    "review": [
+      [
+        "Verliescapaciteit gaat over?",
+        [
+          "Wat feitelijk gedragen kan worden.",
+          "Alleen zin in risico.",
+          "Een gegarandeerd reservepercentage."
+        ],
+        "a",
+        "A: Wat feitelijk gedragen kan worden. De andere opties (Alleen zin in risico. / Een gegarandeerd reservepercentage.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Een buffergrens in de case is?",
+        [
+          "Een wettelijke zekerheid.",
+          "Een expliciete aanname.",
+          "Persoonlijk advies voor iedereen."
+        ],
+        "b",
+        "B: Een expliciete aanname. De andere opties (Persoonlijk advies voor iedereen. / Een wettelijke zekerheid.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c19",
+    "moduleId": "capital-w40",
+    "title": "Samenhang tussen projecten beoordelen",
+    "status": "published",
+    "contentPath": "curriculum/capital-c19.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Samenhang tussen projecten beoordelen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-19"
+    ],
+    "prerequisiteIds": [
+      "capital-c18"
+    ],
+    "sourceIds": [
+      "S30"
+    ],
+    "quizId": "capital-c19-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c19-1",
+        "conceptId": "capital-concept-19",
+        "prompt": "Vier namen betekenen vier onafhankelijke risico’s?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Altijd exact dezelfde kansen."
+          },
+          {
+            "id": "b",
+            "text": "Niet noodzakelijk."
+          },
+          {
+            "id": "c",
+            "text": "Ja, automatisch."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Niet noodzakelijk. De andere opties (Ja, automatisch. / Altijd exact dezelfde kansen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c19-2",
+        "conceptId": "capital-concept-19",
+        "prompt": "Welke samenhang kan relevant zijn?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen verschillende kleuren."
+          },
+          {
+            "id": "b",
+            "text": "Alleen het aantal webpagina’s."
+          },
+          {
+            "id": "c",
+            "text": "Dezelfde klantbron en uitvoerder."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Dezelfde klantbron en uitvoerder. De andere opties (Alleen verschillende kleuren. / Alleen het aantal webpagina’s.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c19-3",
+        "conceptId": "capital-concept-19",
+        "prompt": "Onbekende correlatie behandel je als?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Onbekend, met kwalitatieve afhankelijkheden."
+          },
+          {
+            "id": "b",
+            "text": "Een verzonnen precies getal."
+          },
+          {
+            "id": "c",
+            "text": "Altijd nul."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Onbekend, met kwalitatieve afhankelijkheden. De andere opties (Een verzonnen precies getal. / Altijd nul.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Samenhang tussen projecten beoordelen",
+    "review": [
+      [
+        "Vier namen betekenen vier onafhankelijke risico’s?",
+        [
+          "Altijd exact dezelfde kansen.",
+          "Niet noodzakelijk.",
+          "Ja, automatisch."
+        ],
+        "b",
+        "B: Niet noodzakelijk. De andere opties (Ja, automatisch. / Altijd exact dezelfde kansen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Welke samenhang kan relevant zijn?",
+        [
+          "Alleen verschillende kleuren.",
+          "Alleen het aantal webpagina’s.",
+          "Dezelfde klantbron en uitvoerder."
+        ],
+        "c",
+        "C: Dezelfde klantbron en uitvoerder. De andere opties (Alleen verschillende kleuren. / Alleen het aantal webpagina’s.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c20",
+    "moduleId": "capital-w40",
+    "title": "Concentratie en diversificatie afwegen",
+    "status": "published",
+    "contentPath": "curriculum/capital-c20.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Concentratie en diversificatie afwegen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-20"
+    ],
+    "prerequisiteIds": [
+      "capital-c19"
+    ],
+    "sourceIds": [
+      "S30"
+    ],
+    "quizId": "capital-c20-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c20-1",
+        "conceptId": "capital-concept-20",
+        "prompt": "Diversificatie kan ook kosten?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nee, nooit."
+          },
+          {
+            "id": "b",
+            "text": "Alleen geld dat al ontvangen is."
+          },
+          {
+            "id": "c",
+            "text": "Ja, onder meer coördinatie en aandacht."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Ja, onder meer coördinatie en aandacht. De andere opties (Nee, nooit. / Alleen geld dat al ontvangen is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c20-2",
+        "conceptId": "capital-concept-20",
+        "prompt": "Concentratie kan?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Focus en kwetsbaarheid tegelijk vergroten."
+          },
+          {
+            "id": "b",
+            "text": "Alle risico’s verwijderen."
+          },
+          {
+            "id": "c",
+            "text": "Altijd verboden zijn."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Focus en kwetsbaarheid tegelijk vergroten. De andere opties (Alle risico’s verwijderen. / Altijd verboden zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c20-3",
+        "conceptId": "capital-concept-20",
+        "prompt": "Niet starten is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Automatisch luiheid."
+          },
+          {
+            "id": "b",
+            "text": "Ook een keuze over middelen."
+          },
+          {
+            "id": "c",
+            "text": "Geen keuze."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Ook een keuze over middelen. De andere opties (Geen keuze. / Automatisch luiheid.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Concentratie en diversificatie afwegen",
+    "review": [
+      [
+        "Diversificatie kan ook kosten?",
+        [
+          "Nee, nooit.",
+          "Alleen geld dat al ontvangen is.",
+          "Ja, onder meer coördinatie en aandacht."
+        ],
+        "c",
+        "C: Ja, onder meer coördinatie en aandacht. De andere opties (Nee, nooit. / Alleen geld dat al ontvangen is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Concentratie kan?",
+        [
+          "Focus en kwetsbaarheid tegelijk vergroten.",
+          "Alle risico’s verwijderen.",
+          "Altijd verboden zijn."
+        ],
+        "a",
+        "A: Focus en kwetsbaarheid tegelijk vergroten. De andere opties (Alle risico’s verwijderen. / Altijd verboden zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c21",
+    "moduleId": "capital-w40",
+    "title": "Een allocatieregel vastleggen",
+    "status": "published",
+    "contentPath": "curriculum/capital-c21.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een allocatieregel vastleggen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-21"
+    ],
+    "prerequisiteIds": [
+      "capital-c20"
+    ],
+    "sourceIds": [
+      "S30"
+    ],
+    "quizId": "capital-c21-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c21-1",
+        "conceptId": "capital-concept-21",
+        "prompt": "Een allocatieregel helpt door?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bewijs- en heroverwegingsgrenzen expliciet te maken."
+          },
+          {
+            "id": "b",
+            "text": "Altijd één winnaar te voorspellen."
+          },
+          {
+            "id": "c",
+            "text": "Alle toekomstige besluiten te vervangen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Bewijs- en heroverwegingsgrenzen expliciet te maken. De andere opties (Altijd één winnaar te voorspellen. / Alle toekomstige besluiten te vervangen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c21-2",
+        "conceptId": "capital-concept-21",
+        "prompt": "Wat hoort naast een regel?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Verbod op tegenbewijs."
+          },
+          {
+            "id": "b",
+            "text": "Uitzondering, beslisser en review."
+          },
+          {
+            "id": "c",
+            "text": "Alleen een streng motto."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Uitzondering, beslisser en review. De andere opties (Alleen een streng motto. / Verbod op tegenbewijs.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c21-3",
+        "conceptId": "capital-concept-21",
+        "prompt": "De oefenregel is?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een gegarandeerd financieel optimum."
+          },
+          {
+            "id": "b",
+            "text": "Een universeel rendement."
+          },
+          {
+            "id": "c",
+            "text": "Een eigen keuze met context."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Een eigen keuze met context. De andere opties (Een gegarandeerd financieel optimum. / Een universeel rendement.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een allocatieregel vastleggen",
+    "review": [
+      [
+        "Een allocatieregel helpt door?",
+        [
+          "Bewijs- en heroverwegingsgrenzen expliciet te maken.",
+          "Altijd één winnaar te voorspellen.",
+          "Alle toekomstige besluiten te vervangen."
+        ],
+        "a",
+        "A: Bewijs- en heroverwegingsgrenzen expliciet te maken. De andere opties (Altijd één winnaar te voorspellen. / Alle toekomstige besluiten te vervangen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Wat hoort naast een regel?",
+        [
+          "Verbod op tegenbewijs.",
+          "Uitzondering, beslisser en review.",
+          "Alleen een streng motto."
+        ],
+        "b",
+        "B: Uitzondering, beslisser en review. De andere opties (Alleen een streng motto. / Verbod op tegenbewijs.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c22",
+    "moduleId": "capital-w41",
+    "title": "Alternatieven consequent vergelijken",
+    "status": "published",
+    "contentPath": "curriculum/capital-c22.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Alternatieven consequent vergelijken",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-22"
+    ],
+    "prerequisiteIds": [
+      "capital-c21"
+    ],
+    "sourceIds": [
+      "S30"
+    ],
+    "quizId": "capital-c22-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c22-1",
+        "conceptId": "capital-concept-22",
+        "prompt": "Wat moet consistent zijn?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen de projectnaam."
+          },
+          {
+            "id": "b",
+            "text": "Horizon, periode en kasstroomdefinitie."
+          },
+          {
+            "id": "c",
+            "text": "Alleen de tabelkleur."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Horizon, periode en kasstroomdefinitie. De andere opties (Alleen de tabelkleur. / Alleen de projectnaam.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c22-2",
+        "conceptId": "capital-concept-22",
+        "prompt": "Wat mag je niet wegpoetsen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen overbodige decoratie."
+          },
+          {
+            "id": "b",
+            "text": "Een dubbele spatie."
+          },
+          {
+            "id": "c",
+            "text": "Verschillen in uitvoering en risico."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Verschillen in uitvoering en risico. De andere opties (Alleen overbodige decoratie. / Een dubbele spatie.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c22-3",
+        "conceptId": "capital-concept-22",
+        "prompt": "Hoogste NPV geeft?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Geen automatische volledige keuze."
+          },
+          {
+            "id": "b",
+            "text": "Een persoonlijk koopadvies."
+          },
+          {
+            "id": "c",
+            "text": "Verplicht extra lenen."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Geen automatische volledige keuze. De andere opties (Een persoonlijk koopadvies. / Verplicht extra lenen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Alternatieven consequent vergelijken",
+    "review": [
+      [
+        "Wat moet consistent zijn?",
+        [
+          "Alleen de projectnaam.",
+          "Horizon, periode en kasstroomdefinitie.",
+          "Alleen de tabelkleur."
+        ],
+        "b",
+        "B: Horizon, periode en kasstroomdefinitie. De andere opties (Alleen de tabelkleur. / Alleen de projectnaam.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Wat mag je niet wegpoetsen?",
+        [
+          "Alleen overbodige decoratie.",
+          "Een dubbele spatie.",
+          "Verschillen in uitvoering en risico."
+        ],
+        "c",
+        "C: Verschillen in uitvoering en risico. De andere opties (Alleen overbodige decoratie. / Een dubbele spatie.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c23",
+    "moduleId": "capital-w41",
+    "title": "Een premortem koppelen aan middelen",
+    "status": "published",
+    "contentPath": "curriculum/capital-c23.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een premortem koppelen aan middelen",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-23"
+    ],
+    "prerequisiteIds": [
+      "capital-c22"
+    ],
+    "sourceIds": [
+      "S30"
+    ],
+    "quizId": "capital-c23-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c23-1",
+        "conceptId": "capital-concept-23",
+        "prompt": "Een denkbeeldige mislukking helpt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Exacte toekomstige verliezen voorspellen."
+          },
+          {
+            "id": "b",
+            "text": "Een kans uit willekeurige schalen maken."
+          },
+          {
+            "id": "c",
+            "text": "Kwetsbaarheden en signalen onderzoeken."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Kwetsbaarheden en signalen onderzoeken. De andere opties (Exacte toekomstige verliezen voorspellen. / Een kans uit willekeurige schalen maken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c23-2",
+        "conceptId": "capital-concept-23",
+        "prompt": "Een maatregel kost mogelijk?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ook tijd, geld of aandacht."
+          },
+          {
+            "id": "b",
+            "text": "Nooit iets."
+          },
+          {
+            "id": "c",
+            "text": "Alleen een woord in het memo."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Ook tijd, geld of aandacht. De andere opties (Nooit iets. / Alleen een woord in het memo.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c23-3",
+        "conceptId": "capital-concept-23",
+        "prompt": "Een vroeg signaal vraagt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Automatisch een aankoop."
+          },
+          {
+            "id": "b",
+            "text": "Een herkenbare bron en reactie."
+          },
+          {
+            "id": "c",
+            "text": "Alleen een rood icoon."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Een herkenbare bron en reactie. De andere opties (Alleen een rood icoon. / Automatisch een aankoop.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een premortem koppelen aan middelen",
+    "review": [
+      [
+        "Een denkbeeldige mislukking helpt?",
+        [
+          "Exacte toekomstige verliezen voorspellen.",
+          "Een kans uit willekeurige schalen maken.",
+          "Kwetsbaarheden en signalen onderzoeken."
+        ],
+        "c",
+        "C: Kwetsbaarheden en signalen onderzoeken. De andere opties (Exacte toekomstige verliezen voorspellen. / Een kans uit willekeurige schalen maken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Een maatregel kost mogelijk?",
+        [
+          "Ook tijd, geld of aandacht.",
+          "Nooit iets.",
+          "Alleen een woord in het memo."
+        ],
+        "a",
+        "A: Ook tijd, geld of aandacht. De andere opties (Nooit iets. / Alleen een woord in het memo.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  },
+  {
+    "id": "capital-c24",
+    "moduleId": "capital-w41",
+    "title": "Een besluit opvolgbaar formuleren",
+    "status": "published",
+    "contentPath": "curriculum/capital-c24.md",
+    "durationMinutes": 15,
+    "objectives": [
+      "Een besluit opvolgbaar formuleren",
+      "Een keuze met bewijs en beperkingen onderbouwen"
+    ],
+    "concepts": [
+      "capital-concept-24"
+    ],
+    "prerequisiteIds": [
+      "capital-c23"
+    ],
+    "sourceIds": [
+      "S30"
+    ],
+    "quizId": "capital-c24-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "capital-c24-1",
+        "conceptId": "capital-concept-24",
+        "prompt": "Wat hoort in het memo?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Keuze, afwijzingen, onzekerheid, signalen en review."
+          },
+          {
+            "id": "b",
+            "text": "Alleen het hoogste getal."
+          },
+          {
+            "id": "c",
+            "text": "Een zekere opbrengstclaim."
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "A: Keuze, afwijzingen, onzekerheid, signalen en review. De andere opties (Alleen het hoogste getal. / Een zekere opbrengstclaim.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c24-2",
+        "conceptId": "capital-concept-24",
+        "prompt": "Nieuwe informatie vraagt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Het wissen van tegenbewijs."
+          },
+          {
+            "id": "b",
+            "text": "Een zichtbare herafweging."
+          },
+          {
+            "id": "c",
+            "text": "Een stil mooier gemaakt verleden."
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B: Een zichtbare herafweging. De andere opties (Een stil mooier gemaakt verleden. / Het wissen van tegenbewijs.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      },
+      {
+        "id": "capital-c24-3",
+        "conceptId": "capital-concept-24",
+        "prompt": "Het allocatielab voert uit?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Iedere gekozen optie automatisch."
+          },
+          {
+            "id": "b",
+            "text": "Alleen transacties met positieve NPV."
+          },
+          {
+            "id": "c",
+            "text": "Geen aankoop, betaling of aanvraag."
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "C: Geen aankoop, betaling of aanvraag. De andere opties (Iedere gekozen optie automatisch. / Alleen transacties met positieve NPV.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "difficulty": 2
+      }
+    ],
+    "conceptTitle": "Een besluit opvolgbaar formuleren",
+    "review": [
+      [
+        "Wat hoort in het memo?",
+        [
+          "Keuze, afwijzingen, onzekerheid, signalen en review.",
+          "Alleen het hoogste getal.",
+          "Een zekere opbrengstclaim."
+        ],
+        "a",
+        "A: Keuze, afwijzingen, onzekerheid, signalen en review. De andere opties (Alleen het hoogste getal. / Een zekere opbrengstclaim.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ],
+      [
+        "Nieuwe informatie vraagt?",
+        [
+          "Het wissen van tegenbewijs.",
+          "Een zichtbare herafweging.",
+          "Een stil mooier gemaakt verleden."
+        ],
+        "b",
+        "B: Een zichtbare herafweging. De andere opties (Een stil mooier gemaakt verleden. / Het wissen van tegenbewijs.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie."
+      ]
+    ]
+  }
+]

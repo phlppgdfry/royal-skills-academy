@@ -1,0 +1,276 @@
+{
+  "id": "capital-final-exam",
+  "academyId": "capital",
+  "title": "Capital — kennis en praktijk",
+  "contentVersion": 1,
+  "questionIds": [
+    "capital-exam-01",
+    "capital-exam-02",
+    "capital-exam-03",
+    "capital-exam-04",
+    "capital-exam-05",
+    "capital-exam-06",
+    "capital-exam-07",
+    "capital-exam-08",
+    "capital-exam-09",
+    "capital-exam-10"
+  ],
+  "caseId": "capital-exam-case-v1",
+  "caseTitle": "Fictieve nieuwe case: Duinbrug",
+  "caseText": "Duinbrug heeft 1800 EUR startkas en kiest 1000 EUR als eigen minimale grens, geen norm. Optie A: 900 inzet, twee jaarstromen 550/550 base, 700/700 upside, 200/200 downside; twintig opzeturen en acht uur per jaar. Optie B: bestaande levering verbeteren, 200 inzet, 180/180 base, 240/240 upside, 0/0 downside; vier opzeturen en twee per jaar. Optie C: kas reserveren, geen extra stromen; optie D: uitstellen/stoppen, geen extra inzet. Discontovoet 10% per jaar is fictief; stromen liggen op jaar-einden, EUR exclusief belastingen, geen restwaarde. Vraag, echte kosten en toegang zijn onbekend.",
+  "task": "Vergelijk A/B/C/D op NPV, scenario’s, startkas/eigen grens, tijd en uitvoerbaarheid. Noem opportuniteitskosten en ten minste één diligencevraag. Maak een beperkte keuze zonder automatische aanbeveling; investeren, reserveren of uitstellen kan onder andere aannames verdedigbaar zijn. Geef afwijzingen, onzekerheid, stop-/herzieningssignaal en reviewmoment. Verbeter je zwakste redenering na zelfreview.",
+  "rubric": [
+    {
+      "id": "model",
+      "title": "Formule en perioden",
+      "guide": "Kasstromen en rente op dezelfde basis, juiste formule.",
+      "practiceLessonId": "capital-c06"
+    },
+    {
+      "id": "alternatives",
+      "title": "Alternatieven",
+      "guide": "Vergelijk inclusief reserve en uitstel, noem opportuniteitskosten.",
+      "practiceLessonId": "capital-c01"
+    },
+    {
+      "id": "liquidity",
+      "title": "Kas en capaciteit",
+      "guide": "Maak eigen kasgrens, verliesruimte en uren zichtbaar.",
+      "practiceLessonId": "capital-c18"
+    },
+    {
+      "id": "evidence",
+      "title": "Bewijs en scenario’s",
+      "guide": "Scheid aannames van feiten en vraag gericht bewijs.",
+      "practiceLessonId": "capital-c14"
+    },
+    {
+      "id": "decision",
+      "title": "Besluit en review",
+      "guide": "Onderbouw keuze, afwijzingen en herzieningssignalen.",
+      "practiceLessonId": "capital-c24"
+    }
+  ],
+  "questions": [
+    {
+      "id": "capital-exam-01",
+      "conceptId": "capital-concept-01",
+      "prompt": "Twee projecten gebruiken dezelfde euro en hetzelfde uur. Wat past?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alternatieven en opportuniteitskosten expliciet vergelijken."
+        },
+        {
+          "id": "b",
+          "text": "Beide inzet onbeperkt tellen."
+        },
+        {
+          "id": "c",
+          "text": "Alleen techniek kiezen."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A: Alternatieven en opportuniteitskosten expliciet vergelijken. De andere opties missen de gegeven berekening, beperking of bewijsstatus.",
+      "difficulty": 3
+    },
+    {
+      "id": "capital-exam-02",
+      "conceptId": "capital-concept-06",
+      "prompt": "1000 op t=0, 600 op jaar 1 en 2, 10% per jaar: NPV?",
+      "options": [
+        {
+          "id": "a",
+          "text": "200 EUR."
+        },
+        {
+          "id": "b",
+          "text": "Ongeveer 41,32 EUR binnen aannames."
+        },
+        {
+          "id": "c",
+          "text": "1200 EUR zekere winst."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B: Ongeveer 41,32 EUR binnen aannames. De andere opties missen de gegeven berekening, beperking of bewijsstatus.",
+      "difficulty": 3
+    },
+    {
+      "id": "capital-exam-03",
+      "conceptId": "capital-concept-04",
+      "prompt": "Maandkasstromen met ongemarkeerde jaarrente geven?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Altijd een geldig model."
+        },
+        {
+          "id": "b",
+          "text": "Een andere valuta."
+        },
+        {
+          "id": "c",
+          "text": "Een periodemix zonder passende omzetting."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C: Een periodemix zonder passende omzetting. De andere opties missen de gegeven berekening, beperking of bewijsstatus.",
+      "difficulty": 3
+    },
+    {
+      "id": "capital-exam-04",
+      "conceptId": "capital-concept-06",
+      "prompt": "Bij rente nul is −500+200+200?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−100 EUR."
+        },
+        {
+          "id": "b",
+          "text": "900 EUR."
+        },
+        {
+          "id": "c",
+          "text": "0 EUR."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A: −100 EUR. De andere opties missen de gegeven berekening, beperking of bewijsstatus.",
+      "difficulty": 3
+    },
+    {
+      "id": "capital-exam-05",
+      "conceptId": "capital-concept-18",
+      "prompt": "2500 kas, 1000 inzet en eigen grens 2000: wat blijkt direct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er is geen kasdruk."
+        },
+        {
+          "id": "b",
+          "text": "Startkas wordt 1500, dus 500 onder die grens."
+        },
+        {
+          "id": "c",
+          "text": "NPV lost de grens automatisch op."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B: Startkas wordt 1500, dus 500 onder die grens. De andere opties missen de gegeven berekening, beperking of bewijsstatus.",
+      "difficulty": 3
+    },
+    {
+      "id": "capital-exam-06",
+      "conceptId": "capital-concept-11",
+      "prompt": "Een scenarioband van drie aannames is?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een exacte kansverdeling."
+        },
+        {
+          "id": "b",
+          "text": "Een zekere koopprijs."
+        },
+        {
+          "id": "c",
+          "text": "Alleen het bereik van die ingevoerde varianten."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C: Alleen het bereik van die ingevoerde varianten. De andere opties missen de gegeven berekening, beperking of bewijsstatus.",
+      "difficulty": 3
+    },
+    {
+      "id": "capital-exam-07",
+      "conceptId": "capital-concept-12",
+      "prompt": "Geen terminalwaarde in het lab betekent?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Beperkte horizon; latere werkelijke waarde is niet bewezen nul."
+        },
+        {
+          "id": "b",
+          "text": "Zeker geen latere kasstromen."
+        },
+        {
+          "id": "c",
+          "text": "Een volledige bedrijfswaardering."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A: Beperkte horizon; latere werkelijke waarde is niet bewezen nul. De andere opties missen de gegeven berekening, beperking of bewijsstatus.",
+      "difficulty": 3
+    },
+    {
+      "id": "capital-exam-08",
+      "conceptId": "capital-concept-14",
+      "prompt": "Een diligencecanvas zonder gecontroleerde stukken is?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afgeronde onafhankelijke controle."
+        },
+        {
+          "id": "b",
+          "text": "Een onderzoeksplan met ontbrekend bewijs."
+        },
+        {
+          "id": "c",
+          "text": "Een aankoopbesluit."
+        }
+      ],
+      "correctOptionId": "b",
+      "rationale": "B: Een onderzoeksplan met ontbrekend bewijs. De andere opties missen de gegeven berekening, beperking of bewijsstatus.",
+      "difficulty": 3
+    },
+    {
+      "id": "capital-exam-09",
+      "conceptId": "capital-concept-19",
+      "prompt": "Meerdere projecten met dezelfde klantbron geven?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Altijd onafhankelijke risico’s."
+        },
+        {
+          "id": "b",
+          "text": "Een gegarandeerd optimaal portfolio."
+        },
+        {
+          "id": "c",
+          "text": "Mogelijke gedeelde afhankelijkheid."
+        }
+      ],
+      "correctOptionId": "c",
+      "rationale": "C: Mogelijke gedeelde afhankelijkheid. De andere opties missen de gegeven berekening, beperking of bewijsstatus.",
+      "difficulty": 3
+    },
+    {
+      "id": "capital-exam-10",
+      "conceptId": "capital-concept-24",
+      "prompt": "Een goede allocatie-export bevat?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Keuze, afgewezen opties, onzekerheid en herzieningssignalen."
+        },
+        {
+          "id": "b",
+          "text": "Alleen een groen rendement."
+        },
+        {
+          "id": "c",
+          "text": "Een automatische financieringsaanvraag."
+        }
+      ],
+      "correctOptionId": "a",
+      "rationale": "A: Keuze, afgewezen opties, onzekerheid en herzieningssignalen. De andere opties missen de gegeven berekening, beperking of bewijsstatus.",
+      "difficulty": 3
+    }
+  ]
+}

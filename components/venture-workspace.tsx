@@ -1,5 +1,10 @@
 "use client";
 import {
+  capitalNotes,
+  parseCapital,
+  capitalSummary,
+} from "@/lib/capital/drafts";
+import {
   leadershipHistory,
   leadershipSummary,
   leadershipSheets,
@@ -175,6 +180,7 @@ function EvidenceForm({ venture }: { venture: Venture }) {
   const financeLabNotes = financeNotes(progress.notes, venture.id);
   const systemsNotes = workshopNotes(progress.notes, venture.id);
   const decisions = leadershipHistory(progress.events, venture.id);
+  const allocations = capitalNotes(progress.notes, venture.id);
   const labNotes = getMarketingNotes(progress.notes, venture.id);
   const productLabNotes = productNotes(progress.notes, venture.id);
   const productPlans = productHistory(progress.events, venture.id).filter(
@@ -286,6 +292,34 @@ function EvidenceForm({ venture }: { venture: Venture }) {
                 {sheets
                   .find((s) => s.id === parseMarketingNote(n.text).worksheet)!
                   .title.toLowerCase()}{" "}
+                als observatie
+              </button>
+            ))}
+          </div>
+        )}
+        {allocations.length > 0 && (
+          <div className="note-box">
+            <p>
+              Neem een bewaard allocatiememo over als observatie. Kies zelf
+              missie en soort bewijs; dit is geen uitgevoerde investering.
+            </p>
+            {allocations.map((n) => (
+              <button
+                type="button"
+                className="button button-secondary"
+                key={n.id}
+                onClick={() => {
+                  if (observationRef.current)
+                    observationRef.current.value = capitalSummary(
+                      parseCapital(n.text),
+                    );
+                  setMessage("");
+                }}
+              >
+                Gebruik{" "}
+                {parseCapital(n.text).worksheet === "allocation"
+                  ? "allocatiememo"
+                  : "diligencecanvas"}{" "}
                 als observatie
               </button>
             ))}

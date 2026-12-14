@@ -1,3 +1,6 @@
+import capitalLessons from "../../curriculum/capital-data.json";
+import capitalModules from "../../curriculum/capital-modules.json";
+import capitalExam from "../../curriculum/capital-exam.json";
 import leadershipLessons from "../../curriculum/leadership-data.json";
 import leadershipModules from "../../curriculum/leadership-modules.json";
 import leadershipExam from "../../curriculum/leadership-exam.json";
@@ -951,6 +954,111 @@ registry.sources.push(
       "Een premortem onderzoekt mogelijke kwetsbaarheden vanuit een denkbeeldige mislukking van een voorstel.",
     limitation:
       "Primaire auteurspagina geopend. De vijf eigen risico’s, kwalitatieve kansvelden en signaal-/maatregelbladen zijn eigen onderwijskeuzes, geen nauwkeurige voorspelling of gevalideerde risicoscore.",
+  },
+);
+const capitalAcademy = registry.academies.find((a) => a.id === "capital")!;
+capitalAcademy.status = "published";
+capitalAcademy.moduleIds = capitalModules.map((m) => m.id);
+capitalAcademy.sourceIds = ["S29", "S30", "S31"];
+registry.modules = [
+  ...registry.modules.filter((m) => m.academyId !== "capital"),
+  ...capitalModules.map((m) => ({
+    id: m.id,
+    academyId: m.academyId,
+    weekNumber: m.weekNumber,
+    title: m.title,
+    status: "published" as const,
+    outcomes: m.outcomes,
+    lessonIds: m.lessonIds,
+    missionId: m.missionId,
+    caseStudy: m.caseStudy,
+  })),
+];
+for (const l of capitalLessons) {
+  registry.lessons.push({
+    id: l.id,
+    moduleId: l.moduleId,
+    title: l.title,
+    status: "published",
+    contentPath: l.contentPath,
+    durationMinutes: l.durationMinutes,
+    objectives: l.objectives,
+    concepts: l.concepts,
+    prerequisiteIds: l.prerequisiteIds,
+    sourceIds: l.sourceIds,
+    quizId: l.quizId,
+    scenarioId: l.scenarioId,
+  });
+  const conceptId = l.concepts[0];
+  const reviews = l.review.map(([prompt, options, answer, rationale], i) => ({
+    id: `${conceptId}-review-${i + 1}`,
+    conceptId,
+    prompt: prompt as string,
+    options: (options as string[]).map((text, j) => ({
+      id: String.fromCharCode(97 + j),
+      text,
+    })),
+    correctOptionId: answer as string,
+    rationale: rationale as string,
+    difficulty: 2,
+  }));
+  registry.questions.push(...l.questions, ...reviews);
+  registry.concepts.push({
+    id: conceptId,
+    title: l.conceptTitle,
+    lessonId: l.id,
+    sourceIds: l.sourceIds,
+    reviewQuestionIds: reviews.map((q) => q.id),
+  });
+  registry.quizzes.push({
+    id: l.quizId,
+    lessonId: l.id,
+    contentVersion: 1,
+    questionIds: l.questions.map((q) => q.id),
+  });
+}
+registry.missions.push(
+  ...capitalModules.map((m) => ({
+    ...m.mission,
+    id: m.missionId,
+    moduleId: m.id,
+    status: "published" as const,
+    ventureRequired: true,
+  })),
+);
+const { questions: capitalExamQuestions, ...capitalExamEntry } = capitalExam;
+registry.exams.push({ ...capitalExamEntry, status: "published" });
+registry.questions.push(...capitalExamQuestions);
+registry.sources.push(
+  {
+    id: "S29",
+    title: "OpenStax — Net Present Value Method",
+    url: "https://openstax.org/books/principles-finance/pages/16-2-net-present-value-npv-method",
+    checkedAt: "2026-12-13",
+    supportedClaim:
+      "NPV vergelijkt contant gemaakte projectkasstromen met de initiële inzet; kasmomenten en rente horen bij de gekozen perioden.",
+    limitation:
+      "Primaire open leertekst, relevante formule gecontroleerd. Eigen EUR-cases en getallen; geen bedrijfsvoorbeeld of aanbeveling overgenomen. Positieve NPV is binnen het lab geen automatische investeringsgoedkeuring.",
+  },
+  {
+    id: "S30",
+    title: "Aswath Damodaran — First Principles",
+    url: "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/cfin2E/firstprin.htm",
+    checkedAt: "2026-12-13",
+    supportedClaim:
+      "Een investeringsafweging kijkt naar projectkasstromen, timing en neveneffecten; vereiste opbrengst hangt samen met risico en financiering.",
+    limitation:
+      "Primaire conceptpagina, aanvulling op S06. De labvoet en alle stromen zijn fictief; geen actuele rendementen, persoonlijke financieringskeuze of volledige waarderingsmethode.",
+  },
+  {
+    id: "S31",
+    title: "U.S. SBA — Plan your business / buying a business",
+    url: "https://www.sba.gov/counseling/plan-your-business/",
+    checkedAt: "2026-12-13",
+    supportedClaim:
+      "Bij een zakelijke overname zijn beschikbare middelen, operatie, bestaande kasstromen en gericht onderzoek relevant.",
+    limitation:
+      "Officiële primaire pagina na redirect, relevante overnamesecties gelezen. Geen Amerikaanse of Belgische juridische/fiscale regels, actuele financieringsvoorwaarden of echte documenten overgenomen. Diligencecanvas is een eigen oefenplan.",
   },
 );
 export const publishedLessons = () =>

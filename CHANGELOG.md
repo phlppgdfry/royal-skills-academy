@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.0 — MP09 Capital Allocation — 14 december 2026
+
+- 24 originele lessen, 72 lesvragen, acht cases/missies en een kennis-/praktijkexamen met Duinbrug.
+- Allocatiewerkplaats: vier alternatieven, drie scenario’s, NPV/PV-band, gevoeligheid, tijd en beperkte kascontrole.
+- Investeer-, reserve- en stopvarianten, diligencecanvas, besluitkoppeling en zelfstandige memo-TXT.
+- Bestaande v1-opslag/backup behouden zonder lab-XP, broker of persoonlijke beleggingsaanbeveling.
+- 97 tests, 158 statische pagina’s, browserflows en JSON-identiek backupherstel; alle 66 oude synthetische events en 13 notities ongewijzigd behouden.
+
 ## 0.8.0 — MP08 Strategic Leadership — 13 december 2026
 
 - 24 originele lessen, 72 lesvragen, acht cases/missies en een kennis-/praktijkexamen met Kadezicht.
