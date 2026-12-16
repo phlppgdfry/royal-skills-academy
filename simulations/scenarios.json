@@ -1,0 +1,915 @@
+[
+  {
+    "id": "case-marketing-claim",
+    "title": "Een aantrekkelijke claim zonder bewijs",
+    "domain": "king",
+    "lessonId": "king-k06",
+    "difficulty": 1,
+    "mode": "scripted",
+    "kind": "fictional",
+    "goal": "Een belofte begrenzen zonder voordeel te verzinnen",
+    "context": "Fictief Lichtveer maakt een eerste aanbodpagina. Er is één gesprek, nog geen effectmeting.",
+    "rubricId": "king-scenario-v1",
+    "initialNodeId": "start",
+    "nodes": [
+      {
+        "id": "start",
+        "speaker": "buyer",
+        "text": "De conceptkop zegt: bespaar gegarandeerd tien uur per week. We hebben dat nog niet gemeten.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Publiceer de garantie; aandacht is het eerste doel.",
+            "feedback": "De claim gaat verder dan het bewijs. Aandacht herstelt dat verschil niet.",
+            "nextNodeId": "repair"
+          },
+          {
+            "id": "b",
+            "text": "Schrap het getal en onderzoek eerst welke taak en uitkomst aantoonbaar zijn.",
+            "feedback": "Dit begrenst de belofte. Er blijft onderzoek nodig naar relevantie en werkelijk effect.",
+            "nextNodeId": "investigate"
+          },
+          {
+            "id": "c",
+            "text": "Pauzeer de pagina tot we een kleine proef kunnen afbakenen.",
+            "feedback": "Pauzeren kan passend zijn als een eerlijke belofte nog ontbreekt; ook gemiste leerkansen tellen.",
+            "nextNodeId": "investigate"
+          }
+        ]
+      },
+      {
+        "id": "investigate",
+        "speaker": "buyer",
+        "text": "We kunnen wel beschrijven wat de proef doet, maar weten nog niet of iemand de taak belangrijk vindt.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Beschrijf doelgroep, taak, proefgrens en wat nog niet bewezen is.",
+            "feedback": "Een concrete begrensde beschrijving maakt onzekerheid zichtbaar, zonder koopinteresse te bewijzen.",
+            "nextNodeId": "end"
+          },
+          {
+            "id": "b",
+            "text": "Laat de onduidelijke tekst intern en voer eerst een klantgesprek over recent gedrag.",
+            "feedback": "Ook dit is verdedigbaar: eerst relevantie onderzoeken, met een afgesproken vervolgmoment.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "repair",
+        "speaker": "coach",
+        "text": "Maak je eerste aanname expliciet. Je kunt bijsturen of bewust pauzeren; de gevolgen blijven onderdeel van je reflectie.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "revise",
+            "text": "Ik trek de onbewezen aanname in en beschrijf wat eerst moet worden onderzocht.",
+            "feedback": "Bijsturen kan nuttig zijn. Het eerdere informatiegat blijft open; een goede formulering is nog geen resultaat.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "end",
+        "speaker": "coach",
+        "text": "Je hebt een publicatieafweging geoefend. Geen advertentie of website is daadwerkelijk gewijzigd.",
+        "terminal": true,
+        "choices": []
+      }
+    ],
+    "reflectionPrompts": [
+      "Welke claim was niet onderbouwd?",
+      "Welke beperkte belofte of pauze kies je en waarom?",
+      "Welk bewijs zou de formulering veranderen?"
+    ],
+    "scoringNote": "Originele fictieve keuzeoefening. Feedback is vooraf geschreven; vrije voorbereiding en reflectie krijgen uitsluitend onderbouwde zelfreview.",
+    "sourceIds": [
+      "S18"
+    ]
+  },
+  {
+    "id": "case-marketing-channel",
+    "title": "Bereik tegenover passende toegang",
+    "domain": "king",
+    "lessonId": "king-k07",
+    "difficulty": 2,
+    "mode": "scripted",
+    "kind": "fictional",
+    "goal": "Een kanaal afwegen op doelgroep, capaciteit en bewijs",
+    "context": "Fictief Kiem heeft zes uur deze week. Het team noemt 2000 volgers, zonder te weten wie de koper is.",
+    "rubricId": "king-scenario-v1",
+    "initialNodeId": "start",
+    "nodes": [
+      {
+        "id": "start",
+        "speaker": "buyer",
+        "text": "Zullen we elk kanaal tegelijk gebruiken? Dan missen we niemand.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Ja, zes campagnes geven zesmaal zoveel kans.",
+            "feedback": "Je neemt onafhankelijke opbrengsten en onbeperkte uitvoering aan. De zes uur blijft dezelfde grens.",
+            "nextNodeId": "repair"
+          },
+          {
+            "id": "b",
+            "text": "Waar zagen we de bedoelde koper recent een oplossing zoeken?",
+            "feedback": "Je onderzoekt passend gedrag vóór distributie. De antwoordbron blijft te toetsen.",
+            "nextNodeId": "investigate"
+          },
+          {
+            "id": "c",
+            "text": "Kies één kleine proef en reserveer tijd om de bron van reacties vast te leggen.",
+            "feedback": "Een begrensde proef kan leren opleveren, mits kanaalkeuze en capaciteit expliciet worden gemaakt.",
+            "nextNodeId": "investigate"
+          }
+        ]
+      },
+      {
+        "id": "investigate",
+        "speaker": "buyer",
+        "text": "Er zijn twee recente vragen in een vakgroep. We weten niet of die personen beslissen of willen betalen.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Vraag passend en zonder spam naar één recente zoektocht, voordat we een kanaalclaim doen.",
+            "feedback": "Je onderzoekt context. Twee vragen zijn geen bewezen acquisitiekanaal.",
+            "nextNodeId": "end"
+          },
+          {
+            "id": "b",
+            "text": "Bereid één optionele inhoudsproef voor met bereik, reacties en herkomst apart.",
+            "feedback": "Een proefplan is een alternatief, zolang ontbreken van betalingen en beperkte steekproef zichtbaar blijven.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "repair",
+        "speaker": "coach",
+        "text": "Maak je eerste aanname expliciet. Je kunt bijsturen of bewust pauzeren; de gevolgen blijven onderdeel van je reflectie.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "revise",
+            "text": "Ik trek de onbewezen aanname in en beschrijf wat eerst moet worden onderzocht.",
+            "feedback": "Bijsturen kan nuttig zijn. Het eerdere informatiegat blijft open; een goede formulering is nog geen resultaat.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "end",
+        "speaker": "coach",
+        "text": "Een kanaalkeuze is een hypothese. Er is niets gepost, verstuurd of gekocht.",
+        "terminal": true,
+        "choices": []
+      }
+    ],
+    "reflectionPrompts": [
+      "Welk doelgroepbewijs ontbreekt?",
+      "Hoe passen zes uur bij de gekozen proef?",
+      "Wanneer stop je of kies je een ander kanaal?"
+    ],
+    "scoringNote": "Originele fictieve keuzeoefening. Feedback is vooraf geschreven; vrije voorbereiding en reflectie krijgen uitsluitend onderbouwde zelfreview.",
+    "sourceIds": [
+      "S17",
+      "S18"
+    ]
+  },
+  {
+    "id": "case-marketing-attribution",
+    "title": "Meer aankopen, onduidelijke oorzaak",
+    "domain": "king",
+    "lessonId": "king-k11",
+    "difficulty": 2,
+    "mode": "scripted",
+    "kind": "fictional",
+    "goal": "Aantallen en attributie begrenzen",
+    "context": "Fictief Lint ziet in twee verschillende weken 100 bezoeken/4 aankopen en 200 bezoeken/6 aankopen. Herkomst en bezoekersmix ontbreken.",
+    "rubricId": "king-scenario-v1",
+    "initialNodeId": "start",
+    "nodes": [
+      {
+        "id": "start",
+        "speaker": "buyer",
+        "text": "De campagne heeft conversie verbeterd: zes is meer dan vier.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Dat klopt, zes aankopen bewijzen de campagne.",
+            "feedback": "Je verwart aantallen met ratio en causaliteit. De bezoekersmix is onbekend.",
+            "nextNodeId": "repair"
+          },
+          {
+            "id": "b",
+            "text": "De ruwe ratios zijn 4% en 3%; vergelijkbaarheid en oorzaak blijven open.",
+            "feedback": "De noemer verandert de interpretatie. Een lager percentage bewijst evenmin een campagne-effect.",
+            "nextNodeId": "investigate"
+          },
+          {
+            "id": "c",
+            "text": "Eerst definities, perioden en herkomst controleren; nog geen effectclaim.",
+            "feedback": "Ook dit is passend. Noteer de ruwe aantallen en het ontbrekende vergelijkingsbewijs.",
+            "nextNodeId": "investigate"
+          }
+        ]
+      },
+      {
+        "id": "investigate",
+        "speaker": "buyer",
+        "text": "Een deel van de tweede week kwam uit een andere bron; er was ook een tijdelijke actie.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Rapporteer aantallen/ratio’s beschrijvend en ontwerp een beter afgebakende vergelijking.",
+            "feedback": "Je scheidt waarneming van verklaring en maakt een volgende meetstap.",
+            "nextNodeId": "end"
+          },
+          {
+            "id": "b",
+            "text": "Pauzeer de opschaling tot kosten, herkomst en opbrengst vergelijkbaar zijn.",
+            "feedback": "Pauzeren kan passend zijn bij onbekende acquisitie-economie; verlies ook de leervraag niet uit het oog.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "repair",
+        "speaker": "coach",
+        "text": "Maak je eerste aanname expliciet. Je kunt bijsturen of bewust pauzeren; de gevolgen blijven onderdeel van je reflectie.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "revise",
+            "text": "Ik trek de onbewezen aanname in en beschrijf wat eerst moet worden onderzocht.",
+            "feedback": "Bijsturen kan nuttig zijn. Het eerdere informatiegat blijft open; een goede formulering is nog geen resultaat.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "end",
+        "speaker": "coach",
+        "text": "De ruwe cijfers zijn fictief. Geen effectmeting, tracking of campagne is uitgevoerd.",
+        "terminal": true,
+        "choices": []
+      }
+    ],
+    "reflectionPrompts": [
+      "Welke noemers gebruikte je?",
+      "Wat kan de vergelijking verstoren?",
+      "Wat wil je meten vóór opschaling?"
+    ],
+    "scoringNote": "Originele fictieve keuzeoefening. Feedback is vooraf geschreven; vrije voorbereiding en reflectie krijgen uitsluitend onderbouwde zelfreview.",
+    "sourceIds": [
+      "S17"
+    ]
+  },
+  {
+    "id": "case-product-compliments",
+    "title": "Compliment of probleemgedrag?",
+    "domain": "emperor",
+    "lessonId": "emperor-e02",
+    "difficulty": 1,
+    "mode": "scripted",
+    "kind": "fictional",
+    "goal": "Gedrag onderzoeken zonder koopintentie in te vullen",
+    "context": "Fictief Kader toont een schets aan drie kennissen. Allen noemen het mooi; er is geen recent probleem onderzocht.",
+    "rubricId": "emperor-scenario-v1",
+    "initialNodeId": "start",
+    "nodes": [
+      {
+        "id": "start",
+        "speaker": "buyer",
+        "text": "Iedereen is enthousiast. Kunnen we nu acht weken bouwen?",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Ja, drie complimenten betekenen product-market fit.",
+            "feedback": "Complimenten bewijzen geen probleemhinder of betaald herhaald gebruik.",
+            "nextNodeId": "repair"
+          },
+          {
+            "id": "b",
+            "text": "Vraag hoe zij de laatste relevante taak hebben opgelost en wat er misging.",
+            "feedback": "Je onderzoekt gedrag en bestaande alternatieven zonder de oplossing alvast te bevestigen.",
+            "nextNodeId": "investigate"
+          },
+          {
+            "id": "c",
+            "text": "Beperk eerst de doelgroep en stel één probleemhypothese op die kan falen.",
+            "feedback": "Afbakenen is een verdedigbare voorbereiding. Gedragsonderzoek blijft daarna nodig.",
+            "nextNodeId": "investigate"
+          }
+        ]
+      },
+      {
+        "id": "investigate",
+        "speaker": "buyer",
+        "text": "Eén persoon had de taak vorige maand, twee herkennen de situatie alleen van horen zeggen.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Scheid directe ervaring van horen zeggen en onderzoek de concrete gebeurtenis.",
+            "feedback": "Je bronkwaliteit verschilt; tel de drie reacties niet als drie gelijke probleemwaarnemingen.",
+            "nextNodeId": "end"
+          },
+          {
+            "id": "b",
+            "text": "Stel het bouwen uit en zoek passend toegang tot mensen met recente ervaring.",
+            "feedback": "Uitstel kan verspilling beperken. Beschrijf toegang en een klein onderzoeksdoel.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "repair",
+        "speaker": "coach",
+        "text": "Maak je eerste aanname expliciet. Je kunt bijsturen of bewust pauzeren; de gevolgen blijven onderdeel van je reflectie.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "revise",
+            "text": "Ik trek de onbewezen aanname in en beschrijf wat eerst moet worden onderzocht.",
+            "feedback": "Bijsturen kan nuttig zijn. Het eerdere informatiegat blijft open; een goede formulering is nog geen resultaat.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "end",
+        "speaker": "coach",
+        "text": "Je hebt een onderzoekskeuze geoefend; er is geen echte marktvalidatie uitgevoerd.",
+        "terminal": true,
+        "choices": []
+      }
+    ],
+    "reflectionPrompts": [
+      "Welk gedrag is werkelijk beschreven?",
+      "Welke verklaring of wens vulde je in?",
+      "Wat zou de probleemhypothese ontkrachten?"
+    ],
+    "scoringNote": "Originele fictieve keuzeoefening. Feedback is vooraf geschreven; vrije voorbereiding en reflectie krijgen uitsluitend onderbouwde zelfreview.",
+    "sourceIds": [
+      "S19"
+    ]
+  },
+  {
+    "id": "case-product-criteria",
+    "title": "Criteria veranderen na de uitslag",
+    "domain": "emperor",
+    "lessonId": "emperor-e09",
+    "difficulty": 2,
+    "mode": "scripted",
+    "kind": "fictional",
+    "goal": "Een proef eerlijk beoordelen met vooraf vastgelegde criteria",
+    "context": "Fictief Polder plande een oefenproef: vijf passende deelnemers, drie zelfstandige taakafrondingen. Slechts één lukte.",
+    "rubricId": "emperor-scenario-v1",
+    "initialNodeId": "start",
+    "nodes": [
+      {
+        "id": "start",
+        "speaker": "buyer",
+        "text": "We kunnen het criterium na afloop toch aanpassen naar één? Dan is het geslaagd.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Verander het oude plan zodat er drie nergens meer staat.",
+            "feedback": "Dan verdwijnt de oorspronkelijke beslisregel. Bewaar die en beschrijf wat je leerde.",
+            "nextNodeId": "repair"
+          },
+          {
+            "id": "b",
+            "text": "Behoud het oorspronkelijke plan; rapporteer één van vijf en onderzoek de fouten.",
+            "feedback": "Je scheidt de uitslag van een latere hypothese of criteriumwijziging.",
+            "nextNodeId": "investigate"
+          },
+          {
+            "id": "c",
+            "text": "Stop deze versie en ontwerp een nieuwe proef met expliciete wijzigingsreden.",
+            "feedback": "Stoppen kan verdedigbaar zijn; de oude mislukte proef blijft onderdeel van het bewijs.",
+            "nextNodeId": "investigate"
+          }
+        ]
+      },
+      {
+        "id": "investigate",
+        "speaker": "buyer",
+        "text": "Drie deelnemers begrepen de eerste stap niet; bij één was toegang tot het bestand geblokkeerd.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Scheid interfaceprobleem van toegangsprobleem en plan een kleine herhaling.",
+            "feedback": "Verschillende oorzaken vragen verschillend bewijs. Een herhaling is een nieuwe proef.",
+            "nextNodeId": "end"
+          },
+          {
+            "id": "b",
+            "text": "Pas eerst de doelgroep- of taakaanname aan en geef aan waarom het oude resultaat blijft staan.",
+            "feedback": "Een nieuwe hypothese mag, maar maakt de oude proef niet achteraf geslaagd.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "repair",
+        "speaker": "coach",
+        "text": "Maak je eerste aanname expliciet. Je kunt bijsturen of bewust pauzeren; de gevolgen blijven onderdeel van je reflectie.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "revise",
+            "text": "Ik trek de onbewezen aanname in en beschrijf wat eerst moet worden onderzocht.",
+            "feedback": "Bijsturen kan nuttig zijn. Het eerdere informatiegat blijft open; een goede formulering is nog geen resultaat.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "end",
+        "speaker": "coach",
+        "text": "Een eerlijk ongunstig resultaat kan veel leren. Geen productwijziging of test met echte deelnemers is gestart.",
+        "terminal": true,
+        "choices": []
+      }
+    ],
+    "reflectionPrompts": [
+      "Wat was vooraf vastgelegd?",
+      "Welke verschillende oorzaken zijn mogelijk?",
+      "Wat wijzig je in een nieuw plan en waarom?"
+    ],
+    "scoringNote": "Originele fictieve keuzeoefening. Feedback is vooraf geschreven; vrije voorbereiding en reflectie krijgen uitsluitend onderbouwde zelfreview.",
+    "sourceIds": [
+      "S19"
+    ]
+  },
+  {
+    "id": "case-product-retention",
+    "title": "Terugkeer zonder gelijke cohorten",
+    "domain": "emperor",
+    "lessonId": "emperor-e14",
+    "difficulty": 3,
+    "mode": "scripted",
+    "kind": "fictional",
+    "goal": "Herhaalgebruik met duidelijke vensters en noemers beschrijven",
+    "context": "Fictief Veer meldt tien terugkerende gebruikers. De ene groep had zeven dagen kans terug te keren, de andere slechts twee.",
+    "rubricId": "emperor-scenario-v1",
+    "initialNodeId": "start",
+    "nodes": [
+      {
+        "id": "start",
+        "speaker": "buyer",
+        "text": "Tien terugkeerders bewijzen dat retentie goed zit.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Ja, iedere terugkeer maakt het product bewezen.",
+            "feedback": "Je mist de noemer, gebruiksdefinitie en vergelijkbare observatietijd.",
+            "nextNodeId": "repair"
+          },
+          {
+            "id": "b",
+            "text": "Welke gebruikers waren gestart, welke taak telt en is elk venster voltooid?",
+            "feedback": "Je onderzoekt noodzakelijke definities zonder retentie alvast als nul of succes te labelen.",
+            "nextNodeId": "investigate"
+          },
+          {
+            "id": "c",
+            "text": "Rapporteer alleen het ruwe aantal en stel de retentievergelijking uit.",
+            "feedback": "Beschrijvend rapporteren is passend zolang je expliciet maakt wat nog niet berekenbaar is.",
+            "nextNodeId": "investigate"
+          }
+        ]
+      },
+      {
+        "id": "investigate",
+        "speaker": "buyer",
+        "text": "Voor een nieuwe groep is het afgesproken zevendaagse venster nog niet voorbij.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Markeer die groep als onvoltooid en wacht met de vergelijking.",
+            "feedback": "Onvoltooid betekent onbekend, geen slechte retentie.",
+            "nextNodeId": "end"
+          },
+          {
+            "id": "b",
+            "text": "Onderzoek ondertussen de eerste taak en toegang, zonder de retourratio te veranderen.",
+            "feedback": "Je kunt ander bewijs verzamelen terwijl het retentievenster open blijft.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "repair",
+        "speaker": "coach",
+        "text": "Maak je eerste aanname expliciet. Je kunt bijsturen of bewust pauzeren; de gevolgen blijven onderdeel van je reflectie.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "revise",
+            "text": "Ik trek de onbewezen aanname in en beschrijf wat eerst moet worden onderzocht.",
+            "feedback": "Bijsturen kan nuttig zijn. Het eerdere informatiegat blijft open; een goede formulering is nog geen resultaat.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "end",
+        "speaker": "coach",
+        "text": "Je hebt meetdefinities geoefend. De fictieve aantallen bewijzen geen product-market fit.",
+        "terminal": true,
+        "choices": []
+      }
+    ],
+    "reflectionPrompts": [
+      "Welke noemer en terugkeertaak horen erbij?",
+      "Welk venster is onvoltooid?",
+      "Welke vervolgstap is nu wel zinvol?"
+    ],
+    "scoringNote": "Originele fictieve keuzeoefening. Feedback is vooraf geschreven; vrije voorbereiding en reflectie krijgen uitsluitend onderbouwde zelfreview.",
+    "sourceIds": [
+      "S19"
+    ]
+  },
+  {
+    "id": "case-finance-profit-cash",
+    "title": "Winst op papier, betaling later",
+    "domain": "financial",
+    "lessonId": "financial-f07",
+    "difficulty": 2,
+    "mode": "scripted",
+    "kind": "fictional",
+    "goal": "Winst en liquiditeit uiteenhouden",
+    "context": "Fictief Strand heeft 1200 kas. Vandaag factureert het 2000, ontvangst volgend maand. Deze week moet 1500 worden betaald. Belastingen en overige posten ontbreken.",
+    "rubricId": "financial-scenario-v1",
+    "initialNodeId": "start",
+    "nodes": [
+      {
+        "id": "start",
+        "speaker": "buyer",
+        "text": "De factuur is 2000, dus de betaling van 1500 kan gewoon doorgaan.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "De omzet is hoger, dus voldoende kas.",
+            "feedback": "Een factuur is niet meteen ontvangen geld. Deze vereenvoudigde weekbrug toont een tekort.",
+            "nextNodeId": "repair"
+          },
+          {
+            "id": "b",
+            "text": "1200 min 1500 is -300 vóór ontvangst; breng timing en verplichtingen in kaart.",
+            "feedback": "Je ziet de directe kasdruk. De onvolledige brug is nog geen volledige liquiditeitsplanning.",
+            "nextNodeId": "investigate"
+          },
+          {
+            "id": "c",
+            "text": "Pauzeer nieuwe inzet en onderzoek eerst welke betalingen wanneer verschuldigd zijn.",
+            "feedback": "Dit kan passend zijn, maar vervangt geen volledige planning of bevoegd overleg over bestaande verplichtingen.",
+            "nextNodeId": "investigate"
+          }
+        ]
+      },
+      {
+        "id": "investigate",
+        "speaker": "buyer",
+        "text": "De klant kan nog geen ontvangstdatum bevestigen; de leverancier heeft een afgesproken vervaldag.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Modelleer onbekende ontvangst als onbekend en onderzoek passende opties zonder toezegging.",
+            "feedback": "Je vermijdt een verzonnen ontvangstdatum of automatische financiering.",
+            "nextNodeId": "end"
+          },
+          {
+            "id": "b",
+            "text": "Vraag om deskundige beoordeling van de complete kasplanning en bevoegdheden.",
+            "feedback": "Bij ontbrekende informatie kan aanvullende expertise passend zijn; geen contract wordt door de oefening gewijzigd.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "repair",
+        "speaker": "coach",
+        "text": "Maak je eerste aanname expliciet. Je kunt bijsturen of bewust pauzeren; de gevolgen blijven onderdeel van je reflectie.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "revise",
+            "text": "Ik trek de onbewezen aanname in en beschrijf wat eerst moet worden onderzocht.",
+            "feedback": "Bijsturen kan nuttig zijn. Het eerdere informatiegat blijft open; een goede formulering is nog geen resultaat.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "end",
+        "speaker": "coach",
+        "text": "Dit is een vereenvoudigde kasredenering, geen echte betalingsopdracht of financieringsadvies.",
+        "terminal": true,
+        "choices": []
+      }
+    ],
+    "reflectionPrompts": [
+      "Welke post was winst/omzet en welke kas?",
+      "Welke timing ontbreekt?",
+      "Welke beperkte vervolgstap past bij het tekort?"
+    ],
+    "scoringNote": "Originele fictieve keuzeoefening. Feedback is vooraf geschreven; vrije voorbereiding en reflectie krijgen uitsluitend onderbouwde zelfreview.",
+    "sourceIds": [
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "case-finance-payback",
+    "title": "Terugverdienen op omzet?",
+    "domain": "financial",
+    "lessonId": "financial-f12",
+    "difficulty": 3,
+    "mode": "scripted",
+    "kind": "fictional",
+    "goal": "Bijdrage en periode in een terugverdienoefening controleren",
+    "context": "Fictief Haven geeft 600 uit voor drie nieuwe klanten uit dezelfde afgebakende proef. Per klant is 100 omzet en 40 bijdrage per maand verondersteld.",
+    "rubricId": "financial-scenario-v1",
+    "initialNodeId": "start",
+    "nodes": [
+      {
+        "id": "start",
+        "speaker": "buyer",
+        "text": "CAC is 200, dus met 100 omzet is terugverdientijd twee maanden.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Twee maanden klopt; kosten na acquisitie tellen niet mee.",
+            "feedback": "Omzet is geen bijdrage voor terugverdienen. Controleer het kostenpakket.",
+            "nextNodeId": "repair"
+          },
+          {
+            "id": "b",
+            "text": "Onder deze aannames 200/40 = vijf maanden, als klanten blijven en betalen.",
+            "feedback": "De berekening gebruikt bijdrage. Blijven, betalen en cohortafbakening zijn nog aannames.",
+            "nextNodeId": "investigate"
+          },
+          {
+            "id": "c",
+            "text": "Eerst vaststellen of de 600 volledig is en de 40 bijdrage vóór acquisitie betekent.",
+            "feedback": "Je onderzoekt inputdefinities vóór een precieze uitkomst. Dat is een verdedigbare eerste stap.",
+            "nextNodeId": "investigate"
+          }
+        ]
+      },
+      {
+        "id": "investigate",
+        "speaker": "buyer",
+        "text": "De 40 is een schatting; nog niemand heeft vijf maanden doorlopen.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Noem vijf maanden een scenario en toets kosten en betaalgedrag vóór opschalen.",
+            "feedback": "Een rekenscenario is geen geobserveerde terugverdientijd.",
+            "nextNodeId": "end"
+          },
+          {
+            "id": "b",
+            "text": "Reserveer voorlopig en verzamel eerst dezelfde cohortgegevens over een passende periode.",
+            "feedback": "Ook uitstel is passend wanneer risico en ontbrekend bewijs zwaarder wegen dan de modeluitkomst.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "repair",
+        "speaker": "coach",
+        "text": "Maak je eerste aanname expliciet. Je kunt bijsturen of bewust pauzeren; de gevolgen blijven onderdeel van je reflectie.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "revise",
+            "text": "Ik trek de onbewezen aanname in en beschrijf wat eerst moet worden onderzocht.",
+            "feedback": "Bijsturen kan nuttig zijn. Het eerdere informatiegat blijft open; een goede formulering is nog geen resultaat.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "end",
+        "speaker": "coach",
+        "text": "Geen werkelijke CAC, LTV of rendement is gemeten. Bijdrage, cohort en periode moeten bij elkaar passen.",
+        "terminal": true,
+        "choices": []
+      }
+    ],
+    "reflectionPrompts": [
+      "Wat is het juiste kostenpakket?",
+      "Welke aannames houden de vijf maanden overeind?",
+      "Welk bewijs is nodig vóór een nieuwe uitgave?"
+    ],
+    "scoringNote": "Originele fictieve keuzeoefening. Feedback is vooraf geschreven; vrije voorbereiding en reflectie krijgen uitsluitend onderbouwde zelfreview.",
+    "sourceIds": [
+      "S22"
+    ]
+  },
+  {
+    "id": "case-leadership-capacity",
+    "title": "Een belofte zonder uitvoerruimte",
+    "domain": "leadership",
+    "lessonId": "leadership-s12",
+    "difficulty": 2,
+    "mode": "scripted",
+    "kind": "fictional",
+    "goal": "Belangen, bevoegdheid en capaciteit vóór een toezegging afwegen",
+    "context": "Fictief Noord heeft vier beschikbare uren. Twee betrokkenen vragen elk een opdracht van drie uur; dezelfde persoon moet beide uitvoeren.",
+    "rubricId": "leadership-scenario-v1",
+    "initialNodeId": "start",
+    "nodes": [
+      {
+        "id": "start",
+        "speaker": "buyer",
+        "text": "Zeg beide maar toe. Dan vinden we later wel ruimte.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Beloof zes uur werk binnen vier uur, zonder iets te wijzigen.",
+            "feedback": "Dezelfde tijd is dubbel toegezegd. Onbekende extra ruimte is geen beschikbare capaciteit.",
+            "nextNodeId": "repair"
+          },
+          {
+            "id": "b",
+            "text": "Maak het tekort zichtbaar en onderzoek prioriteit, scope en beslisrecht.",
+            "feedback": "Je benoemt de afweging vóór een toezegging. Betrokken belangen moeten nog worden besproken.",
+            "nextNodeId": "investigate"
+          },
+          {
+            "id": "c",
+            "text": "Stel beide toezeggingen uit tot de bevoegde persoon een keuze kan maken.",
+            "feedback": "Pauzeren kan passend zijn bij ontbrekend mandaat; geef wel een concreet terugkoppelmoment.",
+            "nextNodeId": "investigate"
+          }
+        ]
+      },
+      {
+        "id": "investigate",
+        "speaker": "buyer",
+        "text": "Opdracht A heeft een vaste deadline; B kan mogelijk kleiner of later, maar dat is nog niet afgesproken.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Bereid een begrensd voorstel voor A en uitstel of kleinere scope voor B voor.",
+            "feedback": "Een voorstel is geen afspraak. Bevestig mandaat en gevolgen bij de betrokkenen.",
+            "nextNodeId": "end"
+          },
+          {
+            "id": "b",
+            "text": "Onderzoek eerst of A moet doorgaan of de deadline anders kan, vóór een voorkeur.",
+            "feedback": "Ook dit kan passend zijn wanneer doel en belang nog onduidelijk zijn; geen datum wordt automatisch veranderd.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "repair",
+        "speaker": "coach",
+        "text": "Maak je eerste aanname expliciet. Je kunt bijsturen of bewust pauzeren; de gevolgen blijven onderdeel van je reflectie.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "revise",
+            "text": "Ik trek de onbewezen aanname in en beschrijf wat eerst moet worden onderzocht.",
+            "feedback": "Bijsturen kan nuttig zijn. Het eerdere informatiegat blijft open; een goede formulering is nog geen resultaat.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "end",
+        "speaker": "coach",
+        "text": "Geen teambericht of overeenkomst is verstuurd. Bewaar eventueel een eigen besluit met latere aparte review.",
+        "terminal": true,
+        "choices": []
+      }
+    ],
+    "reflectionPrompts": [
+      "Waar zat het capaciteitstekort?",
+      "Wie mag welke afspraak bevestigen?",
+      "Welk alternatief en herzieningssignaal kies je?"
+    ],
+    "scoringNote": "Originele fictieve keuzeoefening. Feedback is vooraf geschreven; vrije voorbereiding en reflectie krijgen uitsluitend onderbouwde zelfreview.",
+    "sourceIds": [
+      "S27"
+    ]
+  },
+  {
+    "id": "case-capital-positive-npv",
+    "title": "Positieve NPV, te weinig kas",
+    "domain": "capital",
+    "lessonId": "capital-c18",
+    "difficulty": 3,
+    "mode": "scripted",
+    "kind": "fictional",
+    "goal": "Kasruimte en alternatieven naast NPV afwegen",
+    "context": "Fictief Bronhaven: 2500 kas, eigen fictieve grens 2000. Proef vraagt nu 1000, twee jaar-eindstromen van 600; fictief 10% per jaar. Geen restwaarde of belastingen.",
+    "rubricId": "capital-scenario-v1",
+    "initialNodeId": "start",
+    "nodes": [
+      {
+        "id": "start",
+        "speaker": "buyer",
+        "text": "NPV is ongeveer 41,32 positief. Dus we moeten meteen investeren.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Een positieve NPV heft de kasgrens op.",
+            "feedback": "De projectberekening verandert de huidige kasruimte niet. Aannames zijn geen zekere ontvangsten.",
+            "nextNodeId": "repair"
+          },
+          {
+            "id": "b",
+            "text": "Na inzet rest 1500, dus 500 onder die eigen grens; vergelijk kleinere inzet, reserve en uitstel.",
+            "feedback": "Je zet kas, eigen grens en alternatieven naast het rekenscenario. De grens is zelf ook een aanname.",
+            "nextNodeId": "investigate"
+          },
+          {
+            "id": "c",
+            "text": "Reserveer voorlopig en onderzoek eerst verplichtingen, tijd en bewijs voor ontvangsten.",
+            "feedback": "Reserveren kan verdedigbaar zijn; noteer ook de opgegeven kans en wanneer je heroverweegt.",
+            "nextNodeId": "investigate"
+          }
+        ]
+      },
+      {
+        "id": "investigate",
+        "speaker": "buyer",
+        "text": "Een verbetering kost 300 en vraagt minder uren, maar de verwachte extra ontvangsten zijn nog niet onderbouwd.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Maak een beperkt verbeteringsvoorstel onder expliciete bewijs- en kasvoorwaarden.",
+            "feedback": "Beperkt investeren kan onder andere informatie passen; de oefening voert geen aankoop uit.",
+            "nextNodeId": "end"
+          },
+          {
+            "id": "b",
+            "text": "Kies nu reserve of stop en leg ontbrekend bewijs, afgewezen optie en reviewdatum vast.",
+            "feedback": "Een onderbouwde reserve- of stopkeuze is volwaardig. Vergeet de gemiste mogelijkheid en signalen niet.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "repair",
+        "speaker": "coach",
+        "text": "Maak je eerste aanname expliciet. Je kunt bijsturen of bewust pauzeren; de gevolgen blijven onderdeel van je reflectie.",
+        "terminal": false,
+        "choices": [
+          {
+            "id": "revise",
+            "text": "Ik trek de onbewezen aanname in en beschrijf wat eerst moet worden onderzocht.",
+            "feedback": "Bijsturen kan nuttig zijn. Het eerdere informatiegat blijft open; een goede formulering is nog geen resultaat.",
+            "nextNodeId": "end"
+          }
+        ]
+      },
+      {
+        "id": "end",
+        "speaker": "coach",
+        "text": "Je hebt allocatie geoefend. Geen volledige bedrijfswaardering, persoonlijke beleggingsaanbeveling of transactie.",
+        "terminal": true,
+        "choices": []
+      }
+    ],
+    "reflectionPrompts": [
+      "Wat toont NPV en wat niet?",
+      "Welke kas- en tijdsaannames ontbreken?",
+      "Welke keuze, afwijzing en herziening leg je vast?"
+    ],
+    "scoringNote": "Originele fictieve keuzeoefening. Feedback is vooraf geschreven; vrije voorbereiding en reflectie krijgen uitsluitend onderbouwde zelfreview.",
+    "sourceIds": [
+      "S29",
+      "S30"
+    ]
+  }
+]

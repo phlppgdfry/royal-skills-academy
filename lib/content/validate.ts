@@ -1,3 +1,4 @@
+import { scenarioGraphErrors } from "./scenario";
 import type { Registry } from "./registry";
 
 export function validateRegistry(
@@ -233,39 +234,20 @@ export function validateRegistry(
   for (const scenario of data.scenarios) {
     status(scenario.status);
     assert(has("lessons", scenario.lessonId), `${scenario.id}: onbekende les.`);
-    const nodes = new Map(scenario.nodes.map((node) => [node.id, node]));
+    sources(scenario.sourceIds, scenario.id);
     assert(
-      nodes.size === scenario.nodes.length && nodes.has(scenario.initialNodeId),
-      `${scenario.id}: startnode of IDs ongeldig.`,
+      scenario.mode === "scripted" &&
+        scenario.kind === "fictional" &&
+        scenario.context &&
+        scenario.goal &&
+        scenario.reflectionPrompts.length === 3 &&
+        scenario.difficulty >= 1 &&
+        scenario.difficulty <= 3,
+      `${scenario.id}: scenario-inhoud onvolledig.`,
     );
-    for (const node of scenario.nodes) {
-      assert(
-        node.terminal ? !node.choices.length : node.choices.length > 0,
-        `${scenario.id}/${node.id}: ongeldige eindstatus.`,
-      );
-      for (const choice of node.choices)
-        assert(
-          nodes.has(choice.nextNodeId) && choice.feedback,
-          `${scenario.id}/${node.id}: ongeldige overgang.`,
-        );
-    }
-    const seen = new Set<string>();
-    const visiting = new Set<string>();
-    const visit = (id: string) => {
-      if (visiting.has(id)) {
-        errors.push(`${scenario.id}: cyclus in scenario.`);
-        return;
-      }
-      if (seen.has(id)) return;
-      const node = nodes.get(id);
-      if (!node) return;
-      visiting.add(id);
-      node.choices.forEach((c) => visit(c.nextNodeId));
-      visiting.delete(id);
-      seen.add(id);
-    };
-    visit(scenario.initialNodeId);
-    assert(seen.size === nodes.size, `${scenario.id}: onbereikbare nodes.`);
+    errors.push(
+      ...scenarioGraphErrors(scenario).map((e) => `${scenario.id}: ${e}`),
+    );
   }
   const cycleCheck = (
     entries: { id: string; dependencies: string[] }[],

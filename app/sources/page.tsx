@@ -37,7 +37,7 @@ export default function SourcesPage() {
       </section>
       <div className="source-list">
         {registry.sources.map((source) => (
-          <section key={source.id}>
+          <section key={source.id} id={source.id}>
             <span className="source-id">{source.id}</span>
             <div>
               <h2>

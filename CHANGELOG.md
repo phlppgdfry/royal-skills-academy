@@ -71,3 +71,10 @@ Elf masterprompts afgerond, zestien werkbladen toegevoegd, vier fictieve scenari
 ## Voorbereiding — 2026-12-03
 
 Eerste voorbereidingspakket: onderzoek, product- en technische specificaties, 52-wekenplan, MP01–MP11, originele voorbeeldles, werkbladen, scenario's en pakketcontrole. Dit is geen app-release.
+
+## 0.10.0 — MP10 — 16 december 2026
+
+- Veertien scenario’s met één engine, filters, voorbereiding, onderbouwde zelfreview en poginghistorie.
+- Begeleide reflectie, expliciete venture-/leskoppelingen en bevestigde weekbrief.
+- Oude payloads behouden; replay zonder dubbele XP. 104 tests, 171 pagina’s en browserbackupherstel geslaagd.
+- AI optioneel niet gebouwd; statische lokale hosting behouden.

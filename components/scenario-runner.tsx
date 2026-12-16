@@ -1,137 +1,267 @@
 "use client";
-
 import Link from "next/link";
 import { useState } from "react";
 import { getScenario, type ScenarioStep } from "@/lib/content/scenario";
+import { scenarioRubric } from "@/lib/content/scenario-catalog";
 import { eventBase } from "@/lib/progress/model";
 import { SCENARIO_ID } from "@/lib/content/catalog";
 import { useProgress } from "./progress-provider";
-import { Icon } from "./icon";
-
 function Runner({ scenarioId }: { scenarioId: string }) {
   const scenario = getScenario(scenarioId)!;
   const { progress, store, status } = useProgress();
-  const [nodeId, setNodeId] = useState(scenario.initialNodeId);
-  const [selected, setSelected] = useState<string | null>(null);
-  const [path, setPath] = useState<ScenarioStep[]>([]);
-  const [reflection, setReflection] = useState(
-    progress.notes.find((note) => note.entityId === scenarioId)?.text ?? "",
+  const rubric = scenarioRubric(scenario);
+  const [nodeId, setNodeId] = useState(scenario.initialNodeId),
+    [selected, setSelected] = useState<string | null>(null);
+  const [path, setPath] = useState<ScenarioStep[]>([]),
+    [started, setStarted] = useState(false);
+  const [preparation, setPreparation] = useState(""),
+    [reflection, setReflection] = useState("");
+  const [ventureId, setVentureId] = useState(
+    progress.profile.activeVentureId ?? "",
   );
-  const [saved, setSaved] = useState(false);
-  const node = scenario.nodes.find((item) => item.id === nodeId)!;
-  const choice = node.choices.find((item) => item.id === selected);
+  const [criteria, setCriteria] = useState(
+    rubric.map((c) => ({ id: c.id, score: 0, evidence: "" })),
+  );
+  const [message, setMessage] = useState(""),
+    [error, setError] = useState("");
+  const node = scenario.nodes.find((n) => n.id === nodeId)!,
+    choice = node.choices.find((c) => c.id === selected);
+  const attempts = progress.events.filter(
+    (e) => e.type === "scenario-completed" && e.entityId === scenarioId,
+  );
   return (
     <div className="scenario-grid">
       <section className="scenario-conversation" aria-label="Scenario-oefening">
-        <div className="scenario-person">
-          <span className="speaker-icon">
-            <Icon name="chat" size={24} />
-          </span>
-          <div>
-            <strong>
-              {node.speaker === "buyer" ? "De zaakvoerder" : "Nabespreking"}
-            </strong>
-            <small>Fictieve oefensituatie</small>
-          </div>
-        </div>
-        <div className="buyer-message" aria-live="polite">
-          {node.text}
-        </div>
-        {!node.terminal ? (
-          <>
-            <h2>Hoe reageer je?</h2>
-            <div className="scenario-choices">
-              {node.choices.map((option, index) => (
-                <button
-                  key={option.id}
-                  className={
-                    selected === option.id
-                      ? "scenario-choice selected"
-                      : "scenario-choice"
-                  }
-                  disabled={selected !== null || status === "blocked"}
-                  onClick={() => setSelected(option.id)}
-                >
-                  <span>{String.fromCharCode(65 + index)}</span>
-                  {option.text}
-                </button>
-              ))}
-            </div>
-            {choice && (
-              <div className="scenario-feedback" role="status">
-                <h3>Sta even stil bij je keuze</h3>
-                <p>{choice.feedback}</p>
-                <button
-                  className="button button-primary"
-                  onClick={() => {
-                    setPath((current) => [
-                      ...current,
-                      { nodeId, choiceId: choice.id },
-                    ]);
-                    setNodeId(choice.nextNodeId);
-                    setSelected(null);
-                  }}
-                >
-                  Verder in het gesprek
-                </button>
-              </div>
-            )}
-          </>
-        ) : (
+        <p className="section-label">
+          Keuzeoefening · vooraf geschreven feedback
+        </p>
+        <p>{scenario.context}</p>
+        {!started ? (
           <form
-            onSubmit={(event) => {
-              event.preventDefault();
-              if (
-                store.dispatch({
-                  ...eventBase(scenarioId),
-                  type: "scenario-completed",
-                  payload: { reflection: reflection.trim(), path },
-                  awardKey: `scenario:${scenarioId}`,
-                })
-              )
-                setSaved(true);
+            onSubmit={(e) => {
+              e.preventDefault();
+              if (!preparation.trim()) {
+                setError("Beschrijf eerst je eigen voorbereiding.");
+                return;
+              }
+              setStarted(true);
+              setError("");
             }}
           >
-            <h2>Van oefening naar inzicht</h2>
-            <p>
-              Wat weet je werkelijk? Wat nam je aan? Welke volgende stap past
-              daarbij?
-            </p>
-            <label htmlFor="scenario-reflection">
-              Mijn reflectie op dit gesprek
+            <label htmlFor="scenario-venture">Koppeling voor deze poging</label>
+            <select
+              id="scenario-venture"
+              value={ventureId}
+              onChange={(e) => setVentureId(e.target.value)}
+            >
+              <option value="">Algemene oefening, geen venture</option>
+              {progress.ventures.map((v) => (
+                <option value={v.id} key={v.id}>
+                  {v.name}
+                </option>
+              ))}
+            </select>
+            <label htmlFor="scenario-preparation">
+              Wat zou je eerst vragen of onderzoeken, en waarom?
             </label>
             <textarea
-              id="scenario-reflection"
-              rows={5}
-              maxLength={4000}
+              id="scenario-preparation"
+              value={preparation}
               required
-              value={reflection}
-              onChange={(event) => {
-                setReflection(event.target.value);
-                setSaved(false);
-              }}
+              maxLength={1000}
+              rows={4}
+              onChange={(e) => setPreparation(e.target.value)}
             />
+            <p>
+              Je voorbereiding wordt samen met een afgeronde poging bewaard.
+              Open invoer blijft alleen op deze pagina; bewaar vóór navigeren.
+            </p>
             <button
               className="button button-primary"
-              disabled={!reflection.trim() || status === "blocked"}
+              disabled={status === "blocked"}
             >
-              Rond de oefening af
+              Start de keuzeoefening
             </button>
-            {saved && (
-              <div className="success-message" role="status">
-                <strong>Oefening afgerond.</strong>
-                <p>
-                  {status === "session"
-                    ? "Je reflectie blijft in dit tabblad. Exporteer vóór afsluiten."
-                    : "Je reflectie is opgeslagen."}{" "}
-                  De eerste afronding met reflectie levert 20 XP op.
-                </p>
-                <Link href="/" className="text-link">
-                  Terug naar Vandaag
-                </Link>
-              </div>
-            )}
           </form>
+        ) : (
+          <>
+            <p className="small muted">
+              {node.speaker === "buyer"
+                ? "Fictieve gesprekspartner / case"
+                : "Nabespreking"}
+            </p>
+            <div className="buyer-message" aria-live="polite">
+              {node.text}
+            </div>
+            {!node.terminal ? (
+              <>
+                <h2>Welke afweging maak je?</h2>
+                <div className="scenario-choices">
+                  {node.choices.map((o, i) => (
+                    <button
+                      key={o.id}
+                      className={
+                        selected === o.id
+                          ? "scenario-choice selected"
+                          : "scenario-choice"
+                      }
+                      disabled={selected !== null || status === "blocked"}
+                      onClick={() => setSelected(o.id)}
+                    >
+                      <span>{String.fromCharCode(65 + i)}</span>
+                      {o.text}
+                    </button>
+                  ))}
+                </div>
+                {choice && (
+                  <div className="scenario-feedback" role="status">
+                    <h3>Sta stil bij je keuze</h3>
+                    <p>{choice.feedback}</p>
+                    <button
+                      className="button button-primary"
+                      onClick={() => {
+                        setPath((p) => [...p, { nodeId, choiceId: choice.id }]);
+                        setNodeId(choice.nextNodeId);
+                        setSelected(null);
+                      }}
+                    >
+                      Verder in de oefening
+                    </button>
+                  </div>
+                )}
+              </>
+            ) : (
+              <form
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  setError("");
+                  if (
+                    !reflection.trim() ||
+                    criteria.some((c) => !c.evidence.trim())
+                  ) {
+                    setError(
+                      "Vul reflectie en onderbouwing van ieder criterium in.",
+                    );
+                    return;
+                  }
+                  if (
+                    !store.dispatch({
+                      ...eventBase(scenarioId),
+                      type: "scenario-completed",
+                      payload: {
+                        reflection: reflection.trim(),
+                        path,
+                        practice: {
+                          preparation: preparation.trim(),
+                          ventureId: ventureId || null,
+                          reviewMode: "self-review",
+                          criteria: criteria.map((c) => ({
+                            ...c,
+                            evidence: c.evidence.trim(),
+                          })),
+                        },
+                      },
+                      awardKey: `scenario:${scenarioId}`,
+                    })
+                  ) {
+                    setError(
+                      "Bewaren lukte niet; herstel opslag. Je invoer blijft staan.",
+                    );
+                    return;
+                  }
+                  setMessage(
+                    status === "session"
+                      ? "Poging in dit tabblad bewaard; exporteer vóór sluiten."
+                      : "Poging en zelfreview opgeslagen. Replay levert geen dubbele XP op.",
+                  );
+                }}
+              >
+                <h2>Onderbouw je eigen review</h2>
+                <p>
+                  0 ontbreekt · 1 oppervlakkig · 2 bruikbaar · 3 specifiek met
+                  bewijs · 4 scherp en passend. Geen onafhankelijke beoordeling.
+                  Ook 0 met beschreven ontbrekend bewijs is geldig.
+                </p>
+                <label htmlFor="scenario-reflection">
+                  Mijn reflectie en volgende stap
+                </label>
+                <textarea
+                  id="scenario-reflection"
+                  required
+                  rows={4}
+                  maxLength={4000}
+                  value={reflection}
+                  onChange={(e) => {
+                    setReflection(e.target.value);
+                    setMessage("");
+                  }}
+                />
+                {rubric.map((c, i) => (
+                  <fieldset key={c.id}>
+                    <legend>{c.title}</legend>
+                    <p>{c.guide}</p>
+                    <label htmlFor={`scenario-score-${c.id}`}>
+                      Zelfscore · {c.title}
+                    </label>
+                    <select
+                      id={`scenario-score-${c.id}`}
+                      value={criteria[i].score}
+                      onChange={(e) => {
+                        setCriteria((a) =>
+                          a.map((r, j) =>
+                            j === i
+                              ? { ...r, score: Number(e.target.value) }
+                              : r,
+                          ),
+                        );
+                        setMessage("");
+                      }}
+                    >
+                      {[0, 1, 2, 3, 4].map((n) => (
+                        <option key={n} value={n}>
+                          {n}/4
+                        </option>
+                      ))}
+                    </select>
+                    <label htmlFor={`scenario-evidence-${c.id}`}>
+                      Onderbouwing of ontbrekend bewijs · {c.title}
+                    </label>
+                    <textarea
+                      id={`scenario-evidence-${c.id}`}
+                      required
+                      maxLength={400}
+                      rows={3}
+                      value={criteria[i].evidence}
+                      onChange={(e) => {
+                        setCriteria((a) =>
+                          a.map((r, j) =>
+                            j === i ? { ...r, evidence: e.target.value } : r,
+                          ),
+                        );
+                        setMessage("");
+                      }}
+                    />
+                  </fieldset>
+                ))}
+                <button
+                  className="button button-primary"
+                  disabled={status === "blocked"}
+                >
+                  Rond de oefening af
+                </button>
+              </form>
+            )}
+          </>
+        )}
+        {error && (
+          <p className="error-text" role="alert">
+            {error}
+          </p>
+        )}
+        {message && (
+          <p className="success-message" role="status">
+            {message}
+          </p>
         )}
         <button
           className="quiet-button"
@@ -139,40 +269,120 @@ function Runner({ scenarioId }: { scenarioId: string }) {
             setNodeId(scenario.initialNodeId);
             setSelected(null);
             setPath([]);
+            setStarted(false);
+            setPreparation("");
             setReflection("");
-            setSaved(false);
+            setCriteria(
+              rubric.map((c) => ({ id: c.id, score: 0, evidence: "" })),
+            );
+            setMessage("");
+            setError("");
           }}
         >
           Begin het scenario opnieuw
         </button>
+        <details>
+          <summary>Bewaarde pogingen ({attempts.length})</summary>
+          {attempts.length === 0 && <p>Nog geen afgeronde poging.</p>}
+          {attempts
+            .slice()
+            .reverse()
+            .map(
+              (e) =>
+                e.type === "scenario-completed" && (
+                  <article className="evidence-record" key={e.id}>
+                    <h3>
+                      {e.localDate} ·{" "}
+                      {e.payload.practice?.ventureId
+                        ? progress.ventures.find(
+                            (v) => v.id === e.payload.practice?.ventureId,
+                          )?.name
+                        : "Algemene oefening"}
+                    </h3>
+                    {e.payload.practice ? (
+                      <>
+                        <p>Voorbereiding: {e.payload.practice.preparation}</p>
+                        {e.payload.practice.criteria.map((c) => (
+                          <p key={c.id}>
+                            {rubric.find((r) => r.id === c.id)?.title}:{" "}
+                            {c.score}/4 — {c.evidence}
+                          </p>
+                        ))}
+                      </>
+                    ) : (
+                      <p>
+                        Eerdere poging zonder uitgebreide zelfreview;
+                        oorspronkelijke reflectie behouden.
+                      </p>
+                    )}
+                    <p>{e.payload.reflection}</p>
+                    <details>
+                      <summary>Keuzepad en oorspronkelijke feedback</summary>
+                      {e.payload.path.map((step, i) => {
+                        const n = scenario.nodes.find(
+                            (n) => n.id === step.nodeId,
+                          ),
+                          c = n?.choices.find((c) => c.id === step.choiceId);
+                        return (
+                          <p key={i}>
+                            {c?.text} — {c?.feedback}
+                          </p>
+                        );
+                      })}
+                    </details>
+                  </article>
+                ),
+            )}
+        </details>
       </section>
       <aside className="scenario-guide">
         <h2>Je oefendoel</h2>
         <p>{scenario.goal}</p>
-        <h3>Let op deze drie dingen</h3>
+        <h3>Zelfreviewvragen</h3>
         <ul>
-          <li>Vraag naar recent gedrag.</li>
-          <li>Vul impact of besparing niet zelf in.</li>
-          <li>Laat ruimte voor een afwijzing.</li>
+          {scenario.reflectionPrompts.map((q) => (
+            <li key={q}>{q}</li>
+          ))}
         </ul>
-        <div className="note-box">
-          <strong>Een scenario, zonder AI</strong>
-          <p>
-            De keuzes en feedback zijn vooraf geschreven. Je vrije reflectie
-            beoordeel je zelf; er wordt geen empathie- of salesniveau gemeten.
-          </p>
-        </div>
+        <p className="note-box">{scenario.scoringNote}</p>
+        <p>
+          Bronnen voor begrippen:{" "}
+          {scenario.sourceIds.map((id, i) => (
+            <span key={id}>
+              {i > 0 ? ", " : ""}
+              <Link href={`/sources/#${id}`}>{id}</Link>
+            </span>
+          ))}
+          . De concrete case, aannames en keuzes zijn eigen fictief
+          onderwijsontwerp.
+        </p>
+        <p>
+          Alleen de eerste afronding met reflectie geeft 20 XP. Een hoge
+          zelfscore is geen zakelijke uitkomst.
+        </p>
+        <Link className="text-link" href={`/learn/${scenario.lessonId}/`}>
+          Verdiepende les
+        </Link>
+        <p>
+          <Link href="/practice/">Alle oefeningen</Link>
+        </p>
       </aside>
     </div>
   );
 }
-
 export function ScenarioRunner({
   scenarioId = SCENARIO_ID,
 }: {
   scenarioId?: string;
 }) {
   const { status } = useProgress();
+  if (!getScenario(scenarioId))
+    return (
+      <p>
+        Deze oefening is niet beschikbaar.{" "}
+        <Link href="/practice/">Bekijk de bibliotheek</Link>.
+      </p>
+    );
   return status === "loading" ? (
     <p>Je oefening laden…</p>
   ) : (

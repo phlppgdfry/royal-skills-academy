@@ -81,3 +81,7 @@ Product Lab gebruikt product-lab-IDs en strikt getypeerde JSON in bestaande refl
 ## MP09 — Capital
 
 `capital-c01`–`capital-c24`, `capital-w34`–`capital-w41` en `capital-final-exam` zijn gepubliceerd. Werkbladen gebruiken `capital-lab:<UUID>` binnen bestaande reflection-events/notities, strikt v1-JSON. Geen opslagmigratie of nieuw XP-type. Wijzigbare actuele werkbladen, bewaarde eventhistorie, vier exclusieve alternatieven en drie scenario’s; besluitreferentie alleen naar een eerder volledig Leadership-besluit van dezelfde venture. Onbekend blijft null. Zie [volledig contract](MP09-STORAGE.md).
+
+## MP10 — gerealiseerde lokale scope
+
+Scenario’s, begeleide reflectie en weekbrief werken lokaal. Nieuwe optionele practice-payload en gereserveerde guidance-notities behouden bestaande data; geen extra mentor-/weekbrief-XP. Alleen expliciete venturekoppelingen worden gebundeld. Hosting blijft statische export, geen provider/dataverzending of nieuwe servicekosten. Zie [opslagcontract](MP10-STORAGE.md), [verificatie](MP10-VERIFICATION.md) en [optionele AI-grens](MP10-AI-BOUNDARY.md).

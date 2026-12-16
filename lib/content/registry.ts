@@ -27,7 +27,7 @@ import kingExam from "../../curriculum/king-exam.json";
 import queenLessons from "../../curriculum/queen-data.json";
 import queenModules from "../../curriculum/queen-modules.json";
 import queenExam from "../../curriculum/queen-exam.json";
-import seeds from "../../examples/sales-scenarios.json";
+import { scenarios, type ScenarioEntry } from "./scenario-catalog";
 
 export type ContentStatus = "planned" | "draft" | "published";
 export type RegistryQuestion = {
@@ -103,7 +103,7 @@ export type Registry = {
     supportedClaim: string;
     limitation: string;
   }[];
-  scenarios: ((typeof seeds.scenarios)[number] & {
+  scenarios: (ScenarioEntry & {
     status: ContentStatus;
     lessonId: string;
   })[];
@@ -309,13 +309,7 @@ export const registry: Registry = {
     limitation:
       "Startbron; geen onafhankelijke certificering of bewezen ondernemersresultaat.",
   })),
-  scenarios: seeds.scenarios
-    .filter((scenario) => scenario.id === SCENARIO_ID)
-    .map((scenario) => ({
-      ...scenario,
-      status: "published",
-      lessonId: LESSON_ID,
-    })),
+  scenarios: [],
   missions: [
     {
       id: "queen-w01-mission",
@@ -406,17 +400,7 @@ registry.missions = queenModules.map((m) => ({
   status: "published",
   ventureRequired: true,
 }));
-const scenarioLessons: Record<string, string> = {
-  "skeptical-buyer": "queen-q01",
-  "unknown-impact": "queen-q04",
-  "price-objection": "queen-q08",
-  "respectful-no": "queen-q11",
-};
-registry.scenarios = seeds.scenarios.map((s) => ({
-  ...s,
-  status: "published",
-  lessonId: scenarioLessons[s.id],
-}));
+registry.scenarios = scenarios.map((s) => ({ ...s, status: "published" }));
 const { questions: examQuestions, ...exam } = queenExam;
 registry.exams = [{ ...exam, status: "published" }];
 registry.questions.push(...examQuestions);
@@ -1061,6 +1045,11 @@ registry.sources.push(
       "Officiële primaire pagina na redirect, relevante overnamesecties gelezen. Geen Amerikaanse of Belgische juridische/fiscale regels, actuele financieringsvoorwaarden of echte documenten overgenomen. Diligencecanvas is een eigen oefenplan.",
   },
 );
+// MP10 connects new exercises to existing lessons without changing their IDs.
+for (const s of registry.scenarios) {
+  const l = registry.lessons.find((l) => l.id === s.lessonId);
+  if (l && !l.scenarioId) l.scenarioId = s.id;
+}
 export const publishedLessons = () =>
   registry.lessons.filter((lesson) => lesson.status === "published");
 export const publishedMissions = () =>

@@ -109,7 +109,7 @@ for (const academyId of [
 }
 assert.equal(
   registry.scenarios.filter((s) => s.status === "published").length,
-  4,
+  14,
 );
 console.log(
   `Content geldig: Queen/King elk 12 lessen; Emperor 15 lessen, 45 lesvragen en 5 modules/cases/missies. Elk 1 examen met 10 nieuwe vragen; ${registry.concepts.length} concepten. Financial: 18 lessen, 54 vragen en 6 modules/cases/missies. Leverage: 18 lessen, 54 vragen en 6 modules/cases/missies. Leadership: 24 lessen, 72 vragen en 8 modules/cases/missies. Capital: 24 lessen, 72 vragen en 8 modules/cases/missies. Alle zeven academies hebben gepubliceerde inhoud.`,

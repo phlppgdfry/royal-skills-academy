@@ -11,6 +11,8 @@ const links = [
   { href: "/", label: "Vandaag", icon: "today" },
   { href: "/academies/", label: "Academies", icon: "book" },
   { href: "/progress/", label: "Voortgang", icon: "chart" },
+  { href: "/practice/", label: "Oefenen", icon: "chat" },
+  { href: "/mentor/", label: "Reflectie", icon: "compass" },
   { href: "/review/", label: "Herhalen", icon: "clock" },
   { href: "/labs/marketing/", label: "Marketing Lab", icon: "chart" },
   { href: "/labs/product/", label: "Product Lab", icon: "compass" },

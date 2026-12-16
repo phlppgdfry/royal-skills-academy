@@ -87,7 +87,7 @@ test("Lage kennisscore en retry blijven beide zichtbaar zonder beloning", () => 
   assert.equal(eventSchema.safeParse(state.events[1]).success, true);
 });
 test("Elk gepubliceerd scenario valideert zijn eigen eindpad; onvolledige en vreemde paden falen", () => {
-  for (const s of registry.scenarios) {
+  for (const s of registry.scenarios.filter((s) => s.domain === "queen")) {
     const path = [
       { nodeId: "start", choiceId: "b" },
       { nodeId: "explore", choiceId: "recent" },

@@ -88,3 +88,7 @@ Bewijslinks gebruiken oorspronkelijke marketing-/product-/finance-eventversies e
 Hergebruik van de gecontroleerde NPV-functie met expliciete periodevergelijking; geen automatische renteomzetting, IRR of terminalwaarde. Vier exclusieve keuzes en drie scenario’s, horizon 1–3 perioden. PV-range is projectwaarde binnen die horizon, geen volledige bedrijfswaardering of kansband. Eén fictieve voet is geen risicokalibratie. Kascontrole omvat t=0 en periode-einden; tijd blijft apart.
 
 Capital-werkbladen zijn wijzigbaar met eerdere reflection-events in de backup; definitieve onveranderlijke besluiten blijven een aparte bewuste Leadership-handeling. Optionele verwijzing naar eerder volledig besluit, geen nieuw top-level opslagschema. Standalone memo-TXT bevat huidige geldige invoer; volledige JSON-backup dient voor herstel. Geen automatische rangschikking of zakelijke uitvoering. MP10 blijft afzonderlijk gepland.
+
+## MP10 — gerealiseerde lokale scope
+
+Scenario’s, begeleide reflectie en weekbrief werken lokaal. Nieuwe optionele practice-payload en gereserveerde guidance-notities behouden bestaande data; geen extra mentor-/weekbrief-XP. Alleen expliciete venturekoppelingen worden gebundeld. Hosting blijft statische export, geen provider/dataverzending of nieuwe servicekosten. Zie [opslagcontract](MP10-STORAGE.md), [verificatie](MP10-VERIFICATION.md) en [optionele AI-grens](MP10-AI-BOUNDARY.md).

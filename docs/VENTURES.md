@@ -28,3 +28,7 @@ Deze ladder is een praktische indeling. Onbetaalde interesse en betalende vraag 
 Noteer hypothese, geplande proef, wat werkelijk gebeurde, alternatief voor je verklaring, zakelijke uitkomst en volgende beslissing. Leg meetperiode en definities vast. Gebruik aantallen, geen percentages zonder noemer. Bewijs kan een geanonimiseerde observatie zijn; geen volledige klantdata nodig.
 
 De website schrijft niet naar de echte projecten, mailinglijsten, CRM's, advertenties of financiële accounts. Werkbladen en voorstellen maken die acties voorbereid en bespreekbaar.
+
+## MP10 — gerealiseerde lokale scope
+
+Scenario’s, begeleide reflectie en weekbrief werken lokaal. Nieuwe optionele practice-payload en gereserveerde guidance-notities behouden bestaande data; geen extra mentor-/weekbrief-XP. Alleen expliciete venturekoppelingen worden gebundeld. Hosting blijft statische export, geen provider/dataverzending of nieuwe servicekosten. Zie [opslagcontract](MP10-STORAGE.md), [verificatie](MP10-VERIFICATION.md) en [optionele AI-grens](MP10-AI-BOUNDARY.md).

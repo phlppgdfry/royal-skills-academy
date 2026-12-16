@@ -1,3 +1,5 @@
+import { parseGuidance, validGuidance } from "../guidance/notes";
+import { scenarioRubric } from "../content/scenario-catalog";
 import { parseCapital, validCapital } from "../capital/drafts";
 import {
   parseLeadership,
@@ -69,6 +71,25 @@ const completed = z
           "Een reflectie is nodig.",
         ),
         path: z.array(z.object({ nodeId: id, choiceId: id }).strict()).max(50),
+        practice: z
+          .object({
+            ventureId: id.nullable(),
+            preparation: z.string().trim().min(1).max(1000),
+            reviewMode: z.literal("self-review"),
+            criteria: z
+              .array(
+                z
+                  .object({
+                    id,
+                    score: z.number().int().min(0).max(4),
+                    evidence: z.string().trim().min(1).max(400),
+                  })
+                  .strict(),
+              )
+              .length(3),
+          })
+          .strict()
+          .optional(),
       })
       .strict(),
   })
@@ -266,6 +287,29 @@ export const eventSchema = z
         code: "custom",
         message: "Ongeldig gestructureerd allocatiewerkblad.",
       });
+    if (
+      event.type === "reflection-saved" &&
+      event.entityId.startsWith("guidance:") &&
+      !validGuidance(event.entityId, event.payload.text)
+    )
+      ctx.addIssue({
+        code: "custom",
+        message: "Ongeldige begeleide reflectie of weekbrief.",
+      });
+    if (event.type === "scenario-completed" && event.payload.practice) {
+      const s = registry.scenarios.find((s) => s.id === event.entityId);
+      const criteria = event.payload.practice.criteria;
+      if (
+        !s ||
+        new Set(criteria.map((c) => c.id)).size !== 3 ||
+        !scenarioRubric(s).every((c) => criteria.some((r) => r.id === c.id))
+      )
+        ctx.addIssue({
+          code: "custom",
+          message:
+            "Zelfreview verwijst naar onbekend scenario of verkeerde criteria.",
+        });
+    }
     if (event.type === "review-answered") {
       const concept = registry.concepts.find((c) => c.id === event.entityId);
       if (concept) {
@@ -309,6 +353,14 @@ const noteSchema = z
   .object({ id, entityId: id, text, updatedAt: timestamp })
   .strict()
   .superRefine((note, ctx) => {
+    if (
+      note.entityId.startsWith("guidance:") &&
+      !validGuidance(note.entityId, note.text)
+    )
+      ctx.addIssue({
+        code: "custom",
+        message: "Ongeldige begeleide reflectie of weekbrief.",
+      });
     if (
       note.entityId.startsWith("marketing-lab:") &&
       !validateMarketingNote(note.entityId, note.text)
@@ -396,6 +448,69 @@ export const progressSchema = z
     for (const key of ["events", "notes", "ventures", "evidence"] as const) {
       if (new Set(data[key].map((item) => item.id)).size !== data[key].length)
         ctx.addIssue({ code: "custom", message: `Dubbele IDs in ${key}.` });
+    }
+    for (const note of data.notes)
+      if (
+        note.entityId.startsWith("guidance:") &&
+        validGuidance(note.entityId, note.text)
+      ) {
+        const d = parseGuidance(note.text);
+        const latest = data.events
+          .filter(
+            (e) =>
+              e.type === "reflection-saved" && e.entityId === note.entityId,
+          )
+          .at(-1);
+        if (d.ventureId && !data.ventures.some((v) => v.id === d.ventureId))
+          ctx.addIssue({
+            code: "custom",
+            message: "Venture van reflectie ontbreekt.",
+          });
+        if (
+          !latest ||
+          latest.type !== "reflection-saved" ||
+          latest.payload.text !== note.text
+        )
+          ctx.addIssue({
+            code: "custom",
+            message: "Reflectienotitie en laatste vastlegging verschillen.",
+          });
+        if (
+          d.mode === "weekbrief" &&
+          latest &&
+          d.week !== isoWeek(latest.localDate)
+        )
+          ctx.addIssue({
+            code: "custom",
+            message: "Weekbrief hoort niet bij deze kalenderweek.",
+          });
+      }
+    for (const event of data.events) {
+      if (
+        event.type === "scenario-completed" &&
+        event.payload.practice?.ventureId &&
+        !data.ventures.some((v) => v.id === event.payload.practice!.ventureId)
+      )
+        ctx.addIssue({
+          code: "custom",
+          message: "Venture van scenario-oefening ontbreekt.",
+        });
+      if (
+        event.type === "reflection-saved" &&
+        event.entityId.startsWith("guidance:") &&
+        validGuidance(event.entityId, event.payload.text)
+      ) {
+        const d = parseGuidance(event.payload.text);
+        if (
+          (d.ventureId && !data.ventures.some((v) => v.id === d.ventureId)) ||
+          (d.mode === "weekbrief" && d.week !== isoWeek(event.localDate))
+        )
+          ctx.addIssue({
+            code: "custom",
+            message:
+              "Reflectie verwijst naar onbekende venture of verkeerde week.",
+          });
+      }
     }
     for (const note of data.notes)
       if (
@@ -686,7 +801,8 @@ export function orphanedIds(progress: Progress) {
           !value.startsWith("finance-lab:") &&
           !value.startsWith("systems-lab:") &&
           !value.startsWith("leadership-lab:") &&
-          !value.startsWith("capital-lab:"),
+          !value.startsWith("capital-lab:") &&
+          !value.startsWith("guidance:"),
       ),
     ),
   ];

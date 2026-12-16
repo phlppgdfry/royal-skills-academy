@@ -35,3 +35,7 @@ Acceptatie: geen gefabriceerde evidencequotes; onvolledige input geeft onzekerhe
 ## Mentor
 
 MVP-alternatief: beslisboom met 'wat heb je geprobeerd?', 'wat is je bewijs?' en verwijzing naar gepubliceerde lessen. AI-mentor later: retrieval uit eigen gecontroleerde content, bron-ID's, expliciete onzekerheid en geen autonome zakelijke acties. Geen webfetch op willekeurige klant-URL's vanuit een AI-verzoek. Rate limits, maximale beurten en kostenplafond vóór activering. Bewaar niets extern zonder begrijpelijke keuze.
+
+## MP10 — gerealiseerde lokale scope
+
+Scenario’s, begeleide reflectie en weekbrief werken lokaal. Nieuwe optionele practice-payload en gereserveerde guidance-notities behouden bestaande data; geen extra mentor-/weekbrief-XP. Alleen expliciete venturekoppelingen worden gebundeld. Hosting blijft statische export, geen provider/dataverzending of nieuwe servicekosten. Zie [opslagcontract](MP10-STORAGE.md), [verificatie](MP10-VERIFICATION.md) en [optionele AI-grens](MP10-AI-BOUNDARY.md).

@@ -9,7 +9,7 @@ export function generateStaticParams() {
     .filter((s) => s.status === "published")
     .map((s) => ({ scenarioId: s.id }));
 }
-export const metadata = { title: "Oefen het klantgesprek" };
+export const metadata = { title: "Scenario-oefening" };
 
 export default async function PracticePage({
   params,
@@ -24,7 +24,7 @@ export default async function PracticePage({
   return (
     <div className="page-content">
       <Link className="breadcrumb" href={`/learn/${scenario.lessonId}/`}>
-        Terug naar de salesles
+        Terug naar de bijbehorende les
       </Link>
       <div className="page-intro">
         <h1>{scenario.title}</h1>

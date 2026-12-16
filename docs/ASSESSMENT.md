@@ -56,3 +56,7 @@ Doel/focus, bewijs/onzekerheid, belangen/rollen, risico/signalen en besluit/revi
 ## MP09 — Capital
 
 24 lessen met 72 lesvragen, 48 herhaalvragen en acht praktijkmissies. Eén examen met tien nieuwe vragen en de nieuwe fictieve case Duinbrug. Kennis en praktijk blijven apart, dezelfde onderbouwde 0–4-zelfreview zonder AI of examen-XP. Rubric: formule/perioden, alternatieven/opportuniteitskosten, kas/capaciteit, bewijs/scenario’s en besluit/review. Een onderbouwde reserve- of stopkeuze kan passend zijn; alleen hoog rendement noemen is onvoldoende. Werkbladen geven geen XP en bewijzen geen echte investering.
+
+## MP10 — gerealiseerde lokale scope
+
+Scenario’s, begeleide reflectie en weekbrief werken lokaal. Nieuwe optionele practice-payload en gereserveerde guidance-notities behouden bestaande data; geen extra mentor-/weekbrief-XP. Alleen expliciete venturekoppelingen worden gebundeld. Hosting blijft statische export, geen provider/dataverzending of nieuwe servicekosten. Zie [opslagcontract](MP10-STORAGE.md), [verificatie](MP10-VERIFICATION.md) en [optionele AI-grens](MP10-AI-BOUNDARY.md).

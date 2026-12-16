@@ -29,3 +29,7 @@ Modelkosten = inputtokens/1.000.000 × inputtarief + outputtokens/1.000.000 × o
 ## Reset en herstel
 
 Export vóór reset aanbieden, bevestiging voor lokaal wissen. Corrupte opslag nooit automatisch vervangen door leegte. Een nieuwe hostingorigin heeft eigen browseropslag; importeer expliciet. De app mag geen persoonlijke exportbestanden committen of publiceren.
+
+## MP10 — gerealiseerde lokale scope
+
+Scenario’s, begeleide reflectie en weekbrief werken lokaal. Nieuwe optionele practice-payload en gereserveerde guidance-notities behouden bestaande data; geen extra mentor-/weekbrief-XP. Alleen expliciete venturekoppelingen worden gebundeld. Hosting blijft statische export, geen provider/dataverzending of nieuwe servicekosten. Zie [opslagcontract](MP10-STORAGE.md), [verificatie](MP10-VERIFICATION.md) en [optionele AI-grens](MP10-AI-BOUNDARY.md).

@@ -1,6 +1,6 @@
 # Royal Skills Academy
 
-**Status: MP01–MP09 gebouwd en gecontroleerd.** Queen Sales en King Marketing hebben elk twaalf lessen; Emperor Product heeft vijftien lessen. Elk heeft cases, weekmissies en een kennis-/praktijkexamen. Queen heeft vier scenario's; Marketing Lab en Product Lab bewaren lokaal werk bij één focusventure. Herhaling, skill tree, venturebewijs en backup/herstel gebruiken dezelfde engine. Financial heeft achttien lessen, zes cases/missies en een vierde examen. Finance Lab bewaart drie scenario’s, dertien kasweken en een besluitmemo. Leverage heeft achttien lessen, zes cases/missies, een vijfde examen en een systemenwerkplaats. Leadership heeft 24 lessen, acht cases/missies, een zesde examen en een besliswerkplaats. Capital heeft 24 lessen, acht cases/missies, een zevende examen en een allocatiewerkplaats. Alle zeven academies hebben gepubliceerde lessen; integratie en eindproject blijven gepland. Taal: Nederlands (België).
+**Status: MP01–MP10 gebouwd en gecontroleerd.** Queen Sales en King Marketing hebben elk twaalf lessen; Emperor Product heeft vijftien lessen. Elk heeft cases, weekmissies en een kennis-/praktijkexamen. Queen heeft vier scenario's; Marketing Lab en Product Lab bewaren lokaal werk bij één focusventure. Herhaling, skill tree, venturebewijs en backup/herstel gebruiken dezelfde engine. Financial heeft achttien lessen, zes cases/missies en een vierde examen. Finance Lab bewaart drie scenario’s, dertien kasweken en een besluitmemo. Leverage heeft achttien lessen, zes cases/missies, een vijfde examen en een systemenwerkplaats. Leadership heeft 24 lessen, acht cases/missies, een zesde examen en een besliswerkplaats. Capital heeft 24 lessen, acht cases/missies, een zevende examen en een allocatiewerkplaats. Alle zeven academies hebben gepubliceerde lessen; integratie en eindproject blijven gepland. Taal: Nederlands (België).
 
 ## De leerwebsite starten
 
@@ -45,7 +45,7 @@ Voortgang blijft alleen in het huidige browserprofiel en op hetzelfde adres. Geb
 
 ## Controles
 
-`npm run check` voert contentvalidatie, TypeScript, lint en 97 domein-/opslagtests uit. `npm run build` valideert en bouwt zonder secrets. Zie [MP09-verslag](docs/MP09-VERIFICATION.md), [MP08-verslag](docs/MP08-VERIFICATION.md), [MP07-verslag](docs/MP07-VERIFICATION.md), [MP06-verslag](docs/MP06-VERIFICATION.md), [MP05-verslag](docs/MP05-VERIFICATION.md), [MP04-verslag](docs/MP04-VERIFICATION.md), [MP03-verslag](docs/MP03-VERIFICATION.md), [MP02-verslag](docs/MP02-VERIFICATION.md) en [MP01-verslag](docs/MP01-VERIFICATION.md) voor de uitgevoerde browserflows en beperkingen.
+`npm run check` voert contentvalidatie, TypeScript, lint en 104 domein-/opslagtests uit. `npm run build` valideert en bouwt zonder secrets. Zie [MP09-verslag](docs/MP09-VERIFICATION.md), [MP08-verslag](docs/MP08-VERIFICATION.md), [MP07-verslag](docs/MP07-VERIFICATION.md), [MP06-verslag](docs/MP06-VERIFICATION.md), [MP05-verslag](docs/MP05-VERIFICATION.md), [MP04-verslag](docs/MP04-VERIFICATION.md), [MP03-verslag](docs/MP03-VERIFICATION.md), [MP02-verslag](docs/MP02-VERIFICATION.md) en [MP01-verslag](docs/MP01-VERIFICATION.md) voor de uitgevoerde browserflows en beperkingen.
 
 Gepinde stack: Next.js 16.5.0, React 19.3.1, Tailwind 4.3.5, Zod 4.6.7 en TypeScript 5.9.3; de lockfile bevat de volledige reproduceerbare dependencyset. Vertrouwde Markdown blijft in de repo; interactieve quiz- en scenarioonderdelen gebruiken expliciete componenten.
 
@@ -58,7 +58,7 @@ Lees alles in het zelfstandige [DOSSIER.html](DOSSIER.html), ook zonder internet
 1. Lees [START-HERE.md](START-HERE.md).
 2. Bekijk [ROADMAP.md](ROADMAP.md) en [CURRICULUM.md](CURRICULUM.md).
 3. Open [master-prompts/README.md](master-prompts/README.md).
-4. Gebruik eerst de werkende leercyclus. Neem nu een gebruiksperiode van twee weken: tien leersessies en drie praktijkverslagen als voorgestelde evaluatie. MP10 is de volgende geplande uitbreiding.
+4. Gebruik eerst de werkende leercyclus. Neem nu een gebruiksperiode van twee weken: tien leersessies en drie praktijkverslagen als voorgestelde evaluatie. MP11 is de volgende geplande uitbreiding.
 
 ## Het pakket
 
@@ -146,3 +146,7 @@ Koppel eventueel eerder bewaarde marketing-/product-/financeversies van dezelfde
 Kies een focusventure, laad één van de drie fictieve varianten en vergelijk vier exclusieve alternatieven op extra netto kasstromen, tijd en kasruimte. Geef rente en kasstromen dezelfde periode. Eén tot drie perioden, geen IRR of terminalwaarde. De NPV-/PV-band omvat alleen de drie ingevulde scenario’s en is geen volledige bedrijfswaardering of kansband. Kascontrole ziet t=0 en periode-einden, geen tussentijdse tekorten.
 
 Bewaar memo of diligencecanvas bewust vóór wisselen. Koppel eventueel een eerder volledig Leadership-besluit. De actuele allocatie-invoer is wijzigbaar; eerdere bewaarde events blijven in de JSON-backup. Tekstdownload bevat huidige geldige invoer en is geen herstelbestand. Neem een memo bewust over als ventureobservatie; geen lab-XP of automatische investering. [Drie keuzes en handcontrole](examples/capital-allocation.md), [model-/opslagcontract](docs/MP09-STORAGE.md), [inhoudsreview](docs/MP09-CONTENT-REVIEW.md).
+
+## MP10 gebruiken
+
+Open `/practice/` voor veertien cases met filters. Bereid je reactie voor, kies een pad en bewaar reflectie plus zelfreview. Replay geeft geen dubbele XP. `/mentor/` biedt vaste begeleide reflectie, met optionele venture-/leskoppeling. `/ventures/overview/` bundelt expliciet gekoppeld werk en een bevestigde weekbrief. Open invoer bewaren vóór navigatie. [Verificatie](docs/MP10-VERIFICATION.md), [opslag](docs/MP10-STORAGE.md), [AI-grens](docs/MP10-AI-BOUNDARY.md). AI is optioneel en niet gebouwd; MP11 blijft gepland.
