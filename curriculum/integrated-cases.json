@@ -1,0 +1,257 @@
+[
+  {
+    "id": "baken",
+    "name": "Baken · software zonder koopbewijs",
+    "week": 42,
+    "domains": [
+      "queen",
+      "king",
+      "emperor",
+      "capital"
+    ],
+    "data": "Baken heeft in vier weken 20 demo-aanvragen, acht gevoerde demo’s en twee proefgebruikers. Er is nog geen betaling. Drie van de acht gesprekspartners noemen hetzelfde overdrachtsprobleem; niemand heeft de geschatte schade gecontroleerd. De oprichter heeft komende vier weken 40 uur en 1200 EUR vrij besteedbaar. Een rapportfunctie vraagt 30 uur; drie observaties en een handmatige proef samen 12 uur en 150 EUR. De resterende 28 uur is geen automatisch verkochte capaciteit.",
+    "dilemma": "Bouw je de gevraagde rapportfunctie of onderzoek je eerst het overdrachtsprobleem met een begrensde proef?",
+    "assumptions": [
+      "Alle aantallen horen bij dezelfde vier weken; aanvragen zijn geen unieke kopers met budget.",
+      "De handmatige proef vraagt toegang en toestemming; beschikbaarheid van drie personen is nog onbekend."
+    ],
+    "questions": [
+      "Welk bewijs onderscheidt belangstelling van werkelijk probleemgedrag?",
+      "Welk aanbod en welk kanaal passen bij de drie probleemmeldingen?",
+      "Welke tijd en kasruimte blijven bij beide opties over?"
+    ],
+    "reasoning": "De verhouding acht demo’s op twintig aanvragen is 40%; twee proefgebruikers op acht demo’s is 25%. Geen van beide bewijst betaalde vraag. De rapportfunctie laat tien uur over; de proef 28 uur en 1050 EUR van het vrije budget. Vergelijk niet alleen bereik maar ook informatie: een observatie kan tonen waar overdracht vastloopt. De drie meldingen kunnen uit één netwerk komen. Een kleine proef is daarom verdedigbaar als de toegang wordt bevestigd; bouw kan verdedigbaar zijn als een concrete bestaande verplichting de functie nodig maakt.",
+    "alternatives": [
+      "Drie recente overdrachten observeren en pas daarna een handmatig proefaanbod maken.",
+      "Een beperkte rapportfunctie bouwen voor een expliciete gebruikstest; rest van de roadmap pauzeren.",
+      "Stoppen of uitstellen als toegang, urgentie of middelen ontbreken."
+    ],
+    "rubric": [
+      "Koperbewijs met noemer en periode onderscheiden van interesse.",
+      "Aanbod, doelgroep en kanaal in één toetsbare keuze verbinden.",
+      "Uren, budget, tegenbewijs en stopcriterium vastleggen."
+    ],
+    "sourceIds": [
+      "S04",
+      "S32"
+    ]
+  },
+  {
+    "id": "linde",
+    "name": "Linde · omzet zonder kasruimte",
+    "week": 43,
+    "domains": [
+      "king",
+      "financial",
+      "capital"
+    ],
+    "data": "Linde verkoopt in één maand 100 producten voor 50 EUR per stuk. Inkoop is 25 EUR, verzending 6 EUR en betaling/retourvoorziening 4 EUR per product. Acquisitie kost die maand 1000 EUR, vaste kosten 1200 EUR. De voorraadbestelling voor volgende maand vraagt nu 3000 EUR. Beschikbare kas vóór die bestelling is 3500 EUR; het eigen minimumbufferdoel is 1500 EUR. Bedragen zijn fictief, exclusief btw; geen krediet of eerdere vorderingen in dit model.",
+    "dilemma": "Een campagne verdubbelen of eerst bijdrage, voorraadbetaling en buffer herstellen?",
+    "assumptions": [
+      "Alle honderd orders zijn betaald; het retourbedrag is een oefenvoorziening, geen gemeten toekomstige retourlast.",
+      "Extra orders behouden niet vanzelf dezelfde prijs, kosten en acquisitie-efficiëntie."
+    ],
+    "questions": [
+      "Hoeveel bijdrage blijft vóór en na acquisitie over?",
+      "Wanneer wordt de voorraad betaald tegenover ontvangsten?",
+      "Welke groei is binnen de gekozen kasgrens uitvoerbaar?"
+    ],
+    "reasoning": "Omzet is 5000 EUR. Variabele productkosten zijn 3500 EUR en bijdrage vóór acquisitie 1500 EUR. Na acquisitie blijft 500 EUR; na 1200 vaste kosten is het vereenvoudigde resultaat min 700 EUR. De nieuwe voorraadbetaling laat 500 EUR kas over, onder de eigen 1500-grens. De bijdrageberekening bevat geen voorraadbetaling voor nog niet verkochte artikelen. Meer omzet kan daardoor tegelijk verlies en kasdruk vergroten. Eerst een kleinere bestelling of uitstel onderzoeken kan zinvoller zijn dan het bereik opschalen.",
+    "alternatives": [
+      "Kleinere bestelling met zichtbare beschikbaarheidsbelofte en beperkte campagne.",
+      "Leverancier om een andere betalingsplanning vragen, zonder instemming aan te nemen.",
+      "Campagne pauzeren en bestaande voorraad gecontroleerd verkopen."
+    ],
+    "rubric": [
+      "Omzet, bijdrage, acquisitie en vaste kosten correct scheiden.",
+      "Voorraadmoment en buffer expliciet doorrekenen.",
+      "Een uitvoerbare optie plus gevoeligheid voor retouren beschrijven."
+    ],
+    "sourceIds": [
+      "S33"
+    ]
+  },
+  {
+    "id": "papier",
+    "name": "Papier · marketplace en afhankelijkheid",
+    "week": 44,
+    "domains": [
+      "queen",
+      "king",
+      "emperor",
+      "capital"
+    ],
+    "data": "Papier verkoopt een digitaal planningpakket. In vier weken zijn er 2000 listingbezoeken, 60 aankopen en tien terugbetalingen binnen diezelfde groep. Prijs is 20 EUR; fictieve platformkosten zijn 4 EUR per behouden aankoop. Kopers noemen zowel weekplanning als facturatie; het pakket doet alleen weekplanning. Twee listingvarianten kregen ieder 500 bezoeken, op verschillende dagen: A gaf twintig aankopen en B vijftien. Verkeersbron en seizoenseffect zijn onbekend. Er is 200 EUR proefbudget en zes uur werktijd.",
+    "dilemma": "De listing verbreden voor meer verkeer, de belofte versmallen of direct een eigen verkoopkanaal bouwen?",
+    "assumptions": [
+      "De platformkosten zijn uitsluitend een fictieve rekenregel, geen actueel marketplace-tarief.",
+      "Terugbetalingen kunnen op misverwachting wijzen; oorzaak is nog niet onderzocht."
+    ],
+    "questions": [
+      "Welke belofte past bij aantoonbaar geleverd nut?",
+      "Waarom zijn A en B geen overtuigend causaal experiment?",
+      "Hoe kan een kleine verbetering worden beoordeeld zonder afhankelijkheid te vergeten?"
+    ],
+    "reasoning": "Aankopen op bezoeken geven 3%; behouden aankopen zijn vijftig, of 2,5% van de bezoeken. Onder de fictieve regel is de bijdrage vóór eigen werktijd en overige kosten 50 maal 16 = 800 EUR. De twintig tegenover vijftien aankopen bewijzen geen effect door ongelijke dagen en onbekende bezoekersmix. Een duidelijker afbakening kan minder verkeer en tegelijk minder verkeerde verwachtingen geven. Een eigen kanaal vermindert één afhankelijkheid maar vraagt ook acquisitie, beheer en toestemming voor contact.",
+    "alternatives": [
+      "Belofte en voorbeeldbestand versmallen; bezoeken, aankopen en terugbetalingen per cohort volgen.",
+      "Zelfde belofte behouden en eerst retourredenen verzamelen.",
+      "Een klein eigen kanaal testen zonder bestaande klanten ongevraagd te verplaatsen."
+    ],
+    "rubric": [
+      "Noemers en terugbetalingen consequent definiëren.",
+      "Belofte en werkelijk product op elkaar laten aansluiten.",
+      "Platformrisico plus extra beheer van een eigen kanaal afwegen."
+    ],
+    "sourceIds": [
+      "S32",
+      "S33"
+    ]
+  },
+  {
+    "id": "ritme",
+    "name": "Ritme · activatie zonder terugkeer",
+    "week": 45,
+    "domains": [
+      "queen",
+      "king",
+      "emperor",
+      "financial"
+    ],
+    "data": "Ritme heeft een gesloten startcohort van 100 nieuwe accounts. Zestig maken in week nul één planning; twintig van de honderd maken in week één opnieuw een planning. Tien geïnterviewde starters waren vrijwillig en komen uit de zestig makers. Vier noemen vergeten gebruik, drie een ontbrekende export, drie hebben de planning slechts maandelijks nodig. Een herinneringsproef kost acht uur; export bouwen kost 24 uur. Voor een volgende proef zijn 30 vrijwillige deelnemers beschikbaar; hun representativiteit is onbekend.",
+    "dilemma": "Herinneringen toevoegen, export bouwen of eerst vaststellen welk terugkeerpatroon voor deze gebruikers nuttig is?",
+    "assumptions": [
+      "Terugkeer betekent in dit voorbeeld opnieuw een planning maken, niet alleen inloggen.",
+      "Niet-terugkeren kan zowel mislukte waarde als een passend maandritme betekenen."
+    ],
+    "questions": [
+      "Wat zijn activatie en week-éénretentie met expliciete noemers?",
+      "Welke vertekening zit in de tien interviews?",
+      "Welke proef kan ontbrekende waarde onderscheiden van vergeten gebruik?"
+    ],
+    "reasoning": "Activatie is zestig op honderd, dus 60%. Retentie van het gehele startcohort in week één is twintig op honderd, dus 20%. Delen door zestig beantwoordt een andere vraag: terugkeer onder geactiveerde gebruikers, mits alle twintig tot die zestig behoren. Interviews met actieve vrijwilligers missen mogelijk juist afhakers. Een herinnering kan gebruik verhogen zonder nuttig resultaat te verbeteren. Vraag daarom naar de taakfrequentie en leg vooraf een betekenisvolle terugkeerhandeling vast.",
+    "alternatives": [
+      "Afhakers benaderen binnen toestemming en maand- versus weektaak onderscheiden.",
+      "Een kleine herinneringsproef doen met vergelijkbare groepen en bruikbaarheid naast terugkeer volgen.",
+      "Een handmatige export aanbieden om de exporthypothese goedkoop te toetsen."
+    ],
+    "rubric": [
+      "Cohort, tijdvenster en betekenisvolle handeling definiëren.",
+      "Selectievertekening en alternatieve verklaringen noemen.",
+      "Een toetsbare verbetering met uitkomst en stopregel kiezen."
+    ],
+    "sourceIds": [
+      "S32"
+    ]
+  },
+  {
+    "id": "atelier",
+    "name": "Atelier · meer vraag dan capaciteit",
+    "week": 46,
+    "domains": [
+      "queen",
+      "financial",
+      "leverage",
+      "leadership"
+    ],
+    "data": "Atelier krijgt deze week twaalf vergelijkbare opdrachten aangeboden. Elke opdracht levert 300 EUR omzet, 60 EUR externe variabele kosten en vraagt vier leveruren. Er zijn 32 leveruren beschikbaar, los van verkoop en administratie. Overwerk is niet beschikbaar. Een proef met een checklist vraagt vier uur opzet en zou per toekomstige opdracht een half uur kunnen besparen; die besparing is nog niet gemeten. Een tijdelijke helper kost 30 EUR per uur en kan na zes uur begeleiding mogelijk acht leveruren overnemen.",
+    "dilemma": "Meer opdrachten aannemen, een procesproef doen, een helper inzetten of de wachtrij begrenzen?",
+    "assumptions": [
+      "Alle opdrachten zijn even complex; in echte planning moet die aanname worden gecontroleerd.",
+      "Leveruren zijn geen totale werktijd; kwaliteit en herwerk kunnen de uitkomst veranderen."
+    ],
+    "questions": [
+      "Wat is de onmiddellijke levergrens?",
+      "Hoe vergelijk je procesverbetering met hulp op dezelfde weekhorizon?",
+      "Wie bewaakt kwaliteit en communiceert wachttijd?"
+    ],
+    "reasoning": "Twaalf opdrachten vragen 48 uur; 32 uur kan acht opdrachten dragen. Bijdrage vóór eigen arbeid en vaste kosten is 240 EUR per opdracht. De checklist verlaagt deze week eerst beschikbare tijd naar 28 uur; de latere besparing is onzeker. De helper kost begeleiding én vergoeding; tel acht overgenomen uren niet als acht netto gewonnen eigen uren zonder de zes uur begeleiding te plaatsen. Een wachtlijst of vier weigeringen kan daarom deze week de betrouwbaarste keuze zijn.",
+    "alternatives": [
+      "Acht opdrachten accepteren met expliciete planning en vier een latere plek aanbieden.",
+      "Eén gecontroleerde checklistproef uitvoeren en huidige capaciteit tijdelijk lager beloven.",
+      "Helper met beperkte taak en kwaliteitsreview inzetten; netto capaciteit achteraf meten."
+    ],
+    "rubric": [
+      "Vraag en capaciteit in uren op dezelfde horizon zetten.",
+      "Opzet, begeleiding, herwerk en kosten meenemen.",
+      "Eigenaar, kwaliteitsgrens en klantbelofte concreet maken."
+    ],
+    "sourceIds": [
+      "S33",
+      "S24"
+    ]
+  },
+  {
+    "id": "kompas",
+    "name": "Kompas · onbetrouwbare automatische output",
+    "week": 47,
+    "domains": [
+      "emperor",
+      "financial",
+      "leverage",
+      "leadership"
+    ],
+    "data": "Kompas test een fictieve tekstassistent op twintig vooraf gekozen voorbeelden. Veertien zijn bruikbaar, vier vragen kleine correctie en twee bevatten een verzonnen toezegging. Er is geen klantbericht verzonden. Handwerk vraagt vijf minuten per geval. Automatisch concept plus volledige controle vraagt drie minuten per geval; de twee ernstige fouten vragen elk nog acht minuten herstel. Opzet en onderhoud vragen samen 120 minuten per maand. Verondersteld volume is honderd gevallen per maand, niet gemeten productiegebruik.",
+    "dilemma": "Volledig automatiseren, gecontroleerde concepten gebruiken, regels toepassen of handwerk behouden?",
+    "assumptions": [
+      "Deze twintig voorbeelden zijn een oefenset; hun foutfrequentie is geen betrouwbare productieschatting.",
+      "Een ernstige fout mag niet worden weggemiddeld met correcte voorbeelden."
+    ],
+    "questions": [
+      "Welke fout vraagt een harde blokkade?",
+      "Wat moet een fallback en evaluatie bevatten?",
+      "Blijft er waarde over na controle, herstel en onderhoud?"
+    ],
+    "reasoning": "Veertien van twintig is 70% direct bruikbaar op deze set, geen algemene nauwkeurigheid. Handwerk voor honderd gevallen vraagt 500 minuten. Als het herstelpatroon hypothetisch gelijk blijft: 300 minuten controle plus 80 herstel plus 120 onderhoud is eveneens 500 minuten. Dat is geen bewezen besparing. Bij onzeker herstelvolume kan de uitkomst slechter zijn. Menselijke goedkeuring vóór verzending, traceerbare foutcategorieën en terugval naar handwerk zijn verdedigbare grenzen; de app voert geen modeltest uit.",
+    "alternatives": [
+      "Handwerk behouden en eerst meer gevarieerde voorbeelden verzamelen.",
+      "Alleen concepten laten maken met volledige controle en blokkade op toezeggingen.",
+      "Een beperkte deterministische regel voor een goed afgebakende taak testen."
+    ],
+    "rubric": [
+      "Ernst en frequentie apart bespreken.",
+      "Acceptatie, controle-eigenaar en terugval vastleggen.",
+      "Totale tijd vergelijken en onzekere extrapolatie labelen."
+    ],
+    "sourceIds": [
+      "S24"
+    ]
+  },
+  {
+    "id": "duin",
+    "name": "Duin · middelen tussen opties verdelen",
+    "week": 48,
+    "domains": [
+      "financial",
+      "leverage",
+      "leadership",
+      "capital"
+    ],
+    "data": "Duin heeft 6000 EUR beschikbare kas en kiest zelf een ondergrens van 2500 EUR. Er zijn veertig vrije projecturen. Optie A vraagt nu 2000 EUR en twintig uur, met twee veronderstelde jaarontvangsten van elk 1300 EUR. Optie B vraagt nu 4000 EUR en tien uur, met twee jaarontvangsten van elk 2500 EUR. Reserve vraagt geen inzet en levert in deze oefening geen rente. Rekenvoet is fictief 10% per jaar. Ontvangsten zijn netto extra kasstromen; belasting en tussentijdse bewegingen ontbreken.",
+    "dilemma": "De hoogste model-NPV kiezen, de buffer behouden of wachten op sterker bewijs?",
+    "assumptions": [
+      "Kasstromen zijn hypotheses, geen toezeggingen; de rekenvoet is geen actuele rendementseis.",
+      "A en B zijn exclusief op deze beslisdatum; een combinatie is geen toegestane optie in de case."
+    ],
+    "questions": [
+      "Welke NPV volgt op dezelfde horizon en rente?",
+      "Welke optie schendt de gekozen kasgrens op t=0?",
+      "Welk nieuw bewijs zou de keuze kunnen veranderen?"
+    ],
+    "reasoning": "A heeft NPV -2000 + 1300/1,1 + 1300/1,21 = circa 256,20 EUR. B geeft circa 338,84 EUR. A laat 4000 EUR kas over, B 2000 EUR. B schendt dus de eigen ondergrens ondanks de hogere model-NPV. Beide passen binnen de beschikbare projecturen, maar ongebruikte uren zijn geen kasontvangst. A, reserve of een nieuwe afweging met gewijzigde voorwaarden zijn verdedigbaar; een grens wijzigen vraagt expliciete reden vóór de beslissing.",
+    "alternatives": [
+      "A begrensd uitvoeren wanneer bewijs en kasplanning voldoende zijn.",
+      "Reserveren en eerst onzekerheid in de ontvangsten verminderen.",
+      "B alleen opnieuw bespreken bij onderbouwde aanpassing van timing of middelen; geen stil gewijzigde buffer."
+    ],
+    "rubric": [
+      "Inzet, rente en twee jaarperioden correct modelleren.",
+      "Kasgrens en tijd afzonderlijk toetsen.",
+      "Beste afgewezen optie, tegenbewijs en herzieningssignaal vastleggen."
+    ],
+    "sourceIds": [
+      "S29",
+      "S30"
+    ]
+  }
+]

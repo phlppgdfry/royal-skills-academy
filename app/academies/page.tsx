@@ -23,10 +23,10 @@ export default function AcademiesPage() {
       <div className="curriculum-notice">
         <Icon name="book" />
         <p>
-          <strong>De eerste salesles staat voor je klaar.</strong> Het volledige
-          jaarpad is gepland; de overige lessen worden stapsgewijs uitgewerkt.
+          <strong>Het volledige jaarpad is beschikbaar.</strong> 123 academylessen plus 33 integratie- en capstonelessen. Dit is lesinhoud, geen afgeronde opleiding.
         </p>
       </div>
+      <p className="button-row"><Link className="button button-secondary" href="/academies/integration/">Weken 42–48: Integratie</Link><Link className="button button-secondary" href="/academies/graduation/">Weken 49–52: Capstone</Link><Link href="/mastery/">Mastery & naslag</Link></p>
       <div className="academy-list">
         {academies.map((academy, i) => (
           <Link

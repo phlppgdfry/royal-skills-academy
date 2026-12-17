@@ -155,3 +155,9 @@ export const sourceLinks = [
     url: "https://academy.hubspot.com/courses/inbound-sales",
   },
 ] as const;
+
+export const learningPaths = [
+  { id: "integration", title: "Integratie", skill: "Gecombineerde bedrijfscases", description: "Verbind zeven domeinen in zeven originele bedrijfscases.", weeks: "42–48", lessons: 21, symbol: "compass" },
+  { id: "graduation", title: "Capstone", skill: "Van baseline naar verdediging", description: "Bouw een eerlijk dossier met bronnen, praktijkbewijs en een onderbouwd vervolgbesluit.", weeks: "49–52", lessons: 12, symbol: "castle" },
+] as const;
+export const allLearningPaths = [...academies, ...learningPaths];

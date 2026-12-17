@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { academies } from "@/lib/content/catalog";
+import { academies, allLearningPaths } from "@/lib/content/catalog";
 import { registry, availableLessonCount } from "@/lib/content/registry";
 import { lessonStatus, academyProgress } from "@/lib/progress/model";
 import { nextAction } from "@/lib/progress/next-action";
@@ -22,7 +22,7 @@ export function Today() {
   const academyId =
     registry.modules.find((m) => m.id === lesson?.moduleId)?.academyId ??
     "queen";
-  const academy = academies.find((a) => a.id === academyId)!;
+  const academy = allLearningPaths.find((a) => a.id === academyId)!;
   const academyState = academyProgress(progress, academyId);
   const dueCount = reviewQueue(progress).filter((card) => card.isDue).length;
 

@@ -23,7 +23,7 @@
 | MP08 | Gereed | [Implementatie, besluitcyclus en browsercontrole](docs/MP08-VERIFICATION.md) |
 | MP09 | Gereed | [Implementatie, rekenmodel en browsercontrole](docs/MP09-VERIFICATION.md) |
 | MP10 | Gereed | [Scenario-engine, reflectie en browsercontrole](docs/MP10-VERIFICATION.md) |
-| MP11 | Niet gestart | — |
+| MP11 | Gereed | [Integratie, capstone en releaseverificatie](docs/MP11-VERIFICATION.md) |
 
 ## Leerstatus
 
@@ -31,6 +31,10 @@ Geen beoordeling van huidige vaardigheden uitgevoerd. Geen klantgesprekken, omze
 
 ## Huidige leerwebsite
 
-MP01–MP10 zijn beschikbaar. Queen en King hebben elk twaalf lessen; Emperor vijftien; Financial en Leverage elk achttien; Leadership en Capital elk 24. In totaal 123 lessen, zeven examens, zes labs en 41 modulecases/missies. Oorspronkelijke besluiten en latere reviews blijven afzonderlijk; allocatiememo’s zijn wijzigbaar met eerdere bewaarde events in de backup. Geen echte samenwerking, investeringsactie, modelrun of bedrijfsverbetering aangeleverd. Synthetische tests zijn geen persoonlijke leerresultaten. MP11 blijft niet gestart; weken 42–52 blijven plan.
+MP01–MP11 zijn beschikbaar. Queen en King hebben elk twaalf lessen; Emperor vijftien; Financial en Leverage elk achttien; Leadership en Capital elk 24. In de zeven academies 123 lessen, zeven examens, zes labs en 41 modulecases/missies. Oorspronkelijke besluiten en latere reviews blijven afzonderlijk; allocatiememo’s zijn wijzigbaar met eerdere bewaarde events in de backup. Geen echte samenwerking, investeringsactie, modelrun of bedrijfsverbetering aangeleverd. Synthetische tests zijn geen persoonlijke leerresultaten. Weken 42–52 hebben 33 gepubliceerde integratie-/capstonelessen en elf missies.
 
 MP10 voegt veertien scenario’s, begeleide reflectie en gekoppeld venture-overzicht met weekbrief toe. AI-runtime niet gebouwd, optioneel. Geen echte leer-/bedrijfsresultaten aangeleverd.
+
+## MP11 lokale release
+
+156 gepubliceerde lessen, 468 lesvragen en 52 weekmissies; zeven bestaande examens en veertien scenario’s. Nieuw: zeven complete geïntegreerde cases, drie-rondenarena, 35 naslagbegrippen, examenoverzicht met retries, twaalf capstonelessen/vier dossierfasen, privacyarme portfolio-preview en lokale zoekfunctie. 116 tests en 221 statische pagina’s gecontroleerd. Oude MP10-backup en MP11-roundtrip behouden gegevens. Geen onafhankelijke leerbeoordeling of externe publicatie; AI blijft optioneel en niet aangesloten.

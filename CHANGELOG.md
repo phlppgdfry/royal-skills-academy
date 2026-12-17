@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.11.0 — 2026-12-17 · MP11
+
+- 33 integratie-/capstonelessen, 99 vragen en elf missies: totaal 156/468/52.
+- Zeven geïntegreerde fictieve cases, drie-rondenarena en 35-term Knowledge Vault.
+- Exam Center met afzonderlijke kennis/praktijkstatus, retries en gerichte herhaling.
+- Vier capstonefasen met bron/aannames, versiehistoriek en zes onderbouwde rubriccriteria.
+- Privacyarme portfolio-preview/Markdown-export en lokale inhoudszoekfunctie.
+- v1-opslag behouden; oude backup, roundtrip, quota en importgrenzen getest.
+- 116 tests, 221 statische pagina’s en browserchecks op 360/768/1440px.
+- Actuele handleiding, bekende grenzen, releasechecklist en volledig MP01–MP11-pakket. Geen externe publicatie of AI-runtime.
+
+
 ## 0.9.0 — MP09 Capital Allocation — 14 december 2026
 
 - 24 originele lessen, 72 lesvragen, acht cases/missies en een kennis-/praktijkexamen met Duinbrug.

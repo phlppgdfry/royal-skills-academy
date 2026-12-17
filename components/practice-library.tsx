@@ -14,6 +14,7 @@ export function PracticeLibrary() {
   );
   return (
     <>
+      <p className="button-row"><Link className="button button-secondary" href="/cases/">Geïntegreerde cases</Link><Link className="button button-secondary" href="/arena/">Business Arena</Link><Link href="/mastery/">Integratie, examens en capstone</Link></p>
       <div className="venture-toolbar">
         <label htmlFor="practice-domain">Domein</label>
         <select

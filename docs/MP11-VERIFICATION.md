@@ -1,0 +1,46 @@
+# MP11 — verificatie en lokale release
+
+17 december 2026. Royal Skills Academy 0.11.0, lokale productiepreview **http://127.0.0.1:3017**. Browser plugin not available; gedeelde Playwright MCP gebruikt. Geen nieuwe dependencies, betaalde diensten of externe publicatie.
+
+## Gebouwd
+
+33 integratie-/capstonelessen met 99 lesvragen en elf missies, zeven geïntegreerde cases, drie arena-ronden, 35 naslagbegrippen, examenoverzicht, vier capstonefasen, portfolio-preview/export en lokale zoekfunctie. Dezelfde registratie telt totaal 156 lessen, 468 lesvragen, 52 missies, zeven academy-examens en veertien scenario’s. Zie [inhoudsreview](MP11-CONTENT-REVIEW.md).
+
+## Uitgevoerde checks
+
+| Controle | Werkelijk resultaat |
+|---|---|
+| `npm run check` | Contentvalidatie, TypeScript, lint en 116 tests geslaagd; 104 bestaande plus twaalf MP11-regressietests |
+| `npm run build` | 221 statische HTML-pagina’s; geen build- of typefouten |
+| `npm audit --omit=dev --json` | Nul bekende productieafhankelijkheidskwetsbaarheden op controledatum |
+| `python3 scripts/verify_packet.py` | Alle lokale Markdownverwijzingen, elf masterprompts, jaarplan en referentiegevallen geldig |
+| ZIP | Intact archief met 417 bronbestanden, elf MP’s en 33 nieuwe lessen; geen Git, dependencies, buildoutput of privémap |
+| Lokale links | 222 HTML-bestanden inclusief downloadbaar dossier, 6889 interne links/ankers, nul ontbrekend |
+| Inhoud | Exacte 33 lesbriefstitels/weken, 99 vragen, elf missies en alle les-/bronverwijzingen gevalideerd; minimale 500-woordenregel behouden |
+| Arena | Alle acht volledige paden op rekenregels getest; verkeerde rondekeuzes en onvolledige records geweigerd |
+| Capstonerubric | Vier volledige fasen, minimaal 18/24 en geen nulcriterium; gedocumenteerde stop kan slagen; dubbele rubric-ID’s geweigerd |
+| Desktop smoke | Vijftien routes: betekenisvolle titel/inhoud, HTTP 200, geen frameworkoverlay, console- of pageerrors |
+| Responsief | Acht routes elk op 360/768/1440px: geen paginabrede overflow; ook gevuld capstoneformulier op 360px gecontroleerd |
+| Oude backup | Synthetische MP10-backup via echte bestandsimport: 96 events/23 notities; alle oorspronkelijke events en teksten behouden na MP11-gebruik |
+| Capstoneflow | Vier fasen ingevuld, bron/aannames bewaard, zes onderbouwde 3/4-scores en stopbesluit; reload toont 4/4 en 18/24 |
+| Arenaflow | Observeren → beperkte proef → reserve, tweemaal bewaard; beide pogingen na reload aanwezig, XP onveranderd |
+| Offline | Reeds geladen arena zonder netwerk afgerond en bewaard; volledige offline website niet geclaimd |
+| Backupherstel | UI-download van volledige MP11-backup en import in nieuwe context: 102 events/29 notities hersteld |
+| Importfouten | Corrupte JSON, toekomstige versie en bestand boven 1 MB afgewezen; bestaande opslag bleef bytegelijk |
+| Opslagfout | QuotaException: arena blijft in tijdelijke sessie; banner en bewaarmelding noemen export vóór sluiten, geen valse persistente bewaarmelding |
+| Portfolio | Privéteksten standaard afwezig; bewuste opt-in toont eigen capstone/evidence/memo’s; echte Markdown-download uitgevoerd |
+| Portfolio kernlogica | Default privacy, gequote/ontwapende HTML en zelfreviewlabels getest; download gebruikt exacte getoonde preview |
+| Zoek/naslag | Domeinfilter + zoekterm, lokale casezoekopdracht en lege-resultaatstatus daadwerkelijk bediend |
+| Cases | Eigen fictief memo bewaard en na reload gelijk hersteld |
+| Examenoverzicht | Twee extra Capital-kennispogingen; laatste 4/10, praktijk nog geen zelfreview en eerdere resultaten afzonderlijk zichtbaar; elf gerichte oefenlinks |
+| Toetsenbord | Eerste Tab bereikt inhoudssprong; Enter focust main; mobiele navigatie opent/sluit; capstonescore Tab naar bijbehorende onderbouwing |
+| Onbekende route | HTTP 404 met eigen leesbare foutpagina |
+| Bronbereikbaarheid | Openbare links onderzocht; SEC blokkeert eenvoudige HTTP-client maar opent via webtool; oude SBA-host vervangen door geopende officiële landingspagina |
+
+## Bewijs en grenzen
+
+Synthetische browserdata en screenshots staan buiten de repository, onder `/private/tmp`: `rsa-mp11-complete-backup.json`, `rsa-mp11-portfolio.md`, `rsa-mp11-desktop.png`, `rsa-mp11-mobile.png`, `rsa-mp11-capstone.png` en `rsa-mp11-capstone-mobile.png`. Tests gebruiken geen echte klant- of bedrijfsresultaten. De bestaande persoonlijke browseropslag is niet aangepast: QA gebruikte geïsoleerde contexten.
+
+Tijdens de eerste controle zijn twee lintfouten en een verkeerde testaanname over tijdelijke sessieopslag gecorrigeerd. Browserproeven hadden enkele testlocator-/verwachtingsfouten (meerdere zoekmatches, dubbele linknaam, framework-routeannouncer); de gerichte controles zijn daarna opnieuw geslaagd. Deze fouten zijn niet als geslaagde gebruikersflows meegeteld. De Playwright-runtime ondersteunt geen dynamische Node-import; legacy-import en downloads zijn daarom via de echte interface uitgevoerd.
+
+Geen onafhankelijke review van iedere les, volledige WCAG-audit, screenreadertest, Safari/Firefox-controle of echte bedrijfspraktijk uitgevoerd. AI blijft optioneel en niet gebouwd. Bekende opslag-, zelfreview-, licentie- en publicatiegrenzen staan in [KNOWN-ISSUES.md](KNOWN-ISSUES.md). Een complete inhoudsroute bewijst niet dat een gebruiker haar heeft afgerond.

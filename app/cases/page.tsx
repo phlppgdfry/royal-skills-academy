@@ -1,0 +1,4 @@
+import Link from "next/link";
+import cases from "@/curriculum/integrated-cases.json";
+export const metadata = { title: "Case Study Library" };
+export default function Page() { return <div className="page-content"><Link href="/mastery/" className="breadcrumb">Mastery & naslag</Link><h1>Case Study Library</h1><p className="lead">Zeven originele geïntegreerde bedrijfscases, weken 42–48.</p><p>Alle bedrijven, bedragen en gevolgen zijn fictief. Schrijf eerst je eigen afweging; open daarna de modelredenering. Andere keuzes kunnen met andere expliciete aannames verdedigbaar zijn.</p><div className="finance-two">{cases.map(c => <article className="module-panel" key={c.id}><p className="section-label">Week {c.week} · {c.domains.join(" · ")} · Fictief</p><h2><Link href={`/cases/${c.id}/`}>{c.name}</Link></h2><p>{c.dilemma}</p></article>)}</div></div>; }

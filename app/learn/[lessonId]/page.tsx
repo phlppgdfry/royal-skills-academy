@@ -141,12 +141,12 @@ export default async function LessonPage({
         )}
         <Link href="/ventures/">Bewijs bij je weekmissie</Link>
         <Link
-          href={next ? `/learn/${next.id}/` : `/exam/${academy.id}/`}
+          href={next ? `/learn/${next.id}/` : academy.id === "integration" ? "/academies/graduation/" : academy.id === "graduation" ? "/capstone/" : `/exam/${academy.id}/`}
           className="button button-primary"
         >
           {next
             ? `Volgende les: ${next.title}`
-            : `Naar het ${academy.title}-examen`}
+            : academy.id === "integration" ? "Begin je capstone" : academy.id === "graduation" ? "Werk je capstonedossier af" : `Naar het ${academy.title}-examen`}
         </Link>
       </div>
     </div>

@@ -1,3 +1,6 @@
+import integratedCases from "../../curriculum/integrated-cases.json";
+import integrationLessons from "../../curriculum/integration-data.json";
+import integrationModules from "../../curriculum/integration-modules.json";
 import capitalLessons from "../../curriculum/capital-data.json";
 import capitalModules from "../../curriculum/capital-modules.json";
 import capitalExam from "../../curriculum/capital-exam.json";
@@ -708,7 +711,7 @@ registry.sources.push(
   {
     id: "S21",
     title: "SBA — Break-Even Calculator",
-    url: "https://bec.www.sba.gov/",
+    url: "https://www.sba.gov/counseling/plan-your-business/break-even-point-calculator/",
     checkedAt: "2026-12-07",
     supportedClaim:
       "Break-even in eenheden gebruikt vaste kosten gedeeld door verkoopprijs min variabele kosten per eenheid.",
@@ -1050,6 +1053,26 @@ for (const s of registry.scenarios) {
   const l = registry.lessons.find((l) => l.id === s.lessonId);
   if (l && !l.scenarioId) l.scenarioId = s.id;
 }
+// MP11 adds two learning paths; the seven academy identities stay unchanged.
+for (const [id, title, skill, previous] of [
+  ["integration", "Integratie", "Gecombineerde bedrijfscases", "capital"],
+  ["graduation", "Capstone", "Van baseline naar verdediging", "integration"],
+]) {
+  registry.academies.push({ id, title, skill, status: "published", moduleIds: integrationModules.filter(m => m.academyId === id).map(m => m.id), sourceIds: [], suggestedAcademyIds: [previous] });
+}
+registry.modules.push(...integrationModules.map(m => ({ ...m, status: "published" as const })));
+for (const l of integrationLessons) {
+  registry.lessons.push({ ...l, status: "published" });
+  const reviews = l.reviewQuestions.map((q, i) => ({ ...q, id: `${l.id}-review-${i+1}`, prompt: `Herhaal de case: ${q.prompt}` }));
+  registry.questions.push(...l.questions, ...reviews);
+  registry.concepts.push({ id: l.concepts[0], title: l.conceptTitle, lessonId: l.id, sourceIds: l.sourceIds, reviewQuestionIds: reviews.map(q => q.id) });
+  registry.quizzes.push({ id: l.quizId, lessonId: l.id, contentVersion: 1, questionIds: l.questions.map(q => q.id) });
+}
+registry.missions.push(...integrationModules.map(m => ({ ...m.mission, id: m.missionId, moduleId: m.id, status: "published" as const, ventureRequired: true })));
+registry.sources.push(
+  { id: "S32", title: "Strategyzer — Business testing", url: "https://www.strategyzer.com/training-programs/mastering-business-testing-how-to-design-and-assess-winning-business-models", checkedAt: "2026-12-17", supportedClaim: "Aannames gericht toetsen met klanten is een manier om onzekerheid over een bedrijfsmodel te onderzoeken.", limitation: "Commerciële trainingspagina na redirect vanaf de Test Card. Alleen deze algemene conceptclaim gecontroleerd; geen lesmateriaal, effectcijfers, kaart of quiz overgenomen. Cases en beslisregels zijn eigen ontwerp." },
+  { id: "S33", title: "OpenStax — Contribution margin", url: "https://openstax.org/books/principles-managerial-accounting/pages/3-1-explain-contribution-margin-and-calculate-contribution-margin-per-unit-contribution-margin-ratio-and-total-contribution-margin", checkedAt: "2026-12-17", supportedClaim: "Bijdrage is verkoopprijs min variabele kosten; vaste kosten gelden binnen een relevante capaciteitsrange.", limitation: "Primaire open leertekst, formule en bereik gecontroleerd. De EUR-bedragen en oefeningen zijn origineel en fictief; eigen arbeid, belasting en kasmomenten zijn per case expliciet begrensd." },
+);
 export const publishedLessons = () =>
   registry.lessons.filter((lesson) => lesson.status === "published");
 export const publishedMissions = () =>
@@ -1068,6 +1091,7 @@ export function contentEntityIds() {
       ...registry.scenarios,
       ...registry.missions,
       ...registry.exams,
+      ...integratedCases.map(c => ({id: `case-${c.id}`})),
     ].map((item) => item.id),
   );
 }

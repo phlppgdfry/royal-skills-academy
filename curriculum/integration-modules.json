@@ -1,0 +1,376 @@
+[
+  {
+    "id": "integration-w42",
+    "academyId": "integration",
+    "weekNumber": 42,
+    "title": "B2B software met weinig tractie",
+    "outcomes": [
+      "Een onderbouwd vierwekenplan schrijven"
+    ],
+    "lessonIds": [
+      "integration-i01",
+      "integration-i02",
+      "integration-i03"
+    ],
+    "missionId": "integration-w42-mission",
+    "caseStudy": {
+      "title": "Baken · software zonder koopbewijs",
+      "context": "Fictieve case. Baken heeft in vier weken 20 demo-aanvragen, acht gevoerde demo’s en twee proefgebruikers. Er is nog geen betaling. Drie van de acht gesprekspartners noemen hetzelfde overdrachtsprobleem; niemand heeft de geschatte schade gecontroleerd. De oprichter heeft komende vier weken 40 uur en 1200 EUR vrij besteedbaar. Een rapportfunctie vraagt 30 uur; drie observaties en een handmatige proef samen 12 uur en 150 EUR. De resterende 28 uur is geen automatisch verkochte capaciteit.",
+      "questions": [
+        "Welk bewijs onderscheidt belangstelling van werkelijk probleemgedrag?",
+        "Welk aanbod en welk kanaal passen bij de drie probleemmeldingen?",
+        "Welke tijd en kasruimte blijven bij beide opties over?"
+      ],
+      "reasoning": "De verhouding acht demo’s op twintig aanvragen is 40%; twee proefgebruikers op acht demo’s is 25%. Geen van beide bewijst betaalde vraag. De rapportfunctie laat tien uur over; de proef 28 uur en 1050 EUR van het vrije budget. Vergelijk niet alleen bereik maar ook informatie: een observatie kan tonen waar overdracht vastloopt. De drie meldingen kunnen uit één netwerk komen. Een kleine proef is daarom verdedigbaar als de toegang wordt bevestigd; bouw kan verdedigbaar zijn als een concrete bestaande verplichting de functie nodig maakt."
+    },
+    "mission": {
+      "title": "Een onderbouwd vierwekenplan schrijven",
+      "instructions": "Week 42: Een onderbouwd vierwekenplan schrijven. Gebruik de gekoppelde case of één bestaande focusventure. Bewaar bron/datum, observatie, interpretatie en volgende stap; label fictief werk als oefening. Neem een afgewezen alternatief, tegenbewijs en reviewmoment op.",
+      "rubric": [
+        "Koperbewijs met noemer en periode onderscheiden van interesse.",
+        "Aanbod, doelgroep en kanaal in één toetsbare keuze verbinden.",
+        "Uren, budget, tegenbewijs en stopcriterium vastleggen."
+      ]
+    }
+  },
+  {
+    "id": "integration-w43",
+    "academyId": "integration",
+    "weekNumber": 43,
+    "title": "E-commerce met omzet maar weinig cash",
+    "outcomes": [
+      "Een fictief herstelplan met rekenbijlage maken"
+    ],
+    "lessonIds": [
+      "integration-i04",
+      "integration-i05",
+      "integration-i06"
+    ],
+    "missionId": "integration-w43-mission",
+    "caseStudy": {
+      "title": "Linde · omzet zonder kasruimte",
+      "context": "Fictieve case. Linde verkoopt in één maand 100 producten voor 50 EUR per stuk. Inkoop is 25 EUR, verzending 6 EUR en betaling/retourvoorziening 4 EUR per product. Acquisitie kost die maand 1000 EUR, vaste kosten 1200 EUR. De voorraadbestelling voor volgende maand vraagt nu 3000 EUR. Beschikbare kas vóór die bestelling is 3500 EUR; het eigen minimumbufferdoel is 1500 EUR. Bedragen zijn fictief, exclusief btw; geen krediet of eerdere vorderingen in dit model.",
+      "questions": [
+        "Hoeveel bijdrage blijft vóór en na acquisitie over?",
+        "Wanneer wordt de voorraad betaald tegenover ontvangsten?",
+        "Welke groei is binnen de gekozen kasgrens uitvoerbaar?"
+      ],
+      "reasoning": "Omzet is 5000 EUR. Variabele productkosten zijn 3500 EUR en bijdrage vóór acquisitie 1500 EUR. Na acquisitie blijft 500 EUR; na 1200 vaste kosten is het vereenvoudigde resultaat min 700 EUR. De nieuwe voorraadbetaling laat 500 EUR kas over, onder de eigen 1500-grens. De bijdrageberekening bevat geen voorraadbetaling voor nog niet verkochte artikelen. Meer omzet kan daardoor tegelijk verlies en kasdruk vergroten. Eerst een kleinere bestelling of uitstel onderzoeken kan zinvoller zijn dan het bereik opschalen."
+    },
+    "mission": {
+      "title": "Een fictief herstelplan met rekenbijlage maken",
+      "instructions": "Week 43: Een fictief herstelplan met rekenbijlage maken. Gebruik de gekoppelde case of één bestaande focusventure. Bewaar bron/datum, observatie, interpretatie en volgende stap; label fictief werk als oefening. Neem een afgewezen alternatief, tegenbewijs en reviewmoment op.",
+      "rubric": [
+        "Omzet, bijdrage, acquisitie en vaste kosten correct scheiden.",
+        "Voorraadmoment en buffer expliciet doorrekenen.",
+        "Een uitvoerbare optie plus gevoeligheid voor retouren beschrijven."
+      ]
+    }
+  },
+  {
+    "id": "integration-w44",
+    "academyId": "integration",
+    "weekNumber": 44,
+    "title": "Digitale producten op een marketplace",
+    "outcomes": [
+      "Een listingexperiment met noemers ontwerpen"
+    ],
+    "lessonIds": [
+      "integration-i07",
+      "integration-i08",
+      "integration-i09"
+    ],
+    "missionId": "integration-w44-mission",
+    "caseStudy": {
+      "title": "Papier · marketplace en afhankelijkheid",
+      "context": "Fictieve case. Papier verkoopt een digitaal planningpakket. In vier weken zijn er 2000 listingbezoeken, 60 aankopen en tien terugbetalingen binnen diezelfde groep. Prijs is 20 EUR; fictieve platformkosten zijn 4 EUR per behouden aankoop. Kopers noemen zowel weekplanning als facturatie; het pakket doet alleen weekplanning. Twee listingvarianten kregen ieder 500 bezoeken, op verschillende dagen: A gaf twintig aankopen en B vijftien. Verkeersbron en seizoenseffect zijn onbekend. Er is 200 EUR proefbudget en zes uur werktijd.",
+      "questions": [
+        "Welke belofte past bij aantoonbaar geleverd nut?",
+        "Waarom zijn A en B geen overtuigend causaal experiment?",
+        "Hoe kan een kleine verbetering worden beoordeeld zonder afhankelijkheid te vergeten?"
+      ],
+      "reasoning": "Aankopen op bezoeken geven 3%; behouden aankopen zijn vijftig, of 2,5% van de bezoeken. Onder de fictieve regel is de bijdrage vóór eigen werktijd en overige kosten 50 maal 16 = 800 EUR. De twintig tegenover vijftien aankopen bewijzen geen effect door ongelijke dagen en onbekende bezoekersmix. Een duidelijker afbakening kan minder verkeer en tegelijk minder verkeerde verwachtingen geven. Een eigen kanaal vermindert één afhankelijkheid maar vraagt ook acquisitie, beheer en toestemming voor contact."
+    },
+    "mission": {
+      "title": "Een listingexperiment met noemers ontwerpen",
+      "instructions": "Week 44: Een listingexperiment met noemers ontwerpen. Gebruik de gekoppelde case of één bestaande focusventure. Bewaar bron/datum, observatie, interpretatie en volgende stap; label fictief werk als oefening. Neem een afgewezen alternatief, tegenbewijs en reviewmoment op.",
+      "rubric": [
+        "Noemers en terugbetalingen consequent definiëren.",
+        "Belofte en werkelijk product op elkaar laten aansluiten.",
+        "Platformrisico plus extra beheer van een eigen kanaal afwegen."
+      ]
+    }
+  },
+  {
+    "id": "integration-w45",
+    "academyId": "integration",
+    "weekNumber": 45,
+    "title": "Product met gebruik maar weinig terugkeer",
+    "outcomes": [
+      "Een retentiecase analyseren zonder causale sprong"
+    ],
+    "lessonIds": [
+      "integration-i10",
+      "integration-i11",
+      "integration-i12"
+    ],
+    "missionId": "integration-w45-mission",
+    "caseStudy": {
+      "title": "Ritme · activatie zonder terugkeer",
+      "context": "Fictieve case. Ritme heeft een gesloten startcohort van 100 nieuwe accounts. Zestig maken in week nul één planning; twintig van de honderd maken in week één opnieuw een planning. Tien geïnterviewde starters waren vrijwillig en komen uit de zestig makers. Vier noemen vergeten gebruik, drie een ontbrekende export, drie hebben de planning slechts maandelijks nodig. Een herinneringsproef kost acht uur; export bouwen kost 24 uur. Voor een volgende proef zijn 30 vrijwillige deelnemers beschikbaar; hun representativiteit is onbekend.",
+      "questions": [
+        "Wat zijn activatie en week-éénretentie met expliciete noemers?",
+        "Welke vertekening zit in de tien interviews?",
+        "Welke proef kan ontbrekende waarde onderscheiden van vergeten gebruik?"
+      ],
+      "reasoning": "Activatie is zestig op honderd, dus 60%. Retentie van het gehele startcohort in week één is twintig op honderd, dus 20%. Delen door zestig beantwoordt een andere vraag: terugkeer onder geactiveerde gebruikers, mits alle twintig tot die zestig behoren. Interviews met actieve vrijwilligers missen mogelijk juist afhakers. Een herinnering kan gebruik verhogen zonder nuttig resultaat te verbeteren. Vraag daarom naar de taakfrequentie en leg vooraf een betekenisvolle terugkeerhandeling vast."
+    },
+    "mission": {
+      "title": "Een retentiecase analyseren zonder causale sprong",
+      "instructions": "Week 45: Een retentiecase analyseren zonder causale sprong. Gebruik de gekoppelde case of één bestaande focusventure. Bewaar bron/datum, observatie, interpretatie en volgende stap; label fictief werk als oefening. Neem een afgewezen alternatief, tegenbewijs en reviewmoment op.",
+      "rubric": [
+        "Cohort, tijdvenster en betekenisvolle handeling definiëren.",
+        "Selectievertekening en alternatieve verklaringen noemen.",
+        "Een toetsbare verbetering met uitkomst en stopregel kiezen."
+      ]
+    }
+  },
+  {
+    "id": "integration-w46",
+    "academyId": "integration",
+    "weekNumber": 46,
+    "title": "Servicebedrijf met capaciteitstekort",
+    "outcomes": [
+      "Een capaciteitsbesluit met kosten en risico maken"
+    ],
+    "lessonIds": [
+      "integration-i13",
+      "integration-i14",
+      "integration-i15"
+    ],
+    "missionId": "integration-w46-mission",
+    "caseStudy": {
+      "title": "Atelier · meer vraag dan capaciteit",
+      "context": "Fictieve case. Atelier krijgt deze week twaalf vergelijkbare opdrachten aangeboden. Elke opdracht levert 300 EUR omzet, 60 EUR externe variabele kosten en vraagt vier leveruren. Er zijn 32 leveruren beschikbaar, los van verkoop en administratie. Overwerk is niet beschikbaar. Een proef met een checklist vraagt vier uur opzet en zou per toekomstige opdracht een half uur kunnen besparen; die besparing is nog niet gemeten. Een tijdelijke helper kost 30 EUR per uur en kan na zes uur begeleiding mogelijk acht leveruren overnemen.",
+      "questions": [
+        "Wat is de onmiddellijke levergrens?",
+        "Hoe vergelijk je procesverbetering met hulp op dezelfde weekhorizon?",
+        "Wie bewaakt kwaliteit en communiceert wachttijd?"
+      ],
+      "reasoning": "Twaalf opdrachten vragen 48 uur; 32 uur kan acht opdrachten dragen. Bijdrage vóór eigen arbeid en vaste kosten is 240 EUR per opdracht. De checklist verlaagt deze week eerst beschikbare tijd naar 28 uur; de latere besparing is onzeker. De helper kost begeleiding én vergoeding; tel acht overgenomen uren niet als acht netto gewonnen eigen uren zonder de zes uur begeleiding te plaatsen. Een wachtlijst of vier weigeringen kan daarom deze week de betrouwbaarste keuze zijn."
+    },
+    "mission": {
+      "title": "Een capaciteitsbesluit met kosten en risico maken",
+      "instructions": "Week 46: Een capaciteitsbesluit met kosten en risico maken. Gebruik de gekoppelde case of één bestaande focusventure. Bewaar bron/datum, observatie, interpretatie en volgende stap; label fictief werk als oefening. Neem een afgewezen alternatief, tegenbewijs en reviewmoment op.",
+      "rubric": [
+        "Vraag en capaciteit in uren op dezelfde horizon zetten.",
+        "Opzet, begeleiding, herwerk en kosten meenemen.",
+        "Eigenaar, kwaliteitsgrens en klantbelofte concreet maken."
+      ]
+    }
+  },
+  {
+    "id": "integration-w47",
+    "academyId": "integration",
+    "weekNumber": 47,
+    "title": "AI-project met onbetrouwbare output",
+    "outcomes": [
+      "Een go/no-go voor automatisering schrijven"
+    ],
+    "lessonIds": [
+      "integration-i16",
+      "integration-i17",
+      "integration-i18"
+    ],
+    "missionId": "integration-w47-mission",
+    "caseStudy": {
+      "title": "Kompas · onbetrouwbare automatische output",
+      "context": "Fictieve case. Kompas test een fictieve tekstassistent op twintig vooraf gekozen voorbeelden. Veertien zijn bruikbaar, vier vragen kleine correctie en twee bevatten een verzonnen toezegging. Er is geen klantbericht verzonden. Handwerk vraagt vijf minuten per geval. Automatisch concept plus volledige controle vraagt drie minuten per geval; de twee ernstige fouten vragen elk nog acht minuten herstel. Opzet en onderhoud vragen samen 120 minuten per maand. Verondersteld volume is honderd gevallen per maand, niet gemeten productiegebruik.",
+      "questions": [
+        "Welke fout vraagt een harde blokkade?",
+        "Wat moet een fallback en evaluatie bevatten?",
+        "Blijft er waarde over na controle, herstel en onderhoud?"
+      ],
+      "reasoning": "Veertien van twintig is 70% direct bruikbaar op deze set, geen algemene nauwkeurigheid. Handwerk voor honderd gevallen vraagt 500 minuten. Als het herstelpatroon hypothetisch gelijk blijft: 300 minuten controle plus 80 herstel plus 120 onderhoud is eveneens 500 minuten. Dat is geen bewezen besparing. Bij onzeker herstelvolume kan de uitkomst slechter zijn. Menselijke goedkeuring vóór verzending, traceerbare foutcategorieën en terugval naar handwerk zijn verdedigbare grenzen; de app voert geen modeltest uit."
+    },
+    "mission": {
+      "title": "Een go/no-go voor automatisering schrijven",
+      "instructions": "Week 47: Een go/no-go voor automatisering schrijven. Gebruik de gekoppelde case of één bestaande focusventure. Bewaar bron/datum, observatie, interpretatie en volgende stap; label fictief werk als oefening. Neem een afgewezen alternatief, tegenbewijs en reviewmoment op.",
+      "rubric": [
+        "Ernst en frequentie apart bespreken.",
+        "Acceptatie, controle-eigenaar en terugval vastleggen.",
+        "Totale tijd vergelijken en onzekere extrapolatie labelen."
+      ]
+    }
+  },
+  {
+    "id": "integration-w48",
+    "academyId": "integration",
+    "weekNumber": 48,
+    "title": "Bedrijf met meerdere investeringsopties",
+    "outcomes": [
+      "Een integratiememo met alternatieve verklaring opleveren"
+    ],
+    "lessonIds": [
+      "integration-i19",
+      "integration-i20",
+      "integration-i21"
+    ],
+    "missionId": "integration-w48-mission",
+    "caseStudy": {
+      "title": "Duin · middelen tussen opties verdelen",
+      "context": "Fictieve case. Duin heeft 6000 EUR beschikbare kas en kiest zelf een ondergrens van 2500 EUR. Er zijn veertig vrije projecturen. Optie A vraagt nu 2000 EUR en twintig uur, met twee veronderstelde jaarontvangsten van elk 1300 EUR. Optie B vraagt nu 4000 EUR en tien uur, met twee jaarontvangsten van elk 2500 EUR. Reserve vraagt geen inzet en levert in deze oefening geen rente. Rekenvoet is fictief 10% per jaar. Ontvangsten zijn netto extra kasstromen; belasting en tussentijdse bewegingen ontbreken.",
+      "questions": [
+        "Welke NPV volgt op dezelfde horizon en rente?",
+        "Welke optie schendt de gekozen kasgrens op t=0?",
+        "Welk nieuw bewijs zou de keuze kunnen veranderen?"
+      ],
+      "reasoning": "A heeft NPV -2000 + 1300/1,1 + 1300/1,21 = circa 256,20 EUR. B geeft circa 338,84 EUR. A laat 4000 EUR kas over, B 2000 EUR. B schendt dus de eigen ondergrens ondanks de hogere model-NPV. Beide passen binnen de beschikbare projecturen, maar ongebruikte uren zijn geen kasontvangst. A, reserve of een nieuwe afweging met gewijzigde voorwaarden zijn verdedigbaar; een grens wijzigen vraagt expliciete reden vóór de beslissing."
+    },
+    "mission": {
+      "title": "Een integratiememo met alternatieve verklaring opleveren",
+      "instructions": "Week 48: Een integratiememo met alternatieve verklaring opleveren. Gebruik de gekoppelde case of één bestaande focusventure. Bewaar bron/datum, observatie, interpretatie en volgende stap; label fictief werk als oefening. Neem een afgewezen alternatief, tegenbewijs en reviewmoment op.",
+      "rubric": [
+        "Inzet, rente en twee jaarperioden correct modelleren.",
+        "Kasgrens en tijd afzonderlijk toetsen.",
+        "Beste afgewezen optie, tegenbewijs en herzieningssignaal vastleggen."
+      ]
+    }
+  },
+  {
+    "id": "graduation-w49",
+    "academyId": "graduation",
+    "weekNumber": 49,
+    "title": "Baseline en onderzoeksplan",
+    "outcomes": [
+      "Capstonevoorstel met baseline en besliscriteria"
+    ],
+    "lessonIds": [
+      "graduation-i22",
+      "graduation-i23",
+      "graduation-i24"
+    ],
+    "missionId": "graduation-w49-mission",
+    "caseStudy": {
+      "title": "Oever · voorstel en baseline",
+      "context": "Fictieve case. Oever onderzoekt een overdrachtsdienst voor kleine ontwerpstudio’s. Er zijn twee losse gesprekken, één oude offerte en geen gemeten doorlooptijd. Eén gesprekspartner meldt wekelijks herstelwerk, de andere maandelijks. Er is twintig uur en 300 EUR voor een eerste proef. Een echt onderzoek is nog niet uitgevoerd.",
+      "questions": [
+        "Wie ervaart welk recent probleem?",
+        "Welke baseline blijft onbekend?",
+        "Welke observatie laat je stoppen of bijsturen?"
+      ],
+      "reasoning": "Begin met één segment en één overdrachtsmoment. Bewaar de datum en bron van elk bestaand signaal; maak ontbrekende tijdgegevens niet nul. Een proef met drie vrijwillige observaties kan het proces verduidelijken maar voorspelt geen marktomvang. Verdeel twintig uur vooraf over werving, observatie, analyse en review. Als toegang uitblijft, is uitstel of een gelabelde fictieve oefening eerlijker dan een verzonnen baseline."
+    },
+    "mission": {
+      "title": "Capstonevoorstel met baseline en besliscriteria",
+      "instructions": "Week 49: Capstonevoorstel met baseline en besliscriteria. Gebruik de gekoppelde case of één bestaande focusventure. Bewaar bron/datum, observatie, interpretatie en volgende stap; label fictief werk als oefening. Neem een afgewezen alternatief, tegenbewijs en reviewmoment op.",
+      "rubric": [
+        "Probleemgrens",
+        "Herleidbaar bewijs",
+        "Vooraf vastgelegde beslisregel"
+      ]
+    }
+  },
+  {
+    "id": "graduation-w50",
+    "academyId": "graduation",
+    "weekNumber": 50,
+    "title": "Aanbod en praktijkproef",
+    "outcomes": [
+      "Experimentlog met uitkomsten en beperkingen"
+    ],
+    "lessonIds": [
+      "graduation-i25",
+      "graduation-i26",
+      "graduation-i27"
+    ],
+    "missionId": "graduation-w50-mission",
+    "caseStudy": {
+      "title": "Oever · aanbod en proef",
+      "context": "Fictieve case. In de fictieve vervolgcase zijn drie toegestane observaties beschikbaar. Twee tonen herstel bij een overdracht, één niet. Oever kan een handmatige controle voor 80 EUR aanbieden aan vijf passende studio’s. Benaderen en uitvoeren mag samen tien uur en 150 EUR kosten. Er is nog geen aanvaarding, betaling of effect gemeten.",
+      "questions": [
+        "Welke belofte volgt uit de observaties?",
+        "Wie telt mee in de benaderde groep?",
+        "Hoe noteer je afwijzing en niet-uitgevoerde acties?"
+      ],
+      "reasoning": "Beloof een controle van één overdracht, geen gegarandeerde urenbesparing. Houd benaderd, bereikt, ingestemd en uitgevoerd apart met dezelfde periode. Twee probleemsituaties op drie observaties beschrijven alleen die drie gevallen. Een weigering kan op prijs, timing of gebrek aan probleem wijzen; noteer de gegeven reden zonder die zelf te verzinnen. Pauzeer wanneer toestemming of uitvoerbaarheid ontbreekt."
+    },
+    "mission": {
+      "title": "Experimentlog met uitkomsten en beperkingen",
+      "instructions": "Week 50: Experimentlog met uitkomsten en beperkingen. Gebruik de gekoppelde case of één bestaande focusventure. Bewaar bron/datum, observatie, interpretatie en volgende stap; label fictief werk als oefening. Neem een afgewezen alternatief, tegenbewijs en reviewmoment op.",
+      "rubric": [
+        "Belofte bij bewijs",
+        "Noemers en periode",
+        "Log van uitvoering en tegenbewijs"
+      ]
+    }
+  },
+  {
+    "id": "graduation-w51",
+    "academyId": "graduation",
+    "weekNumber": 51,
+    "title": "Economie en uitvoerbaarheid",
+    "outcomes": [
+      "Rekenbijlage, procesblad en besluitmemo"
+    ],
+    "lessonIds": [
+      "graduation-i28",
+      "graduation-i29",
+      "graduation-i30"
+    ],
+    "missionId": "graduation-w51-mission",
+    "caseStudy": {
+      "title": "Oever · economie en uitvoering",
+      "context": "Fictieve case. Een fictieve uitgevoerde proef levert twee betaalde controles van 80 EUR op. Externe kosten zijn 10 EUR per controle. Elke controle vraagt twee eigen uren; werving en voorbereiding samen zes uur. Een herhaalproces zou één uur per controle kunnen vragen maar dat is nog niet aangetoond. Er is 500 EUR kas beschikbaar. Een softwareabonnement zou nu 300 EUR kosten; het vrije bufferdoel is 250 EUR.",
+      "questions": [
+        "Wat is bijdrage vóór eigen tijd?",
+        "Hoeveel totale eigen uren zijn gebruikt?",
+        "Welke optie past bij de kasgrens?"
+      ],
+      "reasoning": "160 EUR omzet min 20 EUR externe kosten is 140 EUR bijdrage vóór eigen arbeid en overige kosten. De proef vroeg vier leveruren plus zes voorbereidingsuren: tien uur. Dat is 14 EUR bijdrage per eigen uur binnen deze proef, geen loon of structureel rendement. Het abonnement laat 200 EUR kas over en doorbreekt de eigen buffer. Eerst een handmatige procesverbetering testen kan passen; een stop kan passend zijn als herhaalbaar nut of uitvoerbaarheid ontbreekt."
+    },
+    "mission": {
+      "title": "Rekenbijlage, procesblad en besluitmemo",
+      "instructions": "Week 51: Rekenbijlage, procesblad en besluitmemo. Gebruik de gekoppelde case of één bestaande focusventure. Bewaar bron/datum, observatie, interpretatie en volgende stap; label fictief werk als oefening. Neem een afgewezen alternatief, tegenbewijs en reviewmoment op.",
+      "rubric": [
+        "Kostenafbakening",
+        "Uitvoerbaar proces",
+        "Kasgrens en alternatief"
+      ]
+    }
+  },
+  {
+    "id": "graduation-w52",
+    "academyId": "graduation",
+    "weekNumber": 52,
+    "title": "Portfolio en verdediging",
+    "outcomes": [
+      "Capstoneportfolio en terugblik op de beginmeting"
+    ],
+    "lessonIds": [
+      "graduation-i31",
+      "graduation-i32",
+      "graduation-i33"
+    ],
+    "missionId": "graduation-w52-mission",
+    "caseStudy": {
+      "title": "Oever · portfolio en verdediging",
+      "context": "Fictieve case. Het fictieve Oever-dossier bevat drie observaties, twee betaalde controles en een procesvoorstel. Bij één controle was herstel nodig. De oorspronkelijke succesregel vroeg drie geslaagde controles binnen tien uur totaal; die regel is niet gehaald. Er is wel geleerd waar overdracht fout kan gaan. De verdere marktvraag en het herhaalbare verdienmodel blijven onbekend.",
+      "questions": [
+        "Welke claim kan iedere bron werkelijk dragen?",
+        "Welke tegenverklaring blijft mogelijk?",
+        "Wat is het volgende begrensde besluit?"
+      ],
+      "reasoning": "Maak de mislukte succesregel zichtbaar in plaats van hem achteraf te verlagen. Twee betalingen bewijzen dat twee deelnemers betaalden, niet dat de dienst schaalbaar is. Herstelwerk kan door het proces, de opdrachtmix of onduidelijke afspraken ontstaan. Een onderbouwde stop behoudt de leerwaarde. Een vervolgproef vereist een nieuwe regel en datum, los van de oorspronkelijke meting. Exporteer pas na controle van bronnen, aannames en privacy."
+    },
+    "mission": {
+      "title": "Capstoneportfolio en terugblik op de beginmeting",
+      "instructions": "Week 52: Capstoneportfolio en terugblik op de beginmeting. Gebruik de gekoppelde case of één bestaande focusventure. Bewaar bron/datum, observatie, interpretatie en volgende stap; label fictief werk als oefening. Neem een afgewezen alternatief, tegenbewijs en reviewmoment op.",
+      "rubric": [
+        "Claim-bewijskoppeling",
+        "Eerlijk tegenbewijs",
+        "Opvolgbaar besluit"
+      ]
+    }
+  }
+]

@@ -1,3 +1,4 @@
+import { parseMastery, validMastery } from "../mastery/records";
 import { parseGuidance, validGuidance } from "../guidance/notes";
 import { scenarioRubric } from "../content/scenario-catalog";
 import { parseCapital, validCapital } from "../capital/drafts";
@@ -296,6 +297,8 @@ export const eventSchema = z
         code: "custom",
         message: "Ongeldige begeleide reflectie of weekbrief.",
       });
+    if (event.type === "reflection-saved" && event.entityId.startsWith("mastery:") && !validMastery(event.entityId, event.payload.text))
+      ctx.addIssue({ code: "custom", message: "Ongeldige capstone of arenavastlegging." });
     if (event.type === "scenario-completed" && event.payload.practice) {
       const s = registry.scenarios.find((s) => s.id === event.entityId);
       const criteria = event.payload.practice.criteria;
@@ -448,6 +451,18 @@ export const progressSchema = z
     for (const key of ["events", "notes", "ventures", "evidence"] as const) {
       if (new Set(data[key].map((item) => item.id)).size !== data[key].length)
         ctx.addIssue({ code: "custom", message: `Dubbele IDs in ${key}.` });
+    }
+    for (const note of data.notes.filter(n => n.entityId.startsWith("mastery:"))) {
+      if (!validMastery(note.entityId, note.text)) { ctx.addIssue({ code: "custom", message: "Ongeldige masterynotitie." }); continue; }
+      const d = parseMastery(note.text);
+      const event = data.events.filter(e => e.entityId === note.entityId).at(-1);
+      if ((d.ventureId && !data.ventures.some(v => v.id === d.ventureId)) || event?.type !== "reflection-saved" || event.payload.text !== note.text)
+        ctx.addIssue({ code: "custom", message: "Masterynotitie mist venture of bijbehorende vastlegging." });
+    }
+    for (const event of data.events) {
+      if (event.type !== "reflection-saved" || !event.entityId.startsWith("mastery:") || !validMastery(event.entityId, event.payload.text)) continue;
+      const d = parseMastery(event.payload.text);
+      if (d.ventureId && !data.ventures.some(v => v.id === d.ventureId)) ctx.addIssue({ code: "custom", message: "Onbekende masteryventure." });
     }
     for (const note of data.notes)
       if (
@@ -802,7 +817,8 @@ export function orphanedIds(progress: Progress) {
           !value.startsWith("systems-lab:") &&
           !value.startsWith("leadership-lab:") &&
           !value.startsWith("capital-lab:") &&
-          !value.startsWith("guidance:"),
+          !value.startsWith("guidance:") &&
+          !value.startsWith("mastery:"),
       ),
     ),
   ];

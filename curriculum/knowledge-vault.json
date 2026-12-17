@@ -1,0 +1,352 @@
+[
+  {
+    "id": "vault-queen-1",
+    "domain": "queen",
+    "term": "Recent gedrag",
+    "definition": "Een concrete gebeurtenis uit het verleden onderzoeken in plaats van alleen intentie.",
+    "use": "Wanneer enthousiasme nog geen probleemcontext geeft.",
+    "limitation": "Herinnering kan onvolledig zijn; vraag naar een bron of artefact.",
+    "example": "Vraag hoe de laatste overdracht werd hersteld, niet of iemand ooit software zou kopen.",
+    "lessonId": "queen-q01"
+  },
+  {
+    "id": "vault-queen-2",
+    "domain": "queen",
+    "term": "Kopercontext",
+    "definition": "Taak, huidige oplossing, gevolgen en beslisomgeving van een potentiële koper.",
+    "use": "Voor een aanbod of vervolgstap.",
+    "limitation": "Eén contactpersoon vertegenwoordigt niet iedere gebruiker of beslisser.",
+    "example": "De planner ervaart herstelwerk, de eigenaar beslist over budget.",
+    "lessonId": "queen-q02"
+  },
+  {
+    "id": "vault-queen-3",
+    "domain": "queen",
+    "term": "Kwalificatie",
+    "definition": "Onderzoeken of behoefte, middelen, tijd en bevoegdheid bij een vervolgstap passen.",
+    "use": "Voor je een grote offerte maakt.",
+    "limitation": "Een checklist is geen koopkanspercentage.",
+    "example": "Een enthousiast team heeft geen bevoegdheid om een jaarcontract te sluiten.",
+    "lessonId": "queen-q06"
+  },
+  {
+    "id": "vault-queen-4",
+    "domain": "queen",
+    "term": "BATNA",
+    "definition": "Het beste beschikbare alternatief wanneer deze overeenkomst uitblijft.",
+    "use": "Bij het bepalen van een onderhandelingsgrens.",
+    "limitation": "Een denkbeeldig alternatief is niet automatisch uitvoerbaar.",
+    "example": "Een kleine proef uitstellen kan beter zijn dan verliesgevend onbeperkt werk aannemen.",
+    "lessonId": "queen-q09"
+  },
+  {
+    "id": "vault-queen-5",
+    "domain": "queen",
+    "term": "Bezwaar onderzoeken",
+    "definition": "De concrete zorg achter een terughoudende reactie verduidelijken.",
+    "use": "Wanneer een koper prijs, timing of risico noemt.",
+    "limitation": "Een duidelijke nee vraagt geen nieuwe druk.",
+    "example": "Vraag welk risico de proef te groot maakt; verzin geen schaarste.",
+    "lessonId": "queen-q08"
+  },
+  {
+    "id": "vault-king-1",
+    "domain": "king",
+    "term": "Positionering",
+    "definition": "Een expliciete keuze voor doelgroep, relevante taak en onderscheidend aanbod.",
+    "use": "Wanneer een boodschap iedereen probeert te bereiken.",
+    "limitation": "Een heldere zin is nog geen bewezen vraag.",
+    "example": "Een controle voor kleine studio’s met overdrachtswerk, geen algemene AI voor iedereen.",
+    "lessonId": "king-k03"
+  },
+  {
+    "id": "vault-king-2",
+    "domain": "king",
+    "term": "Kanaalhypothese",
+    "definition": "Een toetsbare verwachting over waar en hoe je een doelgroep bereikt.",
+    "use": "Voor een klein acquisitie-experiment.",
+    "limitation": "Bereik zegt zonder vervolgactie weinig over nuttigheid.",
+    "example": "Vijf passende studio’s persoonlijk bereiken binnen toestemming.",
+    "lessonId": "king-k07"
+  },
+  {
+    "id": "vault-king-3",
+    "domain": "king",
+    "term": "Conversienoemer",
+    "definition": "De populatie waaruit een gemeten vervolgstap voortkomt.",
+    "use": "Bij het vergelijken van funnelstappen.",
+    "limitation": "Verschillende perioden of groepen maken ratio’s moeilijk vergelijkbaar.",
+    "example": "Acht demo’s op twintig aanvragen is 40%, geen aankoopratio.",
+    "lessonId": "king-k10"
+  },
+  {
+    "id": "vault-king-4",
+    "domain": "king",
+    "term": "Boodschap-bewijsmatch",
+    "definition": "De sterkte van een belofte laten aansluiten op beschikbare onderbouwing.",
+    "use": "Bij een listing, aanbod of campagne.",
+    "limitation": "Een testimonial vervangt geen controle van de specifieke claim.",
+    "example": "Beloof een overdrachtscontrole, geen gegarandeerde urenbesparing.",
+    "lessonId": "king-k06"
+  },
+  {
+    "id": "vault-king-5",
+    "domain": "king",
+    "term": "Acquisitie-experiment",
+    "definition": "Een begrensde proef van doelgroep, boodschap, kanaal en uitkomst.",
+    "use": "Wanneer een kanaalkeuze nog onzeker is.",
+    "limitation": "Een kleine niet-willekeurige groep bewijst geen algemeen causaal effect.",
+    "example": "Vergelijk twee duidelijke boodschappen met vooraf gekozen noemers en stopdatum.",
+    "lessonId": "king-k12"
+  },
+  {
+    "id": "vault-emperor-1",
+    "domain": "emperor",
+    "term": "Probleemhypothese",
+    "definition": "Een toetsbare veronderstelling over een taak en ervaren hindernis.",
+    "use": "Vóór je een oplossing bouwt.",
+    "limitation": "Een klacht alleen bewijst nog geen urgentie of aankoop.",
+    "example": "Studio’s verliezen mogelijk tijd door ontbrekende overdrachtsinformatie.",
+    "lessonId": "emperor-e01"
+  },
+  {
+    "id": "vault-emperor-2",
+    "domain": "emperor",
+    "term": "Riskieste aanname",
+    "definition": "Een nog onzekere veronderstelling die de gekozen route kan ontkrachten.",
+    "use": "Om de eerstvolgende proef te kiezen.",
+    "limitation": "Wat risicovol is hangt van het concrete besluit af.",
+    "example": "Zonder toegang tot werkelijke overdrachten kun je de controledienst niet testen.",
+    "lessonId": "emperor-e07"
+  },
+  {
+    "id": "vault-emperor-3",
+    "domain": "emperor",
+    "term": "Proefcriterium",
+    "definition": "Vooraf vastgelegde observatiegrens voor doorgaan, aanpassen of stoppen.",
+    "use": "Bij een klein productexperiment.",
+    "limitation": "De grens is een ontwerpkeuze, geen natuurwet.",
+    "example": "Drie controles binnen tien totale uren; een gemiste grens blijft zichtbaar.",
+    "lessonId": "emperor-e09"
+  },
+  {
+    "id": "vault-emperor-4",
+    "domain": "emperor",
+    "term": "Cohortretentie",
+    "definition": "Een gedefinieerde startgroep volgen op een betekenisvolle terugkeerhandeling.",
+    "use": "Bij een product met verwacht herhaald nut.",
+    "limitation": "Een weekritme past niet bij iedere taak.",
+    "example": "Twintig van honderd starters maken in week één opnieuw een planning.",
+    "lessonId": "emperor-e13"
+  },
+  {
+    "id": "vault-emperor-5",
+    "domain": "emperor",
+    "term": "Tegenbewijs",
+    "definition": "Een observatie die een voorkeur of verklaring verzwakt.",
+    "use": "Bij een validatiebesluit.",
+    "limitation": "Eén tegenvoorbeeld hoeft niet de hele markt te weerleggen.",
+    "example": "Een studio zonder herstelprobleem begrenst het gekozen segment.",
+    "lessonId": "emperor-e15"
+  },
+  {
+    "id": "vault-financial-1",
+    "domain": "financial",
+    "term": "Bijdrage",
+    "definition": "Omzet min de expliciet afgebakende variabele kosten.",
+    "use": "Om te zien wat rest voor vaste kosten en resultaat.",
+    "limitation": "Zonder eigen arbeid en overige kosten is dit geen volledige winst.",
+    "example": "50 min 25 inkoop, 6 verzending en 4 voorziening geeft 15 EUR.",
+    "lessonId": "financial-f10"
+  },
+  {
+    "id": "vault-financial-2",
+    "domain": "financial",
+    "term": "Break-even",
+    "definition": "Het volume waarbij bijdrage de opgenomen vaste kosten dekt.",
+    "use": "Bij een haalbaarheidsafweging.",
+    "limitation": "Geldt alleen binnen de gekozen prijs, kosten en capaciteitsrange.",
+    "example": "Bij 15 EUR bijdrage en 1200 vaste kosten zijn tachtig stuks nodig vóór acquisitie.",
+    "lessonId": "financial-f13"
+  },
+  {
+    "id": "vault-financial-3",
+    "domain": "financial",
+    "term": "Kas versus resultaat",
+    "definition": "Ontvangsten en betalingen verschillen in timing van opbrengsten en kosten.",
+    "use": "Bij voorraad, betalingstermijnen en groei.",
+    "limitation": "Een resultaatrekening alleen beschrijft geen volledige liquiditeit.",
+    "example": "Een bestelling van 3000 EUR verlaagt direct kas, ook als voorraad nog niet verkocht is.",
+    "lessonId": "financial-f07"
+  },
+  {
+    "id": "vault-financial-4",
+    "domain": "financial",
+    "term": "Runway",
+    "definition": "Beschikbare kas gedeeld door gelijk veronderstelde netto kasafname per periode.",
+    "use": "Als eenvoudige bufferverkenning.",
+    "limitation": "Onregelmatige betalingen of veranderende burn maken de ratio beperkt.",
+    "example": "3000 kas bij 1000 netto maandafname geeft modelmatig drie maanden.",
+    "lessonId": "financial-f08"
+  },
+  {
+    "id": "vault-financial-5",
+    "domain": "financial",
+    "term": "Gevoeligheid",
+    "definition": "Nagaan hoe een uitkomst verandert wanneer één aanname wijzigt.",
+    "use": "Wanneer retouren, prijs of kosten onzeker zijn.",
+    "limitation": "Een paar scenario’s zijn geen kansverdeling.",
+    "example": "Een hogere retourlast kan een kleine positieve bijdrage doen verdwijnen.",
+    "lessonId": "financial-f14"
+  },
+  {
+    "id": "vault-leverage-1",
+    "domain": "leverage",
+    "term": "Taakgrens",
+    "definition": "Een afbakening van invoer, handeling, resultaat en uitzonderingen.",
+    "use": "Vóór automatisering of overdracht.",
+    "limitation": "Een helder beschreven taak kan nog steeds ongeschikt zijn voor automatisering.",
+    "example": "De assistent maakt een concept en verzendt nooit zelf toezeggingen.",
+    "lessonId": "leverage-l01"
+  },
+  {
+    "id": "vault-leverage-2",
+    "domain": "leverage",
+    "term": "Acceptatiecriterium",
+    "definition": "Een concrete voorwaarde waaronder output bruikbaar wordt geacht.",
+    "use": "Bij procescontrole of evaluatie.",
+    "limitation": "Een vinkje meet alleen wat de test werkelijk onderzocht.",
+    "example": "Iedere toezegging heeft een controleerbare bron en menselijke goedkeuring.",
+    "lessonId": "leverage-l05"
+  },
+  {
+    "id": "vault-leverage-3",
+    "domain": "leverage",
+    "term": "Fallback",
+    "definition": "Een afgesproken terugvalpad bij fout, ontbrekende bron of onzekere uitkomst.",
+    "use": "Wanneer een proces niet betrouwbaar kan doorgaan.",
+    "limitation": "Zonder eigenaar en capaciteit is het pad alleen papier.",
+    "example": "Bij ontbrekende bron stopt verzending en behandelt een mens de vraag.",
+    "lessonId": "leverage-l12"
+  },
+  {
+    "id": "vault-leverage-4",
+    "domain": "leverage",
+    "term": "Evaluatieset",
+    "definition": "Een verzameling gevallen met verwachte uitkomst en beoordelingsreden.",
+    "use": "Om foutpatronen van een beperkte taak te onderzoeken.",
+    "limitation": "Twintig oefengevallen schatten niet betrouwbaar alle productiegevallen.",
+    "example": "Neem ook onjuiste toezeggingen en ontbrekende informatie op.",
+    "lessonId": "leverage-l09"
+  },
+  {
+    "id": "vault-leverage-5",
+    "domain": "leverage",
+    "term": "Totale verbeterwaarde",
+    "definition": "Het verschil in bruikbaar resultaat na opzet, controle, herstel en onderhoud.",
+    "use": "Bij de keuze tussen handwerk, regels en AI.",
+    "limitation": "Onbekende tijdskosten mogen niet nul worden.",
+    "example": "300 minuten controle plus 80 herstel en 120 onderhoud is geen winst op 500 minuten handwerk.",
+    "lessonId": "leverage-l03"
+  },
+  {
+    "id": "vault-leadership-1",
+    "domain": "leadership",
+    "term": "Uitkomstdoel",
+    "definition": "Een gewenste verandering onderscheiden van de activiteiten ervoor.",
+    "use": "Bij een week- of kwartaalkeuze.",
+    "limitation": "Een doel geeft geen volledige controle over de uitkomst.",
+    "example": "Een betrouwbare overdracht is iets anders dan een SOP schrijven.",
+    "lessonId": "leadership-s01"
+  },
+  {
+    "id": "vault-leadership-2",
+    "domain": "leadership",
+    "term": "Trade-off",
+    "definition": "Een bewust opgegeven alternatief of voordeel door een keuze.",
+    "use": "Bij strategie en beperkte middelen.",
+    "limitation": "Zonder echte schaarste kan een tegenstelling kunstmatig zijn.",
+    "example": "Dertig bouwuren laten tien uur voor klantwerk over.",
+    "lessonId": "leadership-s07"
+  },
+  {
+    "id": "vault-leadership-3",
+    "domain": "leadership",
+    "term": "Beslisrecht",
+    "definition": "Duidelijk maken wie een keuze mag nemen en wie daarbij input geeft.",
+    "use": "Bij overdracht en samenwerking.",
+    "limitation": "Een rollenblad bewijst nog geen werkelijk gedrag.",
+    "example": "De kwaliteitsverantwoordelijke mag verzending bij twijfel stoppen.",
+    "lessonId": "leadership-s11"
+  },
+  {
+    "id": "vault-leadership-4",
+    "domain": "leadership",
+    "term": "Premortem",
+    "definition": "Vooraf concrete mogelijke mislukkingen en signalen onderzoeken.",
+    "use": "Vóór een lastig terug te draaien stap.",
+    "limitation": "Een lijst is geen gekalibreerde kans- of risicoscore.",
+    "example": "De helper kan onvoldoende context hebben; start met één gecontroleerde taak.",
+    "lessonId": "leadership-s19"
+  },
+  {
+    "id": "vault-leadership-5",
+    "domain": "leadership",
+    "term": "Besluitreview",
+    "definition": "Oorspronkelijke afweging en latere uitkomst apart teruglezen.",
+    "use": "Wanneer nieuwe informatie verschijnt.",
+    "limitation": "Een gunstige uitkomst bewijst geen goed oorspronkelijk proces.",
+    "example": "Bewaar de gemiste succesregel en formuleer een nieuwe proef als nieuwe versie.",
+    "lessonId": "leadership-s24"
+  },
+  {
+    "id": "vault-capital-1",
+    "domain": "capital",
+    "term": "Opportuniteitskosten",
+    "definition": "De waarde van het beste haalbare alternatief dat een keuze verdringt.",
+    "use": "Bij inzet van schaarse tijd of geld.",
+    "limitation": "Een niet-bestaande verkoop is geen gerealiseerde gemiste opbrengst.",
+    "example": "Twintig projecturen kunnen niet tegelijk voor een andere proef worden gebruikt.",
+    "lessonId": "capital-c01"
+  },
+  {
+    "id": "vault-capital-2",
+    "domain": "capital",
+    "term": "NPV",
+    "definition": "Contante waarde van extra netto kasstromen min initiële inzet.",
+    "use": "Om kasreeksen op dezelfde horizon te vergelijken.",
+    "limitation": "Onzekere stromen en een gekozen rente maken de uitkomst voorwaardelijk.",
+    "example": "Min 2000 plus 1300/1,1 plus 1300/1,21 is circa 256,20 EUR.",
+    "lessonId": "capital-c06"
+  },
+  {
+    "id": "vault-capital-3",
+    "domain": "capital",
+    "term": "Kasgrens",
+    "definition": "Een expliciet gekozen of opgelegde minimale beschikbare kas.",
+    "use": "Vóór een bestedingsbesluit.",
+    "limitation": "De eigen oefengrens is geen professioneel vastgestelde solvabiliteitsnorm.",
+    "example": "Duin houdt 2500 EUR aan; optie B laat slechts 2000 over.",
+    "lessonId": "capital-c18"
+  },
+  {
+    "id": "vault-capital-4",
+    "domain": "capital",
+    "term": "Reserve-optie",
+    "definition": "Tijdelijk middelen behouden in plaats van ze nu inzetten.",
+    "use": "Bij zwak bewijs of belangrijke toekomstige verplichtingen.",
+    "limitation": "Ook uitstel kan kansen of tijd kosten.",
+    "example": "Eerst de ontvangsten onderzoeken vóór een onomkeerbare aanschaf.",
+    "lessonId": "capital-c09"
+  },
+  {
+    "id": "vault-capital-5",
+    "domain": "capital",
+    "term": "Diligencevraag",
+    "definition": "Een gerichte controle van een aanname die een investering kan veranderen.",
+    "use": "Bij overname of grotere inzet.",
+    "limitation": "Een ingevulde lijst is geen afgeronde controle of garantie.",
+    "example": "Welke bron ondersteunt de twee jaarlijkse netto ontvangsten?",
+    "lessonId": "capital-c14"
+  }
+]

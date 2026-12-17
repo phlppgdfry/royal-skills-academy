@@ -114,3 +114,17 @@ Kleins HBR-verwijzing uit september 2007 is als bibliografische oriëntatie beke
 - Alleen dat beperkte concept gebruikt; geen Amerikaanse wetgeving, programma’s, actuele voorwaarden of financieringspercentages overgenomen. Het canvas voert geen echte diligence uit en vraagt geen documenten op.
 
 Bronhaven, Duinbrug, kasgrenzen en keuzevarianten zijn origineel fictief onderwijsontwerp. Controle van de formule staat los van controle van toekomstige kasstromen. Onderzoek maakt geen persoonlijke investeringsaanbeveling.
+
+## MP11 — gerichte controle 2026-12-17
+
+### S32 — Strategyzer, business testing
+
+[Geopende trainingspagina](https://www.strategyzer.com/training-programs/mastering-business-testing-how-to-design-and-assess-winning-business-models), na redirect vanaf de Test Card. Alleen de algemene conceptclaim gebruikt dat gerichte klantproeven onzekere aannames onderzoeken. Geen trainingsmateriaal, cijfers, kaart of quiz overgenomen. Alle cases en beslisregels zijn eigen ontwerp.
+
+### S33 — OpenStax, contribution margin
+
+[Primaire open leertekst](https://openstax.org/books/principles-managerial-accounting/pages/3-1-explain-contribution-margin-and-calculate-contribution-margin-per-unit-contribution-margin-ratio-and-total-contribution-margin). Prijs min variabele kosten en geldigheid van vaste kosten binnen een relevante capaciteitsrange gecontroleerd. EUR-cases zijn eigen fictieve getallen; geen boekcase overgenomen.
+
+Bestaande S04, S24, S29 en S30 worden binnen hun eerdere claimgrenzen hergebruikt. Acceptatie, foutgrenzen, fallback en de capstonerubric zijn eigen onderwijskeuzes, geen NIST-conformiteit. Het actuele NIST-overzicht verwijst inmiddels ook naar een draft; die is niet als nieuwe norm of lesmethode toegepast.
+
+Bij de linkcontrole gaf SEC een eenvoudige HTTP-client 403; de pagina opende wel via de webtool. De oude SBA-calculatorhostname had hier een DNS-fout. S21 verwijst nu naar de [geopende officiële calculatorlandingspagina](https://www.sba.gov/counseling/plan-your-business/break-even-point-calculator/); de formule is aanvullend gecontroleerd bij [OpenStax break-even](https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars). Een bereikbare bron valideert niet automatisch alle lessen.

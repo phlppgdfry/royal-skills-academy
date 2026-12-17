@@ -16,3 +16,5 @@ private/
 __pycache__/
 *.tsbuildinfo
 .playwright-mcp/
+
+public/downloads/

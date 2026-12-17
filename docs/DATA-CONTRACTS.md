@@ -85,3 +85,7 @@ Product Lab gebruikt product-lab-IDs en strikt getypeerde JSON in bestaande refl
 ## MP10 — gerealiseerde lokale scope
 
 Scenario’s, begeleide reflectie en weekbrief werken lokaal. Nieuwe optionele practice-payload en gereserveerde guidance-notities behouden bestaande data; geen extra mentor-/weekbrief-XP. Alleen expliciete venturekoppelingen worden gebundeld. Hosting blijft statische export, geen provider/dataverzending of nieuwe servicekosten. Zie [opslagcontract](MP10-STORAGE.md), [verificatie](MP10-VERIFICATION.md) en [optionele AI-grens](MP10-AI-BOUNDARY.md).
+
+## MP11
+
+[Storage contract](MP11-STORAGE.md): bestaande v1-key en IDs blijven gelijk; nieuwe gereserveerde `mastery:`-snapshots voor arena/capstone. `case-<id>` zijn bekende reflectie-entiteiten. Geen extra XP.

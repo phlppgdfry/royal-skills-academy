@@ -1,5 +1,7 @@
 # Start hier
 
+**Actueel: MP01–MP11 lokaal gereed.** Zie [PROGRESS.md](PROGRESS.md), [de apphandleiding](README.md) en [MP11-verificatie](docs/MP11-VERIFICATION.md). Oorspronkelijke plannen hieronder zijn geen persoonlijke leerresultaten.
+
 **Aanbeveling:** bouw eerst één complete leercyclus. Daarna uitbreiden op basis van gebruik.
 
 ## MP01–MP10 zijn beschikbaar

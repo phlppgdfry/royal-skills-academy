@@ -33,3 +33,7 @@ Export vóór reset aanbieden, bevestiging voor lokaal wissen. Corrupte opslag n
 ## MP10 — gerealiseerde lokale scope
 
 Scenario’s, begeleide reflectie en weekbrief werken lokaal. Nieuwe optionele practice-payload en gereserveerde guidance-notities behouden bestaande data; geen extra mentor-/weekbrief-XP. Alleen expliciete venturekoppelingen worden gebundeld. Hosting blijft statische export, geen provider/dataverzending of nieuwe servicekosten. Zie [opslagcontract](MP10-STORAGE.md), [verificatie](MP10-VERIFICATION.md) en [optionele AI-grens](MP10-AI-BOUNDARY.md).
+
+## MP11
+
+Zoeken doorzoekt alleen gepubliceerde inhoud. Portfolio-download begint zonder venturenamen/private tekst en vereist een preview; bewuste opt-in kan eigen bronnen, bewijs en memo’s uit alle ventures opnemen. Geen automatische anonimisering. JSON-backup blijft nodig voor herstel. Geen nieuwe betaalde dienst, dataverzending of AI-runtime.

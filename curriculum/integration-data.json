@@ -1,0 +1,4525 @@
+[
+  {
+    "id": "integration-i01",
+    "moduleId": "integration-w42",
+    "title": "Koperbewijs beoordelen",
+    "contentPath": "curriculum/integration-i01.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Koperbewijs beoordelen met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i01-concept"
+    ],
+    "conceptTitle": "Koperbewijs beoordelen",
+    "prerequisiteIds": [],
+    "sourceIds": [
+      "S04",
+      "S32"
+    ],
+    "quizId": "integration-i01-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i01-q1",
+        "conceptId": "integration-i01-concept",
+        "prompt": "Welke noemer hoort bij de demo-opkomst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "20 aanvragen"
+          },
+          {
+            "id": "b",
+            "text": "8 demo’s"
+          },
+          {
+            "id": "c",
+            "text": "2 proefgebruikers"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "20 aanvragen past bij de afgebakende gegevens. 8 demo’s verwart de gegeven definitie, berekening of bewijsgrens; 2 proefgebruikers volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i01-q2",
+        "conceptId": "integration-i01-concept",
+        "prompt": "Wat versterken de drie meldingen vooral?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een bewezen marktpercentage"
+          },
+          {
+            "id": "b",
+            "text": "Een gerichte observatievraag"
+          },
+          {
+            "id": "c",
+            "text": "Een omzetprognose"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Een gerichte observatievraag past bij de afgebakende gegevens. Een omzetprognose verwart de gegeven definitie, berekening of bewijsgrens; Een bewezen marktpercentage volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i01-q3",
+        "conceptId": "integration-i01-concept",
+        "prompt": "Wat ontbreekt voor een schadeclaim?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Meer paginaweergaven"
+          },
+          {
+            "id": "b",
+            "text": "Een productnaam"
+          },
+          {
+            "id": "c",
+            "text": "Controle van concreet verlies"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Controle van concreet verlies past bij de afgebakende gegevens. Meer paginaweergaven verwart de gegeven definitie, berekening of bewijsgrens; Een productnaam volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i01-q1",
+        "conceptId": "integration-i01-concept",
+        "prompt": "Welke noemer hoort bij de demo-opkomst?",
+        "options": [
+          {
+            "id": "a",
+            "text": "20 aanvragen"
+          },
+          {
+            "id": "b",
+            "text": "8 demo’s"
+          },
+          {
+            "id": "c",
+            "text": "2 proefgebruikers"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "20 aanvragen past bij de afgebakende gegevens. 8 demo’s verwart de gegeven definitie, berekening of bewijsgrens; 2 proefgebruikers volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i01-q2",
+        "conceptId": "integration-i01-concept",
+        "prompt": "Wat versterken de drie meldingen vooral?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een bewezen marktpercentage"
+          },
+          {
+            "id": "b",
+            "text": "Een gerichte observatievraag"
+          },
+          {
+            "id": "c",
+            "text": "Een omzetprognose"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Een gerichte observatievraag past bij de afgebakende gegevens. Een omzetprognose verwart de gegeven definitie, berekening of bewijsgrens; Een bewezen marktpercentage volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i02",
+    "moduleId": "integration-w42",
+    "title": "Een aanbod en kanaal kiezen",
+    "contentPath": "curriculum/integration-i02.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Een aanbod en kanaal kiezen met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i02-concept"
+    ],
+    "conceptTitle": "Een aanbod en kanaal kiezen",
+    "prerequisiteIds": [
+      "integration-i01"
+    ],
+    "sourceIds": [
+      "S04",
+      "S32"
+    ],
+    "quizId": "integration-i02-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i02-q1",
+        "conceptId": "integration-i02-concept",
+        "prompt": "Welk aanbod past bij het bewijs?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een onbeperkt jaarpakket"
+          },
+          {
+            "id": "b",
+            "text": "Controle van één overdracht"
+          },
+          {
+            "id": "c",
+            "text": "Gegarandeerde halvering van kosten"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Controle van één overdracht past bij de afgebakende gegevens. Gegarandeerde halvering van kosten verwart de gegeven definitie, berekening of bewijsgrens; Een onbeperkt jaarpakket volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i02-q2",
+        "conceptId": "integration-i02-concept",
+        "prompt": "Wat hoort bij het gekozen kanaal?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alle contacten als koper tellen"
+          },
+          {
+            "id": "b",
+            "text": "Zonder context massaal berichten"
+          },
+          {
+            "id": "c",
+            "text": "Toegang en toestemming controleren"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Toegang en toestemming controleren past bij de afgebakende gegevens. Alle contacten als koper tellen verwart de gegeven definitie, berekening of bewijsgrens; Zonder context massaal berichten volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i02-q3",
+        "conceptId": "integration-i02-concept",
+        "prompt": "Welke uitkomst blijft legitiem?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een concrete afwijzing"
+          },
+          {
+            "id": "b",
+            "text": "Alleen een compliment"
+          },
+          {
+            "id": "c",
+            "text": "Alleen aankoop"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Een concrete afwijzing past bij de afgebakende gegevens. Alleen een compliment verwart de gegeven definitie, berekening of bewijsgrens; Alleen aankoop volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i02-q1",
+        "conceptId": "integration-i02-concept",
+        "prompt": "Welk aanbod past bij het bewijs?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een onbeperkt jaarpakket"
+          },
+          {
+            "id": "b",
+            "text": "Controle van één overdracht"
+          },
+          {
+            "id": "c",
+            "text": "Gegarandeerde halvering van kosten"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Controle van één overdracht past bij de afgebakende gegevens. Gegarandeerde halvering van kosten verwart de gegeven definitie, berekening of bewijsgrens; Een onbeperkt jaarpakket volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i02-q2",
+        "conceptId": "integration-i02-concept",
+        "prompt": "Wat hoort bij het gekozen kanaal?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alle contacten als koper tellen"
+          },
+          {
+            "id": "b",
+            "text": "Zonder context massaal berichten"
+          },
+          {
+            "id": "c",
+            "text": "Toegang en toestemming controleren"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Toegang en toestemming controleren past bij de afgebakende gegevens. Alle contacten als koper tellen verwart de gegeven definitie, berekening of bewijsgrens; Zonder context massaal berichten volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i03",
+    "moduleId": "integration-w42",
+    "title": "Bouwtijd tegenover klantwerk afwegen",
+    "contentPath": "curriculum/integration-i03.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Bouwtijd tegenover klantwerk afwegen met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i03-concept"
+    ],
+    "conceptTitle": "Bouwtijd tegenover klantwerk afwegen",
+    "prerequisiteIds": [
+      "integration-i02"
+    ],
+    "sourceIds": [
+      "S04",
+      "S32"
+    ],
+    "quizId": "integration-i03-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i03-q1",
+        "conceptId": "integration-i03-concept",
+        "prompt": "Hoeveel uur blijft na bouwen over?",
+        "options": [
+          {
+            "id": "a",
+            "text": "28 uur"
+          },
+          {
+            "id": "b",
+            "text": "40 uur"
+          },
+          {
+            "id": "c",
+            "text": "10 uur"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "10 uur past bij de afgebakende gegevens. 28 uur verwart de gegeven definitie, berekening of bewijsgrens; 40 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i03-q2",
+        "conceptId": "integration-i03-concept",
+        "prompt": "Hoeveel vrij budget blijft na de proef?",
+        "options": [
+          {
+            "id": "a",
+            "text": "1050 EUR"
+          },
+          {
+            "id": "b",
+            "text": "1200 EUR"
+          },
+          {
+            "id": "c",
+            "text": "150 EUR"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "1050 EUR past bij de afgebakende gegevens. 1200 EUR verwart de gegeven definitie, berekening of bewijsgrens; 150 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i03-q3",
+        "conceptId": "integration-i03-concept",
+        "prompt": "Wat is nodig voor een eerlijke vergelijking?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Vrije uren als omzet boeken"
+          },
+          {
+            "id": "b",
+            "text": "Zelfde horizon en expliciete doelen"
+          },
+          {
+            "id": "c",
+            "text": "Alleen geschreven code tellen"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Zelfde horizon en expliciete doelen past bij de afgebakende gegevens. Alleen geschreven code tellen verwart de gegeven definitie, berekening of bewijsgrens; Vrije uren als omzet boeken volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i03-q1",
+        "conceptId": "integration-i03-concept",
+        "prompt": "Hoeveel uur blijft na bouwen over?",
+        "options": [
+          {
+            "id": "a",
+            "text": "28 uur"
+          },
+          {
+            "id": "b",
+            "text": "40 uur"
+          },
+          {
+            "id": "c",
+            "text": "10 uur"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "10 uur past bij de afgebakende gegevens. 28 uur verwart de gegeven definitie, berekening of bewijsgrens; 40 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i03-q2",
+        "conceptId": "integration-i03-concept",
+        "prompt": "Hoeveel vrij budget blijft na de proef?",
+        "options": [
+          {
+            "id": "a",
+            "text": "1050 EUR"
+          },
+          {
+            "id": "b",
+            "text": "1200 EUR"
+          },
+          {
+            "id": "c",
+            "text": "150 EUR"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "1050 EUR past bij de afgebakende gegevens. 1200 EUR verwart de gegeven definitie, berekening of bewijsgrens; 150 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i04",
+    "moduleId": "integration-w43",
+    "title": "Conversie van marge onderscheiden",
+    "contentPath": "curriculum/integration-i04.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Conversie van marge onderscheiden met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i04-concept"
+    ],
+    "conceptTitle": "Conversie van marge onderscheiden",
+    "prerequisiteIds": [],
+    "sourceIds": [
+      "S33"
+    ],
+    "quizId": "integration-i04-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i04-q1",
+        "conceptId": "integration-i04-concept",
+        "prompt": "Wat is bijdrage per order vóór acquisitie?",
+        "options": [
+          {
+            "id": "a",
+            "text": "15 EUR"
+          },
+          {
+            "id": "b",
+            "text": "25 EUR"
+          },
+          {
+            "id": "c",
+            "text": "50 EUR"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "15 EUR past bij de afgebakende gegevens. 25 EUR verwart de gegeven definitie, berekening of bewijsgrens; 50 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i04-q2",
+        "conceptId": "integration-i04-concept",
+        "prompt": "Hoeveel blijft na acquisitie per order?",
+        "options": [
+          {
+            "id": "a",
+            "text": "40 EUR"
+          },
+          {
+            "id": "b",
+            "text": "5 EUR"
+          },
+          {
+            "id": "c",
+            "text": "15 EUR"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "5 EUR past bij de afgebakende gegevens. 15 EUR verwart de gegeven definitie, berekening of bewijsgrens; 40 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i04-q3",
+        "conceptId": "integration-i04-concept",
+        "prompt": "Wat bewijst een hogere conversie alleen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Hogere winst"
+          },
+          {
+            "id": "b",
+            "text": "Voldoende kasruimte"
+          },
+          {
+            "id": "c",
+            "text": "Een groter aandeel aankopen bij die noemer"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Een groter aandeel aankopen bij die noemer past bij de afgebakende gegevens. Hogere winst verwart de gegeven definitie, berekening of bewijsgrens; Voldoende kasruimte volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i04-q1",
+        "conceptId": "integration-i04-concept",
+        "prompt": "Wat is bijdrage per order vóór acquisitie?",
+        "options": [
+          {
+            "id": "a",
+            "text": "15 EUR"
+          },
+          {
+            "id": "b",
+            "text": "25 EUR"
+          },
+          {
+            "id": "c",
+            "text": "50 EUR"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "15 EUR past bij de afgebakende gegevens. 25 EUR verwart de gegeven definitie, berekening of bewijsgrens; 50 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i04-q2",
+        "conceptId": "integration-i04-concept",
+        "prompt": "Hoeveel blijft na acquisitie per order?",
+        "options": [
+          {
+            "id": "a",
+            "text": "40 EUR"
+          },
+          {
+            "id": "b",
+            "text": "5 EUR"
+          },
+          {
+            "id": "c",
+            "text": "15 EUR"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "5 EUR past bij de afgebakende gegevens. 15 EUR verwart de gegeven definitie, berekening of bewijsgrens; 40 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i05",
+    "moduleId": "integration-w43",
+    "title": "Voorraad en kasdruk onderzoeken",
+    "contentPath": "curriculum/integration-i05.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Voorraad en kasdruk onderzoeken met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i05-concept"
+    ],
+    "conceptTitle": "Voorraad en kasdruk onderzoeken",
+    "prerequisiteIds": [
+      "integration-i04"
+    ],
+    "sourceIds": [
+      "S33"
+    ],
+    "quizId": "integration-i05-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i05-q1",
+        "conceptId": "integration-i05-concept",
+        "prompt": "Welke kas blijft na bestellen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "3500 EUR"
+          },
+          {
+            "id": "b",
+            "text": "500 EUR"
+          },
+          {
+            "id": "c",
+            "text": "1500 EUR"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "500 EUR past bij de afgebakende gegevens. 1500 EUR verwart de gegeven definitie, berekening of bewijsgrens; 3500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i05-q2",
+        "conceptId": "integration-i05-concept",
+        "prompt": "Hoe groot is het tekort tegenover de buffer?",
+        "options": [
+          {
+            "id": "a",
+            "text": "500 EUR"
+          },
+          {
+            "id": "b",
+            "text": "3000 EUR"
+          },
+          {
+            "id": "c",
+            "text": "1000 EUR"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "1000 EUR past bij de afgebakende gegevens. 500 EUR verwart de gegeven definitie, berekening of bewijsgrens; 3000 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i05-q3",
+        "conceptId": "integration-i05-concept",
+        "prompt": "Wat blijft bij onbekende ontvangsttijd?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een open onzekerheid"
+          },
+          {
+            "id": "b",
+            "text": "Ontvangst op besteldatum"
+          },
+          {
+            "id": "c",
+            "text": "Nul debiteuren bewezen"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Een open onzekerheid past bij de afgebakende gegevens. Ontvangst op besteldatum verwart de gegeven definitie, berekening of bewijsgrens; Nul debiteuren bewezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i05-q1",
+        "conceptId": "integration-i05-concept",
+        "prompt": "Welke kas blijft na bestellen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "3500 EUR"
+          },
+          {
+            "id": "b",
+            "text": "500 EUR"
+          },
+          {
+            "id": "c",
+            "text": "1500 EUR"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "500 EUR past bij de afgebakende gegevens. 1500 EUR verwart de gegeven definitie, berekening of bewijsgrens; 3500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i05-q2",
+        "conceptId": "integration-i05-concept",
+        "prompt": "Hoe groot is het tekort tegenover de buffer?",
+        "options": [
+          {
+            "id": "a",
+            "text": "500 EUR"
+          },
+          {
+            "id": "b",
+            "text": "3000 EUR"
+          },
+          {
+            "id": "c",
+            "text": "1000 EUR"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "1000 EUR past bij de afgebakende gegevens. 500 EUR verwart de gegeven definitie, berekening of bewijsgrens; 3000 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i06",
+    "moduleId": "integration-w43",
+    "title": "Groei tegenover liquiditeit afwegen",
+    "contentPath": "curriculum/integration-i06.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Groei tegenover liquiditeit afwegen met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i06-concept"
+    ],
+    "conceptTitle": "Groei tegenover liquiditeit afwegen",
+    "prerequisiteIds": [
+      "integration-i05"
+    ],
+    "sourceIds": [
+      "S33"
+    ],
+    "quizId": "integration-i06-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i06-q1",
+        "conceptId": "integration-i06-concept",
+        "prompt": "Wat is het vereenvoudigde maandresultaat?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Plus 500 EUR"
+          },
+          {
+            "id": "b",
+            "text": "Plus 1500 EUR"
+          },
+          {
+            "id": "c",
+            "text": "Min 700 EUR"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Min 700 EUR past bij de afgebakende gegevens. Plus 500 EUR verwart de gegeven definitie, berekening of bewijsgrens; Plus 1500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i06-q2",
+        "conceptId": "integration-i06-concept",
+        "prompt": "Welk alternatief moet worden bevestigd?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Andere betaalplanning bij leverancier"
+          },
+          {
+            "id": "b",
+            "text": "Automatische instemming leverancier"
+          },
+          {
+            "id": "c",
+            "text": "Dubbele campagne met gelijke CAC"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Andere betaalplanning bij leverancier past bij de afgebakende gegevens. Automatische instemming leverancier verwart de gegeven definitie, berekening of bewijsgrens; Dubbele campagne met gelijke CAC volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i06-q3",
+        "conceptId": "integration-i06-concept",
+        "prompt": "Welke informatie kan de keuze wijzigen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Meer volgers zonder orders"
+          },
+          {
+            "id": "b",
+            "text": "Werkelijke retourlast en betaalmomenten"
+          },
+          {
+            "id": "c",
+            "text": "Alleen een omzetdoel"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Werkelijke retourlast en betaalmomenten past bij de afgebakende gegevens. Alleen een omzetdoel verwart de gegeven definitie, berekening of bewijsgrens; Meer volgers zonder orders volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i06-q1",
+        "conceptId": "integration-i06-concept",
+        "prompt": "Wat is het vereenvoudigde maandresultaat?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Plus 500 EUR"
+          },
+          {
+            "id": "b",
+            "text": "Plus 1500 EUR"
+          },
+          {
+            "id": "c",
+            "text": "Min 700 EUR"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Min 700 EUR past bij de afgebakende gegevens. Plus 500 EUR verwart de gegeven definitie, berekening of bewijsgrens; Plus 1500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i06-q2",
+        "conceptId": "integration-i06-concept",
+        "prompt": "Welk alternatief moet worden bevestigd?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Andere betaalplanning bij leverancier"
+          },
+          {
+            "id": "b",
+            "text": "Automatische instemming leverancier"
+          },
+          {
+            "id": "c",
+            "text": "Dubbele campagne met gelijke CAC"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Andere betaalplanning bij leverancier past bij de afgebakende gegevens. Automatische instemming leverancier verwart de gegeven definitie, berekening of bewijsgrens; Dubbele campagne met gelijke CAC volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i07",
+    "moduleId": "integration-w44",
+    "title": "Zoekintentie en aanbod vergelijken",
+    "contentPath": "curriculum/integration-i07.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Zoekintentie en aanbod vergelijken met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i07-concept"
+    ],
+    "conceptTitle": "Zoekintentie en aanbod vergelijken",
+    "prerequisiteIds": [],
+    "sourceIds": [
+      "S32",
+      "S33"
+    ],
+    "quizId": "integration-i07-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i07-q1",
+        "conceptId": "integration-i07-concept",
+        "prompt": "Welke belofte past bij het product?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Weekplanning met voorbeeld"
+          },
+          {
+            "id": "b",
+            "text": "Complete facturatie"
+          },
+          {
+            "id": "c",
+            "text": "Gegarandeerd efficiënter ondernemen"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Weekplanning met voorbeeld past bij de afgebakende gegevens. Complete facturatie verwart de gegeven definitie, berekening of bewijsgrens; Gegarandeerd efficiënter ondernemen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i07-q2",
+        "conceptId": "integration-i07-concept",
+        "prompt": "Hoeveel aankopen blijven behouden?",
+        "options": [
+          {
+            "id": "a",
+            "text": "70"
+          },
+          {
+            "id": "b",
+            "text": "50"
+          },
+          {
+            "id": "c",
+            "text": "60"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "50 past bij de afgebakende gegevens. 60 verwart de gegeven definitie, berekening of bewijsgrens; 70 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i07-q3",
+        "conceptId": "integration-i07-concept",
+        "prompt": "Welke maat helpt bij verwachtingsmatch?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen bezoeken"
+          },
+          {
+            "id": "b",
+            "text": "Alleen positie op zoekwoord"
+          },
+          {
+            "id": "c",
+            "text": "Retourreden naast aankopen"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Retourreden naast aankopen past bij de afgebakende gegevens. Alleen bezoeken verwart de gegeven definitie, berekening of bewijsgrens; Alleen positie op zoekwoord volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i07-q1",
+        "conceptId": "integration-i07-concept",
+        "prompt": "Welke belofte past bij het product?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Weekplanning met voorbeeld"
+          },
+          {
+            "id": "b",
+            "text": "Complete facturatie"
+          },
+          {
+            "id": "c",
+            "text": "Gegarandeerd efficiënter ondernemen"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Weekplanning met voorbeeld past bij de afgebakende gegevens. Complete facturatie verwart de gegeven definitie, berekening of bewijsgrens; Gegarandeerd efficiënter ondernemen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i07-q2",
+        "conceptId": "integration-i07-concept",
+        "prompt": "Hoeveel aankopen blijven behouden?",
+        "options": [
+          {
+            "id": "a",
+            "text": "70"
+          },
+          {
+            "id": "b",
+            "text": "50"
+          },
+          {
+            "id": "c",
+            "text": "60"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "50 past bij de afgebakende gegevens. 60 verwart de gegeven definitie, berekening of bewijsgrens; 70 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i08",
+    "moduleId": "integration-w44",
+    "title": "Platformafhankelijkheid afwegen",
+    "contentPath": "curriculum/integration-i08.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Platformafhankelijkheid afwegen met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i08-concept"
+    ],
+    "conceptTitle": "Platformafhankelijkheid afwegen",
+    "prerequisiteIds": [
+      "integration-i07"
+    ],
+    "sourceIds": [
+      "S32",
+      "S33"
+    ],
+    "quizId": "integration-i08-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i08-q1",
+        "conceptId": "integration-i08-concept",
+        "prompt": "Wat is bijdrage onder de fictieve regel?",
+        "options": [
+          {
+            "id": "a",
+            "text": "1200 EUR"
+          },
+          {
+            "id": "b",
+            "text": "800 EUR"
+          },
+          {
+            "id": "c",
+            "text": "1000 EUR"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "800 EUR past bij de afgebakende gegevens. 1000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 1200 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i08-q2",
+        "conceptId": "integration-i08-concept",
+        "prompt": "Wat betekent een eigen kanaal?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Gratis acquisitie"
+          },
+          {
+            "id": "b",
+            "text": "Automatisch dezelfde kopers"
+          },
+          {
+            "id": "c",
+            "text": "Andere kosten en afhankelijkheden"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Andere kosten en afhankelijkheden past bij de afgebakende gegevens. Gratis acquisitie verwart de gegeven definitie, berekening of bewijsgrens; Automatisch dezelfde kopers volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i08-q3",
+        "conceptId": "integration-i08-concept",
+        "prompt": "Hoe behandel je de 4 EUR?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Als gelabelde case-aanname"
+          },
+          {
+            "id": "b",
+            "text": "Als actueel platformtarief"
+          },
+          {
+            "id": "c",
+            "text": "Als gegarandeerd toekomsttarief"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Als gelabelde case-aanname past bij de afgebakende gegevens. Als actueel platformtarief verwart de gegeven definitie, berekening of bewijsgrens; Als gegarandeerd toekomsttarief volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i08-q1",
+        "conceptId": "integration-i08-concept",
+        "prompt": "Wat is bijdrage onder de fictieve regel?",
+        "options": [
+          {
+            "id": "a",
+            "text": "1200 EUR"
+          },
+          {
+            "id": "b",
+            "text": "800 EUR"
+          },
+          {
+            "id": "c",
+            "text": "1000 EUR"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "800 EUR past bij de afgebakende gegevens. 1000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 1200 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i08-q2",
+        "conceptId": "integration-i08-concept",
+        "prompt": "Wat betekent een eigen kanaal?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Gratis acquisitie"
+          },
+          {
+            "id": "b",
+            "text": "Automatisch dezelfde kopers"
+          },
+          {
+            "id": "c",
+            "text": "Andere kosten en afhankelijkheden"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Andere kosten en afhankelijkheden past bij de afgebakende gegevens. Gratis acquisitie verwart de gegeven definitie, berekening of bewijsgrens; Automatisch dezelfde kopers volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i09",
+    "moduleId": "integration-w44",
+    "title": "Een gecontroleerde verbetering kiezen",
+    "contentPath": "curriculum/integration-i09.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Een gecontroleerde verbetering kiezen met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i09-concept"
+    ],
+    "conceptTitle": "Een gecontroleerde verbetering kiezen",
+    "prerequisiteIds": [
+      "integration-i08"
+    ],
+    "sourceIds": [
+      "S32",
+      "S33"
+    ],
+    "quizId": "integration-i09-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i09-q1",
+        "conceptId": "integration-i09-concept",
+        "prompt": "Welke conversie heeft variant A?",
+        "options": [
+          {
+            "id": "a",
+            "text": "3%"
+          },
+          {
+            "id": "b",
+            "text": "2,5%"
+          },
+          {
+            "id": "c",
+            "text": "4%"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "4% past bij de afgebakende gegevens. 3% verwart de gegeven definitie, berekening of bewijsgrens; 2,5% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i09-q2",
+        "conceptId": "integration-i09-concept",
+        "prompt": "Waarom is causaliteit onzeker?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Andere dagen en onbekende bezoekersmix"
+          },
+          {
+            "id": "b",
+            "text": "Omdat percentages nooit bruikbaar zijn"
+          },
+          {
+            "id": "c",
+            "text": "Omdat B vijftien aankopen heeft"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Andere dagen en onbekende bezoekersmix past bij de afgebakende gegevens. Omdat percentages nooit bruikbaar zijn verwart de gegeven definitie, berekening of bewijsgrens; Omdat B vijftien aankopen heeft volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i09-q3",
+        "conceptId": "integration-i09-concept",
+        "prompt": "Wat leg je vóór de proef vast?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen gewenste omzet"
+          },
+          {
+            "id": "b",
+            "text": "Uitkomst, toewijzing en grens"
+          },
+          {
+            "id": "c",
+            "text": "Achteraf het gunstigste cijfer"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Uitkomst, toewijzing en grens past bij de afgebakende gegevens. Achteraf het gunstigste cijfer verwart de gegeven definitie, berekening of bewijsgrens; Alleen gewenste omzet volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i09-q1",
+        "conceptId": "integration-i09-concept",
+        "prompt": "Welke conversie heeft variant A?",
+        "options": [
+          {
+            "id": "a",
+            "text": "3%"
+          },
+          {
+            "id": "b",
+            "text": "2,5%"
+          },
+          {
+            "id": "c",
+            "text": "4%"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "4% past bij de afgebakende gegevens. 3% verwart de gegeven definitie, berekening of bewijsgrens; 2,5% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i09-q2",
+        "conceptId": "integration-i09-concept",
+        "prompt": "Waarom is causaliteit onzeker?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Andere dagen en onbekende bezoekersmix"
+          },
+          {
+            "id": "b",
+            "text": "Omdat percentages nooit bruikbaar zijn"
+          },
+          {
+            "id": "c",
+            "text": "Omdat B vijftien aankopen heeft"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Andere dagen en onbekende bezoekersmix past bij de afgebakende gegevens. Omdat percentages nooit bruikbaar zijn verwart de gegeven definitie, berekening of bewijsgrens; Omdat B vijftien aankopen heeft volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i10",
+    "moduleId": "integration-w45",
+    "title": "Retentie meetbaar definiëren",
+    "contentPath": "curriculum/integration-i10.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Retentie meetbaar definiëren met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i10-concept"
+    ],
+    "conceptTitle": "Retentie meetbaar definiëren",
+    "prerequisiteIds": [],
+    "sourceIds": [
+      "S32"
+    ],
+    "quizId": "integration-i10-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i10-q1",
+        "conceptId": "integration-i10-concept",
+        "prompt": "Wat is activatie in de case?",
+        "options": [
+          {
+            "id": "a",
+            "text": "60%"
+          },
+          {
+            "id": "b",
+            "text": "20%"
+          },
+          {
+            "id": "c",
+            "text": "33,3%"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "60% past bij de afgebakende gegevens. 20% verwart de gegeven definitie, berekening of bewijsgrens; 33,3% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i10-q2",
+        "conceptId": "integration-i10-concept",
+        "prompt": "Wat is week-éénretentie van startaccounts?",
+        "options": [
+          {
+            "id": "a",
+            "text": "80%"
+          },
+          {
+            "id": "b",
+            "text": "20%"
+          },
+          {
+            "id": "c",
+            "text": "60%"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "20% past bij de afgebakende gegevens. 60% verwart de gegeven definitie, berekening of bewijsgrens; 80% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i10-q3",
+        "conceptId": "integration-i10-concept",
+        "prompt": "Welke handeling telt als terugkeer?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen een account houden"
+          },
+          {
+            "id": "b",
+            "text": "Alleen een herinnering openen"
+          },
+          {
+            "id": "c",
+            "text": "Opnieuw een planning maken"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Opnieuw een planning maken past bij de afgebakende gegevens. Alleen een account houden verwart de gegeven definitie, berekening of bewijsgrens; Alleen een herinnering openen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i10-q1",
+        "conceptId": "integration-i10-concept",
+        "prompt": "Wat is activatie in de case?",
+        "options": [
+          {
+            "id": "a",
+            "text": "60%"
+          },
+          {
+            "id": "b",
+            "text": "20%"
+          },
+          {
+            "id": "c",
+            "text": "33,3%"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "60% past bij de afgebakende gegevens. 20% verwart de gegeven definitie, berekening of bewijsgrens; 33,3% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i10-q2",
+        "conceptId": "integration-i10-concept",
+        "prompt": "Wat is week-éénretentie van startaccounts?",
+        "options": [
+          {
+            "id": "a",
+            "text": "80%"
+          },
+          {
+            "id": "b",
+            "text": "20%"
+          },
+          {
+            "id": "c",
+            "text": "60%"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "20% past bij de afgebakende gegevens. 60% verwart de gegeven definitie, berekening of bewijsgrens; 80% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i11",
+    "moduleId": "integration-w45",
+    "title": "Gebruikersbewijs interpreteren",
+    "contentPath": "curriculum/integration-i11.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Gebruikersbewijs interpreteren met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i11-concept"
+    ],
+    "conceptTitle": "Gebruikersbewijs interpreteren",
+    "prerequisiteIds": [
+      "integration-i10"
+    ],
+    "sourceIds": [
+      "S32"
+    ],
+    "quizId": "integration-i11-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i11-q1",
+        "conceptId": "integration-i11-concept",
+        "prompt": "Wie ontbreekt mogelijk in interviews?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Iedere geïnterviewde"
+          },
+          {
+            "id": "b",
+            "text": "Niet-actieve afhakers"
+          },
+          {
+            "id": "c",
+            "text": "Alle geactiveerde vrijwilligers"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Niet-actieve afhakers past bij de afgebakende gegevens. Alle geactiveerde vrijwilligers verwart de gegeven definitie, berekening of bewijsgrens; Iedere geïnterviewde volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i11-q2",
+        "conceptId": "integration-i11-concept",
+        "prompt": "Wat betekenen drie maandgebruikers?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Drie bewezen ontevreden klanten"
+          },
+          {
+            "id": "b",
+            "text": "Bewijs dat herinneringen werken"
+          },
+          {
+            "id": "c",
+            "text": "Een mogelijk ander taakritme"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Een mogelijk ander taakritme past bij de afgebakende gegevens. Drie bewezen ontevreden klanten verwart de gegeven definitie, berekening of bewijsgrens; Bewijs dat herinneringen werken volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i11-q3",
+        "conceptId": "integration-i11-concept",
+        "prompt": "Wat beschrijf je bij conclusies?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Selectie en ontbrekende perspectieven"
+          },
+          {
+            "id": "b",
+            "text": "Alleen aantallen positieve reacties"
+          },
+          {
+            "id": "c",
+            "text": "Een universele retentienorm"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Selectie en ontbrekende perspectieven past bij de afgebakende gegevens. Alleen aantallen positieve reacties verwart de gegeven definitie, berekening of bewijsgrens; Een universele retentienorm volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i11-q1",
+        "conceptId": "integration-i11-concept",
+        "prompt": "Wie ontbreekt mogelijk in interviews?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Iedere geïnterviewde"
+          },
+          {
+            "id": "b",
+            "text": "Niet-actieve afhakers"
+          },
+          {
+            "id": "c",
+            "text": "Alle geactiveerde vrijwilligers"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Niet-actieve afhakers past bij de afgebakende gegevens. Alle geactiveerde vrijwilligers verwart de gegeven definitie, berekening of bewijsgrens; Iedere geïnterviewde volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i11-q2",
+        "conceptId": "integration-i11-concept",
+        "prompt": "Wat betekenen drie maandgebruikers?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Drie bewezen ontevreden klanten"
+          },
+          {
+            "id": "b",
+            "text": "Bewijs dat herinneringen werken"
+          },
+          {
+            "id": "c",
+            "text": "Een mogelijk ander taakritme"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Een mogelijk ander taakritme past bij de afgebakende gegevens. Drie bewezen ontevreden klanten verwart de gegeven definitie, berekening of bewijsgrens; Bewijs dat herinneringen werken volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i12",
+    "moduleId": "integration-w45",
+    "title": "Een verbeterhypothese kiezen",
+    "contentPath": "curriculum/integration-i12.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Een verbeterhypothese kiezen met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i12-concept"
+    ],
+    "conceptTitle": "Een verbeterhypothese kiezen",
+    "prerequisiteIds": [
+      "integration-i11"
+    ],
+    "sourceIds": [
+      "S32"
+    ],
+    "quizId": "integration-i12-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i12-q1",
+        "conceptId": "integration-i12-concept",
+        "prompt": "Welke verklaring toetst een herinnering?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een ontbrekende export"
+          },
+          {
+            "id": "b",
+            "text": "Betalingsbereidheid bewezen"
+          },
+          {
+            "id": "c",
+            "text": "Vergeten gebruik"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Vergeten gebruik past bij de afgebakende gegevens. Een ontbrekende export verwart de gegeven definitie, berekening of bewijsgrens; Betalingsbereidheid bewezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i12-q2",
+        "conceptId": "integration-i12-concept",
+        "prompt": "Wat meet je naast terugkeer?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nuttig afgeronde taak"
+          },
+          {
+            "id": "b",
+            "text": "Alleen geopende meldingen"
+          },
+          {
+            "id": "c",
+            "text": "Aantal verstuurde meldingen"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Nuttig afgeronde taak past bij de afgebakende gegevens. Alleen geopende meldingen verwart de gegeven definitie, berekening of bewijsgrens; Aantal verstuurde meldingen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i12-q3",
+        "conceptId": "integration-i12-concept",
+        "prompt": "Wat blijft bij dertig vrijwilligers onzeker?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De vooraf gekozen proefduur"
+          },
+          {
+            "id": "b",
+            "text": "Representativiteit"
+          },
+          {
+            "id": "c",
+            "text": "Of er dertig deelnemers zijn"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Representativiteit past bij de afgebakende gegevens. Of er dertig deelnemers zijn verwart de gegeven definitie, berekening of bewijsgrens; De vooraf gekozen proefduur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i12-q1",
+        "conceptId": "integration-i12-concept",
+        "prompt": "Welke verklaring toetst een herinnering?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een ontbrekende export"
+          },
+          {
+            "id": "b",
+            "text": "Betalingsbereidheid bewezen"
+          },
+          {
+            "id": "c",
+            "text": "Vergeten gebruik"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Vergeten gebruik past bij de afgebakende gegevens. Een ontbrekende export verwart de gegeven definitie, berekening of bewijsgrens; Betalingsbereidheid bewezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i12-q2",
+        "conceptId": "integration-i12-concept",
+        "prompt": "Wat meet je naast terugkeer?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nuttig afgeronde taak"
+          },
+          {
+            "id": "b",
+            "text": "Alleen geopende meldingen"
+          },
+          {
+            "id": "c",
+            "text": "Aantal verstuurde meldingen"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Nuttig afgeronde taak past bij de afgebakende gegevens. Alleen geopende meldingen verwart de gegeven definitie, berekening of bewijsgrens; Aantal verstuurde meldingen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i13",
+    "moduleId": "integration-w46",
+    "title": "Vraag en levercapaciteit verbinden",
+    "contentPath": "curriculum/integration-i13.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Vraag en levercapaciteit verbinden met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i13-concept"
+    ],
+    "conceptTitle": "Vraag en levercapaciteit verbinden",
+    "prerequisiteIds": [],
+    "sourceIds": [
+      "S33",
+      "S24"
+    ],
+    "quizId": "integration-i13-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i13-q1",
+        "conceptId": "integration-i13-concept",
+        "prompt": "Hoeveel opdrachten passen direct?",
+        "options": [
+          {
+            "id": "a",
+            "text": "8"
+          },
+          {
+            "id": "b",
+            "text": "12"
+          },
+          {
+            "id": "c",
+            "text": "16"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "8 past bij de afgebakende gegevens. 12 verwart de gegeven definitie, berekening of bewijsgrens; 16 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i13-q2",
+        "conceptId": "integration-i13-concept",
+        "prompt": "Hoeveel leveruren vraagt alle vraag?",
+        "options": [
+          {
+            "id": "a",
+            "text": "40"
+          },
+          {
+            "id": "b",
+            "text": "48"
+          },
+          {
+            "id": "c",
+            "text": "32"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "48 past bij de afgebakende gegevens. 32 verwart de gegeven definitie, berekening of bewijsgrens; 40 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i13-q3",
+        "conceptId": "integration-i13-concept",
+        "prompt": "Wat vraagt een betrouwbare belofte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Overwerk aannemen"
+          },
+          {
+            "id": "b",
+            "text": "Administratie vergeten"
+          },
+          {
+            "id": "c",
+            "text": "Wachttijd en capaciteit expliciet maken"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Wachttijd en capaciteit expliciet maken past bij de afgebakende gegevens. Overwerk aannemen verwart de gegeven definitie, berekening of bewijsgrens; Administratie vergeten volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i13-q1",
+        "conceptId": "integration-i13-concept",
+        "prompt": "Hoeveel opdrachten passen direct?",
+        "options": [
+          {
+            "id": "a",
+            "text": "8"
+          },
+          {
+            "id": "b",
+            "text": "12"
+          },
+          {
+            "id": "c",
+            "text": "16"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "8 past bij de afgebakende gegevens. 12 verwart de gegeven definitie, berekening of bewijsgrens; 16 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i13-q2",
+        "conceptId": "integration-i13-concept",
+        "prompt": "Hoeveel leveruren vraagt alle vraag?",
+        "options": [
+          {
+            "id": "a",
+            "text": "40"
+          },
+          {
+            "id": "b",
+            "text": "48"
+          },
+          {
+            "id": "c",
+            "text": "32"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "48 past bij de afgebakende gegevens. 32 verwart de gegeven definitie, berekening of bewijsgrens; 40 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i14",
+    "moduleId": "integration-w46",
+    "title": "Procesverbetering en aanwerving afwegen",
+    "contentPath": "curriculum/integration-i14.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Procesverbetering en aanwerving afwegen met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i14-concept"
+    ],
+    "conceptTitle": "Procesverbetering en aanwerving afwegen",
+    "prerequisiteIds": [
+      "integration-i13"
+    ],
+    "sourceIds": [
+      "S33",
+      "S24"
+    ],
+    "quizId": "integration-i14-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i14-q1",
+        "conceptId": "integration-i14-concept",
+        "prompt": "Hoeveel tijd blijft vóór checklistbesparing?",
+        "options": [
+          {
+            "id": "a",
+            "text": "32 uur"
+          },
+          {
+            "id": "b",
+            "text": "28 uur"
+          },
+          {
+            "id": "c",
+            "text": "36 uur"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "28 uur past bij de afgebakende gegevens. 36 uur verwart de gegeven definitie, berekening of bewijsgrens; 32 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i14-q2",
+        "conceptId": "integration-i14-concept",
+        "prompt": "Wat moet bij hulp worden meegeteld?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen acht overgenomen uren"
+          },
+          {
+            "id": "b",
+            "text": "Alleen het uurtarief"
+          },
+          {
+            "id": "c",
+            "text": "Begeleiding en kwaliteitscontrole"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Begeleiding en kwaliteitscontrole past bij de afgebakende gegevens. Alleen acht overgenomen uren verwart de gegeven definitie, berekening of bewijsgrens; Alleen het uurtarief volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i14-q3",
+        "conceptId": "integration-i14-concept",
+        "prompt": "Wanneer is besparing aangetoond?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Na vergelijkbare observaties met kwaliteit"
+          },
+          {
+            "id": "b",
+            "text": "Bij het schrijven van de SOP"
+          },
+          {
+            "id": "c",
+            "text": "Bij aanschaf van hulpmiddel"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Na vergelijkbare observaties met kwaliteit past bij de afgebakende gegevens. Bij het schrijven van de SOP verwart de gegeven definitie, berekening of bewijsgrens; Bij aanschaf van hulpmiddel volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i14-q1",
+        "conceptId": "integration-i14-concept",
+        "prompt": "Hoeveel tijd blijft vóór checklistbesparing?",
+        "options": [
+          {
+            "id": "a",
+            "text": "32 uur"
+          },
+          {
+            "id": "b",
+            "text": "28 uur"
+          },
+          {
+            "id": "c",
+            "text": "36 uur"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "28 uur past bij de afgebakende gegevens. 36 uur verwart de gegeven definitie, berekening of bewijsgrens; 32 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i14-q2",
+        "conceptId": "integration-i14-concept",
+        "prompt": "Wat moet bij hulp worden meegeteld?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen acht overgenomen uren"
+          },
+          {
+            "id": "b",
+            "text": "Alleen het uurtarief"
+          },
+          {
+            "id": "c",
+            "text": "Begeleiding en kwaliteitscontrole"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Begeleiding en kwaliteitscontrole past bij de afgebakende gegevens. Alleen acht overgenomen uren verwart de gegeven definitie, berekening of bewijsgrens; Alleen het uurtarief volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i15",
+    "moduleId": "integration-w46",
+    "title": "Kwaliteit en marge bewaken",
+    "contentPath": "curriculum/integration-i15.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Kwaliteit en marge bewaken met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i15-concept"
+    ],
+    "conceptTitle": "Kwaliteit en marge bewaken",
+    "prerequisiteIds": [
+      "integration-i14"
+    ],
+    "sourceIds": [
+      "S33",
+      "S24"
+    ],
+    "quizId": "integration-i15-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i15-q1",
+        "conceptId": "integration-i15-concept",
+        "prompt": "Wat is bijdrage vóór eigen arbeid?",
+        "options": [
+          {
+            "id": "a",
+            "text": "300 EUR"
+          },
+          {
+            "id": "b",
+            "text": "60 EUR"
+          },
+          {
+            "id": "c",
+            "text": "240 EUR"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "240 EUR past bij de afgebakende gegevens. 300 EUR verwart de gegeven definitie, berekening of bewijsgrens; 60 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i15-q2",
+        "conceptId": "integration-i15-concept",
+        "prompt": "Welke grens past bij kwaliteit?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Stoppen bij onbeheerste fouten"
+          },
+          {
+            "id": "b",
+            "text": "Alle werk altijd accepteren"
+          },
+          {
+            "id": "c",
+            "text": "Herwerk buiten kosten houden"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Stoppen bij onbeheerste fouten past bij de afgebakende gegevens. Alle werk altijd accepteren verwart de gegeven definitie, berekening of bewijsgrens; Herwerk buiten kosten houden volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i15-q3",
+        "conceptId": "integration-i15-concept",
+        "prompt": "Wat beoordeel je na de week?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen omzetaanvragen"
+          },
+          {
+            "id": "b",
+            "text": "Levering, herwerk en totale tijd"
+          },
+          {
+            "id": "c",
+            "text": "Alleen aangenomen orders"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Levering, herwerk en totale tijd past bij de afgebakende gegevens. Alleen aangenomen orders verwart de gegeven definitie, berekening of bewijsgrens; Alleen omzetaanvragen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i15-q1",
+        "conceptId": "integration-i15-concept",
+        "prompt": "Wat is bijdrage vóór eigen arbeid?",
+        "options": [
+          {
+            "id": "a",
+            "text": "300 EUR"
+          },
+          {
+            "id": "b",
+            "text": "60 EUR"
+          },
+          {
+            "id": "c",
+            "text": "240 EUR"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "240 EUR past bij de afgebakende gegevens. 300 EUR verwart de gegeven definitie, berekening of bewijsgrens; 60 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i15-q2",
+        "conceptId": "integration-i15-concept",
+        "prompt": "Welke grens past bij kwaliteit?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Stoppen bij onbeheerste fouten"
+          },
+          {
+            "id": "b",
+            "text": "Alle werk altijd accepteren"
+          },
+          {
+            "id": "c",
+            "text": "Herwerk buiten kosten houden"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Stoppen bij onbeheerste fouten past bij de afgebakende gegevens. Alle werk altijd accepteren verwart de gegeven definitie, berekening of bewijsgrens; Herwerk buiten kosten houden volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i16",
+    "moduleId": "integration-w47",
+    "title": "Een foutpatroon analyseren",
+    "contentPath": "curriculum/integration-i16.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Een foutpatroon analyseren met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i16-concept"
+    ],
+    "conceptTitle": "Een foutpatroon analyseren",
+    "prerequisiteIds": [],
+    "sourceIds": [
+      "S24"
+    ],
+    "quizId": "integration-i16-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i16-q1",
+        "conceptId": "integration-i16-concept",
+        "prompt": "Hoeveel gevallen zijn direct bruikbaar?",
+        "options": [
+          {
+            "id": "a",
+            "text": "14 van 20"
+          },
+          {
+            "id": "b",
+            "text": "18 van 20"
+          },
+          {
+            "id": "c",
+            "text": "20 van 20"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "14 van 20 past bij de afgebakende gegevens. 18 van 20 verwart de gegeven definitie, berekening of bewijsgrens; 20 van 20 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i16-q2",
+        "conceptId": "integration-i16-concept",
+        "prompt": "Welke fout verdient aparte blokkade?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een extra spatie"
+          },
+          {
+            "id": "b",
+            "text": "Verzonnen toezegging"
+          },
+          {
+            "id": "c",
+            "text": "Kleine formulering"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Verzonnen toezegging past bij de afgebakende gegevens. Kleine formulering verwart de gegeven definitie, berekening of bewijsgrens; Een extra spatie volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i16-q3",
+        "conceptId": "integration-i16-concept",
+        "prompt": "Wat kan de set niet bewijzen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dat twee ernstige fouten zijn gezien"
+          },
+          {
+            "id": "b",
+            "text": "Dat twintig gevallen bekeken zijn"
+          },
+          {
+            "id": "c",
+            "text": "Algemene productienauwkeurigheid"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Algemene productienauwkeurigheid past bij de afgebakende gegevens. Dat twee ernstige fouten zijn gezien verwart de gegeven definitie, berekening of bewijsgrens; Dat twintig gevallen bekeken zijn volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i16-q1",
+        "conceptId": "integration-i16-concept",
+        "prompt": "Hoeveel gevallen zijn direct bruikbaar?",
+        "options": [
+          {
+            "id": "a",
+            "text": "14 van 20"
+          },
+          {
+            "id": "b",
+            "text": "18 van 20"
+          },
+          {
+            "id": "c",
+            "text": "20 van 20"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "14 van 20 past bij de afgebakende gegevens. 18 van 20 verwart de gegeven definitie, berekening of bewijsgrens; 20 van 20 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i16-q2",
+        "conceptId": "integration-i16-concept",
+        "prompt": "Welke fout verdient aparte blokkade?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een extra spatie"
+          },
+          {
+            "id": "b",
+            "text": "Verzonnen toezegging"
+          },
+          {
+            "id": "c",
+            "text": "Kleine formulering"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Verzonnen toezegging past bij de afgebakende gegevens. Kleine formulering verwart de gegeven definitie, berekening of bewijsgrens; Een extra spatie volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i17",
+    "moduleId": "integration-w47",
+    "title": "Evaluatie en fallback ontwerpen",
+    "contentPath": "curriculum/integration-i17.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Evaluatie en fallback ontwerpen met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i17-concept"
+    ],
+    "conceptTitle": "Evaluatie en fallback ontwerpen",
+    "prerequisiteIds": [
+      "integration-i16"
+    ],
+    "sourceIds": [
+      "S24"
+    ],
+    "quizId": "integration-i17-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i17-q1",
+        "conceptId": "integration-i17-concept",
+        "prompt": "Wat gebeurt vóór verzending?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Automatisch de zekerste toon kiezen"
+          },
+          {
+            "id": "b",
+            "text": "Volledige menselijke goedkeuring"
+          },
+          {
+            "id": "c",
+            "text": "Alleen controleren bij klacht"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Volledige menselijke goedkeuring past bij de afgebakende gegevens. Alleen controleren bij klacht verwart de gegeven definitie, berekening of bewijsgrens; Automatisch de zekerste toon kiezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i17-q2",
+        "conceptId": "integration-i17-concept",
+        "prompt": "Wat past bij ontbrekende bron?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een toezegging aanvullen"
+          },
+          {
+            "id": "b",
+            "text": "De twijfel verwijderen"
+          },
+          {
+            "id": "c",
+            "text": "Stoppen en verduidelijken"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Stoppen en verduidelijken past bij de afgebakende gegevens. Een toezegging aanvullen verwart de gegeven definitie, berekening of bewijsgrens; De twijfel verwijderen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i17-q3",
+        "conceptId": "integration-i17-concept",
+        "prompt": "Wat moet een fallback hebben?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Eigenaar en concreet vervolg"
+          },
+          {
+            "id": "b",
+            "text": "Alleen een foutlabel"
+          },
+          {
+            "id": "c",
+            "text": "Een garantie op correcte output"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Eigenaar en concreet vervolg past bij de afgebakende gegevens. Alleen een foutlabel verwart de gegeven definitie, berekening of bewijsgrens; Een garantie op correcte output volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i17-q1",
+        "conceptId": "integration-i17-concept",
+        "prompt": "Wat gebeurt vóór verzending?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Automatisch de zekerste toon kiezen"
+          },
+          {
+            "id": "b",
+            "text": "Volledige menselijke goedkeuring"
+          },
+          {
+            "id": "c",
+            "text": "Alleen controleren bij klacht"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Volledige menselijke goedkeuring past bij de afgebakende gegevens. Alleen controleren bij klacht verwart de gegeven definitie, berekening of bewijsgrens; Automatisch de zekerste toon kiezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i17-q2",
+        "conceptId": "integration-i17-concept",
+        "prompt": "Wat past bij ontbrekende bron?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een toezegging aanvullen"
+          },
+          {
+            "id": "b",
+            "text": "De twijfel verwijderen"
+          },
+          {
+            "id": "c",
+            "text": "Stoppen en verduidelijken"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Stoppen en verduidelijken past bij de afgebakende gegevens. Een toezegging aanvullen verwart de gegeven definitie, berekening of bewijsgrens; De twijfel verwijderen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i18",
+    "moduleId": "integration-w47",
+    "title": "Waarde tegenover beheerkosten toetsen",
+    "contentPath": "curriculum/integration-i18.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Waarde tegenover beheerkosten toetsen met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i18-concept"
+    ],
+    "conceptTitle": "Waarde tegenover beheerkosten toetsen",
+    "prerequisiteIds": [
+      "integration-i17"
+    ],
+    "sourceIds": [
+      "S24"
+    ],
+    "quizId": "integration-i18-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i18-q1",
+        "conceptId": "integration-i18-concept",
+        "prompt": "Wat is totale hypothetische automatische tijd?",
+        "options": [
+          {
+            "id": "a",
+            "text": "300 minuten"
+          },
+          {
+            "id": "b",
+            "text": "380 minuten"
+          },
+          {
+            "id": "c",
+            "text": "500 minuten"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "500 minuten past bij de afgebakende gegevens. 300 minuten verwart de gegeven definitie, berekening of bewijsgrens; 380 minuten volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i18-q2",
+        "conceptId": "integration-i18-concept",
+        "prompt": "Waardoor ontstaat 80 minuten herstel?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Hypothetisch tien keer acht"
+          },
+          {
+            "id": "b",
+            "text": "Twintig keer vier"
+          },
+          {
+            "id": "c",
+            "text": "Bewezen productiemeting"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Hypothetisch tien keer acht past bij de afgebakende gegevens. Twintig keer vier verwart de gegeven definitie, berekening of bewijsgrens; Bewezen productiemeting volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i18-q3",
+        "conceptId": "integration-i18-concept",
+        "prompt": "Wat is een verdedigbaar besluit?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Onderhoud als nul boeken"
+          },
+          {
+            "id": "b",
+            "text": "Begrenzen of handwerk behouden"
+          },
+          {
+            "id": "c",
+            "text": "Volledig automatisch verzenden"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Begrenzen of handwerk behouden past bij de afgebakende gegevens. Volledig automatisch verzenden verwart de gegeven definitie, berekening of bewijsgrens; Onderhoud als nul boeken volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i18-q1",
+        "conceptId": "integration-i18-concept",
+        "prompt": "Wat is totale hypothetische automatische tijd?",
+        "options": [
+          {
+            "id": "a",
+            "text": "300 minuten"
+          },
+          {
+            "id": "b",
+            "text": "380 minuten"
+          },
+          {
+            "id": "c",
+            "text": "500 minuten"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "500 minuten past bij de afgebakende gegevens. 300 minuten verwart de gegeven definitie, berekening of bewijsgrens; 380 minuten volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i18-q2",
+        "conceptId": "integration-i18-concept",
+        "prompt": "Waardoor ontstaat 80 minuten herstel?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Hypothetisch tien keer acht"
+          },
+          {
+            "id": "b",
+            "text": "Twintig keer vier"
+          },
+          {
+            "id": "c",
+            "text": "Bewezen productiemeting"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Hypothetisch tien keer acht past bij de afgebakende gegevens. Twintig keer vier verwart de gegeven definitie, berekening of bewijsgrens; Bewezen productiemeting volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i19",
+    "moduleId": "integration-w48",
+    "title": "Onvergelijkbare claims normaliseren",
+    "contentPath": "curriculum/integration-i19.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Onvergelijkbare claims normaliseren met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i19-concept"
+    ],
+    "conceptTitle": "Onvergelijkbare claims normaliseren",
+    "prerequisiteIds": [],
+    "sourceIds": [
+      "S29",
+      "S30"
+    ],
+    "quizId": "integration-i19-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i19-q1",
+        "conceptId": "integration-i19-concept",
+        "prompt": "Wat is A’s NPV bij 10%?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Circa 256,20 EUR"
+          },
+          {
+            "id": "b",
+            "text": "600 EUR"
+          },
+          {
+            "id": "c",
+            "text": "2600 EUR"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Circa 256,20 EUR past bij de afgebakende gegevens. 600 EUR verwart de gegeven definitie, berekening of bewijsgrens; 2600 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i19-q2",
+        "conceptId": "integration-i19-concept",
+        "prompt": "Wat is B’s NPV bij 10%?",
+        "options": [
+          {
+            "id": "a",
+            "text": "5000 EUR"
+          },
+          {
+            "id": "b",
+            "text": "Circa 338,84 EUR"
+          },
+          {
+            "id": "c",
+            "text": "1000 EUR"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Circa 338,84 EUR past bij de afgebakende gegevens. 1000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 5000 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i19-q3",
+        "conceptId": "integration-i19-concept",
+        "prompt": "Welke periode past bij de rente?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Maand zonder omzetting"
+          },
+          {
+            "id": "b",
+            "text": "Iedere willekeurige periode"
+          },
+          {
+            "id": "c",
+            "text": "Jaar"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Jaar past bij de afgebakende gegevens. Maand zonder omzetting verwart de gegeven definitie, berekening of bewijsgrens; Iedere willekeurige periode volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i19-q1",
+        "conceptId": "integration-i19-concept",
+        "prompt": "Wat is A’s NPV bij 10%?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Circa 256,20 EUR"
+          },
+          {
+            "id": "b",
+            "text": "600 EUR"
+          },
+          {
+            "id": "c",
+            "text": "2600 EUR"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Circa 256,20 EUR past bij de afgebakende gegevens. 600 EUR verwart de gegeven definitie, berekening of bewijsgrens; 2600 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i19-q2",
+        "conceptId": "integration-i19-concept",
+        "prompt": "Wat is B’s NPV bij 10%?",
+        "options": [
+          {
+            "id": "a",
+            "text": "5000 EUR"
+          },
+          {
+            "id": "b",
+            "text": "Circa 338,84 EUR"
+          },
+          {
+            "id": "c",
+            "text": "1000 EUR"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Circa 338,84 EUR past bij de afgebakende gegevens. 1000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 5000 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i20",
+    "moduleId": "integration-w48",
+    "title": "Onzekerheid en kasruimte beoordelen",
+    "contentPath": "curriculum/integration-i20.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Onzekerheid en kasruimte beoordelen met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i20-concept"
+    ],
+    "conceptTitle": "Onzekerheid en kasruimte beoordelen",
+    "prerequisiteIds": [
+      "integration-i19"
+    ],
+    "sourceIds": [
+      "S29",
+      "S30"
+    ],
+    "quizId": "integration-i20-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i20-q1",
+        "conceptId": "integration-i20-concept",
+        "prompt": "Welke optie schendt de buffer?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Reserve"
+          },
+          {
+            "id": "b",
+            "text": "B"
+          },
+          {
+            "id": "c",
+            "text": "A"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past bij de afgebakende gegevens. A verwart de gegeven definitie, berekening of bewijsgrens; Reserve volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i20-q2",
+        "conceptId": "integration-i20-concept",
+        "prompt": "Hoeveel ligt B onder de kasgrens?",
+        "options": [
+          {
+            "id": "a",
+            "text": "2000 EUR"
+          },
+          {
+            "id": "b",
+            "text": "2500 EUR"
+          },
+          {
+            "id": "c",
+            "text": "500 EUR"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "500 EUR past bij de afgebakende gegevens. 2000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 2500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i20-q3",
+        "conceptId": "integration-i20-concept",
+        "prompt": "Wat betekenen resterende uren?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Beschikbare capaciteit"
+          },
+          {
+            "id": "b",
+            "text": "Gerealiseerde omzet"
+          },
+          {
+            "id": "c",
+            "text": "Automatische NPV"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Beschikbare capaciteit past bij de afgebakende gegevens. Gerealiseerde omzet verwart de gegeven definitie, berekening of bewijsgrens; Automatische NPV volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i20-q1",
+        "conceptId": "integration-i20-concept",
+        "prompt": "Welke optie schendt de buffer?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Reserve"
+          },
+          {
+            "id": "b",
+            "text": "B"
+          },
+          {
+            "id": "c",
+            "text": "A"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "B past bij de afgebakende gegevens. A verwart de gegeven definitie, berekening of bewijsgrens; Reserve volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i20-q2",
+        "conceptId": "integration-i20-concept",
+        "prompt": "Hoeveel ligt B onder de kasgrens?",
+        "options": [
+          {
+            "id": "a",
+            "text": "2000 EUR"
+          },
+          {
+            "id": "b",
+            "text": "2500 EUR"
+          },
+          {
+            "id": "c",
+            "text": "500 EUR"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "500 EUR past bij de afgebakende gegevens. 2000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 2500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "integration-i21",
+    "moduleId": "integration-w48",
+    "title": "Een allocatie verdedigen",
+    "contentPath": "curriculum/integration-i21.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Een allocatie verdedigen met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "integration-i21-concept"
+    ],
+    "conceptTitle": "Een allocatie verdedigen",
+    "prerequisiteIds": [
+      "integration-i20"
+    ],
+    "sourceIds": [
+      "S29",
+      "S30"
+    ],
+    "quizId": "integration-i21-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "integration-i21-q1",
+        "conceptId": "integration-i21-concept",
+        "prompt": "Wat hoort bij de verdediging?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen hoogste NPV"
+          },
+          {
+            "id": "b",
+            "text": "Een gegarandeerde opbrengst"
+          },
+          {
+            "id": "c",
+            "text": "Afgewezen alternatief en reden"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Afgewezen alternatief en reden past bij de afgebakende gegevens. Alleen hoogste NPV verwart de gegeven definitie, berekening of bewijsgrens; Een gegarandeerde opbrengst volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i21-q2",
+        "conceptId": "integration-i21-concept",
+        "prompt": "Wanneer herzie je de keuze?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bij vooraf genoemd nieuw bewijs"
+          },
+          {
+            "id": "b",
+            "text": "Alleen bij een gunstige uitkomst"
+          },
+          {
+            "id": "c",
+            "text": "Nooit na het eerste memo"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Bij vooraf genoemd nieuw bewijs past bij de afgebakende gegevens. Alleen bij een gunstige uitkomst verwart de gegeven definitie, berekening of bewijsgrens; Nooit na het eerste memo volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i21-q3",
+        "conceptId": "integration-i21-concept",
+        "prompt": "Wat is reserve in deze case?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Automatische renteopbrengst"
+          },
+          {
+            "id": "b",
+            "text": "Een volwaardig alternatief"
+          },
+          {
+            "id": "c",
+            "text": "Bewezen slechte allocatie"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Een volwaardig alternatief past bij de afgebakende gegevens. Bewezen slechte allocatie verwart de gegeven definitie, berekening of bewijsgrens; Automatische renteopbrengst volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "integration-i21-q1",
+        "conceptId": "integration-i21-concept",
+        "prompt": "Wat hoort bij de verdediging?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen hoogste NPV"
+          },
+          {
+            "id": "b",
+            "text": "Een gegarandeerde opbrengst"
+          },
+          {
+            "id": "c",
+            "text": "Afgewezen alternatief en reden"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Afgewezen alternatief en reden past bij de afgebakende gegevens. Alleen hoogste NPV verwart de gegeven definitie, berekening of bewijsgrens; Een gegarandeerde opbrengst volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "integration-i21-q2",
+        "conceptId": "integration-i21-concept",
+        "prompt": "Wanneer herzie je de keuze?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bij vooraf genoemd nieuw bewijs"
+          },
+          {
+            "id": "b",
+            "text": "Alleen bij een gunstige uitkomst"
+          },
+          {
+            "id": "c",
+            "text": "Nooit na het eerste memo"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Bij vooraf genoemd nieuw bewijs past bij de afgebakende gegevens. Alleen bij een gunstige uitkomst verwart de gegeven definitie, berekening of bewijsgrens; Nooit na het eerste memo volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "graduation-i22",
+    "moduleId": "graduation-w49",
+    "title": "Een probleem en klantsegment afbakenen",
+    "contentPath": "curriculum/graduation-i22.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Een probleem en klantsegment afbakenen met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "graduation-i22-concept"
+    ],
+    "conceptTitle": "Een probleem en klantsegment afbakenen",
+    "prerequisiteIds": [],
+    "sourceIds": [
+      "S04",
+      "S32"
+    ],
+    "quizId": "graduation-i22-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "graduation-i22-q1",
+        "conceptId": "graduation-i22-concept",
+        "prompt": "Wat is een bruikbare probleemgrens?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Eén segment en overdrachtsmoment"
+          },
+          {
+            "id": "b",
+            "text": "Iedere ondernemer met tijdgebrek"
+          },
+          {
+            "id": "c",
+            "text": "Iedereen die software gebruikt"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Eén segment en overdrachtsmoment past bij de afgebakende gegevens. Iedere ondernemer met tijdgebrek verwart de gegeven definitie, berekening of bewijsgrens; Iedereen die software gebruikt volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i22-q2",
+        "conceptId": "graduation-i22-concept",
+        "prompt": "Wat betekenen twee verschillende frequenties?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een zekere wekelijkse behoefte"
+          },
+          {
+            "id": "b",
+            "text": "Context voor verder onderzoek"
+          },
+          {
+            "id": "c",
+            "text": "Een bewezen gemiddelde markt"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Context voor verder onderzoek past bij de afgebakende gegevens. Een bewezen gemiddelde markt verwart de gegeven definitie, berekening of bewijsgrens; Een zekere wekelijkse behoefte volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i22-q3",
+        "conceptId": "graduation-i22-concept",
+        "prompt": "Wat moet buiten scope zichtbaar zijn?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen concurrenten"
+          },
+          {
+            "id": "b",
+            "text": "Alleen marketingkanalen"
+          },
+          {
+            "id": "c",
+            "text": "Andere taken en segmenten"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Andere taken en segmenten past bij de afgebakende gegevens. Alleen concurrenten verwart de gegeven definitie, berekening of bewijsgrens; Alleen marketingkanalen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "graduation-i22-q1",
+        "conceptId": "graduation-i22-concept",
+        "prompt": "Wat is een bruikbare probleemgrens?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Eén segment en overdrachtsmoment"
+          },
+          {
+            "id": "b",
+            "text": "Iedere ondernemer met tijdgebrek"
+          },
+          {
+            "id": "c",
+            "text": "Iedereen die software gebruikt"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Eén segment en overdrachtsmoment past bij de afgebakende gegevens. Iedere ondernemer met tijdgebrek verwart de gegeven definitie, berekening of bewijsgrens; Iedereen die software gebruikt volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i22-q2",
+        "conceptId": "graduation-i22-concept",
+        "prompt": "Wat betekenen twee verschillende frequenties?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een zekere wekelijkse behoefte"
+          },
+          {
+            "id": "b",
+            "text": "Context voor verder onderzoek"
+          },
+          {
+            "id": "c",
+            "text": "Een bewezen gemiddelde markt"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Context voor verder onderzoek past bij de afgebakende gegevens. Een bewezen gemiddelde markt verwart de gegeven definitie, berekening of bewijsgrens; Een zekere wekelijkse behoefte volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "graduation-i23",
+    "moduleId": "graduation-w49",
+    "title": "Bestaand bewijs en leemten benoemen",
+    "contentPath": "curriculum/graduation-i23.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Bestaand bewijs en leemten benoemen met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "graduation-i23-concept"
+    ],
+    "conceptTitle": "Bestaand bewijs en leemten benoemen",
+    "prerequisiteIds": [
+      "graduation-i22"
+    ],
+    "sourceIds": [
+      "S04",
+      "S32"
+    ],
+    "quizId": "graduation-i23-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "graduation-i23-q1",
+        "conceptId": "graduation-i23-concept",
+        "prompt": "Welke baseline blijft onbekend?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Aanwezigheid van oude offerte"
+          },
+          {
+            "id": "b",
+            "text": "Gemeten doorlooptijd"
+          },
+          {
+            "id": "c",
+            "text": "Aantal genoemde gesprekken"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Gemeten doorlooptijd past bij de afgebakende gegevens. Aantal genoemde gesprekken verwart de gegeven definitie, berekening of bewijsgrens; Aanwezigheid van oude offerte volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i23-q2",
+        "conceptId": "graduation-i23-concept",
+        "prompt": "Wat bewijst een offerte alleen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Betaalde uitvoering"
+          },
+          {
+            "id": "b",
+            "text": "Bewezen klantwaarde"
+          },
+          {
+            "id": "c",
+            "text": "Een gedaan voorstel"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Een gedaan voorstel past bij de afgebakende gegevens. Betaalde uitvoering verwart de gegeven definitie, berekening of bewijsgrens; Bewezen klantwaarde volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i23-q3",
+        "conceptId": "graduation-i23-concept",
+        "prompt": "Hoe behandel je onbekende tijd?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Als ontbrekend met meetplan"
+          },
+          {
+            "id": "b",
+            "text": "Als nul"
+          },
+          {
+            "id": "c",
+            "text": "Als gegarandeerde besparing"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Als ontbrekend met meetplan past bij de afgebakende gegevens. Als nul verwart de gegeven definitie, berekening of bewijsgrens; Als gegarandeerde besparing volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "graduation-i23-q1",
+        "conceptId": "graduation-i23-concept",
+        "prompt": "Welke baseline blijft onbekend?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Aanwezigheid van oude offerte"
+          },
+          {
+            "id": "b",
+            "text": "Gemeten doorlooptijd"
+          },
+          {
+            "id": "c",
+            "text": "Aantal genoemde gesprekken"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Gemeten doorlooptijd past bij de afgebakende gegevens. Aantal genoemde gesprekken verwart de gegeven definitie, berekening of bewijsgrens; Aanwezigheid van oude offerte volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i23-q2",
+        "conceptId": "graduation-i23-concept",
+        "prompt": "Wat bewijst een offerte alleen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Betaalde uitvoering"
+          },
+          {
+            "id": "b",
+            "text": "Bewezen klantwaarde"
+          },
+          {
+            "id": "c",
+            "text": "Een gedaan voorstel"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Een gedaan voorstel past bij de afgebakende gegevens. Betaalde uitvoering verwart de gegeven definitie, berekening of bewijsgrens; Bewezen klantwaarde volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "graduation-i24",
+    "moduleId": "graduation-w49",
+    "title": "Een realistisch proefplan maken",
+    "contentPath": "curriculum/graduation-i24.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Een realistisch proefplan maken met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "graduation-i24-concept"
+    ],
+    "conceptTitle": "Een realistisch proefplan maken",
+    "prerequisiteIds": [
+      "graduation-i23"
+    ],
+    "sourceIds": [
+      "S04",
+      "S32"
+    ],
+    "quizId": "graduation-i24-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "graduation-i24-q1",
+        "conceptId": "graduation-i24-concept",
+        "prompt": "Wat hoort vóór uitvoering vast te liggen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen gewenste uitkomst"
+          },
+          {
+            "id": "b",
+            "text": "Een succesverhaal"
+          },
+          {
+            "id": "c",
+            "text": "Vraag, grens en beslisregel"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Vraag, grens en beslisregel past bij de afgebakende gegevens. Alleen gewenste uitkomst verwart de gegeven definitie, berekening of bewijsgrens; Een succesverhaal volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i24-q2",
+        "conceptId": "graduation-i24-concept",
+        "prompt": "Wat betekent geen toegang?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een relevante beperking"
+          },
+          {
+            "id": "b",
+            "text": "Dat het probleem bewezen afwezig is"
+          },
+          {
+            "id": "c",
+            "text": "Dat interviews mogen worden verzonnen"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Een relevante beperking past bij de afgebakende gegevens. Dat het probleem bewezen afwezig is verwart de gegeven definitie, berekening of bewijsgrens; Dat interviews mogen worden verzonnen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i24-q3",
+        "conceptId": "graduation-i24-concept",
+        "prompt": "Wat maakt het plan begrensd?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een omzetgarantie"
+          },
+          {
+            "id": "b",
+            "text": "Tijd, budget en reviewmoment"
+          },
+          {
+            "id": "c",
+            "text": "Een onbeperkte roadmap"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Tijd, budget en reviewmoment past bij de afgebakende gegevens. Een onbeperkte roadmap verwart de gegeven definitie, berekening of bewijsgrens; Een omzetgarantie volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "graduation-i24-q1",
+        "conceptId": "graduation-i24-concept",
+        "prompt": "Wat hoort vóór uitvoering vast te liggen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen gewenste uitkomst"
+          },
+          {
+            "id": "b",
+            "text": "Een succesverhaal"
+          },
+          {
+            "id": "c",
+            "text": "Vraag, grens en beslisregel"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Vraag, grens en beslisregel past bij de afgebakende gegevens. Alleen gewenste uitkomst verwart de gegeven definitie, berekening of bewijsgrens; Een succesverhaal volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i24-q2",
+        "conceptId": "graduation-i24-concept",
+        "prompt": "Wat betekent geen toegang?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een relevante beperking"
+          },
+          {
+            "id": "b",
+            "text": "Dat het probleem bewezen afwezig is"
+          },
+          {
+            "id": "c",
+            "text": "Dat interviews mogen worden verzonnen"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Een relevante beperking past bij de afgebakende gegevens. Dat het probleem bewezen afwezig is verwart de gegeven definitie, berekening of bewijsgrens; Dat interviews mogen worden verzonnen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "graduation-i25",
+    "moduleId": "graduation-w50",
+    "title": "Een aanbod koppelen aan bewijs",
+    "contentPath": "curriculum/graduation-i25.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Een aanbod koppelen aan bewijs met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "graduation-i25-concept"
+    ],
+    "conceptTitle": "Een aanbod koppelen aan bewijs",
+    "prerequisiteIds": [],
+    "sourceIds": [
+      "S04",
+      "S32"
+    ],
+    "quizId": "graduation-i25-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "graduation-i25-q1",
+        "conceptId": "graduation-i25-concept",
+        "prompt": "Welke belofte past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Controle van één overdracht"
+          },
+          {
+            "id": "b",
+            "text": "Gegarandeerde structurele besparing"
+          },
+          {
+            "id": "c",
+            "text": "Een bewezen marktstandaard"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Controle van één overdracht past bij de afgebakende gegevens. Gegarandeerde structurele besparing verwart de gegeven definitie, berekening of bewijsgrens; Een bewezen marktstandaard volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i25-q2",
+        "conceptId": "graduation-i25-concept",
+        "prompt": "Wat betekent 80 EUR hier?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een wettelijk minimum"
+          },
+          {
+            "id": "b",
+            "text": "Een te toetsen prijskeuze"
+          },
+          {
+            "id": "c",
+            "text": "Bewezen betaalbereidheid"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Een te toetsen prijskeuze past bij de afgebakende gegevens. Bewezen betaalbereidheid verwart de gegeven definitie, berekening of bewijsgrens; Een wettelijk minimum volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i25-q3",
+        "conceptId": "graduation-i25-concept",
+        "prompt": "Wat is bij afwijzing bruikbaar?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een zelf verzonnen bezwaar"
+          },
+          {
+            "id": "b",
+            "text": "De persoon als koper tellen"
+          },
+          {
+            "id": "c",
+            "text": "De werkelijk genoemde reden"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "De werkelijk genoemde reden past bij de afgebakende gegevens. Een zelf verzonnen bezwaar verwart de gegeven definitie, berekening of bewijsgrens; De persoon als koper tellen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "graduation-i25-q1",
+        "conceptId": "graduation-i25-concept",
+        "prompt": "Welke belofte past?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Controle van één overdracht"
+          },
+          {
+            "id": "b",
+            "text": "Gegarandeerde structurele besparing"
+          },
+          {
+            "id": "c",
+            "text": "Een bewezen marktstandaard"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Controle van één overdracht past bij de afgebakende gegevens. Gegarandeerde structurele besparing verwart de gegeven definitie, berekening of bewijsgrens; Een bewezen marktstandaard volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i25-q2",
+        "conceptId": "graduation-i25-concept",
+        "prompt": "Wat betekent 80 EUR hier?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een wettelijk minimum"
+          },
+          {
+            "id": "b",
+            "text": "Een te toetsen prijskeuze"
+          },
+          {
+            "id": "c",
+            "text": "Bewezen betaalbereidheid"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Een te toetsen prijskeuze past bij de afgebakende gegevens. Bewezen betaalbereidheid verwart de gegeven definitie, berekening of bewijsgrens; Een wettelijk minimum volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "graduation-i26",
+    "moduleId": "graduation-w50",
+    "title": "Een passende acquisitieproef uitvoeren",
+    "contentPath": "curriculum/graduation-i26.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Een passende acquisitieproef uitvoeren met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "graduation-i26-concept"
+    ],
+    "conceptTitle": "Een passende acquisitieproef uitvoeren",
+    "prerequisiteIds": [
+      "graduation-i25"
+    ],
+    "sourceIds": [
+      "S04",
+      "S32"
+    ],
+    "quizId": "graduation-i26-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "graduation-i26-q1",
+        "conceptId": "graduation-i26-concept",
+        "prompt": "Wat is een passende proefgrens?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Onbeperkt tot de eerste verkoop"
+          },
+          {
+            "id": "b",
+            "text": "Vijf studio’s, tien uur, 150 EUR"
+          },
+          {
+            "id": "c",
+            "text": "Alle beschikbare contacten"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Vijf studio’s, tien uur, 150 EUR past bij de afgebakende gegevens. Alle beschikbare contacten verwart de gegeven definitie, berekening of bewijsgrens; Onbeperkt tot de eerste verkoop volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i26-q2",
+        "conceptId": "graduation-i26-concept",
+        "prompt": "Welke noemers moet je benoemen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen positieve antwoorden"
+          },
+          {
+            "id": "b",
+            "text": "Alleen bereik"
+          },
+          {
+            "id": "c",
+            "text": "Benaderd en de bedoelde vervolgstap"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Benaderd en de bedoelde vervolgstap past bij de afgebakende gegevens. Alleen positieve antwoorden verwart de gegeven definitie, berekening of bewijsgrens; Alleen bereik volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i26-q3",
+        "conceptId": "graduation-i26-concept",
+        "prompt": "Wat telt als uitvoering?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een werkelijk uitgevoerde handeling"
+          },
+          {
+            "id": "b",
+            "text": "Een ingevuld plan"
+          },
+          {
+            "id": "c",
+            "text": "Een verstuurklaar concept"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Een werkelijk uitgevoerde handeling past bij de afgebakende gegevens. Een ingevuld plan verwart de gegeven definitie, berekening of bewijsgrens; Een verstuurklaar concept volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "graduation-i26-q1",
+        "conceptId": "graduation-i26-concept",
+        "prompt": "Wat is een passende proefgrens?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Onbeperkt tot de eerste verkoop"
+          },
+          {
+            "id": "b",
+            "text": "Vijf studio’s, tien uur, 150 EUR"
+          },
+          {
+            "id": "c",
+            "text": "Alle beschikbare contacten"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Vijf studio’s, tien uur, 150 EUR past bij de afgebakende gegevens. Alle beschikbare contacten verwart de gegeven definitie, berekening of bewijsgrens; Onbeperkt tot de eerste verkoop volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i26-q2",
+        "conceptId": "graduation-i26-concept",
+        "prompt": "Welke noemers moet je benoemen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen positieve antwoorden"
+          },
+          {
+            "id": "b",
+            "text": "Alleen bereik"
+          },
+          {
+            "id": "c",
+            "text": "Benaderd en de bedoelde vervolgstap"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Benaderd en de bedoelde vervolgstap past bij de afgebakende gegevens. Alleen positieve antwoorden verwart de gegeven definitie, berekening of bewijsgrens; Alleen bereik volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "graduation-i27",
+    "moduleId": "graduation-w50",
+    "title": "Werkelijke observaties bijhouden",
+    "contentPath": "curriculum/graduation-i27.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Werkelijke observaties bijhouden met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "graduation-i27-concept"
+    ],
+    "conceptTitle": "Werkelijke observaties bijhouden",
+    "prerequisiteIds": [
+      "graduation-i26"
+    ],
+    "sourceIds": [
+      "S04",
+      "S32"
+    ],
+    "quizId": "graduation-i27-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "graduation-i27-q1",
+        "conceptId": "graduation-i27-concept",
+        "prompt": "Wat hoort in het observatielog?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen conclusie"
+          },
+          {
+            "id": "b",
+            "text": "Alleen score"
+          },
+          {
+            "id": "c",
+            "text": "Datum, handeling, bron en uitkomst"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Datum, handeling, bron en uitkomst past bij de afgebakende gegevens. Alleen conclusie verwart de gegeven definitie, berekening of bewijsgrens; Alleen score volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i27-q2",
+        "conceptId": "graduation-i27-concept",
+        "prompt": "Wat betekent geen antwoord?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een observatie met meerdere verklaringen"
+          },
+          {
+            "id": "b",
+            "text": "Zeker geen behoefte"
+          },
+          {
+            "id": "c",
+            "text": "Zeker een fout kanaal"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Een observatie met meerdere verklaringen past bij de afgebakende gegevens. Zeker geen behoefte verwart de gegeven definitie, berekening of bewijsgrens; Zeker een fout kanaal volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i27-q3",
+        "conceptId": "graduation-i27-concept",
+        "prompt": "Hoe label je een rollenspel?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Betaalde proef"
+          },
+          {
+            "id": "b",
+            "text": "Oefening"
+          },
+          {
+            "id": "c",
+            "text": "Echt klantgesprek"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Oefening past bij de afgebakende gegevens. Echt klantgesprek verwart de gegeven definitie, berekening of bewijsgrens; Betaalde proef volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "graduation-i27-q1",
+        "conceptId": "graduation-i27-concept",
+        "prompt": "Wat hoort in het observatielog?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen conclusie"
+          },
+          {
+            "id": "b",
+            "text": "Alleen score"
+          },
+          {
+            "id": "c",
+            "text": "Datum, handeling, bron en uitkomst"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Datum, handeling, bron en uitkomst past bij de afgebakende gegevens. Alleen conclusie verwart de gegeven definitie, berekening of bewijsgrens; Alleen score volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i27-q2",
+        "conceptId": "graduation-i27-concept",
+        "prompt": "Wat betekent geen antwoord?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een observatie met meerdere verklaringen"
+          },
+          {
+            "id": "b",
+            "text": "Zeker geen behoefte"
+          },
+          {
+            "id": "c",
+            "text": "Zeker een fout kanaal"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Een observatie met meerdere verklaringen past bij de afgebakende gegevens. Zeker geen behoefte verwart de gegeven definitie, berekening of bewijsgrens; Zeker een fout kanaal volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "graduation-i28",
+    "moduleId": "graduation-w51",
+    "title": "Eenheidskosten en cash modeleren",
+    "contentPath": "curriculum/graduation-i28.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Eenheidskosten en cash modeleren met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "graduation-i28-concept"
+    ],
+    "conceptTitle": "Eenheidskosten en cash modeleren",
+    "prerequisiteIds": [],
+    "sourceIds": [
+      "S33",
+      "S29"
+    ],
+    "quizId": "graduation-i28-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "graduation-i28-q1",
+        "conceptId": "graduation-i28-concept",
+        "prompt": "Wat is bijdrage vóór eigen tijd?",
+        "options": [
+          {
+            "id": "a",
+            "text": "140 EUR"
+          },
+          {
+            "id": "b",
+            "text": "160 EUR"
+          },
+          {
+            "id": "c",
+            "text": "20 EUR"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "140 EUR past bij de afgebakende gegevens. 160 EUR verwart de gegeven definitie, berekening of bewijsgrens; 20 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i28-q2",
+        "conceptId": "graduation-i28-concept",
+        "prompt": "Hoeveel eigen tijd vroeg de proef?",
+        "options": [
+          {
+            "id": "a",
+            "text": "6 uur"
+          },
+          {
+            "id": "b",
+            "text": "10 uur"
+          },
+          {
+            "id": "c",
+            "text": "4 uur"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "10 uur past bij de afgebakende gegevens. 4 uur verwart de gegeven definitie, berekening of bewijsgrens; 6 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i28-q3",
+        "conceptId": "graduation-i28-concept",
+        "prompt": "Wat is bijdrage per totaal eigen uur?",
+        "options": [
+          {
+            "id": "a",
+            "text": "35 EUR"
+          },
+          {
+            "id": "b",
+            "text": "80 EUR"
+          },
+          {
+            "id": "c",
+            "text": "14 EUR"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "14 EUR past bij de afgebakende gegevens. 35 EUR verwart de gegeven definitie, berekening of bewijsgrens; 80 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "graduation-i28-q1",
+        "conceptId": "graduation-i28-concept",
+        "prompt": "Wat is bijdrage vóór eigen tijd?",
+        "options": [
+          {
+            "id": "a",
+            "text": "140 EUR"
+          },
+          {
+            "id": "b",
+            "text": "160 EUR"
+          },
+          {
+            "id": "c",
+            "text": "20 EUR"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "140 EUR past bij de afgebakende gegevens. 160 EUR verwart de gegeven definitie, berekening of bewijsgrens; 20 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i28-q2",
+        "conceptId": "graduation-i28-concept",
+        "prompt": "Hoeveel eigen tijd vroeg de proef?",
+        "options": [
+          {
+            "id": "a",
+            "text": "6 uur"
+          },
+          {
+            "id": "b",
+            "text": "10 uur"
+          },
+          {
+            "id": "c",
+            "text": "4 uur"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "10 uur past bij de afgebakende gegevens. 4 uur verwart de gegeven definitie, berekening of bewijsgrens; 6 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "graduation-i29",
+    "moduleId": "graduation-w51",
+    "title": "Proces en risico documenteren",
+    "contentPath": "curriculum/graduation-i29.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Proces en risico documenteren met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "graduation-i29-concept"
+    ],
+    "conceptTitle": "Proces en risico documenteren",
+    "prerequisiteIds": [
+      "graduation-i28"
+    ],
+    "sourceIds": [
+      "S33",
+      "S29"
+    ],
+    "quizId": "graduation-i29-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "graduation-i29-q1",
+        "conceptId": "graduation-i29-concept",
+        "prompt": "Wat blijft de uurprognose?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een prestatiegarantie"
+          },
+          {
+            "id": "b",
+            "text": "Een ongetoetste aanname"
+          },
+          {
+            "id": "c",
+            "text": "Een gemeten halvering"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Een ongetoetste aanname past bij de afgebakende gegevens. Een gemeten halvering verwart de gegeven definitie, berekening of bewijsgrens; Een prestatiegarantie volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i29-q2",
+        "conceptId": "graduation-i29-concept",
+        "prompt": "Wat hoort in het procesblad?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen stappen"
+          },
+          {
+            "id": "b",
+            "text": "Alleen toolkeuze"
+          },
+          {
+            "id": "c",
+            "text": "Eigenaar, acceptatie en terugval"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Eigenaar, acceptatie en terugval past bij de afgebakende gegevens. Alleen stappen verwart de gegeven definitie, berekening of bewijsgrens; Alleen toolkeuze volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i29-q3",
+        "conceptId": "graduation-i29-concept",
+        "prompt": "Wat vergelijk je bij verbetering?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Totale tijd én kwaliteit"
+          },
+          {
+            "id": "b",
+            "text": "Alleen snelheid"
+          },
+          {
+            "id": "c",
+            "text": "Alleen aantal dossiers"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Totale tijd én kwaliteit past bij de afgebakende gegevens. Alleen snelheid verwart de gegeven definitie, berekening of bewijsgrens; Alleen aantal dossiers volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "graduation-i29-q1",
+        "conceptId": "graduation-i29-concept",
+        "prompt": "Wat blijft de uurprognose?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een prestatiegarantie"
+          },
+          {
+            "id": "b",
+            "text": "Een ongetoetste aanname"
+          },
+          {
+            "id": "c",
+            "text": "Een gemeten halvering"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Een ongetoetste aanname past bij de afgebakende gegevens. Een gemeten halvering verwart de gegeven definitie, berekening of bewijsgrens; Een prestatiegarantie volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i29-q2",
+        "conceptId": "graduation-i29-concept",
+        "prompt": "Wat hoort in het procesblad?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen stappen"
+          },
+          {
+            "id": "b",
+            "text": "Alleen toolkeuze"
+          },
+          {
+            "id": "c",
+            "text": "Eigenaar, acceptatie en terugval"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Eigenaar, acceptatie en terugval past bij de afgebakende gegevens. Alleen stappen verwart de gegeven definitie, berekening of bewijsgrens; Alleen toolkeuze volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "graduation-i30",
+    "moduleId": "graduation-w51",
+    "title": "Alternatieven vergelijken",
+    "contentPath": "curriculum/graduation-i30.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Alternatieven vergelijken met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "graduation-i30-concept"
+    ],
+    "conceptTitle": "Alternatieven vergelijken",
+    "prerequisiteIds": [
+      "graduation-i29"
+    ],
+    "sourceIds": [
+      "S33",
+      "S29"
+    ],
+    "quizId": "graduation-i30-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "graduation-i30-q1",
+        "conceptId": "graduation-i30-concept",
+        "prompt": "Welke kas blijft na abonnement?",
+        "options": [
+          {
+            "id": "a",
+            "text": "250 EUR"
+          },
+          {
+            "id": "b",
+            "text": "500 EUR"
+          },
+          {
+            "id": "c",
+            "text": "200 EUR"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "200 EUR past bij de afgebakende gegevens. 250 EUR verwart de gegeven definitie, berekening of bewijsgrens; 500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i30-q2",
+        "conceptId": "graduation-i30-concept",
+        "prompt": "Hoeveel onder de eigen grens?",
+        "options": [
+          {
+            "id": "a",
+            "text": "50 EUR"
+          },
+          {
+            "id": "b",
+            "text": "200 EUR"
+          },
+          {
+            "id": "c",
+            "text": "300 EUR"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "50 EUR past bij de afgebakende gegevens. 200 EUR verwart de gegeven definitie, berekening of bewijsgrens; 300 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i30-q3",
+        "conceptId": "graduation-i30-concept",
+        "prompt": "Welke uitkomst kan passend zijn?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Altijd de software kopen"
+          },
+          {
+            "id": "b",
+            "text": "Onderbouwd stoppen"
+          },
+          {
+            "id": "c",
+            "text": "Alleen opschalen"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Onderbouwd stoppen past bij de afgebakende gegevens. Alleen opschalen verwart de gegeven definitie, berekening of bewijsgrens; Altijd de software kopen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "graduation-i30-q1",
+        "conceptId": "graduation-i30-concept",
+        "prompt": "Welke kas blijft na abonnement?",
+        "options": [
+          {
+            "id": "a",
+            "text": "250 EUR"
+          },
+          {
+            "id": "b",
+            "text": "500 EUR"
+          },
+          {
+            "id": "c",
+            "text": "200 EUR"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "200 EUR past bij de afgebakende gegevens. 250 EUR verwart de gegeven definitie, berekening of bewijsgrens; 500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i30-q2",
+        "conceptId": "graduation-i30-concept",
+        "prompt": "Hoeveel onder de eigen grens?",
+        "options": [
+          {
+            "id": "a",
+            "text": "50 EUR"
+          },
+          {
+            "id": "b",
+            "text": "200 EUR"
+          },
+          {
+            "id": "c",
+            "text": "300 EUR"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "50 EUR past bij de afgebakende gegevens. 200 EUR verwart de gegeven definitie, berekening of bewijsgrens; 300 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "graduation-i31",
+    "moduleId": "graduation-w52",
+    "title": "Claims met bewijs verbinden",
+    "contentPath": "curriculum/graduation-i31.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Claims met bewijs verbinden met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "graduation-i31-concept"
+    ],
+    "conceptTitle": "Claims met bewijs verbinden",
+    "prerequisiteIds": [],
+    "sourceIds": [
+      "S32",
+      "S24"
+    ],
+    "quizId": "graduation-i31-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "graduation-i31-q1",
+        "conceptId": "graduation-i31-concept",
+        "prompt": "Welke claim dragen twee betalingen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Twee deelnemers betaalden"
+          },
+          {
+            "id": "b",
+            "text": "Het aanbod is schaalbaar"
+          },
+          {
+            "id": "c",
+            "text": "De markt is bewezen"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Twee deelnemers betaalden past bij de afgebakende gegevens. Het aanbod is schaalbaar verwart de gegeven definitie, berekening of bewijsgrens; De markt is bewezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i31-q2",
+        "conceptId": "graduation-i31-concept",
+        "prompt": "Wat hoort naast een claim?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen een grafiek"
+          },
+          {
+            "id": "b",
+            "text": "Bron, datum en beperking"
+          },
+          {
+            "id": "c",
+            "text": "Alleen zelfscore"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Bron, datum en beperking past bij de afgebakende gegevens. Alleen zelfscore verwart de gegeven definitie, berekening of bewijsgrens; Alleen een grafiek volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i31-q3",
+        "conceptId": "graduation-i31-concept",
+        "prompt": "Wat blijft praktijkreview?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Onafhankelijke accreditatie"
+          },
+          {
+            "id": "b",
+            "text": "Automatisch bewezen uitvoering"
+          },
+          {
+            "id": "c",
+            "text": "Zelfbeoordeling"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Zelfbeoordeling past bij de afgebakende gegevens. Onafhankelijke accreditatie verwart de gegeven definitie, berekening of bewijsgrens; Automatisch bewezen uitvoering volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "graduation-i31-q1",
+        "conceptId": "graduation-i31-concept",
+        "prompt": "Welke claim dragen twee betalingen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Twee deelnemers betaalden"
+          },
+          {
+            "id": "b",
+            "text": "Het aanbod is schaalbaar"
+          },
+          {
+            "id": "c",
+            "text": "De markt is bewezen"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Twee deelnemers betaalden past bij de afgebakende gegevens. Het aanbod is schaalbaar verwart de gegeven definitie, berekening of bewijsgrens; De markt is bewezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i31-q2",
+        "conceptId": "graduation-i31-concept",
+        "prompt": "Wat hoort naast een claim?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alleen een grafiek"
+          },
+          {
+            "id": "b",
+            "text": "Bron, datum en beperking"
+          },
+          {
+            "id": "c",
+            "text": "Alleen zelfscore"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Bron, datum en beperking past bij de afgebakende gegevens. Alleen zelfscore verwart de gegeven definitie, berekening of bewijsgrens; Alleen een grafiek volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "graduation-i32",
+    "moduleId": "graduation-w52",
+    "title": "Tegenargumenten eerlijk behandelen",
+    "contentPath": "curriculum/graduation-i32.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Tegenargumenten eerlijk behandelen met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "graduation-i32-concept"
+    ],
+    "conceptTitle": "Tegenargumenten eerlijk behandelen",
+    "prerequisiteIds": [
+      "graduation-i31"
+    ],
+    "sourceIds": [
+      "S32",
+      "S24"
+    ],
+    "quizId": "graduation-i32-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "graduation-i32-q1",
+        "conceptId": "graduation-i32-concept",
+        "prompt": "Hoe behandel je de niet-gehaalde regel?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Weglaten uit export"
+          },
+          {
+            "id": "b",
+            "text": "Zichtbaar houden"
+          },
+          {
+            "id": "c",
+            "text": "Achteraf verlagen"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Zichtbaar houden past bij de afgebakende gegevens. Achteraf verlagen verwart de gegeven definitie, berekening of bewijsgrens; Weglaten uit export volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i32-q2",
+        "conceptId": "graduation-i32-concept",
+        "prompt": "Wat is een relevant tegenargument?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De titel is niet mooi"
+          },
+          {
+            "id": "b",
+            "text": "Er is al een dossier"
+          },
+          {
+            "id": "c",
+            "text": "Herhaalbaarheid ontbreekt"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Herhaalbaarheid ontbreekt past bij de afgebakende gegevens. De titel is niet mooi verwart de gegeven definitie, berekening of bewijsgrens; Er is al een dossier volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i32-q3",
+        "conceptId": "graduation-i32-concept",
+        "prompt": "Wat vraagt een nieuwe proef?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nieuwe regel en versie"
+          },
+          {
+            "id": "b",
+            "text": "Overschrijven van baseline"
+          },
+          {
+            "id": "c",
+            "text": "Verwijderen van tegenbewijs"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Nieuwe regel en versie past bij de afgebakende gegevens. Overschrijven van baseline verwart de gegeven definitie, berekening of bewijsgrens; Verwijderen van tegenbewijs volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "graduation-i32-q1",
+        "conceptId": "graduation-i32-concept",
+        "prompt": "Hoe behandel je de niet-gehaalde regel?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Weglaten uit export"
+          },
+          {
+            "id": "b",
+            "text": "Zichtbaar houden"
+          },
+          {
+            "id": "c",
+            "text": "Achteraf verlagen"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Zichtbaar houden past bij de afgebakende gegevens. Achteraf verlagen verwart de gegeven definitie, berekening of bewijsgrens; Weglaten uit export volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i32-q2",
+        "conceptId": "graduation-i32-concept",
+        "prompt": "Wat is een relevant tegenargument?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De titel is niet mooi"
+          },
+          {
+            "id": "b",
+            "text": "Er is al een dossier"
+          },
+          {
+            "id": "c",
+            "text": "Herhaalbaarheid ontbreekt"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "Herhaalbaarheid ontbreekt past bij de afgebakende gegevens. De titel is niet mooi verwart de gegeven definitie, berekening of bewijsgrens; Er is al een dossier volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "graduation-i33",
+    "moduleId": "graduation-w52",
+    "title": "Een vervolgbesluit presenteren",
+    "contentPath": "curriculum/graduation-i33.md",
+    "durationMinutes": 18,
+    "objectives": [
+      "Een vervolgbesluit presenteren met expliciete onderbouwing",
+      "Een alternatief toetsen aan bewijs en middelen"
+    ],
+    "concepts": [
+      "graduation-i33-concept"
+    ],
+    "conceptTitle": "Een vervolgbesluit presenteren",
+    "prerequisiteIds": [
+      "graduation-i32"
+    ],
+    "sourceIds": [
+      "S32",
+      "S24"
+    ],
+    "quizId": "graduation-i33-quiz",
+    "scenarioId": null,
+    "questions": [
+      {
+        "id": "graduation-i33-q1",
+        "conceptId": "graduation-i33-concept",
+        "prompt": "Welke rubricdrempel geldt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "12/24 ongeacht nul"
+          },
+          {
+            "id": "b",
+            "text": "Alleen omzet telt"
+          },
+          {
+            "id": "c",
+            "text": "18/24 zonder nulcriterium"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "18/24 zonder nulcriterium past bij de afgebakende gegevens. 12/24 ongeacht nul verwart de gegeven definitie, berekening of bewijsgrens; Alleen omzet telt volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i33-q2",
+        "conceptId": "graduation-i33-concept",
+        "prompt": "Welke keuze kan slagen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een goed onderbouwde stop"
+          },
+          {
+            "id": "b",
+            "text": "Alleen omzetgroei"
+          },
+          {
+            "id": "c",
+            "text": "Alleen een lancering"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Een goed onderbouwde stop past bij de afgebakende gegevens. Alleen omzetgroei verwart de gegeven definitie, berekening of bewijsgrens; Alleen een lancering volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i33-q3",
+        "conceptId": "graduation-i33-concept",
+        "prompt": "Wat doe je vóór delen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Zelfscore als certificaat tonen"
+          },
+          {
+            "id": "b",
+            "text": "Preview en privacy controleren"
+          },
+          {
+            "id": "c",
+            "text": "Alle browsernotities meesturen"
+          }
+        ],
+        "correctOptionId": "b",
+        "rationale": "Preview en privacy controleren past bij de afgebakende gegevens. Alle browsernotities meesturen verwart de gegeven definitie, berekening of bewijsgrens; Zelfscore als certificaat tonen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ],
+    "reviewQuestions": [
+      {
+        "id": "graduation-i33-q1",
+        "conceptId": "graduation-i33-concept",
+        "prompt": "Welke rubricdrempel geldt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "12/24 ongeacht nul"
+          },
+          {
+            "id": "b",
+            "text": "Alleen omzet telt"
+          },
+          {
+            "id": "c",
+            "text": "18/24 zonder nulcriterium"
+          }
+        ],
+        "correctOptionId": "c",
+        "rationale": "18/24 zonder nulcriterium past bij de afgebakende gegevens. 12/24 ongeacht nul verwart de gegeven definitie, berekening of bewijsgrens; Alleen omzet telt volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      },
+      {
+        "id": "graduation-i33-q2",
+        "conceptId": "graduation-i33-concept",
+        "prompt": "Welke keuze kan slagen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Een goed onderbouwde stop"
+          },
+          {
+            "id": "b",
+            "text": "Alleen omzetgroei"
+          },
+          {
+            "id": "c",
+            "text": "Alleen een lancering"
+          }
+        ],
+        "correctOptionId": "a",
+        "rationale": "Een goed onderbouwde stop past bij de afgebakende gegevens. Alleen omzetgroei verwart de gegeven definitie, berekening of bewijsgrens; Alleen een lancering volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "difficulty": 3
+      }
+    ]
+  }
+]

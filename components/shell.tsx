@@ -10,8 +10,10 @@ import { totalXP } from "@/lib/progress/model";
 const links = [
   { href: "/", label: "Vandaag", icon: "today" },
   { href: "/academies/", label: "Academies", icon: "book" },
+  { href: "/search/", label: "Zoeken", icon: "book" },
   { href: "/progress/", label: "Voortgang", icon: "chart" },
   { href: "/practice/", label: "Oefenen", icon: "chat" },
+  { href: "/mastery/", label: "Mastery & naslag", icon: "castle" },
   { href: "/mentor/", label: "Reflectie", icon: "compass" },
   { href: "/review/", label: "Herhalen", icon: "clock" },
   { href: "/labs/marketing/", label: "Marketing Lab", icon: "chart" },

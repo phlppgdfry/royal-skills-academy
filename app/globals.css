@@ -2043,3 +2043,8 @@ input[type="file"] {
     grid-template-columns: 1fr;
   }
 }
+
+.portfolio-preview { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 65vh; overflow: auto; padding: 1.25rem; background: #f5f4ed; border: 1px solid #d5dad6; font-size: .9rem; }
+.portfolio-choice { display: flex; align-items: flex-start; gap: .75rem; }
+.portfolio-choice input { width: auto; margin-top: .3rem; }
+.module-panel, .module-panel p, .module-panel li { overflow-wrap: anywhere; }

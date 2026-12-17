@@ -92,3 +92,9 @@ Capital-werkbladen zijn wijzigbaar met eerdere reflection-events in de backup; d
 ## MP10 — gerealiseerde lokale scope
 
 Scenario’s, begeleide reflectie en weekbrief werken lokaal. Nieuwe optionele practice-payload en gereserveerde guidance-notities behouden bestaande data; geen extra mentor-/weekbrief-XP. Alleen expliciete venturekoppelingen worden gebundeld. Hosting blijft statische export, geen provider/dataverzending of nieuwe servicekosten. Zie [opslagcontract](MP10-STORAGE.md), [verificatie](MP10-VERIFICATION.md) en [optionele AI-grens](MP10-AI-BOUNDARY.md).
+
+## MP11 — 17 december 2026
+
+De zeven academies blijven apart; integratie en capstone zijn twee aanvullende leerpaden in dezelfde registry. Geen achtste/negende academy-examen of gewijzigde slaagdrempel. Arena gebruikt drie vaste fictieve ronden en geeft geen XP. Capstone bewaart expliciete fasesnapshots binnen v1 reflection-events, met een onderbouwde stop als volwaardige uitkomst. Nieuwe veldlimieten passen binnen het bestaande backupcontract.
+
+Portfolio is Markdown met verplichte preview en standaard zonder private tekst. Opt-in neemt eigen dossierinhoud bewust op; dat is geen automatische anonimisatie of herstelbackup. Zoekfunctie gebruikt alleen gepubliceerde repo-inhoud, zonder externe service of zoekindex van privénotities. Geen nieuwe dependencies, hosting of AI-runtime. Definitieve licentiekeuze en externe publicatie blijven open; de lokale implementatie is afgerond.

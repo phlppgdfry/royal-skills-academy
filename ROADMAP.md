@@ -1,5 +1,7 @@
 # Roadmap: bouwen en leren
 
+**Actueel: MP01–MP11 lokaal gereed.** Zie [PROGRESS.md](PROGRESS.md), [de apphandleiding](README.md) en [MP11-verificatie](docs/MP11-VERIFICATION.md). Oorspronkelijke plannen hieronder zijn geen persoonlijke leerresultaten.
+
 **Aanbeveling, geen leveringsbelofte.** Bouwvolgorde en leerjaar zijn twee verschillende tijdlijnen. Eén MP kan meerdere werksessies duren; rond eerst kwaliteit af. De 52 weken geven studiethema's aan en mogen langzamer of sneller worden gevolgd.
 
 ## Bouwfasen

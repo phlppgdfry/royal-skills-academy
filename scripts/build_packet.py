@@ -4,6 +4,7 @@
 import html
 import json
 import re
+import shutil
 import zipfile
 from pathlib import Path
 from urllib.parse import unquote
@@ -42,6 +43,9 @@ order.extend(["docs/MP08-CONTENT-REVIEW.md", "docs/MP08-STORAGE.md", "docs/MP08-
 order.extend(f"curriculum/capital-c{i:02}.md" for i in range(1,25))
 order.extend(["docs/MP09-CONTENT-REVIEW.md", "docs/MP09-STORAGE.md", "docs/MP09-VERIFICATION.md", "docs/handoffs/MP09.md", "examples/capital-allocation.md"])
 order.extend(["simulations/README.md", "docs/MP10-STORAGE.md", "docs/MP10-AI-BOUNDARY.md", "docs/MP10-VERIFICATION.md", "docs/handoffs/MP10.md"])
+order.extend(str(p.relative_to(ROOT)) for p in sorted((ROOT / "curriculum").glob("integration-i*.md")))
+order.extend(str(p.relative_to(ROOT)) for p in sorted((ROOT / "curriculum").glob("graduation-i*.md")))
+order.extend(["docs/MP11-CONTENT-REVIEW.md", "docs/MP11-STORAGE.md", "docs/MP11-VERIFICATION.md", "docs/KNOWN-ISSUES.md", "docs/handoffs/MP11.md"])
 order.append("master-prompts/README.md")
 order.extend(str(p.relative_to(ROOT)) for p in prompts)
 order.extend(["AGENTS.md", "PROGRESS.md", "CHANGELOG.md"])
@@ -181,8 +185,8 @@ blockquote{border-left:3px solid var(--gold);margin:18px 0;padding:10px 18px;bac
 @media print{header{background:white;color:black;padding:10px}header p{color:black}aside,.skip{display:none}.layout{display:block}main{padding:0}article{break-before:page;border:0}table{font-size:10px}a{color:inherit}pre{white-space:pre-wrap}}
 </style></head><body><a class="skip" href="#content">Naar inhoud</a>
 <header><div class="tag">Persoonlijk ondernemerschap · Nederlands</div>
-<h1>Royal Skills Academy</h1><p>Onderzoek, curriculum, architectuur en elf uitvoerbare masterprompts. Dit is het leesdossier. MP01–MP10 zijn gebouwd, met Queen Sales, King Marketing, Emperor Product, Financial, Leverage, Leadership en Capital Academy, zes labs, examens en venturelogboek; de README legt uit hoe je die lokaal start.</p>
-<span class="badge">MP10 beschikbaar · december 2026</span></header>
+<h1>Royal Skills Academy</h1><p>Onderzoek, curriculum, architectuur en elf uitvoerbare masterprompts. Dit is het leesdossier. MP01–MP11 zijn gebouwd, met Queen Sales, King Marketing, Emperor Product, Financial, Leverage, Leadership en Capital Academy, zes labs, examens en venturelogboek; de README legt uit hoe je die lokaal start.</p>
+<span class="badge">MP11 beschikbaar · december 2026</span></header>
 <div class="layout"><aside><details open><summary>Inhoud van het dossier</summary><nav aria-label="Dossieronderdelen">NAVIGATION</nav></details></aside>
 <main id="content">ARTICLES</main></div></body></html>'''
 page = page.replace("NAVIGATION", "\n".join(nav)).replace("ARTICLES", "\n".join(articles))
@@ -194,7 +198,7 @@ archive = ROOT.parent / (f"royal-skills-academy-mp{phase:02}.zip" if package els
 exclude = {".git", ".firecrawl", "private", "node_modules", ".next", "out", "__pycache__", ".playwright-mcp"}
 with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as z:
     for path in sorted(ROOT.rglob("*")):
-        if not path.is_file() or exclude.intersection(path.relative_to(ROOT).parts):
+        if not path.is_file() or exclude.intersection(path.relative_to(ROOT).parts) or path.relative_to(ROOT).parts[:2] == ("public", "downloads"):
             continue
         if path.name.startswith(".env") or path.suffix in {".zip", ".pyc", ".tsbuildinfo", ".log"}:
             continue
@@ -202,3 +206,15 @@ with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as z:
 print(f"Dossier: {ROOT / 'DOSSIER.html'} ({len(order)} onderdelen)")
 print(f"Bundel: {ROOT / 'MASTERPROMPTS-01-11.md'}")
 print(f"Download: {archive} ({archive.stat().st_size:,} bytes)")
+
+# Local release downloads are derived artifacts, excluded from the source ZIP.
+downloads = ROOT / "public" / "downloads"
+downloads.mkdir(parents=True, exist_ok=True)
+shutil.copy2(archive, downloads / archive.name)
+shutil.copy2(ROOT / "DOSSIER.html", downloads / "DOSSIER.html")
+report = ROOT / "docs" / f"MP{phase:02}-VERIFICATION.md"
+if report.exists():
+    report_text = report.read_text()
+    report_text = re.sub(r"\[([^\]]+)\]\(([^)]+\.md)\)", lambda m: f"[{m[1]}](DOSSIER.html#{sections.get('docs/' + m[2], 'content')})", report_text)
+    (downloads / f"verification-mp{phase:02}.md").write_text(report_text)
+print(f"Lokale webdownloads: {downloads}")

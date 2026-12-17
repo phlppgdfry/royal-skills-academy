@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { academies, LESSON_ID } from "@/lib/content/catalog";
+import { allLearningPaths, LESSON_ID } from "@/lib/content/catalog";
 import { Icon } from "@/components/icon";
 import {
   registry,
@@ -10,7 +10,7 @@ import {
 
 export const dynamicParams = false;
 export function generateStaticParams() {
-  return academies.map((academy) => ({ academyId: academy.id }));
+  return allLearningPaths.map((academy) => ({ academyId: academy.id }));
 }
 
 export default async function AcademyPage({
@@ -19,7 +19,7 @@ export default async function AcademyPage({
   params: Promise<{ academyId: string }>;
 }) {
   const { academyId } = await params;
-  const academy = academies.find((item) => item.id === academyId);
+  const academy = allLearningPaths.find((item) => item.id === academyId);
   if (!academy) notFound();
   const count = availableLessonCount(academy.id);
   const available = count > 0;

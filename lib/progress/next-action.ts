@@ -107,9 +107,9 @@ export function nextAction(progress: Progress, today = localDate()) {
     };
   return {
     lessonId: undefined,
-    title: "Middelen en alternatieven vergelijken",
-    label: "Werk aan je allocatiememo",
-    href: "/labs/capital/",
+    title: "Bewijs verbinden en je vervolg verdedigen",
+    label: "Werk aan je capstone",
+    href: "/capstone/",
     reason:
       "Gebruik je hypotheses en leg werkelijke observaties apart vast van oefeningen.",
   };

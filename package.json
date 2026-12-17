@@ -1,11 +1,11 @@
 {
   "name": "royal-skills-academy",
-  "version": "0.10.0",
+  "version": "0.11.0",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "next dev --hostname 127.0.0.1 --port 3017",
-    "build": "npm run validate:content && next build --webpack",
+    "build": "npm run validate:content && python3 scripts/build_packet.py && next build --webpack",
     "start": "node scripts/serve.mjs",
     "preview": "npm start",
     "typecheck": "tsc --noEmit",

@@ -1,0 +1,15 @@
+# MP11 storage contract
+
+The existing `royal-skills.progress.v1` key, `schemaVersion: 1` and export format version 1 remain unchanged. Existing events, notes, venture IDs, evidence and content IDs keep their meaning. MP11 only adds content IDs and a reserved `mastery:<record UUID>` namespace for structured `reflection-saved` events and matching notes. Case reflections use stable known `case-<case ID>` entities, with no XP.
+
+`lib/mastery/records.ts` validates two strict version-1 record types. Arena records contain three round-specific choice IDs and a nonempty reflection; consequences are recalculated by `arenaResult`, never trusted from an import. Capstone records contain a venture, phase 1–4, draft/ready status, practice/real/mixed label, three texts, sources, assumptions and decision. Phase four optionally contains exactly six distinct rubric IDs with integer scores 0–4; ready phase four requires all six evidence texts and a nonpending decision. Whole serialized records are limited to 4000 characters, within the existing note/event limits.
+
+Every explicit save creates a new UUID. Prior phase versions remain in notes and events. The latest saved version for each phase of the selected venture determines the current capstone view. Ready means the user completed the required fields, not independent validation. The final self-review threshold requires four ready phases, at least 18/24 and no zero criterion. No revenue threshold; a documented stop is allowed. Editing earlier phases requires the user to review coherence with the defense again.
+
+Imports reject malformed records, wrong entity IDs, unknown venture references, mismatches between note and last event, forged arena paths and invalid rubric IDs. Old generic notes outside the reserved namespace remain accepted. The JSON backup remains the only complete restore format. The existing one-MB backup limit and two-tab/session safeguards still apply.
+
+`lib/mastery/portfolio.ts` produces a read-only Markdown view. Default exports contain activity/evidence counts and public lesson sources, but omit venture names and all private texts. Explicit opt-in adds latest capstone phases, sources/assumptions, self-reported evidence and Leadership/Capital memo summaries. User text is quoted and escaped. The UI requires a preview before download; changing privacy choice or progress invalidates that preview. The downloaded text is the preview snapshot. No automatic upload or independent text scoring exists.
+
+## Compatibility evidence
+
+116 cumulative tests passed, including roundtrip, deduplication, malicious/malformed structured inputs, default privacy, quoted HTML, score thresholds, quota failure and cross-tab conflicts. A synthetic MP10 backup with 96 events and 23 notes was imported through the real UI. All original events and note text remained equal after four capstone saves and two arena saves. A new complete backup restored 102 events and 29 notes in another isolated browser context. User data was never committed.
