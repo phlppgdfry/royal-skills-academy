@@ -42,21 +42,21 @@ Wat is bijdrage per order vóór acquisitie? Leg het antwoord uit zonder alleen 
 - B: 25 EUR
 - C: 50 EUR
 
-Antwoord A: 15 EUR past bij de afgebakende gegevens. 25 EUR verwart de gegeven definitie, berekening of bewijsgrens; 50 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: 50 min 25 inkoop, 6 verzending en 4 betaling/retourvoorziening is 15 EUR. De 25 trekt alleen inkoop af; 50 is de omzet zonder enige variabele kost.
 
 2. Hoeveel blijft na acquisitie per order?
 - A: 40 EUR
 - B: 5 EUR
 - C: 15 EUR
 
-Antwoord B: 5 EUR past bij de afgebakende gegevens. 15 EUR verwart de gegeven definitie, berekening of bewijsgrens; 40 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: 1000 EUR acquisitie verdeeld over honderd orders is 10 EUR per order. Van de bijdrage van 15 blijft dus 5 over. Vijftien laat acquisitie weg; veertig volgt niet uit het kostenpakket.
 
 3. Wat bewijst een hogere conversie alleen?
 - A: Hogere winst
 - B: Voldoende kasruimte
 - C: Een groter aandeel aankopen bij die noemer
 
-Antwoord C: Een groter aandeel aankopen bij die noemer past bij de afgebakende gegevens. Hogere winst verwart de gegeven definitie, berekening of bewijsgrens; Voldoende kasruimte volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Conversie beschrijft het aandeel dat een gedefinieerde stap zet. Winst vraagt ook kosten; kasruimte vraagt betaalmomenten. Geen van beide volgt uit een hoger aankooppercentage alleen.
 
 ## Oefening
 

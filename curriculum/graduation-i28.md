@@ -42,21 +42,21 @@ Wat is bijdrage vóór eigen tijd? Leg het antwoord uit zonder alleen het juiste
 - B: 160 EUR
 - C: 20 EUR
 
-Antwoord A: 140 EUR past bij de afgebakende gegevens. 160 EUR verwart de gegeven definitie, berekening of bewijsgrens; 20 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Twee maal 80 EUR min twee maal 10 EUR is 140 EUR bijdrage vóór eigen tijd. 160 is omzet; twintig zijn de externe kosten. Arbeid en overige kosten zijn nog niet afgetrokken.
 
 2. Hoeveel eigen tijd vroeg de proef?
 - A: 6 uur
 - B: 10 uur
 - C: 4 uur
 
-Antwoord B: 10 uur past bij de afgebakende gegevens. 4 uur verwart de gegeven definitie, berekening of bewijsgrens; 6 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Vier leveruren plus zes uur werving en voorbereiding is tien uur. Alleen vier of alleen zes telt slechts een deel van het proefwerk en maakt de vergelijking onvolledig.
 
 3. Wat is bijdrage per totaal eigen uur?
 - A: 35 EUR
 - B: 80 EUR
 - C: 14 EUR
 
-Antwoord C: 14 EUR past bij de afgebakende gegevens. 35 EUR verwart de gegeven definitie, berekening of bewijsgrens; 80 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: 140 EUR bijdrage gedeeld door tien eigen uren is 14 per uur in deze proef. 35 deelt alleen door levering; tachtig is de prijs per controle, geen uurwaarde.
 
 ## Oefening
 

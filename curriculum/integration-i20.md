@@ -42,21 +42,21 @@ Welke optie schendt de buffer? Leg het antwoord uit zonder alleen het juiste woo
 - B: B
 - C: A
 
-Antwoord B: B past bij de afgebakende gegevens. A verwart de gegeven definitie, berekening of bewijsgrens; Reserve volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: B laat 6000 min 4000 = 2000 EUR over, onder de grens van 2500. A laat 4000 over en reserve behoudt 6000; die twee schenden deze t=0-grens niet.
 
 2. Hoeveel ligt B onder de kasgrens?
 - A: 2000 EUR
 - B: 2500 EUR
 - C: 500 EUR
 
-Antwoord C: 500 EUR past bij de afgebakende gegevens. 2000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 2500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: 2500 gewenste minimumkas min 2000 resterende kas is 500 EUR tekort. Tweeduizend is de kas zelf; 2500 is de volledige grens, niet het verschil.
 
 3. Wat betekenen resterende uren?
 - A: Beschikbare capaciteit
 - B: Gerealiseerde omzet
 - C: Automatische NPV
 
-Antwoord A: Beschikbare capaciteit past bij de afgebakende gegevens. Gerealiseerde omzet verwart de gegeven definitie, berekening of bewijsgrens; Automatische NPV volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Resterende uren zijn beschikbare capaciteit. Zonder concreet betaald vervolgwerk zijn ze geen omzet; zonder extra kasstromen voegen ze geen automatische NPV toe.
 
 ## Oefening
 

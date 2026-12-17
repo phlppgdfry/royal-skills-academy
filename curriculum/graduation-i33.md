@@ -42,21 +42,21 @@ Welke rubricdrempel geldt? Leg het antwoord uit zonder alleen het juiste woord o
 - B: Alleen omzet telt
 - C: 18/24 zonder nulcriterium
 
-Antwoord C: 18/24 zonder nulcriterium past bij de afgebakende gegevens. 12/24 ongeacht nul verwart de gegeven definitie, berekening of bewijsgrens; Alleen omzet telt volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: De eigen rubric vraagt minstens 18 van 24 én geen nulcriterium. Twaalf is een andere grens; omzet vervangt geen van de zes inhoudelijke criteria.
 
 2. Welke keuze kan slagen?
 - A: Een goed onderbouwde stop
 - B: Alleen omzetgroei
 - C: Alleen een lancering
 
-Antwoord A: Een goed onderbouwde stop past bij de afgebakende gegevens. Alleen omzetgroei verwart de gegeven definitie, berekening of bewijsgrens; Alleen een lancering volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Een goed onderbouwde stop kan de rubric halen. Groei of lancering alleen zegt niet of bewijs, samenhang, uitvoering, onzekerheid, financiële logica en reflectie op orde zijn.
 
 3. Wat doe je vóór delen?
 - A: Zelfscore als certificaat tonen
 - B: Preview en privacy controleren
 - C: Alle browsernotities meesturen
 
-Antwoord B: Preview en privacy controleren past bij de afgebakende gegevens. Alle browsernotities meesturen verwart de gegeven definitie, berekening of bewijsgrens; Zelfscore als certificaat tonen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Controleer de exacte preview en de privacykeuze vóór delen. Alle browsernotities bevatten mogelijk privégegevens; een zelfscore is geen onafhankelijk certificaat.
 
 ## Oefening
 

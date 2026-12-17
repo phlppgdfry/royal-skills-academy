@@ -42,21 +42,21 @@ Wat is bijdrage vóór eigen arbeid? Leg het antwoord uit zonder alleen het juis
 - B: 60 EUR
 - C: 240 EUR
 
-Antwoord C: 240 EUR past bij de afgebakende gegevens. 300 EUR verwart de gegeven definitie, berekening of bewijsgrens; 60 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: 300 EUR omzet min 60 externe variabele kosten geeft 240 vóór eigen arbeid en vaste kosten. Driehonderd is omzet; zestig is de afgetrokken kost, niet de resterende bijdrage.
 
 2. Welke grens past bij kwaliteit?
 - A: Stoppen bij onbeheerste fouten
 - B: Alle werk altijd accepteren
 - C: Herwerk buiten kosten houden
 
-Antwoord A: Stoppen bij onbeheerste fouten past bij de afgebakende gegevens. Alle werk altijd accepteren verwart de gegeven definitie, berekening of bewijsgrens; Herwerk buiten kosten houden volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Onbeheerste fouten vragen een stop of beperking van nieuwe toezeggingen. Altijd accepteren kan levering onhaalbaar maken; herwerk buiten de kosten houden verbergt een werkelijke last.
 
 3. Wat beoordeel je na de week?
 - A: Alleen omzetaanvragen
 - B: Levering, herwerk en totale tijd
 - C: Alleen aangenomen orders
 
-Antwoord B: Levering, herwerk en totale tijd past bij de afgebakende gegevens. Alleen aangenomen orders verwart de gegeven definitie, berekening of bewijsgrens; Alleen omzetaanvragen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Beoordeel wat is geleverd, hoeveel herstel nodig was en hoeveel totale tijd dat vroeg. Aangenomen orders en omzetaanvragen laten niet zien of de uitvoering de belofte aankon.
 
 ## Oefening
 

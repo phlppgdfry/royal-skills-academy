@@ -42,21 +42,21 @@ Welke conversie heeft variant A? Leg het antwoord uit zonder alleen het juiste w
 - B: 2,5%
 - C: 4%
 
-Antwoord C: 4% past bij de afgebakende gegevens. 3% verwart de gegeven definitie, berekening of bewijsgrens; 2,5% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Twintig aankopen op vijfhonderd bezoeken is 4%. Drie procent hoort bij zestig op tweeduizend; 2,5% hoort bij vijftig behouden aankopen op tweeduizend.
 
 2. Waarom is causaliteit onzeker?
 - A: Andere dagen en onbekende bezoekersmix
 - B: Omdat percentages nooit bruikbaar zijn
 - C: Omdat B vijftien aankopen heeft
 
-Antwoord A: Andere dagen en onbekende bezoekersmix past bij de afgebakende gegevens. Omdat percentages nooit bruikbaar zijn verwart de gegeven definitie, berekening of bewijsgrens; Omdat B vijftien aankopen heeft volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: De varianten liepen op andere dagen en de bezoekersmix is onbekend. Dat biedt alternatieve verklaringen. Percentages blijven bruikbaar als beschrijving; het aantal vijftien maakt causaliteit op zichzelf niet onzeker.
 
 3. Wat leg je vóór de proef vast?
 - A: Alleen gewenste omzet
 - B: Uitkomst, toewijzing en grens
 - C: Achteraf het gunstigste cijfer
 
-Antwoord B: Uitkomst, toewijzing en grens past bij de afgebakende gegevens. Achteraf het gunstigste cijfer verwart de gegeven definitie, berekening of bewijsgrens; Alleen gewenste omzet volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Bepaal uitkomst, toewijzing en grenzen vóór je resultaten ziet. Achteraf het gunstigste cijfer kiezen verandert de toets; een omzetwens alleen bevat geen meetdefinitie of stopregel.
 
 ## Oefening
 

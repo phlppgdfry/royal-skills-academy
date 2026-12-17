@@ -1,4 +1,4 @@
-import { parseMastery, validMastery } from "../mastery/records";
+import { parseMastery, validMastery, masteryHistoryErrors } from "../mastery/records";
 import { parseGuidance, validGuidance } from "../guidance/notes";
 import { scenarioRubric } from "../content/scenario-catalog";
 import { parseCapital, validCapital } from "../capital/drafts";
@@ -452,6 +452,7 @@ export const progressSchema = z
       if (new Set(data[key].map((item) => item.id)).size !== data[key].length)
         ctx.addIssue({ code: "custom", message: `Dubbele IDs in ${key}.` });
     }
+    for (const message of masteryHistoryErrors(data.events)) ctx.addIssue({ code: "custom", message });
     for (const note of data.notes.filter(n => n.entityId.startsWith("mastery:"))) {
       if (!validMastery(note.entityId, note.text)) { ctx.addIssue({ code: "custom", message: "Ongeldige masterynotitie." }); continue; }
       const d = parseMastery(note.text);
@@ -463,6 +464,7 @@ export const progressSchema = z
       if (event.type !== "reflection-saved" || !event.entityId.startsWith("mastery:") || !validMastery(event.entityId, event.payload.text)) continue;
       const d = parseMastery(event.payload.text);
       if (d.ventureId && !data.ventures.some(v => v.id === d.ventureId)) ctx.addIssue({ code: "custom", message: "Onbekende masteryventure." });
+      if (!data.notes.some(n => n.entityId === event.entityId && n.text === event.payload.text)) ctx.addIssue({ code: "custom", message: "Masteryvastlegging mist bijbehorende notitie." });
     }
     for (const note of data.notes)
       if (

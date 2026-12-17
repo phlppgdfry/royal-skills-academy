@@ -42,21 +42,21 @@ Welke kas blijft na bestellen? Leg het antwoord uit zonder alleen het juiste woo
 - B: 500 EUR
 - C: 1500 EUR
 
-Antwoord B: 500 EUR past bij de afgebakende gegevens. 1500 EUR verwart de gegeven definitie, berekening of bewijsgrens; 3500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: 3500 EUR beschikbare kas min 3000 voorraadbetaling is 500. De 1500 is het gewenste bufferdoel; 3500 is de kas vóór betaling, niet erna.
 
 2. Hoe groot is het tekort tegenover de buffer?
 - A: 500 EUR
 - B: 3000 EUR
 - C: 1000 EUR
 
-Antwoord C: 1000 EUR past bij de afgebakende gegevens. 500 EUR verwart de gegeven definitie, berekening of bewijsgrens; 3000 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: De eigen grens is 1500 EUR en de resterende kas 500: het verschil is 1000. Vijfhonderd is wat overblijft; drieduizend is de betaling, niet het buffertekort.
 
 3. Wat blijft bij onbekende ontvangsttijd?
 - A: Een open onzekerheid
 - B: Ontvangst op besteldatum
 - C: Nul debiteuren bewezen
 
-Antwoord A: Een open onzekerheid past bij de afgebakende gegevens. Ontvangst op besteldatum verwart de gegeven definitie, berekening of bewijsgrens; Nul debiteuren bewezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Een onbekende ontvangstdatum blijft open totdat er bewijs is. Betaling op besteldatum veronderstellen maakt de planning kunstmatig gunstig; het ontbreken van een datum bewijst evenmin nul vorderingen.
 
 ## Oefening
 

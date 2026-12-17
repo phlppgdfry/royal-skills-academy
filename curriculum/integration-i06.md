@@ -42,21 +42,21 @@ Wat is het vereenvoudigde maandresultaat? Leg het antwoord uit zonder alleen het
 - B: Plus 1500 EUR
 - C: Min 700 EUR
 
-Antwoord C: Min 700 EUR past bij de afgebakende gegevens. Plus 500 EUR verwart de gegeven definitie, berekening of bewijsgrens; Plus 1500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: 5000 omzet min 3500 variabele kosten min 1000 acquisitie min 1200 vast geeft min 700 EUR. De 1500 en 500 zijn eerdere stappen in de waterval, vóór alle opgenomen kosten.
 
 2. Welk alternatief moet worden bevestigd?
 - A: Andere betaalplanning bij leverancier
 - B: Automatische instemming leverancier
 - C: Dubbele campagne met gelijke CAC
 
-Antwoord A: Andere betaalplanning bij leverancier past bij de afgebakende gegevens. Automatische instemming leverancier verwart de gegeven definitie, berekening of bewijsgrens; Dubbele campagne met gelijke CAC volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Een andere betaalplanning hangt af van expliciete instemming van de leverancier. Die instemming mag je niet invullen; gelijke acquisitiekosten bij een verdubbelde campagne zijn evenmin bevestigd.
 
 3. Welke informatie kan de keuze wijzigen?
 - A: Meer volgers zonder orders
 - B: Werkelijke retourlast en betaalmomenten
 - C: Alleen een omzetdoel
 
-Antwoord B: Werkelijke retourlast en betaalmomenten past bij de afgebakende gegevens. Alleen een omzetdoel verwart de gegeven definitie, berekening of bewijsgrens; Meer volgers zonder orders volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Retours en betaalmomenten veranderen bijdrage en kas. Een omzetdoel beschrijft een wens; volgers zonder orders bevestigen geen geldontvangsten of uitvoerbare voorraadbetaling.
 
 ## Oefening
 

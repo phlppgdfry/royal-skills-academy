@@ -42,21 +42,21 @@ Welke noemer hoort bij de demo-opkomst? Leg het antwoord uit zonder alleen het j
 - B: 8 demo’s
 - C: 2 proefgebruikers
 
-Antwoord A: 20 aanvragen past bij de afgebakende gegevens. 8 demo’s verwart de gegeven definitie, berekening of bewijsgrens; 2 proefgebruikers volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Demo-opkomst is acht gevoerde demo’s gedeeld door twintig aanvragen. Acht is hier de teller; twee proefgebruikers horen bij een andere vervolgstap.
 
 2. Wat versterken de drie meldingen vooral?
 - A: Een bewezen marktpercentage
 - B: Een gerichte observatievraag
 - C: Een omzetprognose
 
-Antwoord B: Een gerichte observatievraag past bij de afgebakende gegevens. Een omzetprognose verwart de gegeven definitie, berekening of bewijsgrens; Een bewezen marktpercentage volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Drie meldingen geven aanleiding om het probleem te observeren. Ze bevatten geen gecontroleerde schade, betaalgedrag of representatieve marktsteekproef; omzet en marktpercentages volgen er dus niet uit.
 
 3. Wat ontbreekt voor een schadeclaim?
 - A: Meer paginaweergaven
 - B: Een productnaam
 - C: Controle van concreet verlies
 
-Antwoord C: Controle van concreet verlies past bij de afgebakende gegevens. Meer paginaweergaven verwart de gegeven definitie, berekening of bewijsgrens; Een productnaam volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Controleer het concrete verlies en de herkomst van de schatting. Paginaweergaven meten aandacht; een productnaam zegt niets over omvang of oorzaak van schade.
 
 ## Oefening
 

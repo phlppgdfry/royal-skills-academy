@@ -42,21 +42,21 @@ Welke kas blijft na abonnement? Leg het antwoord uit zonder alleen het juiste wo
 - B: 500 EUR
 - C: 200 EUR
 
-Antwoord C: 200 EUR past bij de afgebakende gegevens. 250 EUR verwart de gegeven definitie, berekening of bewijsgrens; 500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: 500 EUR kas min 300 EUR abonnement laat 200 over. De 250 is het bufferdoel; 500 is de kas vóór betaling, niet erna.
 
 2. Hoeveel onder de eigen grens?
 - A: 50 EUR
 - B: 200 EUR
 - C: 300 EUR
 
-Antwoord A: 50 EUR past bij de afgebakende gegevens. 200 EUR verwart de gegeven definitie, berekening of bewijsgrens; 300 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: 250 EUR eigen grens min 200 resterend geeft 50 EUR tekort. Tweehonderd is wat overblijft; driehonderd is de aanschaf, niet het verschil met de grens.
 
 3. Welke uitkomst kan passend zijn?
 - A: Altijd de software kopen
 - B: Onderbouwd stoppen
 - C: Alleen opschalen
 
-Antwoord B: Onderbouwd stoppen past bij de afgebakende gegevens. Alleen opschalen verwart de gegeven definitie, berekening of bewijsgrens; Altijd de software kopen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Een onderbouwde stop kan middelen beschermen wanneer herhaalbaar nut ontbreekt. Opschalen of software kopen is niet verplicht om de proef leerzaam of de capstone geslaagd te maken.
 
 ## Oefening
 

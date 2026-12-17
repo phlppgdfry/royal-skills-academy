@@ -42,21 +42,21 @@ Wat is A’s NPV bij 10%? Leg het antwoord uit zonder alleen het juiste woord of
 - B: 600 EUR
 - C: 2600 EUR
 
-Antwoord A: Circa 256,20 EUR past bij de afgebakende gegevens. 600 EUR verwart de gegeven definitie, berekening of bewijsgrens; 2600 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: A: min 2000 plus 1300/1,1 plus 1300/1,21 is circa 256,20 EUR. Zeshonderd negeert discontering; 2600 telt ontvangsten op zonder initiële inzet af te trekken.
 
 2. Wat is B’s NPV bij 10%?
 - A: 5000 EUR
 - B: Circa 338,84 EUR
 - C: 1000 EUR
 
-Antwoord B: Circa 338,84 EUR past bij de afgebakende gegevens. 1000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 5000 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: B: min 4000 plus 2500/1,1 plus 2500/1,21 is circa 338,84 EUR. Duizend is de ongedisconteerde netto som; 5000 zijn alleen ontvangsten vóór inzet en timing.
 
 3. Welke periode past bij de rente?
 - A: Maand zonder omzetting
 - B: Iedere willekeurige periode
 - C: Jaar
 
-Antwoord C: Jaar past bij de afgebakende gegevens. Maand zonder omzetting verwart de gegeven definitie, berekening of bewijsgrens; Iedere willekeurige periode volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: De stromen komen op jaareinden en de voet is per jaar. Maanden zonder renteomzetting of willekeurige perioden veranderen de betekenis van de formule.
 
 ## Oefening
 

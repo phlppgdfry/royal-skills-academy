@@ -1,11 +1,11 @@
 # Bekende grenzen en open keuzes
 
-17 december 2026, MP11 / 0.11.0. Geen gevonden blokker in de geteste lokale kernroutes.
+17 december 2026, MP11 / 0.11.1. Geen gevonden blokker in de geteste lokale kernroutes.
 
 - Voortgang leeft in één browserorigin, zonder versleuteling, account of sync. JSON-backup maximaal 1 MB; nieuwe opslagacties worden begrensd vóór onherstelbare overschrijding. Exporteer regelmatig.
-- Open werk wordt pas na bewust bewaren vastgelegd. Arena bewaart een volledige ronde plus nabespreking, geen halve ronde. Fase-/venturewisseling kan onbewaarde invoer verliezen; de interface waarschuwt hiervoor.
+- Open werk wordt pas na bewust bewaren vastgelegd. Arena bewaart een volledige ronde plus nabespreking, geen halve ronde. Bij fasewisseling, reset en het volgen van links vanuit capstone, arena, scenario’s en reflecties vraagt de app om open invoer eerst te bewaren of bewust te verlaten. Browserhistorie en overige werkbladen vragen nog bewust bewaren; dit is geen automatische conceptopslag.
 - Bij quota- of tabconflict blijft nieuw werk tijdelijk in het huidige tabblad. Exporteer vóór herladen/sluiten. De site is geen volledig gecachete offline app.
-- Capstone, praktijkexamens en vrije tekst gebruiken zelfreview. Geen docent, modelscore, onafhankelijke waarheidstoets of accreditatie. Een eerdere volledige fase kan de samenhang met de verdediging veranderen; herbeoordeel die zelf.
+- Capstone, praktijkexamens en vrije tekst gebruiken zelfreview. Geen docent, modelscore, onafhankelijke waarheidstoets of accreditatie. Een gewijzigde eerdere fase markeert de verdediging als opnieuw te bevestigen; de app beoordeelt de inhoudelijke samenhang niet zelfstandig.
 - Portfolio bevat standaard alleen aantallen en openbare lesbronnen. Opt-in neemt private tekst uit alle opgeslagen ventures op. Preview controleren blijft nodig; er is geen automatische anonimisatie. Markdown is geen herstelbestand.
 - Arena-gevolgen zijn geschreven fictieve regels, geen marktmodel. Cases, buffers en financiële aannames zijn onderwijskeuzes; geen professionele investerings- of fiscale goedkeuring.
 - Alleen Chromium via gedeelde Playwright is daadwerkelijk browsergetest. Geen volledige WCAG-audit, screenreaderonderzoek, Safari/Firefox-matrix of onafhankelijke review van iedere les uitgevoerd.

@@ -1,4 +1,5 @@
 "use client";
+import { useUnsavedChanges } from "@/lib/progress/use-unsaved-changes";
 
 import Link from "next/link";
 import { useState, type FormEvent } from "react";
@@ -191,7 +192,7 @@ export function Quiz({
               className="button button-primary"
               href={scenarioId ? `/practice/${scenarioId}/` : "#mission"}
             >
-              {scenarioId ? "Oefen het gesprek" : "Pas toe in de praktijkactie"}
+              {scenarioId ? "Oefen het scenario" : "Pas toe in de praktijkactie"}
             </Link>
             <button
               className="button button-secondary"
@@ -214,6 +215,7 @@ function ReflectionForm({ lessonId }: { lessonId: string }) {
   const note = progress.notes.find((item) => item.entityId === lessonId);
   const [text, setText] = useState(note?.text ?? "");
   const [saved, setSaved] = useState(false);
+  useUnsavedChanges(text !== (note?.text ?? ""));
   return (
     <form
       className="reflection-form"
@@ -225,8 +227,10 @@ function ReflectionForm({ lessonId }: { lessonId: string }) {
             type: "reflection-saved",
             payload: { text: text.trim() },
           })
-        )
+        ) {
+          setText(text.trim());
           setSaved(true);
+        }
       }}
     >
       <label htmlFor="lesson-reflection">

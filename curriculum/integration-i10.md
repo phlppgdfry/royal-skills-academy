@@ -42,21 +42,21 @@ Wat is activatie in de case? Leg het antwoord uit zonder alleen het juiste woord
 - B: 20%
 - C: 33,3%
 
-Antwoord A: 60% past bij de afgebakende gegevens. 20% verwart de gegeven definitie, berekening of bewijsgrens; 33,3% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Zestig van honderd starters maken de eerste planning: 60% activatie. Twintig procent beschrijft terugkeer uit het startcohort; 33,3% zou een andere noemer gebruiken.
 
 2. Wat is week-éénretentie van startaccounts?
 - A: 80%
 - B: 20%
 - C: 60%
 
-Antwoord B: 20% past bij de afgebakende gegevens. 60% verwart de gegeven definitie, berekening of bewijsgrens; 80% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Twintig terugkerende planners gedeeld door honderd startaccounts is 20%. Zestig procent is activatie; tachtig procent zijn de starters zonder de gedefinieerde terugkeerhandeling.
 
 3. Welke handeling telt als terugkeer?
 - A: Alleen een account houden
 - B: Alleen een herinnering openen
 - C: Opnieuw een planning maken
 
-Antwoord C: Opnieuw een planning maken past bij de afgebakende gegevens. Alleen een account houden verwart de gegeven definitie, berekening of bewijsgrens; Alleen een herinnering openen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Terugkeer is hier opnieuw een planning maken. Een slapend account of geopende herinnering kan zonder afgeronde planning bestaan en telt binnen deze definitie niet mee.
 
 ## Oefening
 

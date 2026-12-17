@@ -64,7 +64,7 @@ export default async function LessonPage({
         <a href="#theory">Theorie</a>
         <a href="#quiz">Quiz</a>
         {lesson.scenarioId && (
-          <Link href={`/practice/${lesson.scenarioId}/`}>Gesprek oefenen</Link>
+          <Link href={`/practice/${lesson.scenarioId}/`}>Scenario oefenen</Link>
         )}
         <a href="#mission">Praktijkactie</a>
       </nav>
@@ -111,7 +111,7 @@ export default async function LessonPage({
                   ? "Zelfbeoordeling: welk doel, bewijs, belang en alternatief heb je afgewogen? Houd oorspronkelijke aannames en latere uitkomst apart."
                   : academy.id === "capital"
                     ? "Zelfbeoordeling: zijn perioden, kasstromen, inzet, tijd en alternatieven expliciet? Welke aanname of kasgrens verandert de keuze?"
-                    : "Zelfbeoordeling: stelde je een concrete vraag, onderzocht je de kopercontext en vermeed je onbewezen claims? Wat zou je anders doen?"}
+                    : ["integration", "graduation"].includes(academy.id) ? "Zelfbeoordeling: sluiten probleem, aanbod, uitvoering en middelen op elkaar aan? Benoem je bewijs, aannames, beste alternatief en een herzieningssignaal." : "Zelfbeoordeling: stelde je een concrete vraag, onderzocht je de kopercontext en vermeed je onbewezen claims? Wat zou je anders doen?"}
           </p>
         </details>
       </section>
@@ -131,7 +131,7 @@ export default async function LessonPage({
                       ? "/labs/leadership/"
                       : academy.id === "capital"
                         ? "/labs/capital/"
-                        : "/worksheets/"
+                        : academy.id === "integration" ? "/cases/" : academy.id === "graduation" ? "/capstone/" : "/worksheets/"
           }
         >
           Werkbladen

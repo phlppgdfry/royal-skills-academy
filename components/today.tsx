@@ -137,7 +137,7 @@ export function Today() {
                 {state.practiced ? <Icon name="check" size={16} /> : "3"}
               </span>
               <div>
-                <strong>Oefen het gesprek</strong>
+                <strong>Oefen het scenario</strong>
                 <small>
                   {lesson?.scenarioId
                     ? registry.scenarios.find((s) => s.id === lesson.scenarioId)
@@ -157,7 +157,7 @@ export function Today() {
             </li>
           </ol>
           <p className="session-note">
-            De tijden zijn een richtlijn. Een goed gesprek mag langer duren.
+            De tijden zijn een richtlijn. Een goede oefening mag langer duren.
           </p>
         </section>
       </div>

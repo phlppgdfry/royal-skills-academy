@@ -29,10 +29,38 @@ export type CapstoneRecord = Extract<MasteryRecord, { mode: "capstone" }>;
 export const masteryId = (d: { recordId: string }) => `mastery:${d.recordId}`;
 export const parseMastery = (raw: string) => masterySchema.parse(JSON.parse(raw));
 export function validMastery(entityId: string, raw: string) { try { return masteryId(parseMastery(raw)) === entityId; } catch { return false; } }
+type ReflectionEvent = { id: string; entityId: string; type: string; occurredAt: string; payload: object };
+
+// Snapshot chronology comes from the event log, never from display-note ordering.
+export function masteryHistory(events: readonly ReflectionEvent[]) {
+  return events.flatMap(event => {
+    if (event.type !== "reflection-saved" || !event.entityId.startsWith("mastery:") || !("text" in event.payload) || typeof event.payload.text !== "string") return [];
+    return [{ id: event.id, entityId: event.entityId, updatedAt: event.occurredAt, data: parseMastery(event.payload.text) }];
+  });
+}
+
+export function masteryHistoryErrors(events: readonly ReflectionEvent[]) {
+  const seen = new Set<string>();
+  const errors: string[] = [];
+  for (const event of events) {
+    if (event.type !== "reflection-saved" || !event.entityId.startsWith("mastery:")) continue;
+    if (seen.has(event.entityId)) errors.push("Een masteryvastlegging is onveranderlijk; bewaar een nieuwe versie.");
+    seen.add(event.entityId);
+  }
+  return errors;
+}
+
 export function capstoneResult(records: CapstoneRecord[]) {
+  if (new Set(records.map(d => d.ventureId)).size > 1) throw Error("Beoordeel één venture tegelijk.");
   const latest = capstoneStages.map(s => records.filter(d => d.stage === s.id).at(-1));
   const completed = latest.filter(d => d?.status === "ready").length;
   const final = latest[3];
+  const finalIndex = final ? records.indexOf(final) : -1;
+  const needsDefenseReview = Boolean(final && latest.slice(0, 3).some(d => d && records.indexOf(d) > finalIndex));
   const score = final?.criteria?.reduce((sum, r) => sum + r.score, 0) ?? null;
-  return { latest, completed, score, passed: completed === 4 && score !== null && score >= 18 && Boolean(final?.criteria?.every(r => r.score > 0 && r.evidence.trim())), kind: latest.some(d => d?.kind !== "real") ? "Oefening of gemengd" : "Werkelijk, zelfgerapporteerd" };
+  return {
+    latest, completed, score, needsDefenseReview,
+    passed: !needsDefenseReview && completed === 4 && score !== null && score >= 18 && Boolean(final?.criteria?.every(r => r.score > 0 && r.evidence.trim())),
+    kind: latest.every(d => d === undefined) ? "Nog geen bewijs vastgelegd" : latest.some(d => d?.kind !== "real") ? "Oefening of gemengd" : "Werkelijk, zelfgerapporteerd",
+  };
 }

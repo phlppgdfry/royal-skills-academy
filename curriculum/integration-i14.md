@@ -42,21 +42,21 @@ Hoeveel tijd blijft vóór checklistbesparing? Leg het antwoord uit zonder allee
 - B: 28 uur
 - C: 36 uur
 
-Antwoord B: 28 uur past bij de afgebakende gegevens. 36 uur verwart de gegeven definitie, berekening of bewijsgrens; 32 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: De opzet vraagt vier van de 32 beschikbare uren, dus 28 blijven over vóór eventuele besparing. 32 negeert de opzet; 36 telt een kost ten onrechte als capaciteit erbij.
 
 2. Wat moet bij hulp worden meegeteld?
 - A: Alleen acht overgenomen uren
 - B: Alleen het uurtarief
 - C: Begeleiding en kwaliteitscontrole
 
-Antwoord C: Begeleiding en kwaliteitscontrole past bij de afgebakende gegevens. Alleen acht overgenomen uren verwart de gegeven definitie, berekening of bewijsgrens; Alleen het uurtarief volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Hulp vraagt begeleiding en kwaliteitscontrole naast vergoeding en overgenomen werk. Alleen acht uren of alleen het uurtarief meenemen kan de netto tijdwinst en kwaliteit verkeerd voorstellen.
 
 3. Wanneer is besparing aangetoond?
 - A: Na vergelijkbare observaties met kwaliteit
 - B: Bij het schrijven van de SOP
 - C: Bij aanschaf van hulpmiddel
 
-Antwoord A: Na vergelijkbare observaties met kwaliteit past bij de afgebakende gegevens. Bij het schrijven van de SOP verwart de gegeven definitie, berekening of bewijsgrens; Bij aanschaf van hulpmiddel volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Vergelijk waarnemingen van totale tijd én kwaliteit bij vergelijkbaar werk. Een geschreven SOP of aangeschaft hulpmiddel is voorbereiding, nog geen gemeten besparing.
 
 ## Oefening
 

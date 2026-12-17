@@ -42,21 +42,21 @@ Hoeveel opdrachten passen direct? Leg het antwoord uit zonder alleen het juiste 
 - B: 12
 - C: 16
 
-Antwoord A: 8 past bij de afgebakende gegevens. 12 verwart de gegeven definitie, berekening of bewijsgrens; 16 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: 32 leveruren gedeeld door vier uur per opdracht geeft acht. Twaalf opdrachten vragen meer uren dan beschikbaar; zestien zou de capaciteit verdubbelen zonder nieuwe middelen.
 
 2. Hoeveel leveruren vraagt alle vraag?
 - A: 40
 - B: 48
 - C: 32
 
-Antwoord B: 48 past bij de afgebakende gegevens. 32 verwart de gegeven definitie, berekening of bewijsgrens; 40 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Twaalf opdrachten maal vier uur is 48 leveruren. 32 is de beschikbare capaciteit; veertig houdt acht benodigde uren buiten beeld.
 
 3. Wat vraagt een betrouwbare belofte?
 - A: Overwerk aannemen
 - B: Administratie vergeten
 - C: Wachttijd en capaciteit expliciet maken
 
-Antwoord C: Wachttijd en capaciteit expliciet maken past bij de afgebakende gegevens. Overwerk aannemen verwart de gegeven definitie, berekening of bewijsgrens; Administratie vergeten volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Maak capaciteit en wachttijd expliciet voordat je toezegt. Overwerk is niet beschikbaar in de case; administratie vergeten maakt de totale werkdruk kunstmatig kleiner.
 
 ## Oefening
 

@@ -42,21 +42,21 @@ Welke verklaring toetst een herinnering? Leg het antwoord uit zonder alleen het 
 - B: Betalingsbereidheid bewezen
 - C: Vergeten gebruik
 
-Antwoord C: Vergeten gebruik past bij de afgebakende gegevens. Een ontbrekende export verwart de gegeven definitie, berekening of bewijsgrens; Betalingsbereidheid bewezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Een herinnering richt zich op vergeten gebruik. Ze maakt geen export mogelijk en laat zonder werkelijk betaalgedrag niet zien of iemand wil betalen.
 
 2. Wat meet je naast terugkeer?
 - A: Nuttig afgeronde taak
 - B: Alleen geopende meldingen
 - C: Aantal verstuurde meldingen
 
-Antwoord A: Nuttig afgeronde taak past bij de afgebakende gegevens. Alleen geopende meldingen verwart de gegeven definitie, berekening of bewijsgrens; Aantal verstuurde meldingen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Kijk of de beoogde taak nuttig wordt afgerond. Een geopend bericht meet aandacht; het aantal verstuurde berichten meet alleen jouw activiteit, niet de waarde voor de gebruiker.
 
 3. Wat blijft bij dertig vrijwilligers onzeker?
 - A: De vooraf gekozen proefduur
 - B: Representativiteit
 - C: Of er dertig deelnemers zijn
 
-Antwoord B: Representativiteit past bij de afgebakende gegevens. Of er dertig deelnemers zijn verwart de gegeven definitie, berekening of bewijsgrens; De vooraf gekozen proefduur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: De dertig vrijwilligers kunnen verschillen van overige gebruikers. Hun aantal en afgesproken proefduur zijn bekend; hun representativiteit moet nog worden onderzocht.
 
 ## Oefening
 

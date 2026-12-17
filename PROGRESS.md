@@ -37,4 +37,8 @@ MP10 voegt veertien scenario’s, begeleide reflectie en gekoppeld venture-overz
 
 ## MP11 lokale release
 
-156 gepubliceerde lessen, 468 lesvragen en 52 weekmissies; zeven bestaande examens en veertien scenario’s. Nieuw: zeven complete geïntegreerde cases, drie-rondenarena, 35 naslagbegrippen, examenoverzicht met retries, twaalf capstonelessen/vier dossierfasen, privacyarme portfolio-preview en lokale zoekfunctie. 116 tests en 221 statische pagina’s gecontroleerd. Oude MP10-backup en MP11-roundtrip behouden gegevens. Geen onafhankelijke leerbeoordeling of externe publicatie; AI blijft optioneel en niet aangesloten.
+156 gepubliceerde lessen, 468 lesvragen en 52 weekmissies; zeven bestaande examens en veertien scenario’s. Nieuw: zeven complete geïntegreerde cases, drie-rondenarena, 35 naslagbegrippen, examenoverzicht met retries, twaalf capstonelessen/vier dossierfasen, privacyarme portfolio-preview en lokale zoekfunctie. 121 tests en 221 statische pagina’s gecontroleerd. Oude MP10-backup en MP11-roundtrip behouden gegevens. Geen onafhankelijke leerbeoordeling of externe publicatie; AI blijft optioneel en niet aangesloten.
+
+## Laatste afwerking — 0.11.1
+
+Eindcontrole herstelt capstonesamenhang na eerdere fasewijzigingen, maakt de eventhistoriek bepalend voor versies en behoudt praktijkzelfreview bij kennisherkansing. Open capstone-, arena-, scenario- en reflectie-invoer krijgt bescherming bij links/reset/fasewisseling en herladen/sluiten. Alle 99 nieuwe quizverklaringen zijn inhoudelijk aangescherpt zonder antwoord-ID’s, scores of XP te veranderen. Zie de aanvullende controles in het MP11-verificatieverslag.

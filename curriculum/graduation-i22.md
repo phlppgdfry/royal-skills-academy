@@ -42,21 +42,21 @@ Wat is een bruikbare probleemgrens? Leg het antwoord uit zonder alleen het juist
 - B: Iedere ondernemer met tijdgebrek
 - C: Iedereen die software gebruikt
 
-Antwoord A: Eén segment en overdrachtsmoment past bij de afgebakende gegevens. Iedere ondernemer met tijdgebrek verwart de gegeven definitie, berekening of bewijsgrens; Iedereen die software gebruikt volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Eén segment en overdrachtsmoment maken observatie en bewijs interpreteerbaar. Tijdgebrek bij alle ondernemers of softwaregebruik door iedereen zijn te brede grenzen voor deze eerste proef.
 
 2. Wat betekenen twee verschillende frequenties?
 - A: Een zekere wekelijkse behoefte
 - B: Context voor verder onderzoek
 - C: Een bewezen gemiddelde markt
 
-Antwoord B: Context voor verder onderzoek past bij de afgebakende gegevens. Een bewezen gemiddelde markt verwart de gegeven definitie, berekening of bewijsgrens; Een zekere wekelijkse behoefte volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: De verschillende frequenties vragen onderzoek naar context en taakritme. Twee gesprekken vormen geen marktgemiddelde en bewijzen geen wekelijkse behoefte bij iedereen.
 
 3. Wat moet buiten scope zichtbaar zijn?
 - A: Alleen concurrenten
 - B: Alleen marketingkanalen
 - C: Andere taken en segmenten
 
-Antwoord C: Andere taken en segmenten past bij de afgebakende gegevens. Alleen concurrenten verwart de gegeven definitie, berekening of bewijsgrens; Alleen marketingkanalen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Benoem andere taken en segmenten die je nu niet onderzoekt. Alleen concurrenten of kanalen opsommen begrenst niet welk klantprobleem je werkelijk gaat toetsen.
 
 ## Oefening
 

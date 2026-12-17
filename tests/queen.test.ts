@@ -11,7 +11,7 @@ import {
   eventSchema,
   type ProgressEvent,
 } from "../lib/progress/schema";
-import { examResult, type ExamEvent } from "../lib/progress/exam";
+import { examResult, examHistory, type ExamEvent } from "../lib/progress/exam";
 const base = {
   occurredAt: "2026-12-05T12:00:00.000Z",
   localDate: "2026-12-05",
@@ -174,4 +174,14 @@ test("Vandaag schuift na drie lessen door naar weekmissie en daarna de volgende 
   });
   assert.equal(nextAction(state, "2026-12-05").href, "/learn/queen-q04/");
   assert.deepEqual(parseImport(JSON.stringify(createExport(state))), state);
+});
+
+test("A knowledge retry retains the separate practical result and its original attempt", () => {
+  const practical=makeExam();
+  practical.payload=quizPayload(answers.map((answer,i)=>i === 0 ? exam.questionIds.map(id=>getQuestion(id)!)[0].options.find(o=>o.id !== answer)!.id : answer),exam.id);
+  practical.payload.practical={caseId:exam.caseId,reviewMode:"self-review",response:"Een afgebakende fictieve case met bewijs.",revision:"De beperking explicieter formuleren.",criteria:exam.rubric.map(c=>({id:c.id,score:2,evidence:"Concreet bewijs bij "+c.title}))};
+  const retry=makeExam();retry.id="knowledge-retry";
+  const history=examHistory([practical,retry]);
+  assert.equal(history.latest,retry);assert.equal(history.latestPractical,practical);
+  assert.equal(history.practicalPassed,true);assert.equal(history.knowledgePassed,true);
 });

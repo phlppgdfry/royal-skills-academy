@@ -1,6 +1,6 @@
 # Inhoud en redactieregels
 
-**Aanbeveling:** drie compacte lessen per week; de rest van de tijd gaat naar oefenen en uitvoering. Het jaarplan bevat 156 lesbriefs als productieplan, niet 156 al geschreven lessen.
+**Aanbeveling:** drie compacte lessen per week; de rest van de tijd gaat naar oefenen en uitvoering. Het oorspronkelijke jaarplan bevat 156 lesbriefs. Inmiddels zijn 156 lessen lokaal gepubliceerd; aantallen en kwaliteitscontrole staan in MP11-CONTENT-REVIEW.md.
 
 ## Een complete les
 

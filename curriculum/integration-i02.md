@@ -42,21 +42,21 @@ Welk aanbod past bij het bewijs? Leg het antwoord uit zonder alleen het juiste w
 - B: Controle van één overdracht
 - C: Gegarandeerde halvering van kosten
 
-Antwoord B: Controle van één overdracht past bij de afgebakende gegevens. Gegarandeerde halvering van kosten verwart de gegeven definitie, berekening of bewijsgrens; Een onbeperkt jaarpakket volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: De waarnemingen gaan over overdracht. Een afgebakende controle kan dat probleem onderzoeken; een gegarandeerde halvering of onbeperkt pakket gaat verder dan het bewijs en de beschikbare levergrens.
 
 2. Wat hoort bij het gekozen kanaal?
 - A: Alle contacten als koper tellen
 - B: Zonder context massaal berichten
 - C: Toegang en toestemming controleren
 
-Antwoord C: Toegang en toestemming controleren past bij de afgebakende gegevens. Alle contacten als koper tellen verwart de gegeven definitie, berekening of bewijsgrens; Zonder context massaal berichten volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Een kanaal werkt pas wanneer je de bedoelde personen daadwerkelijk en met toestemming kunt bereiken. Een contact is nog geen koper; massaal benaderen zonder context onderzoekt de gekozen probleemgroep niet gericht.
 
 3. Welke uitkomst blijft legitiem?
 - A: Een concrete afwijzing
 - B: Alleen een compliment
 - C: Alleen aankoop
 
-Antwoord A: Een concrete afwijzing past bij de afgebakende gegevens. Alleen een compliment verwart de gegeven definitie, berekening of bewijsgrens; Alleen aankoop volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Een concrete afwijzing kan aannames over nut, timing of toegang verzwakken. Een compliment is nog geen koopbewijs; aankoop is niet de enige informatieve of legitieme uitkomst.
 
 ## Oefening
 

@@ -42,21 +42,21 @@ Welke belofte past? Leg het antwoord uit zonder alleen het juiste woord of getal
 - B: Gegarandeerde structurele besparing
 - C: Een bewezen marktstandaard
 
-Antwoord A: Controle van één overdracht past bij de afgebakende gegevens. Gegarandeerde structurele besparing verwart de gegeven definitie, berekening of bewijsgrens; Een bewezen marktstandaard volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: De observaties kunnen een beperkte overdrachtscontrole onderbouwen. Structurele besparing vraagt effectmetingen; een marktstandaard vergt breder bewijs dan deze drie gevallen.
 
 2. Wat betekent 80 EUR hier?
 - A: Een wettelijk minimum
 - B: Een te toetsen prijskeuze
 - C: Bewezen betaalbereidheid
 
-Antwoord B: Een te toetsen prijskeuze past bij de afgebakende gegevens. Bewezen betaalbereidheid verwart de gegeven definitie, berekening of bewijsgrens; Een wettelijk minimum volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: De 80 EUR is een eigen te toetsen prijs. Niemand heeft het aanbod nog aanvaard; er is evenmin een wettelijke prijsvloer gegeven in deze fictieve case.
 
 3. Wat is bij afwijzing bruikbaar?
 - A: Een zelf verzonnen bezwaar
 - B: De persoon als koper tellen
 - C: De werkelijk genoemde reden
 
-Antwoord C: De werkelijk genoemde reden past bij de afgebakende gegevens. Een zelf verzonnen bezwaar verwart de gegeven definitie, berekening of bewijsgrens; De persoon als koper tellen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Bewaar de reden die de persoon werkelijk geeft. Een zelf verzonnen bezwaar is interpretatie; een weigeraar als koper tellen maakt de verkoopnoemer onjuist.
 
 ## Oefening
 

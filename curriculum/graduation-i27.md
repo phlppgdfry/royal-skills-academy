@@ -42,21 +42,21 @@ Wat hoort in het observatielog? Leg het antwoord uit zonder alleen het juiste wo
 - B: Alleen score
 - C: Datum, handeling, bron en uitkomst
 
-Antwoord C: Datum, handeling, bron en uitkomst past bij de afgebakende gegevens. Alleen conclusie verwart de gegeven definitie, berekening of bewijsgrens; Alleen score volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Een log koppelt datum, handeling, bron en uitkomst. Alleen een conclusie mist de waarneembare basis; alleen een score laat niet zien wat werkelijk is gebeurd.
 
 2. Wat betekent geen antwoord?
 - A: Een observatie met meerdere verklaringen
 - B: Zeker geen behoefte
 - C: Zeker een fout kanaal
 
-Antwoord A: Een observatie met meerdere verklaringen past bij de afgebakende gegevens. Zeker geen behoefte verwart de gegeven definitie, berekening of bewijsgrens; Zeker een fout kanaal volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Geen antwoord is waarneembaar, maar kent meerdere mogelijke verklaringen. Zonder nader onderzoek staat noch ontbrekende behoefte noch een verkeerd kanaal vast.
 
 3. Hoe label je een rollenspel?
 - A: Betaalde proef
 - B: Oefening
 - C: Echt klantgesprek
 
-Antwoord B: Oefening past bij de afgebakende gegevens. Echt klantgesprek verwart de gegeven definitie, berekening of bewijsgrens; Betaalde proef volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Een rollenspel is een oefening. Een echte klantreactie of betaalde proef vereist een externe gebeurtenis; de gelabelde simulatie mag die niet vervangen.
 
 ## Oefening
 

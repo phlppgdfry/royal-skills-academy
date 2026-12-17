@@ -42,21 +42,21 @@ Hoeveel uur blijft na bouwen over? Leg het antwoord uit zonder alleen het juiste
 - B: 40 uur
 - C: 10 uur
 
-Antwoord C: 10 uur past bij de afgebakende gegevens. 28 uur verwart de gegeven definitie, berekening of bewijsgrens; 40 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Veertig beschikbare uren min dertig bouwuren laat tien uur over. Achtentwintig hoort bij de twaalf uur durende observatieproef; veertig zou de bouwtijd helemaal negeren.
 
 2. Hoeveel vrij budget blijft na de proef?
 - A: 1050 EUR
 - B: 1200 EUR
 - C: 150 EUR
 
-Antwoord A: 1050 EUR past bij de afgebakende gegevens. 1200 EUR verwart de gegeven definitie, berekening of bewijsgrens; 150 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Van de 1200 EUR vrij besteedbaar budget gaat 150 EUR naar de proef: 1050 blijft over. Het oorspronkelijke budget en de proefkosten zelf zijn geen resterende kasruimte.
 
 3. Wat is nodig voor een eerlijke vergelijking?
 - A: Vrije uren als omzet boeken
 - B: Zelfde horizon en expliciete doelen
 - C: Alleen geschreven code tellen
 
-Antwoord B: Zelfde horizon en expliciete doelen past bij de afgebakende gegevens. Alleen geschreven code tellen verwart de gegeven definitie, berekening of bewijsgrens; Vrije uren als omzet boeken volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Gebruik voor beide opties dezelfde vier weken en benoem welk risico ze onderzoeken. Alleen code tellen negeert klantbewijs; vrije uren worden pas omzet als er werkelijk betaald werk ontstaat.
 
 ## Oefening
 

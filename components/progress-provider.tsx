@@ -34,6 +34,13 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     window.addEventListener("storage", onStorage);
     return () => window.removeEventListener("storage", onStorage);
   }, [store]);
+  const sessionHasWork = state.status === "session" && (state.progress.events.length > 0 || state.progress.ventures.length > 0);
+  useEffect(() => {
+    if (!sessionHasWork) return;
+    const protectSession = (event: BeforeUnloadEvent) => { event.preventDefault(); event.returnValue = ""; };
+    window.addEventListener("beforeunload", protectSession);
+    return () => window.removeEventListener("beforeunload", protectSession);
+  }, [sessionHasWork]);
   return (
     <Context.Provider value={{ ...state, store }}>{children}</Context.Provider>
   );

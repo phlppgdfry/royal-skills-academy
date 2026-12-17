@@ -42,21 +42,21 @@ Hoeveel gevallen zijn direct bruikbaar? Leg het antwoord uit zonder alleen het j
 - B: 18 van 20
 - C: 20 van 20
 
-Antwoord A: 14 van 20 past bij de afgebakende gegevens. 18 van 20 verwart de gegeven definitie, berekening of bewijsgrens; 20 van 20 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Veertien gevallen zijn direct bruikbaar. De vier kleine correcties brengen het aantal naar achttien na aanpassing; de twee ernstige fouten maken niet alle twintig bruikbaar.
 
 2. Welke fout verdient aparte blokkade?
 - A: Een extra spatie
 - B: Verzonnen toezegging
 - C: Kleine formulering
 
-Antwoord B: Verzonnen toezegging past bij de afgebakende gegevens. Kleine formulering verwart de gegeven definitie, berekening of bewijsgrens; Een extra spatie volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Een verzonnen toezegging kan een onjuiste verplichting suggereren en vraagt daarom een aparte blokkade. Formulering en spaties kunnen correctie vragen, maar hebben in deze case een andere ernst.
 
 3. Wat kan de set niet bewijzen?
 - A: Dat twee ernstige fouten zijn gezien
 - B: Dat twintig gevallen bekeken zijn
 - C: Algemene productienauwkeurigheid
 
-Antwoord C: Algemene productienauwkeurigheid past bij de afgebakende gegevens. Dat twee ernstige fouten zijn gezien verwart de gegeven definitie, berekening of bewijsgrens; Dat twintig gevallen bekeken zijn volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: De set toont de twintig beoordeelde voorbeelden en twee ernstige fouten. Dat beperkte, vooraf gekozen materiaal bewijst geen algemene nauwkeurigheid bij onbekende productievragen.
 
 ## Oefening
 

@@ -42,21 +42,21 @@ Welke baseline blijft onbekend? Leg het antwoord uit zonder alleen het juiste wo
 - B: Gemeten doorlooptijd
 - C: Aantal genoemde gesprekken
 
-Antwoord B: Gemeten doorlooptijd past bij de afgebakende gegevens. Aantal genoemde gesprekken verwart de gegeven definitie, berekening of bewijsgrens; Aanwezigheid van oude offerte volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Er is nog geen gemeten doorlooptijd. Het aantal gesprekken en de aanwezigheid van de offerte zijn wel als casegegevens gegeven; ze vervangen de ontbrekende tijdmeting niet.
 
 2. Wat bewijst een offerte alleen?
 - A: Betaalde uitvoering
 - B: Bewezen klantwaarde
 - C: Een gedaan voorstel
 
-Antwoord C: Een gedaan voorstel past bij de afgebakende gegevens. Betaalde uitvoering verwart de gegeven definitie, berekening of bewijsgrens; Bewezen klantwaarde volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Een offerte bewijst een gedaan voorstel. Aanvaarding, betaling, uitvoering en klantwaarde vragen elk andere waarnemingen die niet uit het document alleen volgen.
 
 3. Hoe behandel je onbekende tijd?
 - A: Als ontbrekend met meetplan
 - B: Als nul
 - C: Als gegarandeerde besparing
 
-Antwoord A: Als ontbrekend met meetplan past bij de afgebakende gegevens. Als nul verwart de gegeven definitie, berekening of bewijsgrens; Als gegarandeerde besparing volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Laat tijd onbekend en benoem hoe je gaat meten. Nul is een concrete meetwaarde; een gegarandeerde besparing veronderstelt zowel baseline als effect die hier ontbreken.
 
 ## Oefening
 

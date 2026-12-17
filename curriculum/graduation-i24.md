@@ -42,21 +42,21 @@ Wat hoort vóór uitvoering vast te liggen? Leg het antwoord uit zonder alleen h
 - B: Een succesverhaal
 - C: Vraag, grens en beslisregel
 
-Antwoord C: Vraag, grens en beslisregel past bij de afgebakende gegevens. Alleen gewenste uitkomst verwart de gegeven definitie, berekening of bewijsgrens; Een succesverhaal volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Leg onderzoeksvraag, middelen en beslisregel vast vóór de uitkomst. Alleen wensen of een succesverhaal geven geen criterium waarmee je eigen voorkeur kan worden tegengesproken.
 
 2. Wat betekent geen toegang?
 - A: Een relevante beperking
 - B: Dat het probleem bewezen afwezig is
 - C: Dat interviews mogen worden verzonnen
 
-Antwoord A: Een relevante beperking past bij de afgebakende gegevens. Dat het probleem bewezen afwezig is verwart de gegeven definitie, berekening of bewijsgrens; Dat interviews mogen worden verzonnen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Geen toegang beperkt de uitvoerbaarheid van je onderzoek. Het bewijst niet dat het probleem ontbreekt; interviews verzinnen zou de leemte verhullen in plaats van oplossen.
 
 3. Wat maakt het plan begrensd?
 - A: Een omzetgarantie
 - B: Tijd, budget en reviewmoment
 - C: Een onbeperkte roadmap
 
-Antwoord B: Tijd, budget en reviewmoment past bij de afgebakende gegevens. Een onbeperkte roadmap verwart de gegeven definitie, berekening of bewijsgrens; Een omzetgarantie volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Tijd, budget en reviewmoment maken het plan beëindigbaar en toetsbaar. Een onbeperkte roadmap heeft geen stopgrens; een omzetgarantie is geen uitvoerbare proefplanning.
 
 ## Oefening
 

@@ -42,21 +42,21 @@ Wie ontbreekt mogelijk in interviews? Leg het antwoord uit zonder alleen het jui
 - B: Niet-actieve afhakers
 - C: Alle geactiveerde vrijwilligers
 
-Antwoord B: Niet-actieve afhakers past bij de afgebakende gegevens. Alle geactiveerde vrijwilligers verwart de gegeven definitie, berekening of bewijsgrens; Iedere geïnterviewde volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: De tien interviews zijn vrijwillig en komen uit de actieve makers. Stille afhakers kunnen daardoor ontbreken. De actieve vrijwilligers zijn juist wél gehoord; niet iedere geïnterviewde ontbreekt.
 
 2. Wat betekenen drie maandgebruikers?
 - A: Drie bewezen ontevreden klanten
 - B: Bewijs dat herinneringen werken
 - C: Een mogelijk ander taakritme
 
-Antwoord C: Een mogelijk ander taakritme past bij de afgebakende gegevens. Drie bewezen ontevreden klanten verwart de gegeven definitie, berekening of bewijsgrens; Bewijs dat herinneringen werken volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Drie mensen gebruiken een planning maandelijks. Dat maakt een ander taakritme plausibel, maar bewijst geen ontevredenheid en zegt niets over het effect van nog niet geteste herinneringen.
 
 3. Wat beschrijf je bij conclusies?
 - A: Selectie en ontbrekende perspectieven
 - B: Alleen aantallen positieve reacties
 - C: Een universele retentienorm
 
-Antwoord A: Selectie en ontbrekende perspectieven past bij de afgebakende gegevens. Alleen aantallen positieve reacties verwart de gegeven definitie, berekening of bewijsgrens; Een universele retentienorm volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Noem wie geselecteerd is en welke stemmen ontbreken. Alleen positieve reacties verbergen selectie; een universele retentienorm zou de verschillende taakritmes zonder onderbouwing gelijkstellen.
 
 ## Oefening
 

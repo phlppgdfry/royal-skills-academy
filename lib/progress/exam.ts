@@ -32,3 +32,15 @@ export function examResult(event: ExamEvent) {
       ) ?? [],
   };
 }
+
+/** Knowledge retries do not erase a separately saved practical self-review. */
+export function examHistory(events: readonly ExamEvent[]) {
+  const latest = events.at(-1);
+  const latestPractical = events.filter(e => e.payload.practical).at(-1);
+  return {
+    latest,
+    latestPractical,
+    knowledgePassed: events.some(e => examResult(e).knowledgePassed),
+    practicalPassed: events.some(e => examResult(e).practicalPassed),
+  };
+}

@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useState } from "react";
+import { useUnsavedChanges, UNSAVED_MESSAGE } from "@/lib/progress/use-unsaved-changes";
 import { getScenario, type ScenarioStep } from "@/lib/content/scenario";
 import { scenarioRubric } from "@/lib/content/scenario-catalog";
 import { eventBase } from "@/lib/progress/model";
@@ -24,6 +25,10 @@ function Runner({ scenarioId }: { scenarioId: string }) {
   );
   const [message, setMessage] = useState(""),
     [error, setError] = useState("");
+  const [savedInput, setSavedInput] = useState("");
+  const draftInput = JSON.stringify({ preparation, reflection, ventureId, criteria, path });
+  const dirty = Boolean(preparation || reflection || path.length || criteria.some(c => c.evidence)) && draftInput !== savedInput;
+  useUnsavedChanges(dirty);
   const node = scenario.nodes.find((n) => n.id === nodeId)!,
     choice = node.choices.find((c) => c.id === selected);
   const attempts = progress.events.filter(
@@ -169,8 +174,9 @@ function Runner({ scenarioId }: { scenarioId: string }) {
                     );
                     return;
                   }
+                  setSavedInput(draftInput);
                   setMessage(
-                    status === "session"
+                    store.getSnapshot().status === "session"
                       ? "Poging in dit tabblad bewaard; exporteer vóór sluiten."
                       : "Poging en zelfreview opgeslagen. Replay levert geen dubbele XP op.",
                   );
@@ -266,6 +272,8 @@ function Runner({ scenarioId }: { scenarioId: string }) {
         <button
           className="quiet-button"
           onClick={() => {
+            if (dirty && !window.confirm(UNSAVED_MESSAGE)) return;
+            setSavedInput("");
             setNodeId(scenario.initialNodeId);
             setSelected(null);
             setPath([]);

@@ -42,21 +42,21 @@ Welke claim dragen twee betalingen? Leg het antwoord uit zonder alleen het juist
 - B: Het aanbod is schaalbaar
 - C: De markt is bewezen
 
-Antwoord A: Twee deelnemers betaalden past bij de afgebakende gegevens. Het aanbod is schaalbaar verwart de gegeven definitie, berekening of bewijsgrens; De markt is bewezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Twee betalingen ondersteunen dat twee deelnemers betaalden. Schaalbaarheid en marktvraag vereisen extra bewijs over herhaalbaarheid, kosten en een bredere doelgroep.
 
 2. Wat hoort naast een claim?
 - A: Alleen een grafiek
 - B: Bron, datum en beperking
 - C: Alleen zelfscore
 
-Antwoord B: Bron, datum en beperking past bij de afgebakende gegevens. Alleen zelfscore verwart de gegeven definitie, berekening of bewijsgrens; Alleen een grafiek volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Een claim vraagt een herleidbare bron, datum en beperking. Een zelfscore is een oordeel; een grafiek zonder definities en herkomst maakt een gevolgtrekking niet controleerbaar.
 
 3. Wat blijft praktijkreview?
 - A: Onafhankelijke accreditatie
 - B: Automatisch bewezen uitvoering
 - C: Zelfbeoordeling
 
-Antwoord C: Zelfbeoordeling past bij de afgebakende gegevens. Onafhankelijke accreditatie verwart de gegeven definitie, berekening of bewijsgrens; Automatisch bewezen uitvoering volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Praktijkreview blijft zelfbeoordeling door de gebruiker. De app verleent geen onafhankelijke accreditatie en controleert niet automatisch of een beschreven handeling werkelijk plaatsvond.
 
 ## Oefening
 

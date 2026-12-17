@@ -1,6 +1,6 @@
 # Royal Skills Academy
 
-**MP01–MP11 lokaal gebouwd. Versie 0.11.0.** Een Nederlandstalige persoonlijke ondernemersopleiding met zeven academies, geïntegreerde bedrijfscases en een capstone. Beschikbaar: **156 lessen, 468 lesvragen, 52 weekmissies, zeven academy-examens en veertien scenario-oefeningen**. Dit is gepubliceerde inhoud, geen afgeronde opleiding of onafhankelijke beoordeling van jouw vaardigheden.
+**MP01–MP11 lokaal gebouwd. Versie 0.11.1.** Een Nederlandstalige persoonlijke ondernemersopleiding met zeven academies, geïntegreerde bedrijfscases en een capstone. Beschikbaar: **156 lessen, 468 lesvragen, 52 weekmissies, zeven academy-examens en veertien scenario-oefeningen**. Dit is gepubliceerde inhoud, geen afgeronde opleiding of onafhankelijke beoordeling van jouw vaardigheden.
 
 ## Starten
 
@@ -61,7 +61,7 @@ python3 scripts/verify_packet.py
 python3 scripts/build_packet.py
 ```
 
-`check` valideert content, TypeScript, lint en 116 tests. De gecontroleerde productiebuild bevat 221 statische HTML-pagina’s. De lokale downloadlinks staan onderaan `/mastery/` en worden bij elke productiebuild vernieuwd. De pakketbouwer genereert `DOSSIER.html`, `MASTERPROMPTS-01-11.md` en `../royal-skills-academy-mp11.zip`; Git-historiek, dependencies, buildoutput, privémap en omgevingsbestanden blijven buiten het archief. [MP11-verificatie](docs/MP11-VERIFICATION.md) beschrijft de werkelijke browserflows en beperkingen; eerdere MP-verslagen blijven historische evidence.
+`check` valideert content, TypeScript, lint en 121 tests. De gecontroleerde productiebuild bevat 221 statische HTML-pagina’s. De lokale downloadlinks staan onderaan `/mastery/` en worden bij elke productiebuild vernieuwd. De pakketbouwer genereert `DOSSIER.html`, `MASTERPROMPTS-01-11.md` en `../royal-skills-academy-mp11.zip`; Git-historiek, dependencies, buildoutput, privémap en omgevingsbestanden blijven buiten het archief. [MP11-verificatie](docs/MP11-VERIFICATION.md) beschrijft de werkelijke browserflows en beperkingen; eerdere MP-verslagen blijven historische evidence.
 
 Gepinde stack: Next.js 16.5.0, React 19.3.1, Tailwind 4.3.5, Zod 4.6.7 en TypeScript 5.9.3. Geen nieuwe dependency voor MP11. Lees [AGENTS.md](AGENTS.md), [PROGRESS.md](PROGRESS.md), [QA](docs/QA.md), [gegevenscontract](docs/DATA-CONTRACTS.md) en de [masterprompts](master-prompts/README.md) vóór wijzigingen.
 

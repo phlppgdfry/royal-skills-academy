@@ -1,6 +1,6 @@
 # Verificatie en release
 
-**Specificatie voor latere uitvoering.** Het voorbereidingspakket zelf is geen geteste leerapp.
+**Cumulatieve QA-specificatie voor de gebouwde app.** MP01–MP11 zijn lokaal uitgevoerd; daadwerkelijke uitkomsten staan in [MP11-verificatie](MP11-VERIFICATION.md). De matrix hieronder beschrijft wat bij wijzigingen moet blijven werken.
 
 ## Pakketcontrole nu
 

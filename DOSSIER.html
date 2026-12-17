@@ -287,7 +287,7 @@ blockquote{border-left:3px solid var(--gold);margin:18px 0;padding:10px 18px;bac
 <a href="#doc-258">Voortgang</a>
 <a href="#doc-259">Changelog</a></nav></details></aside>
 <main id="content"><article id="doc-0"><div class="file">README.md</div><h2>Royal Skills Academy</h2>
-<p><strong>MP01–MP11 lokaal gebouwd. Versie 0.11.0.</strong> Een Nederlandstalige persoonlijke ondernemersopleiding met zeven academies, geïntegreerde bedrijfscases en een capstone. Beschikbaar: <strong>156 lessen, 468 lesvragen, 52 weekmissies, zeven academy-examens en veertien scenario-oefeningen</strong>. Dit is gepubliceerde inhoud, geen afgeronde opleiding of onafhankelijke beoordeling van jouw vaardigheden.</p>
+<p><strong>MP01–MP11 lokaal gebouwd. Versie 0.11.1.</strong> Een Nederlandstalige persoonlijke ondernemersopleiding met zeven academies, geïntegreerde bedrijfscases en een capstone. Beschikbaar: <strong>156 lessen, 468 lesvragen, 52 weekmissies, zeven academy-examens en veertien scenario-oefeningen</strong>. Dit is gepubliceerde inhoud, geen afgeronde opleiding of onafhankelijke beoordeling van jouw vaardigheden.</p>
 <h3>Starten</h3>
 <p>Gebruik Node.js 24, Python 3 (standaardbibliotheek voor het pakket) en de vastgelegde lockfile:</p>
 <pre><code>
@@ -337,7 +337,7 @@ python3 scripts/verify_packet.py
 python3 scripts/build_packet.py
 
 </code></pre>
-<p><code>check</code> valideert content, TypeScript, lint en 116 tests. De gecontroleerde productiebuild bevat 221 statische HTML-pagina’s. De lokale downloadlinks staan onderaan <code>/mastery/</code> en worden bij elke productiebuild vernieuwd. De pakketbouwer genereert <code>DOSSIER.html</code>, <code>MASTERPROMPTS-01-11.md</code> en <code>../royal-skills-academy-mp11.zip</code>; Git-historiek, dependencies, buildoutput, privémap en omgevingsbestanden blijven buiten het archief. <a href="#doc-242">MP11-verificatie</a> beschrijft de werkelijke browserflows en beperkingen; eerdere MP-verslagen blijven historische evidence.</p>
+<p><code>check</code> valideert content, TypeScript, lint en 121 tests. De gecontroleerde productiebuild bevat 221 statische HTML-pagina’s. De lokale downloadlinks staan onderaan <code>/mastery/</code> en worden bij elke productiebuild vernieuwd. De pakketbouwer genereert <code>DOSSIER.html</code>, <code>MASTERPROMPTS-01-11.md</code> en <code>../royal-skills-academy-mp11.zip</code>; Git-historiek, dependencies, buildoutput, privémap en omgevingsbestanden blijven buiten het archief. <a href="#doc-242">MP11-verificatie</a> beschrijft de werkelijke browserflows en beperkingen; eerdere MP-verslagen blijven historische evidence.</p>
 <p>Gepinde stack: Next.js 16.5.0, React 19.3.1, Tailwind 4.3.5, Zod 4.6.7 en TypeScript 5.9.3. Geen nieuwe dependency voor MP11. Lees <a href="#doc-257">AGENTS.md</a>, <a href="#doc-258">PROGRESS.md</a>, <a href="#doc-16">QA</a>, <a href="#doc-10">gegevenscontract</a> en de <a href="#doc-245">masterprompts</a> vóór wijzigingen.</p>
 <h3>Bronnen, rechten en publicatie</h3>
 <p>Alle lessen, vragen en fictieve cases zijn eigen onderwijsteksten; externe bronnen ondersteunen alleen de beperkte claims in het <a href="#doc-6">bronnenregister</a>. Queen/sales, King/marketing en Emperor/product zijn teruggevonden in een secundair transcript van Tai Lopez bij Russell Brunson; de vier aanvullende domeinen en de uitwerking zijn eigen curriculumontwerp. De metafoor is geen bewezen rangorde van ondernemerschap. Zie <a href="#doc-243">onderzoeksbeperkingen</a>.</p>
@@ -806,7 +806,7 @@ docs/                   specificaties en onderzoek
 <h3>MP11</h3>
 <p><a href="#doc-241">Storage contract</a>: bestaande v1-key en IDs blijven gelijk; nieuwe gereserveerde <code>mastery:</code>-snapshots voor arena/capstone. <code>case-&lt;id&gt;</code> zijn bekende reflectie-entiteiten. Geen extra XP.</p></article>
 <article id="doc-11"><div class="file">docs/CONTENT-GUIDE.md</div><h2>Inhoud en redactieregels</h2>
-<p><strong>Aanbeveling:</strong> drie compacte lessen per week; de rest van de tijd gaat naar oefenen en uitvoering. Het jaarplan bevat 156 lesbriefs als productieplan, niet 156 al geschreven lessen.</p>
+<p><strong>Aanbeveling:</strong> drie compacte lessen per week; de rest van de tijd gaat naar oefenen en uitvoering. Het oorspronkelijke jaarplan bevat 156 lesbriefs. Inmiddels zijn 156 lessen lokaal gepubliceerd; aantallen en kwaliteitscontrole staan in MP11-CONTENT-REVIEW.md.</p>
 <h3>Een complete les</h3>
 <ol>
 <li>Concrete praktijksituatie en 2–3 toetsbare leerdoelen.</li>
@@ -954,7 +954,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>MP11</h3>
 <p>Zoeken doorzoekt alleen gepubliceerde inhoud. Portfolio-download begint zonder venturenamen/private tekst en vereist een preview; bewuste opt-in kan eigen bronnen, bewijs en memo’s uit alle ventures opnemen. Geen automatische anonimisering. JSON-backup blijft nodig voor herstel. Geen nieuwe betaalde dienst, dataverzending of AI-runtime.</p></article>
 <article id="doc-16"><div class="file">docs/QA.md</div><h2>Verificatie en release</h2>
-<p><strong>Specificatie voor latere uitvoering.</strong> Het voorbereidingspakket zelf is geen geteste leerapp.</p>
+<p><strong>Cumulatieve QA-specificatie voor de gebouwde app.</strong> MP01–MP11 zijn lokaal uitgevoerd; daadwerkelijke uitkomsten staan in <a href="#doc-242">MP11-verificatie</a>. De matrix hieronder beschrijft wat bij wijzigingen moet blijven werken.</p>
 <h3>Pakketcontrole nu</h3>
 <p><code>python3 scripts/verify_packet.py</code> controleert lokale Markdownverwijzingen, de elf MP&#x27;s, 52 opeenvolgende weken, domeintoewijzing, scenarioverwijzingen en financiële verwachte uitkomsten. De controle bewijst interne samenhang, niet dat alle onderwijsinhoud inhoudelijk juist is.</p>
 <h3>Implementatiechecks</h3>
@@ -1065,7 +1065,11 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <p>Scenario’s, begeleide reflectie en weekbrief werken lokaal. Nieuwe optionele practice-payload en gereserveerde guidance-notities behouden bestaande data; geen extra mentor-/weekbrief-XP. Alleen expliciete venturekoppelingen worden gebundeld. Hosting blijft statische export, geen provider/dataverzending of nieuwe servicekosten. Zie <a href="#doc-203">opslagcontract</a>, <a href="#doc-205">verificatie</a> en <a href="#doc-204">optionele AI-grens</a>.</p>
 <h3>MP11 — 17 december 2026</h3>
 <p>De zeven academies blijven apart; integratie en capstone zijn twee aanvullende leerpaden in dezelfde registry. Geen achtste/negende academy-examen of gewijzigde slaagdrempel. Arena gebruikt drie vaste fictieve ronden en geeft geen XP. Capstone bewaart expliciete fasesnapshots binnen v1 reflection-events, met een onderbouwde stop als volwaardige uitkomst. Nieuwe veldlimieten passen binnen het bestaande backupcontract.</p>
-<p>Portfolio is Markdown met verplichte preview en standaard zonder private tekst. Opt-in neemt eigen dossierinhoud bewust op; dat is geen automatische anonimisatie of herstelbackup. Zoekfunctie gebruikt alleen gepubliceerde repo-inhoud, zonder externe service of zoekindex van privénotities. Geen nieuwe dependencies, hosting of AI-runtime. Definitieve licentiekeuze en externe publicatie blijven open; de lokale implementatie is afgerond.</p></article>
+<p>Portfolio is Markdown met verplichte preview en standaard zonder private tekst. Opt-in neemt eigen dossierinhoud bewust op; dat is geen automatische anonimisatie of herstelbackup. Zoekfunctie gebruikt alleen gepubliceerde repo-inhoud, zonder externe service of zoekindex van privénotities. Geen nieuwe dependencies, hosting of AI-runtime. Definitieve licentiekeuze en externe publicatie blijven open; de lokale implementatie is afgerond.</p>
+<h3>Eindafwerking — 0.11.1</h3>
+<p>Capstoneversies volgen de oorspronkelijke eventvolgorde; de volgorde van notities in een backup bepaalt geen uitslag. Een eerdere fase die na de verdediging wordt bewaard vraagt expliciete herbevestiging van fase vier. De bestaande score blijft historisch leesbaar; geen schema- of drempelwijziging. Masterysnapshots kunnen niet onder hetzelfde record-ID worden herschreven.</p>
+<p>Kennis en praktijk tellen als afzonderlijke examenhistorieken. Een nieuwe kennispoging wist een eerder bewaarde praktijkzelfreview niet. Quizantwoord-ID’s, correcte opties, XP en inhoudsversies blijven stabiel; uitsluitend de uitleg bij de 99 MP11-vragen is concreter gemaakt.</p>
+<p>Openwerkbescherming gebruikt bevestiging bij links en expliciete fase-/resetacties, plus de browserwaarschuwing bij herladen/sluiten. Dit is geen automatische bewaring. Ook tijdelijk sessiewerk vraagt een export vóór het tabblad verdwijnt.</p></article>
 <article id="doc-18"><div class="file">docs/BACKLOG.md</div><h2>Startbacklog voor repository-issues</h2>
 <p><strong>Gepland, geen aangemaakte GitHub-issues.</strong> Gebruik <a href="#doc-38">issue-template</a>. Deze lijst splitst het masterpromptplan in reviewbare eenheden; de MP blijft de volledige opdracht.</p>
 <div class="table-wrap"><table>
@@ -1094,13 +1098,13 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 </table></div>
 <p>Maak issues pas extern aan als die repo-actie is opgedragen. Lokaal mag de coding agent deze lijst bijhouden. Geen groen label zonder het in de laatste kolom genoemde bewijs.</p></article>
 <article id="doc-19"><div class="file">docs/LAUNCH-CHECKLIST.md</div><h2>Releasechecklist — MP11</h2>
-<p>17 december 2026. Lokale release 0.11.0; publicatie is een aparte concrete opdracht.</p>
+<p>17 december 2026. Lokale release 0.11.1; publicatie is een aparte concrete opdracht.</p>
 <h3>Lokale release</h3>
 <ul>
 <li>[x] Alle elf MP’s uitgevoerd binnen dezelfde app; verplichte inhoud bereikbaar.</li>
 <li>[x] Runtime-dekking: 156 lessen, 468 lesvragen, 52 missies, zeven examens en veertien scenario’s.</li>
 <li>[x] Zeven geïntegreerde cases, drie arena-ronden, 35 naslagbegrippen en vier capstonefasen.</li>
-<li>[x] <code>npm run check</code>: content, TypeScript, lint en 116 tests.</li>
+<li>[x] <code>npm run check</code>: content, TypeScript, lint en 121 tests.</li>
 <li>[x] <code>npm run build</code>: 221 statische pagina’s.</li>
 <li>[x] Nieuwe en terugkerende gebruiker, MP10-backup, export/import en privacyarme portfolio-preview gecontroleerd.</li>
 <li>[x] Desktop/mobiel/toetsenbord, bekende 404 en reeds geladen oefening zonder netwerk gecontroleerd.</li>
@@ -9953,7 +9957,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 8 demo’s</li>
 <li>C: 2 proefgebruikers</li>
 </ul>
-<p>Antwoord A: 20 aanvragen past bij de afgebakende gegevens. 8 demo’s verwart de gegeven definitie, berekening of bewijsgrens; 2 proefgebruikers volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Demo-opkomst is acht gevoerde demo’s gedeeld door twintig aanvragen. Acht is hier de teller; twee proefgebruikers horen bij een andere vervolgstap.</p>
 <ol>
 <li>Wat versterken de drie meldingen vooral?</li>
 </ol>
@@ -9962,7 +9966,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Een gerichte observatievraag</li>
 <li>C: Een omzetprognose</li>
 </ul>
-<p>Antwoord B: Een gerichte observatievraag past bij de afgebakende gegevens. Een omzetprognose verwart de gegeven definitie, berekening of bewijsgrens; Een bewezen marktpercentage volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Drie meldingen geven aanleiding om het probleem te observeren. Ze bevatten geen gecontroleerde schade, betaalgedrag of representatieve marktsteekproef; omzet en marktpercentages volgen er dus niet uit.</p>
 <ol>
 <li>Wat ontbreekt voor een schadeclaim?</li>
 </ol>
@@ -9971,7 +9975,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Een productnaam</li>
 <li>C: Controle van concreet verlies</li>
 </ul>
-<p>Antwoord C: Controle van concreet verlies past bij de afgebakende gegevens. Meer paginaweergaven verwart de gegeven definitie, berekening of bewijsgrens; Een productnaam volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Controleer het concrete verlies en de herkomst van de schatting. Paginaweergaven meten aandacht; een productnaam zegt niets over omvang of oorzaak van schade.</p>
 <h3>Oefening</h3>
 <p>Maak voor Baken een memo van maximaal één pagina over “Koperbewijs beoordelen”. Beantwoord: Welk bewijs onderscheidt belangstelling van werkelijk probleemgedrag? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Koperbewijs met noemer en periode onderscheiden van interesse.; Aanbod, doelgroep en kanaal in één toetsbare keuze verbinden.; Uren, budget, tegenbewijs en stopcriterium vastleggen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -10014,7 +10018,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Controle van één overdracht</li>
 <li>C: Gegarandeerde halvering van kosten</li>
 </ul>
-<p>Antwoord B: Controle van één overdracht past bij de afgebakende gegevens. Gegarandeerde halvering van kosten verwart de gegeven definitie, berekening of bewijsgrens; Een onbeperkt jaarpakket volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: De waarnemingen gaan over overdracht. Een afgebakende controle kan dat probleem onderzoeken; een gegarandeerde halvering of onbeperkt pakket gaat verder dan het bewijs en de beschikbare levergrens.</p>
 <ol>
 <li>Wat hoort bij het gekozen kanaal?</li>
 </ol>
@@ -10023,7 +10027,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Zonder context massaal berichten</li>
 <li>C: Toegang en toestemming controleren</li>
 </ul>
-<p>Antwoord C: Toegang en toestemming controleren past bij de afgebakende gegevens. Alle contacten als koper tellen verwart de gegeven definitie, berekening of bewijsgrens; Zonder context massaal berichten volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Een kanaal werkt pas wanneer je de bedoelde personen daadwerkelijk en met toestemming kunt bereiken. Een contact is nog geen koper; massaal benaderen zonder context onderzoekt de gekozen probleemgroep niet gericht.</p>
 <ol>
 <li>Welke uitkomst blijft legitiem?</li>
 </ol>
@@ -10032,7 +10036,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Alleen een compliment</li>
 <li>C: Alleen aankoop</li>
 </ul>
-<p>Antwoord A: Een concrete afwijzing past bij de afgebakende gegevens. Alleen een compliment verwart de gegeven definitie, berekening of bewijsgrens; Alleen aankoop volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Een concrete afwijzing kan aannames over nut, timing of toegang verzwakken. Een compliment is nog geen koopbewijs; aankoop is niet de enige informatieve of legitieme uitkomst.</p>
 <h3>Oefening</h3>
 <p>Maak voor Baken een memo van maximaal één pagina over “Een aanbod en kanaal kiezen”. Beantwoord: Welk aanbod en welk kanaal passen bij de drie probleemmeldingen? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Koperbewijs met noemer en periode onderscheiden van interesse.; Aanbod, doelgroep en kanaal in één toetsbare keuze verbinden.; Uren, budget, tegenbewijs en stopcriterium vastleggen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -10075,7 +10079,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 40 uur</li>
 <li>C: 10 uur</li>
 </ul>
-<p>Antwoord C: 10 uur past bij de afgebakende gegevens. 28 uur verwart de gegeven definitie, berekening of bewijsgrens; 40 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Veertig beschikbare uren min dertig bouwuren laat tien uur over. Achtentwintig hoort bij de twaalf uur durende observatieproef; veertig zou de bouwtijd helemaal negeren.</p>
 <ol>
 <li>Hoeveel vrij budget blijft na de proef?</li>
 </ol>
@@ -10084,7 +10088,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 1200 EUR</li>
 <li>C: 150 EUR</li>
 </ul>
-<p>Antwoord A: 1050 EUR past bij de afgebakende gegevens. 1200 EUR verwart de gegeven definitie, berekening of bewijsgrens; 150 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Van de 1200 EUR vrij besteedbaar budget gaat 150 EUR naar de proef: 1050 blijft over. Het oorspronkelijke budget en de proefkosten zelf zijn geen resterende kasruimte.</p>
 <ol>
 <li>Wat is nodig voor een eerlijke vergelijking?</li>
 </ol>
@@ -10093,7 +10097,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Zelfde horizon en expliciete doelen</li>
 <li>C: Alleen geschreven code tellen</li>
 </ul>
-<p>Antwoord B: Zelfde horizon en expliciete doelen past bij de afgebakende gegevens. Alleen geschreven code tellen verwart de gegeven definitie, berekening of bewijsgrens; Vrije uren als omzet boeken volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Gebruik voor beide opties dezelfde vier weken en benoem welk risico ze onderzoeken. Alleen code tellen negeert klantbewijs; vrije uren worden pas omzet als er werkelijk betaald werk ontstaat.</p>
 <h3>Oefening</h3>
 <p>Maak voor Baken een memo van maximaal één pagina over “Bouwtijd tegenover klantwerk afwegen”. Beantwoord: Welke tijd en kasruimte blijven bij beide opties over? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Koperbewijs met noemer en periode onderscheiden van interesse.; Aanbod, doelgroep en kanaal in één toetsbare keuze verbinden.; Uren, budget, tegenbewijs en stopcriterium vastleggen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -10136,7 +10140,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 25 EUR</li>
 <li>C: 50 EUR</li>
 </ul>
-<p>Antwoord A: 15 EUR past bij de afgebakende gegevens. 25 EUR verwart de gegeven definitie, berekening of bewijsgrens; 50 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: 50 min 25 inkoop, 6 verzending en 4 betaling/retourvoorziening is 15 EUR. De 25 trekt alleen inkoop af; 50 is de omzet zonder enige variabele kost.</p>
 <ol>
 <li>Hoeveel blijft na acquisitie per order?</li>
 </ol>
@@ -10145,7 +10149,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 5 EUR</li>
 <li>C: 15 EUR</li>
 </ul>
-<p>Antwoord B: 5 EUR past bij de afgebakende gegevens. 15 EUR verwart de gegeven definitie, berekening of bewijsgrens; 40 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: 1000 EUR acquisitie verdeeld over honderd orders is 10 EUR per order. Van de bijdrage van 15 blijft dus 5 over. Vijftien laat acquisitie weg; veertig volgt niet uit het kostenpakket.</p>
 <ol>
 <li>Wat bewijst een hogere conversie alleen?</li>
 </ol>
@@ -10154,7 +10158,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Voldoende kasruimte</li>
 <li>C: Een groter aandeel aankopen bij die noemer</li>
 </ul>
-<p>Antwoord C: Een groter aandeel aankopen bij die noemer past bij de afgebakende gegevens. Hogere winst verwart de gegeven definitie, berekening of bewijsgrens; Voldoende kasruimte volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Conversie beschrijft het aandeel dat een gedefinieerde stap zet. Winst vraagt ook kosten; kasruimte vraagt betaalmomenten. Geen van beide volgt uit een hoger aankooppercentage alleen.</p>
 <h3>Oefening</h3>
 <p>Maak voor Linde een memo van maximaal één pagina over “Conversie van marge onderscheiden”. Beantwoord: Hoeveel bijdrage blijft vóór en na acquisitie over? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Omzet, bijdrage, acquisitie en vaste kosten correct scheiden.; Voorraadmoment en buffer expliciet doorrekenen.; Een uitvoerbare optie plus gevoeligheid voor retouren beschrijven.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -10197,7 +10201,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 500 EUR</li>
 <li>C: 1500 EUR</li>
 </ul>
-<p>Antwoord B: 500 EUR past bij de afgebakende gegevens. 1500 EUR verwart de gegeven definitie, berekening of bewijsgrens; 3500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: 3500 EUR beschikbare kas min 3000 voorraadbetaling is 500. De 1500 is het gewenste bufferdoel; 3500 is de kas vóór betaling, niet erna.</p>
 <ol>
 <li>Hoe groot is het tekort tegenover de buffer?</li>
 </ol>
@@ -10206,7 +10210,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 3000 EUR</li>
 <li>C: 1000 EUR</li>
 </ul>
-<p>Antwoord C: 1000 EUR past bij de afgebakende gegevens. 500 EUR verwart de gegeven definitie, berekening of bewijsgrens; 3000 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: De eigen grens is 1500 EUR en de resterende kas 500: het verschil is 1000. Vijfhonderd is wat overblijft; drieduizend is de betaling, niet het buffertekort.</p>
 <ol>
 <li>Wat blijft bij onbekende ontvangsttijd?</li>
 </ol>
@@ -10215,7 +10219,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Ontvangst op besteldatum</li>
 <li>C: Nul debiteuren bewezen</li>
 </ul>
-<p>Antwoord A: Een open onzekerheid past bij de afgebakende gegevens. Ontvangst op besteldatum verwart de gegeven definitie, berekening of bewijsgrens; Nul debiteuren bewezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Een onbekende ontvangstdatum blijft open totdat er bewijs is. Betaling op besteldatum veronderstellen maakt de planning kunstmatig gunstig; het ontbreken van een datum bewijst evenmin nul vorderingen.</p>
 <h3>Oefening</h3>
 <p>Maak voor Linde een memo van maximaal één pagina over “Voorraad en kasdruk onderzoeken”. Beantwoord: Wanneer wordt de voorraad betaald tegenover ontvangsten? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Omzet, bijdrage, acquisitie en vaste kosten correct scheiden.; Voorraadmoment en buffer expliciet doorrekenen.; Een uitvoerbare optie plus gevoeligheid voor retouren beschrijven.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -10258,7 +10262,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Plus 1500 EUR</li>
 <li>C: Min 700 EUR</li>
 </ul>
-<p>Antwoord C: Min 700 EUR past bij de afgebakende gegevens. Plus 500 EUR verwart de gegeven definitie, berekening of bewijsgrens; Plus 1500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: 5000 omzet min 3500 variabele kosten min 1000 acquisitie min 1200 vast geeft min 700 EUR. De 1500 en 500 zijn eerdere stappen in de waterval, vóór alle opgenomen kosten.</p>
 <ol>
 <li>Welk alternatief moet worden bevestigd?</li>
 </ol>
@@ -10267,7 +10271,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Automatische instemming leverancier</li>
 <li>C: Dubbele campagne met gelijke CAC</li>
 </ul>
-<p>Antwoord A: Andere betaalplanning bij leverancier past bij de afgebakende gegevens. Automatische instemming leverancier verwart de gegeven definitie, berekening of bewijsgrens; Dubbele campagne met gelijke CAC volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Een andere betaalplanning hangt af van expliciete instemming van de leverancier. Die instemming mag je niet invullen; gelijke acquisitiekosten bij een verdubbelde campagne zijn evenmin bevestigd.</p>
 <ol>
 <li>Welke informatie kan de keuze wijzigen?</li>
 </ol>
@@ -10276,7 +10280,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Werkelijke retourlast en betaalmomenten</li>
 <li>C: Alleen een omzetdoel</li>
 </ul>
-<p>Antwoord B: Werkelijke retourlast en betaalmomenten past bij de afgebakende gegevens. Alleen een omzetdoel verwart de gegeven definitie, berekening of bewijsgrens; Meer volgers zonder orders volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Retours en betaalmomenten veranderen bijdrage en kas. Een omzetdoel beschrijft een wens; volgers zonder orders bevestigen geen geldontvangsten of uitvoerbare voorraadbetaling.</p>
 <h3>Oefening</h3>
 <p>Maak voor Linde een memo van maximaal één pagina over “Groei tegenover liquiditeit afwegen”. Beantwoord: Welke groei is binnen de gekozen kasgrens uitvoerbaar? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Omzet, bijdrage, acquisitie en vaste kosten correct scheiden.; Voorraadmoment en buffer expliciet doorrekenen.; Een uitvoerbare optie plus gevoeligheid voor retouren beschrijven.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -10319,7 +10323,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Complete facturatie</li>
 <li>C: Gegarandeerd efficiënter ondernemen</li>
 </ul>
-<p>Antwoord A: Weekplanning met voorbeeld past bij de afgebakende gegevens. Complete facturatie verwart de gegeven definitie, berekening of bewijsgrens; Gegarandeerd efficiënter ondernemen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Het pakket levert weekplanning. Facturatie beloven trekt verwachtingen die het niet kan waarmaken; algemene efficiëntie garanderen vraagt effectbewijs dat hier ontbreekt.</p>
 <ol>
 <li>Hoeveel aankopen blijven behouden?</li>
 </ol>
@@ -10328,7 +10332,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 50</li>
 <li>C: 60</li>
 </ul>
-<p>Antwoord B: 50 past bij de afgebakende gegevens. 60 verwart de gegeven definitie, berekening of bewijsgrens; 70 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Zestig aankopen min tien terugbetalingen geeft vijftig behouden aankopen. Zestig negeert de terugbetalingen; zeventig telt verlies aan aankopen ten onrechte erbij.</p>
 <ol>
 <li>Welke maat helpt bij verwachtingsmatch?</li>
 </ol>
@@ -10337,7 +10341,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Alleen positie op zoekwoord</li>
 <li>C: Retourreden naast aankopen</li>
 </ul>
-<p>Antwoord C: Retourreden naast aankopen past bij de afgebakende gegevens. Alleen bezoeken verwart de gegeven definitie, berekening of bewijsgrens; Alleen positie op zoekwoord volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Retourredenen helpen onderzoeken of de belofte bij gebruik past; combineer ze met aantallen aankopen. Bezoeken en zoekpositie meten vindbaarheid, maar verklaren niet waarom een koper terugbetaling vraagt.</p>
 <h3>Oefening</h3>
 <p>Maak voor Papier een memo van maximaal één pagina over “Zoekintentie en aanbod vergelijken”. Beantwoord: Welke belofte past bij aantoonbaar geleverd nut? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Noemers en terugbetalingen consequent definiëren.; Belofte en werkelijk product op elkaar laten aansluiten.; Platformrisico plus extra beheer van een eigen kanaal afwegen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -10380,7 +10384,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 800 EUR</li>
 <li>C: 1000 EUR</li>
 </ul>
-<p>Antwoord B: 800 EUR past bij de afgebakende gegevens. 1000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 1200 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Vijftig behouden aankopen maal twintig EUR min vier EUR fictieve kosten geeft 800 EUR. Duizend negeert die kosten; 1200 telt bovendien alle zestig oorspronkelijke aankopen mee.</p>
 <ol>
 <li>Wat betekent een eigen kanaal?</li>
 </ol>
@@ -10389,7 +10393,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Automatisch dezelfde kopers</li>
 <li>C: Andere kosten en afhankelijkheden</li>
 </ul>
-<p>Antwoord C: Andere kosten en afhankelijkheden past bij de afgebakende gegevens. Gratis acquisitie verwart de gegeven definitie, berekening of bewijsgrens; Automatisch dezelfde kopers volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Een eigen kanaal brengt eigen acquisitie, techniek en onderhoud mee. Het maakt bereik niet gratis en verhuist bestaande kopers niet automatisch of zonder hun toestemming.</p>
 <ol>
 <li>Hoe behandel je de 4 EUR?</li>
 </ol>
@@ -10398,7 +10402,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Als actueel platformtarief</li>
 <li>C: Als gegarandeerd toekomsttarief</li>
 </ul>
-<p>Antwoord A: Als gelabelde case-aanname past bij de afgebakende gegevens. Als actueel platformtarief verwart de gegeven definitie, berekening of bewijsgrens; Als gegarandeerd toekomsttarief volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: De vier EUR geldt alleen als fictieve kostenregel van deze case. Zonder actuele platformdocumentatie mag je dat bedrag niet als werkelijk huidig of gegarandeerd toekomstig tarief tonen.</p>
 <h3>Oefening</h3>
 <p>Maak voor Papier een memo van maximaal één pagina over “Platformafhankelijkheid afwegen”. Beantwoord: Waarom zijn A en B geen overtuigend causaal experiment? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Noemers en terugbetalingen consequent definiëren.; Belofte en werkelijk product op elkaar laten aansluiten.; Platformrisico plus extra beheer van een eigen kanaal afwegen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -10441,7 +10445,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 2,5%</li>
 <li>C: 4%</li>
 </ul>
-<p>Antwoord C: 4% past bij de afgebakende gegevens. 3% verwart de gegeven definitie, berekening of bewijsgrens; 2,5% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Twintig aankopen op vijfhonderd bezoeken is 4%. Drie procent hoort bij zestig op tweeduizend; 2,5% hoort bij vijftig behouden aankopen op tweeduizend.</p>
 <ol>
 <li>Waarom is causaliteit onzeker?</li>
 </ol>
@@ -10450,7 +10454,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Omdat percentages nooit bruikbaar zijn</li>
 <li>C: Omdat B vijftien aankopen heeft</li>
 </ul>
-<p>Antwoord A: Andere dagen en onbekende bezoekersmix past bij de afgebakende gegevens. Omdat percentages nooit bruikbaar zijn verwart de gegeven definitie, berekening of bewijsgrens; Omdat B vijftien aankopen heeft volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: De varianten liepen op andere dagen en de bezoekersmix is onbekend. Dat biedt alternatieve verklaringen. Percentages blijven bruikbaar als beschrijving; het aantal vijftien maakt causaliteit op zichzelf niet onzeker.</p>
 <ol>
 <li>Wat leg je vóór de proef vast?</li>
 </ol>
@@ -10459,7 +10463,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Uitkomst, toewijzing en grens</li>
 <li>C: Achteraf het gunstigste cijfer</li>
 </ul>
-<p>Antwoord B: Uitkomst, toewijzing en grens past bij de afgebakende gegevens. Achteraf het gunstigste cijfer verwart de gegeven definitie, berekening of bewijsgrens; Alleen gewenste omzet volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Bepaal uitkomst, toewijzing en grenzen vóór je resultaten ziet. Achteraf het gunstigste cijfer kiezen verandert de toets; een omzetwens alleen bevat geen meetdefinitie of stopregel.</p>
 <h3>Oefening</h3>
 <p>Maak voor Papier een memo van maximaal één pagina over “Een gecontroleerde verbetering kiezen”. Beantwoord: Hoe kan een kleine verbetering worden beoordeeld zonder afhankelijkheid te vergeten? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Noemers en terugbetalingen consequent definiëren.; Belofte en werkelijk product op elkaar laten aansluiten.; Platformrisico plus extra beheer van een eigen kanaal afwegen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -10502,7 +10506,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 20%</li>
 <li>C: 33,3%</li>
 </ul>
-<p>Antwoord A: 60% past bij de afgebakende gegevens. 20% verwart de gegeven definitie, berekening of bewijsgrens; 33,3% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Zestig van honderd starters maken de eerste planning: 60% activatie. Twintig procent beschrijft terugkeer uit het startcohort; 33,3% zou een andere noemer gebruiken.</p>
 <ol>
 <li>Wat is week-éénretentie van startaccounts?</li>
 </ol>
@@ -10511,7 +10515,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 20%</li>
 <li>C: 60%</li>
 </ul>
-<p>Antwoord B: 20% past bij de afgebakende gegevens. 60% verwart de gegeven definitie, berekening of bewijsgrens; 80% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Twintig terugkerende planners gedeeld door honderd startaccounts is 20%. Zestig procent is activatie; tachtig procent zijn de starters zonder de gedefinieerde terugkeerhandeling.</p>
 <ol>
 <li>Welke handeling telt als terugkeer?</li>
 </ol>
@@ -10520,7 +10524,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Alleen een herinnering openen</li>
 <li>C: Opnieuw een planning maken</li>
 </ul>
-<p>Antwoord C: Opnieuw een planning maken past bij de afgebakende gegevens. Alleen een account houden verwart de gegeven definitie, berekening of bewijsgrens; Alleen een herinnering openen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Terugkeer is hier opnieuw een planning maken. Een slapend account of geopende herinnering kan zonder afgeronde planning bestaan en telt binnen deze definitie niet mee.</p>
 <h3>Oefening</h3>
 <p>Maak voor Ritme een memo van maximaal één pagina over “Retentie meetbaar definiëren”. Beantwoord: Wat zijn activatie en week-éénretentie met expliciete noemers? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Cohort, tijdvenster en betekenisvolle handeling definiëren.; Selectievertekening en alternatieve verklaringen noemen.; Een toetsbare verbetering met uitkomst en stopregel kiezen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -10563,7 +10567,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Niet-actieve afhakers</li>
 <li>C: Alle geactiveerde vrijwilligers</li>
 </ul>
-<p>Antwoord B: Niet-actieve afhakers past bij de afgebakende gegevens. Alle geactiveerde vrijwilligers verwart de gegeven definitie, berekening of bewijsgrens; Iedere geïnterviewde volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: De tien interviews zijn vrijwillig en komen uit de actieve makers. Stille afhakers kunnen daardoor ontbreken. De actieve vrijwilligers zijn juist wél gehoord; niet iedere geïnterviewde ontbreekt.</p>
 <ol>
 <li>Wat betekenen drie maandgebruikers?</li>
 </ol>
@@ -10572,7 +10576,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Bewijs dat herinneringen werken</li>
 <li>C: Een mogelijk ander taakritme</li>
 </ul>
-<p>Antwoord C: Een mogelijk ander taakritme past bij de afgebakende gegevens. Drie bewezen ontevreden klanten verwart de gegeven definitie, berekening of bewijsgrens; Bewijs dat herinneringen werken volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Drie mensen gebruiken een planning maandelijks. Dat maakt een ander taakritme plausibel, maar bewijst geen ontevredenheid en zegt niets over het effect van nog niet geteste herinneringen.</p>
 <ol>
 <li>Wat beschrijf je bij conclusies?</li>
 </ol>
@@ -10581,7 +10585,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Alleen aantallen positieve reacties</li>
 <li>C: Een universele retentienorm</li>
 </ul>
-<p>Antwoord A: Selectie en ontbrekende perspectieven past bij de afgebakende gegevens. Alleen aantallen positieve reacties verwart de gegeven definitie, berekening of bewijsgrens; Een universele retentienorm volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Noem wie geselecteerd is en welke stemmen ontbreken. Alleen positieve reacties verbergen selectie; een universele retentienorm zou de verschillende taakritmes zonder onderbouwing gelijkstellen.</p>
 <h3>Oefening</h3>
 <p>Maak voor Ritme een memo van maximaal één pagina over “Gebruikersbewijs interpreteren”. Beantwoord: Welke vertekening zit in de tien interviews? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Cohort, tijdvenster en betekenisvolle handeling definiëren.; Selectievertekening en alternatieve verklaringen noemen.; Een toetsbare verbetering met uitkomst en stopregel kiezen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -10624,7 +10628,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Betalingsbereidheid bewezen</li>
 <li>C: Vergeten gebruik</li>
 </ul>
-<p>Antwoord C: Vergeten gebruik past bij de afgebakende gegevens. Een ontbrekende export verwart de gegeven definitie, berekening of bewijsgrens; Betalingsbereidheid bewezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Een herinnering richt zich op vergeten gebruik. Ze maakt geen export mogelijk en laat zonder werkelijk betaalgedrag niet zien of iemand wil betalen.</p>
 <ol>
 <li>Wat meet je naast terugkeer?</li>
 </ol>
@@ -10633,7 +10637,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Alleen geopende meldingen</li>
 <li>C: Aantal verstuurde meldingen</li>
 </ul>
-<p>Antwoord A: Nuttig afgeronde taak past bij de afgebakende gegevens. Alleen geopende meldingen verwart de gegeven definitie, berekening of bewijsgrens; Aantal verstuurde meldingen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Kijk of de beoogde taak nuttig wordt afgerond. Een geopend bericht meet aandacht; het aantal verstuurde berichten meet alleen jouw activiteit, niet de waarde voor de gebruiker.</p>
 <ol>
 <li>Wat blijft bij dertig vrijwilligers onzeker?</li>
 </ol>
@@ -10642,7 +10646,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Representativiteit</li>
 <li>C: Of er dertig deelnemers zijn</li>
 </ul>
-<p>Antwoord B: Representativiteit past bij de afgebakende gegevens. Of er dertig deelnemers zijn verwart de gegeven definitie, berekening of bewijsgrens; De vooraf gekozen proefduur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: De dertig vrijwilligers kunnen verschillen van overige gebruikers. Hun aantal en afgesproken proefduur zijn bekend; hun representativiteit moet nog worden onderzocht.</p>
 <h3>Oefening</h3>
 <p>Maak voor Ritme een memo van maximaal één pagina over “Een verbeterhypothese kiezen”. Beantwoord: Welke proef kan ontbrekende waarde onderscheiden van vergeten gebruik? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Cohort, tijdvenster en betekenisvolle handeling definiëren.; Selectievertekening en alternatieve verklaringen noemen.; Een toetsbare verbetering met uitkomst en stopregel kiezen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -10685,7 +10689,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 12</li>
 <li>C: 16</li>
 </ul>
-<p>Antwoord A: 8 past bij de afgebakende gegevens. 12 verwart de gegeven definitie, berekening of bewijsgrens; 16 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: 32 leveruren gedeeld door vier uur per opdracht geeft acht. Twaalf opdrachten vragen meer uren dan beschikbaar; zestien zou de capaciteit verdubbelen zonder nieuwe middelen.</p>
 <ol>
 <li>Hoeveel leveruren vraagt alle vraag?</li>
 </ol>
@@ -10694,7 +10698,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 48</li>
 <li>C: 32</li>
 </ul>
-<p>Antwoord B: 48 past bij de afgebakende gegevens. 32 verwart de gegeven definitie, berekening of bewijsgrens; 40 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Twaalf opdrachten maal vier uur is 48 leveruren. 32 is de beschikbare capaciteit; veertig houdt acht benodigde uren buiten beeld.</p>
 <ol>
 <li>Wat vraagt een betrouwbare belofte?</li>
 </ol>
@@ -10703,7 +10707,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Administratie vergeten</li>
 <li>C: Wachttijd en capaciteit expliciet maken</li>
 </ul>
-<p>Antwoord C: Wachttijd en capaciteit expliciet maken past bij de afgebakende gegevens. Overwerk aannemen verwart de gegeven definitie, berekening of bewijsgrens; Administratie vergeten volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Maak capaciteit en wachttijd expliciet voordat je toezegt. Overwerk is niet beschikbaar in de case; administratie vergeten maakt de totale werkdruk kunstmatig kleiner.</p>
 <h3>Oefening</h3>
 <p>Maak voor Atelier een memo van maximaal één pagina over “Vraag en levercapaciteit verbinden”. Beantwoord: Wat is de onmiddellijke levergrens? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Vraag en capaciteit in uren op dezelfde horizon zetten.; Opzet, begeleiding, herwerk en kosten meenemen.; Eigenaar, kwaliteitsgrens en klantbelofte concreet maken.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -10746,7 +10750,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 28 uur</li>
 <li>C: 36 uur</li>
 </ul>
-<p>Antwoord B: 28 uur past bij de afgebakende gegevens. 36 uur verwart de gegeven definitie, berekening of bewijsgrens; 32 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: De opzet vraagt vier van de 32 beschikbare uren, dus 28 blijven over vóór eventuele besparing. 32 negeert de opzet; 36 telt een kost ten onrechte als capaciteit erbij.</p>
 <ol>
 <li>Wat moet bij hulp worden meegeteld?</li>
 </ol>
@@ -10755,7 +10759,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Alleen het uurtarief</li>
 <li>C: Begeleiding en kwaliteitscontrole</li>
 </ul>
-<p>Antwoord C: Begeleiding en kwaliteitscontrole past bij de afgebakende gegevens. Alleen acht overgenomen uren verwart de gegeven definitie, berekening of bewijsgrens; Alleen het uurtarief volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Hulp vraagt begeleiding en kwaliteitscontrole naast vergoeding en overgenomen werk. Alleen acht uren of alleen het uurtarief meenemen kan de netto tijdwinst en kwaliteit verkeerd voorstellen.</p>
 <ol>
 <li>Wanneer is besparing aangetoond?</li>
 </ol>
@@ -10764,7 +10768,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Bij het schrijven van de SOP</li>
 <li>C: Bij aanschaf van hulpmiddel</li>
 </ul>
-<p>Antwoord A: Na vergelijkbare observaties met kwaliteit past bij de afgebakende gegevens. Bij het schrijven van de SOP verwart de gegeven definitie, berekening of bewijsgrens; Bij aanschaf van hulpmiddel volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Vergelijk waarnemingen van totale tijd én kwaliteit bij vergelijkbaar werk. Een geschreven SOP of aangeschaft hulpmiddel is voorbereiding, nog geen gemeten besparing.</p>
 <h3>Oefening</h3>
 <p>Maak voor Atelier een memo van maximaal één pagina over “Procesverbetering en aanwerving afwegen”. Beantwoord: Hoe vergelijk je procesverbetering met hulp op dezelfde weekhorizon? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Vraag en capaciteit in uren op dezelfde horizon zetten.; Opzet, begeleiding, herwerk en kosten meenemen.; Eigenaar, kwaliteitsgrens en klantbelofte concreet maken.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -10807,7 +10811,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 60 EUR</li>
 <li>C: 240 EUR</li>
 </ul>
-<p>Antwoord C: 240 EUR past bij de afgebakende gegevens. 300 EUR verwart de gegeven definitie, berekening of bewijsgrens; 60 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: 300 EUR omzet min 60 externe variabele kosten geeft 240 vóór eigen arbeid en vaste kosten. Driehonderd is omzet; zestig is de afgetrokken kost, niet de resterende bijdrage.</p>
 <ol>
 <li>Welke grens past bij kwaliteit?</li>
 </ol>
@@ -10816,7 +10820,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Alle werk altijd accepteren</li>
 <li>C: Herwerk buiten kosten houden</li>
 </ul>
-<p>Antwoord A: Stoppen bij onbeheerste fouten past bij de afgebakende gegevens. Alle werk altijd accepteren verwart de gegeven definitie, berekening of bewijsgrens; Herwerk buiten kosten houden volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Onbeheerste fouten vragen een stop of beperking van nieuwe toezeggingen. Altijd accepteren kan levering onhaalbaar maken; herwerk buiten de kosten houden verbergt een werkelijke last.</p>
 <ol>
 <li>Wat beoordeel je na de week?</li>
 </ol>
@@ -10825,7 +10829,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Levering, herwerk en totale tijd</li>
 <li>C: Alleen aangenomen orders</li>
 </ul>
-<p>Antwoord B: Levering, herwerk en totale tijd past bij de afgebakende gegevens. Alleen aangenomen orders verwart de gegeven definitie, berekening of bewijsgrens; Alleen omzetaanvragen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Beoordeel wat is geleverd, hoeveel herstel nodig was en hoeveel totale tijd dat vroeg. Aangenomen orders en omzetaanvragen laten niet zien of de uitvoering de belofte aankon.</p>
 <h3>Oefening</h3>
 <p>Maak voor Atelier een memo van maximaal één pagina over “Kwaliteit en marge bewaken”. Beantwoord: Wie bewaakt kwaliteit en communiceert wachttijd? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Vraag en capaciteit in uren op dezelfde horizon zetten.; Opzet, begeleiding, herwerk en kosten meenemen.; Eigenaar, kwaliteitsgrens en klantbelofte concreet maken.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -10868,7 +10872,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 18 van 20</li>
 <li>C: 20 van 20</li>
 </ul>
-<p>Antwoord A: 14 van 20 past bij de afgebakende gegevens. 18 van 20 verwart de gegeven definitie, berekening of bewijsgrens; 20 van 20 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Veertien gevallen zijn direct bruikbaar. De vier kleine correcties brengen het aantal naar achttien na aanpassing; de twee ernstige fouten maken niet alle twintig bruikbaar.</p>
 <ol>
 <li>Welke fout verdient aparte blokkade?</li>
 </ol>
@@ -10877,7 +10881,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Verzonnen toezegging</li>
 <li>C: Kleine formulering</li>
 </ul>
-<p>Antwoord B: Verzonnen toezegging past bij de afgebakende gegevens. Kleine formulering verwart de gegeven definitie, berekening of bewijsgrens; Een extra spatie volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Een verzonnen toezegging kan een onjuiste verplichting suggereren en vraagt daarom een aparte blokkade. Formulering en spaties kunnen correctie vragen, maar hebben in deze case een andere ernst.</p>
 <ol>
 <li>Wat kan de set niet bewijzen?</li>
 </ol>
@@ -10886,7 +10890,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Dat twintig gevallen bekeken zijn</li>
 <li>C: Algemene productienauwkeurigheid</li>
 </ul>
-<p>Antwoord C: Algemene productienauwkeurigheid past bij de afgebakende gegevens. Dat twee ernstige fouten zijn gezien verwart de gegeven definitie, berekening of bewijsgrens; Dat twintig gevallen bekeken zijn volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: De set toont de twintig beoordeelde voorbeelden en twee ernstige fouten. Dat beperkte, vooraf gekozen materiaal bewijst geen algemene nauwkeurigheid bij onbekende productievragen.</p>
 <h3>Oefening</h3>
 <p>Maak voor Kompas een memo van maximaal één pagina over “Een foutpatroon analyseren”. Beantwoord: Welke fout vraagt een harde blokkade? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Ernst en frequentie apart bespreken.; Acceptatie, controle-eigenaar en terugval vastleggen.; Totale tijd vergelijken en onzekere extrapolatie labelen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -10929,7 +10933,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Volledige menselijke goedkeuring</li>
 <li>C: Alleen controleren bij klacht</li>
 </ul>
-<p>Antwoord B: Volledige menselijke goedkeuring past bij de afgebakende gegevens. Alleen controleren bij klacht verwart de gegeven definitie, berekening of bewijsgrens; Automatisch de zekerste toon kiezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: De gekozen begrenzing vereist volledige menselijke goedkeuring vóór verzending. Wachten op een klacht laat fouten al door; een zelfverzekerde toon zegt niets over juistheid.</p>
 <ol>
 <li>Wat past bij ontbrekende bron?</li>
 </ol>
@@ -10938,7 +10942,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: De twijfel verwijderen</li>
 <li>C: Stoppen en verduidelijken</li>
 </ul>
-<p>Antwoord C: Stoppen en verduidelijken past bij de afgebakende gegevens. Een toezegging aanvullen verwart de gegeven definitie, berekening of bewijsgrens; De twijfel verwijderen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Bij een ontbrekende bron stop je en vraag je verduidelijking. Een toezegging aanvullen verzint informatie; twijfel uit de tekst verwijderen herstelt de ontbrekende onderbouwing niet.</p>
 <ol>
 <li>Wat moet een fallback hebben?</li>
 </ol>
@@ -10947,7 +10951,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Alleen een foutlabel</li>
 <li>C: Een garantie op correcte output</li>
 </ul>
-<p>Antwoord A: Eigenaar en concreet vervolg past bij de afgebakende gegevens. Alleen een foutlabel verwart de gegeven definitie, berekening of bewijsgrens; Een garantie op correcte output volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Een fallback noemt wie welke vervolghandeling uitvoert. Een foutlabel zonder eigenaar laat werk liggen; een correctheidsgarantie is zonder bewijs geen uitvoerbaar herstelpad.</p>
 <h3>Oefening</h3>
 <p>Maak voor Kompas een memo van maximaal één pagina over “Evaluatie en fallback ontwerpen”. Beantwoord: Wat moet een fallback en evaluatie bevatten? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Ernst en frequentie apart bespreken.; Acceptatie, controle-eigenaar en terugval vastleggen.; Totale tijd vergelijken en onzekere extrapolatie labelen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -10990,7 +10994,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 380 minuten</li>
 <li>C: 500 minuten</li>
 </ul>
-<p>Antwoord C: 500 minuten past bij de afgebakende gegevens. 300 minuten verwart de gegeven definitie, berekening of bewijsgrens; 380 minuten volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: 300 minuten concept/controle plus 80 herstel plus 120 opzet en onderhoud geeft 500. Driehonderd en 380 laten respectievelijk herstel/onderhoud of alleen onderhoud weg.</p>
 <ol>
 <li>Waardoor ontstaat 80 minuten herstel?</li>
 </ol>
@@ -10999,7 +11003,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Twintig keer vier</li>
 <li>C: Bewezen productiemeting</li>
 </ul>
-<p>Antwoord A: Hypothetisch tien keer acht past bij de afgebakende gegevens. Twintig keer vier verwart de gegeven definitie, berekening of bewijsgrens; Bewezen productiemeting volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Het voorbeeld trekt het patroon hypothetisch door naar tien ernstige fouten per honderd, elk acht minuten. Twintig keer vier is een andere berekening; er is geen productie gemeten.</p>
 <ol>
 <li>Wat is een verdedigbaar besluit?</li>
 </ol>
@@ -11008,7 +11012,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Begrenzen of handwerk behouden</li>
 <li>C: Volledig automatisch verzenden</li>
 </ul>
-<p>Antwoord B: Begrenzen of handwerk behouden past bij de afgebakende gegevens. Volledig automatisch verzenden verwart de gegeven definitie, berekening of bewijsgrens; Onderhoud als nul boeken volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Begrenzen of handwerk behouden past bij ontbrekende nettowinst en ernstige fouten. Volledige verzending vergroot het gevolg van fouten; onderhoud op nul zetten verandert de werkelijke vergelijking.</p>
 <h3>Oefening</h3>
 <p>Maak voor Kompas een memo van maximaal één pagina over “Waarde tegenover beheerkosten toetsen”. Beantwoord: Blijft er waarde over na controle, herstel en onderhoud? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Ernst en frequentie apart bespreken.; Acceptatie, controle-eigenaar en terugval vastleggen.; Totale tijd vergelijken en onzekere extrapolatie labelen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -11051,7 +11055,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 600 EUR</li>
 <li>C: 2600 EUR</li>
 </ul>
-<p>Antwoord A: Circa 256,20 EUR past bij de afgebakende gegevens. 600 EUR verwart de gegeven definitie, berekening of bewijsgrens; 2600 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: A: min 2000 plus 1300/1,1 plus 1300/1,21 is circa 256,20 EUR. Zeshonderd negeert discontering; 2600 telt ontvangsten op zonder initiële inzet af te trekken.</p>
 <ol>
 <li>Wat is B’s NPV bij 10%?</li>
 </ol>
@@ -11060,7 +11064,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Circa 338,84 EUR</li>
 <li>C: 1000 EUR</li>
 </ul>
-<p>Antwoord B: Circa 338,84 EUR past bij de afgebakende gegevens. 1000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 5000 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: B: min 4000 plus 2500/1,1 plus 2500/1,21 is circa 338,84 EUR. Duizend is de ongedisconteerde netto som; 5000 zijn alleen ontvangsten vóór inzet en timing.</p>
 <ol>
 <li>Welke periode past bij de rente?</li>
 </ol>
@@ -11069,7 +11073,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Iedere willekeurige periode</li>
 <li>C: Jaar</li>
 </ul>
-<p>Antwoord C: Jaar past bij de afgebakende gegevens. Maand zonder omzetting verwart de gegeven definitie, berekening of bewijsgrens; Iedere willekeurige periode volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: De stromen komen op jaareinden en de voet is per jaar. Maanden zonder renteomzetting of willekeurige perioden veranderen de betekenis van de formule.</p>
 <h3>Oefening</h3>
 <p>Maak voor Duin een memo van maximaal één pagina over “Onvergelijkbare claims normaliseren”. Beantwoord: Welke NPV volgt op dezelfde horizon en rente? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Inzet, rente en twee jaarperioden correct modelleren.; Kasgrens en tijd afzonderlijk toetsen.; Beste afgewezen optie, tegenbewijs en herzieningssignaal vastleggen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -11112,7 +11116,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: B</li>
 <li>C: A</li>
 </ul>
-<p>Antwoord B: B past bij de afgebakende gegevens. A verwart de gegeven definitie, berekening of bewijsgrens; Reserve volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: B laat 6000 min 4000 = 2000 EUR over, onder de grens van 2500. A laat 4000 over en reserve behoudt 6000; die twee schenden deze t=0-grens niet.</p>
 <ol>
 <li>Hoeveel ligt B onder de kasgrens?</li>
 </ol>
@@ -11121,7 +11125,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 2500 EUR</li>
 <li>C: 500 EUR</li>
 </ul>
-<p>Antwoord C: 500 EUR past bij de afgebakende gegevens. 2000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 2500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: 2500 gewenste minimumkas min 2000 resterende kas is 500 EUR tekort. Tweeduizend is de kas zelf; 2500 is de volledige grens, niet het verschil.</p>
 <ol>
 <li>Wat betekenen resterende uren?</li>
 </ol>
@@ -11130,7 +11134,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Gerealiseerde omzet</li>
 <li>C: Automatische NPV</li>
 </ul>
-<p>Antwoord A: Beschikbare capaciteit past bij de afgebakende gegevens. Gerealiseerde omzet verwart de gegeven definitie, berekening of bewijsgrens; Automatische NPV volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Resterende uren zijn beschikbare capaciteit. Zonder concreet betaald vervolgwerk zijn ze geen omzet; zonder extra kasstromen voegen ze geen automatische NPV toe.</p>
 <h3>Oefening</h3>
 <p>Maak voor Duin een memo van maximaal één pagina over “Onzekerheid en kasruimte beoordelen”. Beantwoord: Welke optie schendt de gekozen kasgrens op t=0? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Inzet, rente en twee jaarperioden correct modelleren.; Kasgrens en tijd afzonderlijk toetsen.; Beste afgewezen optie, tegenbewijs en herzieningssignaal vastleggen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -11173,7 +11177,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Een gegarandeerde opbrengst</li>
 <li>C: Afgewezen alternatief en reden</li>
 </ul>
-<p>Antwoord C: Afgewezen alternatief en reden past bij de afgebakende gegevens. Alleen hoogste NPV verwart de gegeven definitie, berekening of bewijsgrens; Een gegarandeerde opbrengst volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Een verdediging noemt keuze, beste afgewezen alternatief en reden. Alleen de hoogste NPV negeert kas en bewijs; geen van de berekende uitkomsten garandeert ontvangst.</p>
 <ol>
 <li>Wanneer herzie je de keuze?</li>
 </ol>
@@ -11182,7 +11186,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Alleen bij een gunstige uitkomst</li>
 <li>C: Nooit na het eerste memo</li>
 </ul>
-<p>Antwoord A: Bij vooraf genoemd nieuw bewijs past bij de afgebakende gegevens. Alleen bij een gunstige uitkomst verwart de gegeven definitie, berekening of bewijsgrens; Nooit na het eerste memo volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Nieuw bewijs dat een vooraf genoemd signaal raakt kan herziening rechtvaardigen. Alleen gunstige uitkomsten toelaten verbergt tegenbewijs; nooit herzien houdt ook onjuiste aannames vast.</p>
 <ol>
 <li>Wat is reserve in deze case?</li>
 </ol>
@@ -11191,7 +11195,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Een volwaardig alternatief</li>
 <li>C: Bewezen slechte allocatie</li>
 </ul>
-<p>Antwoord B: Een volwaardig alternatief past bij de afgebakende gegevens. Bewezen slechte allocatie verwart de gegeven definitie, berekening of bewijsgrens; Automatische renteopbrengst volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Reserve behoudt in deze case middelen en is dus een reëel alternatief. De case geeft geen bewijs dat uitstel altijd slecht is en kent aan reserve geen rente toe.</p>
 <h3>Oefening</h3>
 <p>Maak voor Duin een memo van maximaal één pagina over “Een allocatie verdedigen”. Beantwoord: Welk nieuw bewijs zou de keuze kunnen veranderen? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Inzet, rente en twee jaarperioden correct modelleren.; Kasgrens en tijd afzonderlijk toetsen.; Beste afgewezen optie, tegenbewijs en herzieningssignaal vastleggen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -11234,7 +11238,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Iedere ondernemer met tijdgebrek</li>
 <li>C: Iedereen die software gebruikt</li>
 </ul>
-<p>Antwoord A: Eén segment en overdrachtsmoment past bij de afgebakende gegevens. Iedere ondernemer met tijdgebrek verwart de gegeven definitie, berekening of bewijsgrens; Iedereen die software gebruikt volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Eén segment en overdrachtsmoment maken observatie en bewijs interpreteerbaar. Tijdgebrek bij alle ondernemers of softwaregebruik door iedereen zijn te brede grenzen voor deze eerste proef.</p>
 <ol>
 <li>Wat betekenen twee verschillende frequenties?</li>
 </ol>
@@ -11243,7 +11247,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Context voor verder onderzoek</li>
 <li>C: Een bewezen gemiddelde markt</li>
 </ul>
-<p>Antwoord B: Context voor verder onderzoek past bij de afgebakende gegevens. Een bewezen gemiddelde markt verwart de gegeven definitie, berekening of bewijsgrens; Een zekere wekelijkse behoefte volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: De verschillende frequenties vragen onderzoek naar context en taakritme. Twee gesprekken vormen geen marktgemiddelde en bewijzen geen wekelijkse behoefte bij iedereen.</p>
 <ol>
 <li>Wat moet buiten scope zichtbaar zijn?</li>
 </ol>
@@ -11252,7 +11256,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Alleen marketingkanalen</li>
 <li>C: Andere taken en segmenten</li>
 </ul>
-<p>Antwoord C: Andere taken en segmenten past bij de afgebakende gegevens. Alleen concurrenten verwart de gegeven definitie, berekening of bewijsgrens; Alleen marketingkanalen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Benoem andere taken en segmenten die je nu niet onderzoekt. Alleen concurrenten of kanalen opsommen begrenst niet welk klantprobleem je werkelijk gaat toetsen.</p>
 <h3>Oefening</h3>
 <p>Maak voor Oever een memo van maximaal één pagina over “Een probleem en klantsegment afbakenen”. Beantwoord: Wie ervaart welk recent probleem? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Probleemgrens; Herleidbaar bewijs; Vooraf vastgelegde beslisregel. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -11295,7 +11299,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Gemeten doorlooptijd</li>
 <li>C: Aantal genoemde gesprekken</li>
 </ul>
-<p>Antwoord B: Gemeten doorlooptijd past bij de afgebakende gegevens. Aantal genoemde gesprekken verwart de gegeven definitie, berekening of bewijsgrens; Aanwezigheid van oude offerte volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Er is nog geen gemeten doorlooptijd. Het aantal gesprekken en de aanwezigheid van de offerte zijn wel als casegegevens gegeven; ze vervangen de ontbrekende tijdmeting niet.</p>
 <ol>
 <li>Wat bewijst een offerte alleen?</li>
 </ol>
@@ -11304,7 +11308,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Bewezen klantwaarde</li>
 <li>C: Een gedaan voorstel</li>
 </ul>
-<p>Antwoord C: Een gedaan voorstel past bij de afgebakende gegevens. Betaalde uitvoering verwart de gegeven definitie, berekening of bewijsgrens; Bewezen klantwaarde volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Een offerte bewijst een gedaan voorstel. Aanvaarding, betaling, uitvoering en klantwaarde vragen elk andere waarnemingen die niet uit het document alleen volgen.</p>
 <ol>
 <li>Hoe behandel je onbekende tijd?</li>
 </ol>
@@ -11313,7 +11317,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Als nul</li>
 <li>C: Als gegarandeerde besparing</li>
 </ul>
-<p>Antwoord A: Als ontbrekend met meetplan past bij de afgebakende gegevens. Als nul verwart de gegeven definitie, berekening of bewijsgrens; Als gegarandeerde besparing volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Laat tijd onbekend en benoem hoe je gaat meten. Nul is een concrete meetwaarde; een gegarandeerde besparing veronderstelt zowel baseline als effect die hier ontbreken.</p>
 <h3>Oefening</h3>
 <p>Maak voor Oever een memo van maximaal één pagina over “Bestaand bewijs en leemten benoemen”. Beantwoord: Welke baseline blijft onbekend? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Probleemgrens; Herleidbaar bewijs; Vooraf vastgelegde beslisregel. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -11356,7 +11360,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Een succesverhaal</li>
 <li>C: Vraag, grens en beslisregel</li>
 </ul>
-<p>Antwoord C: Vraag, grens en beslisregel past bij de afgebakende gegevens. Alleen gewenste uitkomst verwart de gegeven definitie, berekening of bewijsgrens; Een succesverhaal volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Leg onderzoeksvraag, middelen en beslisregel vast vóór de uitkomst. Alleen wensen of een succesverhaal geven geen criterium waarmee je eigen voorkeur kan worden tegengesproken.</p>
 <ol>
 <li>Wat betekent geen toegang?</li>
 </ol>
@@ -11365,7 +11369,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Dat het probleem bewezen afwezig is</li>
 <li>C: Dat interviews mogen worden verzonnen</li>
 </ul>
-<p>Antwoord A: Een relevante beperking past bij de afgebakende gegevens. Dat het probleem bewezen afwezig is verwart de gegeven definitie, berekening of bewijsgrens; Dat interviews mogen worden verzonnen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Geen toegang beperkt de uitvoerbaarheid van je onderzoek. Het bewijst niet dat het probleem ontbreekt; interviews verzinnen zou de leemte verhullen in plaats van oplossen.</p>
 <ol>
 <li>Wat maakt het plan begrensd?</li>
 </ol>
@@ -11374,7 +11378,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Tijd, budget en reviewmoment</li>
 <li>C: Een onbeperkte roadmap</li>
 </ul>
-<p>Antwoord B: Tijd, budget en reviewmoment past bij de afgebakende gegevens. Een onbeperkte roadmap verwart de gegeven definitie, berekening of bewijsgrens; Een omzetgarantie volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Tijd, budget en reviewmoment maken het plan beëindigbaar en toetsbaar. Een onbeperkte roadmap heeft geen stopgrens; een omzetgarantie is geen uitvoerbare proefplanning.</p>
 <h3>Oefening</h3>
 <p>Maak voor Oever een memo van maximaal één pagina over “Een realistisch proefplan maken”. Beantwoord: Welke observatie laat je stoppen of bijsturen? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Probleemgrens; Herleidbaar bewijs; Vooraf vastgelegde beslisregel. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -11417,7 +11421,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Gegarandeerde structurele besparing</li>
 <li>C: Een bewezen marktstandaard</li>
 </ul>
-<p>Antwoord A: Controle van één overdracht past bij de afgebakende gegevens. Gegarandeerde structurele besparing verwart de gegeven definitie, berekening of bewijsgrens; Een bewezen marktstandaard volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: De observaties kunnen een beperkte overdrachtscontrole onderbouwen. Structurele besparing vraagt effectmetingen; een marktstandaard vergt breder bewijs dan deze drie gevallen.</p>
 <ol>
 <li>Wat betekent 80 EUR hier?</li>
 </ol>
@@ -11426,7 +11430,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Een te toetsen prijskeuze</li>
 <li>C: Bewezen betaalbereidheid</li>
 </ul>
-<p>Antwoord B: Een te toetsen prijskeuze past bij de afgebakende gegevens. Bewezen betaalbereidheid verwart de gegeven definitie, berekening of bewijsgrens; Een wettelijk minimum volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: De 80 EUR is een eigen te toetsen prijs. Niemand heeft het aanbod nog aanvaard; er is evenmin een wettelijke prijsvloer gegeven in deze fictieve case.</p>
 <ol>
 <li>Wat is bij afwijzing bruikbaar?</li>
 </ol>
@@ -11435,7 +11439,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: De persoon als koper tellen</li>
 <li>C: De werkelijk genoemde reden</li>
 </ul>
-<p>Antwoord C: De werkelijk genoemde reden past bij de afgebakende gegevens. Een zelf verzonnen bezwaar verwart de gegeven definitie, berekening of bewijsgrens; De persoon als koper tellen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Bewaar de reden die de persoon werkelijk geeft. Een zelf verzonnen bezwaar is interpretatie; een weigeraar als koper tellen maakt de verkoopnoemer onjuist.</p>
 <h3>Oefening</h3>
 <p>Maak voor Oever een memo van maximaal één pagina over “Een aanbod koppelen aan bewijs”. Beantwoord: Welke belofte volgt uit de observaties? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Belofte bij bewijs; Noemers en periode; Log van uitvoering en tegenbewijs. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -11478,7 +11482,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Vijf studio’s, tien uur, 150 EUR</li>
 <li>C: Alle beschikbare contacten</li>
 </ul>
-<p>Antwoord B: Vijf studio’s, tien uur, 150 EUR past bij de afgebakende gegevens. Alle beschikbare contacten verwart de gegeven definitie, berekening of bewijsgrens; Onbeperkt tot de eerste verkoop volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: De proef is begrensd tot vijf passende studio’s, tien uur en 150 EUR. Alle contacten benaderen verandert de doelgroep; doorgaan tot verkoop laat tijd en budget onbegrensd.</p>
 <ol>
 <li>Welke noemers moet je benoemen?</li>
 </ol>
@@ -11487,7 +11491,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Alleen bereik</li>
 <li>C: Benaderd en de bedoelde vervolgstap</li>
 </ul>
-<p>Antwoord C: Benaderd en de bedoelde vervolgstap past bij de afgebakende gegevens. Alleen positieve antwoorden verwart de gegeven definitie, berekening of bewijsgrens; Alleen bereik volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Benoem de benaderde groep en naar welke concrete vervolgstap je de overgang meet. Alleen positieve antwoorden selecteren verbergt weigeringen; bereik alleen is geen aankoopconversie.</p>
 <ol>
 <li>Wat telt als uitvoering?</li>
 </ol>
@@ -11496,7 +11500,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Een ingevuld plan</li>
 <li>C: Een verstuurklaar concept</li>
 </ul>
-<p>Antwoord A: Een werkelijk uitgevoerde handeling past bij de afgebakende gegevens. Een ingevuld plan verwart de gegeven definitie, berekening of bewijsgrens; Een verstuurklaar concept volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Uitvoering vereist een werkelijk uitgevoerde handeling. Een plan of verstuurklaar concept kan nog worden afgezegd en hoort daarom apart als voorbereiding in het log.</p>
 <h3>Oefening</h3>
 <p>Maak voor Oever een memo van maximaal één pagina over “Een passende acquisitieproef uitvoeren”. Beantwoord: Wie telt mee in de benaderde groep? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Belofte bij bewijs; Noemers en periode; Log van uitvoering en tegenbewijs. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -11539,7 +11543,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Alleen score</li>
 <li>C: Datum, handeling, bron en uitkomst</li>
 </ul>
-<p>Antwoord C: Datum, handeling, bron en uitkomst past bij de afgebakende gegevens. Alleen conclusie verwart de gegeven definitie, berekening of bewijsgrens; Alleen score volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Een log koppelt datum, handeling, bron en uitkomst. Alleen een conclusie mist de waarneembare basis; alleen een score laat niet zien wat werkelijk is gebeurd.</p>
 <ol>
 <li>Wat betekent geen antwoord?</li>
 </ol>
@@ -11548,7 +11552,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Zeker geen behoefte</li>
 <li>C: Zeker een fout kanaal</li>
 </ul>
-<p>Antwoord A: Een observatie met meerdere verklaringen past bij de afgebakende gegevens. Zeker geen behoefte verwart de gegeven definitie, berekening of bewijsgrens; Zeker een fout kanaal volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Geen antwoord is waarneembaar, maar kent meerdere mogelijke verklaringen. Zonder nader onderzoek staat noch ontbrekende behoefte noch een verkeerd kanaal vast.</p>
 <ol>
 <li>Hoe label je een rollenspel?</li>
 </ol>
@@ -11557,7 +11561,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Oefening</li>
 <li>C: Echt klantgesprek</li>
 </ul>
-<p>Antwoord B: Oefening past bij de afgebakende gegevens. Echt klantgesprek verwart de gegeven definitie, berekening of bewijsgrens; Betaalde proef volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Een rollenspel is een oefening. Een echte klantreactie of betaalde proef vereist een externe gebeurtenis; de gelabelde simulatie mag die niet vervangen.</p>
 <h3>Oefening</h3>
 <p>Maak voor Oever een memo van maximaal één pagina over “Werkelijke observaties bijhouden”. Beantwoord: Hoe noteer je afwijzing en niet-uitgevoerde acties? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Belofte bij bewijs; Noemers en periode; Log van uitvoering en tegenbewijs. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -11600,7 +11604,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 160 EUR</li>
 <li>C: 20 EUR</li>
 </ul>
-<p>Antwoord A: 140 EUR past bij de afgebakende gegevens. 160 EUR verwart de gegeven definitie, berekening of bewijsgrens; 20 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Twee maal 80 EUR min twee maal 10 EUR is 140 EUR bijdrage vóór eigen tijd. 160 is omzet; twintig zijn de externe kosten. Arbeid en overige kosten zijn nog niet afgetrokken.</p>
 <ol>
 <li>Hoeveel eigen tijd vroeg de proef?</li>
 </ol>
@@ -11609,7 +11613,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 10 uur</li>
 <li>C: 4 uur</li>
 </ul>
-<p>Antwoord B: 10 uur past bij de afgebakende gegevens. 4 uur verwart de gegeven definitie, berekening of bewijsgrens; 6 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Vier leveruren plus zes uur werving en voorbereiding is tien uur. Alleen vier of alleen zes telt slechts een deel van het proefwerk en maakt de vergelijking onvolledig.</p>
 <ol>
 <li>Wat is bijdrage per totaal eigen uur?</li>
 </ol>
@@ -11618,7 +11622,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 80 EUR</li>
 <li>C: 14 EUR</li>
 </ul>
-<p>Antwoord C: 14 EUR past bij de afgebakende gegevens. 35 EUR verwart de gegeven definitie, berekening of bewijsgrens; 80 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: 140 EUR bijdrage gedeeld door tien eigen uren is 14 per uur in deze proef. 35 deelt alleen door levering; tachtig is de prijs per controle, geen uurwaarde.</p>
 <h3>Oefening</h3>
 <p>Maak voor Oever een memo van maximaal één pagina over “Eenheidskosten en cash modeleren”. Beantwoord: Wat is bijdrage vóór eigen tijd? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Kostenafbakening; Uitvoerbaar proces; Kasgrens en alternatief. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -11661,7 +11665,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Een ongetoetste aanname</li>
 <li>C: Een gemeten halvering</li>
 </ul>
-<p>Antwoord B: Een ongetoetste aanname past bij de afgebakende gegevens. Een gemeten halvering verwart de gegeven definitie, berekening of bewijsgrens; Een prestatiegarantie volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Eén uur per controle is een nog ongetoetste procesaanname. Er is geen nieuwe meting uitgevoerd die een halvering of garantie kan onderbouwen.</p>
 <ol>
 <li>Wat hoort in het procesblad?</li>
 </ol>
@@ -11670,7 +11674,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Alleen toolkeuze</li>
 <li>C: Eigenaar, acceptatie en terugval</li>
 </ul>
-<p>Antwoord C: Eigenaar, acceptatie en terugval past bij de afgebakende gegevens. Alleen stappen verwart de gegeven definitie, berekening of bewijsgrens; Alleen toolkeuze volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Een procesblad geeft naast stappen ook acceptatie, eigenaar en terugval. Alleen een tool of stappenlijst laat onduidelijk wie twijfels beoordeelt en wat er bij fouten gebeurt.</p>
 <ol>
 <li>Wat vergelijk je bij verbetering?</li>
 </ol>
@@ -11679,7 +11683,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Alleen snelheid</li>
 <li>C: Alleen aantal dossiers</li>
 </ul>
-<p>Antwoord A: Totale tijd én kwaliteit past bij de afgebakende gegevens. Alleen snelheid verwart de gegeven definitie, berekening of bewijsgrens; Alleen aantal dossiers volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Vergelijk totale tijd én kwaliteit bij vergelijkbaar werk. Alleen snelheid kan extra herstel verbergen; het aantal dossiers zegt zonder tijd en kwaliteit weinig over verbetering.</p>
 <h3>Oefening</h3>
 <p>Maak voor Oever een memo van maximaal één pagina over “Proces en risico documenteren”. Beantwoord: Hoeveel totale eigen uren zijn gebruikt? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Kostenafbakening; Uitvoerbaar proces; Kasgrens en alternatief. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -11722,7 +11726,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 500 EUR</li>
 <li>C: 200 EUR</li>
 </ul>
-<p>Antwoord C: 200 EUR past bij de afgebakende gegevens. 250 EUR verwart de gegeven definitie, berekening of bewijsgrens; 500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: 500 EUR kas min 300 EUR abonnement laat 200 over. De 250 is het bufferdoel; 500 is de kas vóór betaling, niet erna.</p>
 <ol>
 <li>Hoeveel onder de eigen grens?</li>
 </ol>
@@ -11731,7 +11735,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: 200 EUR</li>
 <li>C: 300 EUR</li>
 </ul>
-<p>Antwoord A: 50 EUR past bij de afgebakende gegevens. 200 EUR verwart de gegeven definitie, berekening of bewijsgrens; 300 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: 250 EUR eigen grens min 200 resterend geeft 50 EUR tekort. Tweehonderd is wat overblijft; driehonderd is de aanschaf, niet het verschil met de grens.</p>
 <ol>
 <li>Welke uitkomst kan passend zijn?</li>
 </ol>
@@ -11740,7 +11744,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Onderbouwd stoppen</li>
 <li>C: Alleen opschalen</li>
 </ul>
-<p>Antwoord B: Onderbouwd stoppen past bij de afgebakende gegevens. Alleen opschalen verwart de gegeven definitie, berekening of bewijsgrens; Altijd de software kopen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Een onderbouwde stop kan middelen beschermen wanneer herhaalbaar nut ontbreekt. Opschalen of software kopen is niet verplicht om de proef leerzaam of de capstone geslaagd te maken.</p>
 <h3>Oefening</h3>
 <p>Maak voor Oever een memo van maximaal één pagina over “Alternatieven vergelijken”. Beantwoord: Welke optie past bij de kasgrens? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Kostenafbakening; Uitvoerbaar proces; Kasgrens en alternatief. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -11783,7 +11787,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Het aanbod is schaalbaar</li>
 <li>C: De markt is bewezen</li>
 </ul>
-<p>Antwoord A: Twee deelnemers betaalden past bij de afgebakende gegevens. Het aanbod is schaalbaar verwart de gegeven definitie, berekening of bewijsgrens; De markt is bewezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Twee betalingen ondersteunen dat twee deelnemers betaalden. Schaalbaarheid en marktvraag vereisen extra bewijs over herhaalbaarheid, kosten en een bredere doelgroep.</p>
 <ol>
 <li>Wat hoort naast een claim?</li>
 </ol>
@@ -11792,7 +11796,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Bron, datum en beperking</li>
 <li>C: Alleen zelfscore</li>
 </ul>
-<p>Antwoord B: Bron, datum en beperking past bij de afgebakende gegevens. Alleen zelfscore verwart de gegeven definitie, berekening of bewijsgrens; Alleen een grafiek volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Een claim vraagt een herleidbare bron, datum en beperking. Een zelfscore is een oordeel; een grafiek zonder definities en herkomst maakt een gevolgtrekking niet controleerbaar.</p>
 <ol>
 <li>Wat blijft praktijkreview?</li>
 </ol>
@@ -11801,7 +11805,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Automatisch bewezen uitvoering</li>
 <li>C: Zelfbeoordeling</li>
 </ul>
-<p>Antwoord C: Zelfbeoordeling past bij de afgebakende gegevens. Onafhankelijke accreditatie verwart de gegeven definitie, berekening of bewijsgrens; Automatisch bewezen uitvoering volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Praktijkreview blijft zelfbeoordeling door de gebruiker. De app verleent geen onafhankelijke accreditatie en controleert niet automatisch of een beschreven handeling werkelijk plaatsvond.</p>
 <h3>Oefening</h3>
 <p>Maak voor Oever een memo van maximaal één pagina over “Claims met bewijs verbinden”. Beantwoord: Welke claim kan iedere bron werkelijk dragen? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Claim-bewijskoppeling; Eerlijk tegenbewijs; Opvolgbaar besluit. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -11844,7 +11848,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Zichtbaar houden</li>
 <li>C: Achteraf verlagen</li>
 </ul>
-<p>Antwoord B: Zichtbaar houden past bij de afgebakende gegevens. Achteraf verlagen verwart de gegeven definitie, berekening of bewijsgrens; Weglaten uit export volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Bewaar de oorspronkelijke niet-gehaalde regel zodat de proef eerlijk terug te lezen blijft. Achteraf verlagen of weglaten maakt het verleden gunstiger dan de vastgelegde uitvoering.</p>
 <ol>
 <li>Wat is een relevant tegenargument?</li>
 </ol>
@@ -11853,7 +11857,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Er is al een dossier</li>
 <li>C: Herhaalbaarheid ontbreekt</li>
 </ul>
-<p>Antwoord C: Herhaalbaarheid ontbreekt past bij de afgebakende gegevens. De titel is niet mooi verwart de gegeven definitie, berekening of bewijsgrens; Er is al een dossier volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: Ontbrekende herhaalbaarheid raakt het verdienmodel rechtstreeks. Een titel is geen bewijsprobleem; de aanwezigheid van een dossier weerlegt evenmin inhoudelijke onzekerheid.</p>
 <ol>
 <li>Wat vraagt een nieuwe proef?</li>
 </ol>
@@ -11862,7 +11866,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Overschrijven van baseline</li>
 <li>C: Verwijderen van tegenbewijs</li>
 </ul>
-<p>Antwoord A: Nieuwe regel en versie past bij de afgebakende gegevens. Overschrijven van baseline verwart de gegeven definitie, berekening of bewijsgrens; Verwijderen van tegenbewijs volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Een nieuwe proef krijgt een nieuwe regel en versie naast de oorspronkelijke baseline. Overschrijven of tegenbewijs verwijderen maakt niet meer zichtbaar waarop het eerdere besluit rustte.</p>
 <h3>Oefening</h3>
 <p>Maak voor Oever een memo van maximaal één pagina over “Tegenargumenten eerlijk behandelen”. Beantwoord: Welke tegenverklaring blijft mogelijk? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Claim-bewijskoppeling; Eerlijk tegenbewijs; Opvolgbaar besluit. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -11905,7 +11909,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Alleen omzet telt</li>
 <li>C: 18/24 zonder nulcriterium</li>
 </ul>
-<p>Antwoord C: 18/24 zonder nulcriterium past bij de afgebakende gegevens. 12/24 ongeacht nul verwart de gegeven definitie, berekening of bewijsgrens; Alleen omzet telt volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord C: De eigen rubric vraagt minstens 18 van 24 én geen nulcriterium. Twaalf is een andere grens; omzet vervangt geen van de zes inhoudelijke criteria.</p>
 <ol>
 <li>Welke keuze kan slagen?</li>
 </ol>
@@ -11914,7 +11918,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Alleen omzetgroei</li>
 <li>C: Alleen een lancering</li>
 </ul>
-<p>Antwoord A: Een goed onderbouwde stop past bij de afgebakende gegevens. Alleen omzetgroei verwart de gegeven definitie, berekening of bewijsgrens; Alleen een lancering volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord A: Een goed onderbouwde stop kan de rubric halen. Groei of lancering alleen zegt niet of bewijs, samenhang, uitvoering, onzekerheid, financiële logica en reflectie op orde zijn.</p>
 <ol>
 <li>Wat doe je vóór delen?</li>
 </ol>
@@ -11923,7 +11927,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>B: Preview en privacy controleren</li>
 <li>C: Alle browsernotities meesturen</li>
 </ul>
-<p>Antwoord B: Preview en privacy controleren past bij de afgebakende gegevens. Alle browsernotities meesturen verwart de gegeven definitie, berekening of bewijsgrens; Zelfscore als certificaat tonen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.</p>
+<p>Antwoord B: Controleer de exacte preview en de privacykeuze vóór delen. Alle browsernotities bevatten mogelijk privégegevens; een zelfscore is geen onafhankelijk certificaat.</p>
 <h3>Oefening</h3>
 <p>Maak voor Oever een memo van maximaal één pagina over “Een vervolgbesluit presenteren”. Beantwoord: Wat is het volgende begrensde besluit? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Claim-bewijskoppeling; Eerlijk tegenbewijs; Opvolgbaar besluit. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.</p>
 <h3>Praktijkmissie</h3>
@@ -11950,31 +11954,32 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <tr><td>Capstone</td><td>Twaalf lessen, vier dossierfasen en zes rubriccriteria</td></tr>
 </table></div>
 <p>Nieuwe cases: Baken (koopbewijs en tijd), Linde (bijdrage en kas), Papier (belofte en marketplace), Ritme (cohorten en terugkeer), Atelier (capaciteit en kwaliteit), Kompas (fouten en totale tijd) en Duin (NPV en kasgrens). Elke case heeft gelabelde fictieve data, dilemma, aannames, beslisvragen, modelredenering, drie alternatieven en rubric. De vier capstoneweken gebruiken een afzonderlijke fictieve Oever-cyclus; echte eigen observaties kunnen daarnaast worden vastgelegd.</p>
-<p>Nieuwe lessen bevatten context, concrete domeinafweging, uitgewerkte redenering, alternatief/beperking, veelgemaakte fout, ophalen, drie vragen met antwoordverklaring, oefening met zelfreview, praktijkactie en reflectie. De minimale bestaande 500-woordencontrole blijft intact; de 33 nieuwe lessen tellen elk ruim 900 woorden inclusief oefeningen en quiz. Lengte en schema-validatie zijn geen onafhankelijke inhoudsbeoordeling. Cases en concepten verbinden bestaande domeinen; herhaalvragen ondersteunen opnieuw ophalen van dezelfde kernvragen.</p>
+<p>Nieuwe lessen bevatten context, concrete domeinafweging, uitgewerkte redenering, alternatief/beperking, veelgemaakte fout, ophalen, drie vragen met antwoordverklaring, oefening met zelfreview, praktijkactie en reflectie. De minimale bestaande 500-woordencontrole blijft intact; de 33 nieuwe lessen tellen na de laatste redactie 886–992 woorden inclusief oefeningen en quiz. Lengte en schema-validatie zijn geen onafhankelijke inhoudsbeoordeling. Cases en concepten verbinden bestaande domeinen; herhaalvragen ondersteunen opnieuw ophalen van dezelfde kernvragen.</p>
 <p>Handcontrole op de oorspronkelijke fictieve getallen: Baken 8/20 = 40%, 2/8 = 25%, proef laat 28 uur/1050 EUR over. Linde 5000 omzet, 1500 bijdrage vóór acquisitie, 500 erna en min 700 na vaste kosten; voorraadbetaling laat 500 kas. Papier vijftig behouden aankopen, 2,5% van bezoeken en 800 EUR bijdrage onder fictieve kostenregel. Ritme 60% activatie en 20% week-éénretentie van het gehele startcohort. Atelier acht opdrachten binnen 32 uur; 240 EUR bijdrage per opdracht vóór eigen arbeid. Kompas 300 + 80 + 120 = 500 hypothetische minuten tegenover 500 handmatig. Duin NPV A circa 256,20 en B 338,84 EUR; B schendt de gekozen kasgrens. Oever 140 bijdrage over tien eigen uren, geen volledig loon/rendement.</p>
 <p>Bronnen S32 en S33 zijn gericht gecontroleerd; bestaande S04/S24/S29/S30 worden binnen hun eerdere claimgrenzen hergebruikt. AI-foutgrenzen, aantallen proefgevallen en capstonecriteria zijn eigen onderwijskeuzes, geen NIST-norm. Geen bekende echte bedrijfsverhalen of platformtarieven toegevoegd. De Knowledge Vault koppelt begrippen aan bestaande gepubliceerde verdiepingslessen en hun bronnen.</p>
-<p>Er is geen onafhankelijke docentbeoordeling, gebruikersstudie of bewijs dat de gebruiker de opleiding afrondde. Vrije tekst wordt niet automatisch inhoudelijk beoordeeld. Een bron ondersteunt geen volledige les of universeel bedrijfsrecept. Onzekerheid blijft zichtbaar in iedere case.</p></article>
+<p>Er is geen onafhankelijke docentbeoordeling, gebruikersstudie of bewijs dat de gebruiker de opleiding afrondde. Vrije tekst wordt niet automatisch inhoudelijk beoordeeld. Een bron ondersteunt geen volledige les of universeel bedrijfsrecept. Onzekerheid blijft zichtbaar in iedere case.</p>
+<p>Eindafwerking 0.11.1: alle 99 verklaringen bij nieuwe lesvragen beschrijven nu de concrete definitie, berekening of bewijsgrens en de fouten in de afleiders. Vraag-ID’s, antwoordopties en correcte opties zijn gelijk gebleven; eerdere pogingen en scores houden hun betekenis.</p></article>
 <article id="doc-241"><div class="file">docs/MP11-STORAGE.md</div><h2>MP11 storage contract</h2>
 <p>The existing <code>royal-skills.progress.v1</code> key, <code>schemaVersion: 1</code> and export format version 1 remain unchanged. Existing events, notes, venture IDs, evidence and content IDs keep their meaning. MP11 only adds content IDs and a reserved <code>mastery:&lt;record UUID&gt;</code> namespace for structured <code>reflection-saved</code> events and matching notes. Case reflections use stable known <code>case-&lt;case ID&gt;</code> entities, with no XP.</p>
 <p><code>lib/mastery/records.ts</code> validates two strict version-1 record types. Arena records contain three round-specific choice IDs and a nonempty reflection; consequences are recalculated by <code>arenaResult</code>, never trusted from an import. Capstone records contain a venture, phase 1–4, draft/ready status, practice/real/mixed label, three texts, sources, assumptions and decision. Phase four optionally contains exactly six distinct rubric IDs with integer scores 0–4; ready phase four requires all six evidence texts and a nonpending decision. Whole serialized records are limited to 4000 characters, within the existing note/event limits.</p>
-<p>Every explicit save creates a new UUID. Prior phase versions remain in notes and events. The latest saved version for each phase of the selected venture determines the current capstone view. Ready means the user completed the required fields, not independent validation. The final self-review threshold requires four ready phases, at least 18/24 and no zero criterion. No revenue threshold; a documented stop is allowed. Editing earlier phases requires the user to review coherence with the defense again.</p>
+<p>Every explicit save creates a new UUID. Prior phase versions remain in notes and events. The event log determines version order, independent of presentation-note order. The latest saved version for each phase of the selected venture determines the current capstone view. A phase saved after the defense invalidates only the current completion claim until phase four is re-saved; its old score and text remain intact. Duplicate mastery entities and detached event/note snapshots are rejected. Ready means the user completed the required fields, not independent validation. The final self-review threshold requires four ready phases, at least 18/24 and no zero criterion. No revenue threshold; a documented stop is allowed. Editing earlier phases requires the user to review coherence with the defense again.</p>
 <p>Imports reject malformed records, wrong entity IDs, unknown venture references, mismatches between note and last event, forged arena paths and invalid rubric IDs. Old generic notes outside the reserved namespace remain accepted. The JSON backup remains the only complete restore format. The existing one-MB backup limit and two-tab/session safeguards still apply.</p>
 <p><code>lib/mastery/portfolio.ts</code> produces a read-only Markdown view. Default exports contain activity/evidence counts and public lesson sources, but omit venture names and all private texts. Explicit opt-in adds latest capstone phases, sources/assumptions, self-reported evidence and Leadership/Capital memo summaries. User text is quoted and escaped. The UI requires a preview before download; changing privacy choice or progress invalidates that preview. The downloaded text is the preview snapshot. No automatic upload or independent text scoring exists.</p>
 <h3>Compatibility evidence</h3>
-<p>116 cumulative tests passed, including roundtrip, deduplication, malicious/malformed structured inputs, default privacy, quoted HTML, score thresholds, quota failure and cross-tab conflicts. A synthetic MP10 backup with 96 events and 23 notes was imported through the real UI. All original events and note text remained equal after four capstone saves and two arena saves. A new complete backup restored 102 events and 29 notes in another isolated browser context. User data was never committed.</p></article>
+<p>121 cumulative tests passed, including roundtrip, deduplication, malicious/malformed structured inputs, default privacy, quoted HTML, score thresholds, quota failure and cross-tab conflicts. A synthetic MP10 backup with 96 events and 23 notes was imported through the real UI. All original events and note text remained equal after four capstone saves and two arena saves. A new complete backup restored 102 events and 29 notes in another isolated browser context. User data was never committed.</p></article>
 <article id="doc-242"><div class="file">docs/MP11-VERIFICATION.md</div><h2>MP11 — verificatie en lokale release</h2>
-<p>17 december 2026. Royal Skills Academy 0.11.0, lokale productiepreview <strong>http://127.0.0.1:3017</strong>. Browser plugin not available; gedeelde Playwright MCP gebruikt. Geen nieuwe dependencies, betaalde diensten of externe publicatie.</p>
+<p>17 december 2026. Royal Skills Academy 0.11.1, lokale productiepreview <strong>http://127.0.0.1:3017</strong>. Browser plugin not available; gedeelde Playwright MCP gebruikt. Geen nieuwe dependencies, betaalde diensten of externe publicatie.</p>
 <h3>Gebouwd</h3>
 <p>33 integratie-/capstonelessen met 99 lesvragen en elf missies, zeven geïntegreerde cases, drie arena-ronden, 35 naslagbegrippen, examenoverzicht, vier capstonefasen, portfolio-preview/export en lokale zoekfunctie. Dezelfde registratie telt totaal 156 lessen, 468 lesvragen, 52 missies, zeven academy-examens en veertien scenario’s. Zie <a href="#doc-240">inhoudsreview</a>.</p>
 <h3>Uitgevoerde checks</h3>
 <div class="table-wrap"><table>
 <tr><th>Controle</th><th>Werkelijk resultaat</th></tr>
-<tr><td><code>npm run check</code></td><td>Contentvalidatie, TypeScript, lint en 116 tests geslaagd; 104 bestaande plus twaalf MP11-regressietests</td></tr>
+<tr><td><code>npm run check</code></td><td>Contentvalidatie, TypeScript, lint en 121 tests geslaagd; 104 bestaande plus zeventien MP11-regressietests</td></tr>
 <tr><td><code>npm run build</code></td><td>221 statische HTML-pagina’s; geen build- of typefouten</td></tr>
 <tr><td><code>npm audit --omit=dev --json</code></td><td>Nul bekende productieafhankelijkheidskwetsbaarheden op controledatum</td></tr>
 <tr><td><code>python3 scripts/verify_packet.py</code></td><td>Alle lokale Markdownverwijzingen, elf masterprompts, jaarplan en referentiegevallen geldig</td></tr>
-<tr><td>ZIP</td><td>Intact archief met 417 bronbestanden, elf MP’s en 33 nieuwe lessen; geen Git, dependencies, buildoutput of privémap</td></tr>
-<tr><td>Lokale links</td><td>222 HTML-bestanden inclusief downloadbaar dossier, 6889 interne links/ankers, nul ontbrekend</td></tr>
+<tr><td>ZIP</td><td>Intact archief met alle bronbestanden, elf MP’s en 33 nieuwe lessen; geen Git, dependencies, buildoutput of privémap</td></tr>
+<tr><td>Lokale links</td><td>Alle statische HTML-bestanden inclusief downloadbaar dossier en interne links/ankers gecontroleerd, nul ontbrekend</td></tr>
 <tr><td>Inhoud</td><td>Exacte 33 lesbriefstitels/weken, 99 vragen, elf missies en alle les-/bronverwijzingen gevalideerd; minimale 500-woordenregel behouden</td></tr>
 <tr><td>Arena</td><td>Alle acht volledige paden op rekenregels getest; verkeerde rondekeuzes en onvolledige records geweigerd</td></tr>
 <tr><td>Capstonerubric</td><td>Vier volledige fasen, minimaal 18/24 en geen nulcriterium; gedocumenteerde stop kan slagen; dubbele rubric-ID’s geweigerd</td></tr>
@@ -11999,14 +12004,30 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>Bewijs en grenzen</h3>
 <p>Synthetische browserdata en screenshots staan buiten de repository, onder <code>/private/tmp</code>: <code>rsa-mp11-complete-backup.json</code>, <code>rsa-mp11-portfolio.md</code>, <code>rsa-mp11-desktop.png</code>, <code>rsa-mp11-mobile.png</code>, <code>rsa-mp11-capstone.png</code> en <code>rsa-mp11-capstone-mobile.png</code>. Tests gebruiken geen echte klant- of bedrijfsresultaten. De bestaande persoonlijke browseropslag is niet aangepast: QA gebruikte geïsoleerde contexten.</p>
 <p>Tijdens de eerste controle zijn twee lintfouten en een verkeerde testaanname over tijdelijke sessieopslag gecorrigeerd. Browserproeven hadden enkele testlocator-/verwachtingsfouten (meerdere zoekmatches, dubbele linknaam, framework-routeannouncer); de gerichte controles zijn daarna opnieuw geslaagd. Deze fouten zijn niet als geslaagde gebruikersflows meegeteld. De Playwright-runtime ondersteunt geen dynamische Node-import; legacy-import en downloads zijn daarom via de echte interface uitgevoerd.</p>
-<p>Geen onafhankelijke review van iedere les, volledige WCAG-audit, screenreadertest, Safari/Firefox-controle of echte bedrijfspraktijk uitgevoerd. AI blijft optioneel en niet gebouwd. Bekende opslag-, zelfreview-, licentie- en publicatiegrenzen staan in <a href="#doc-243">KNOWN-ISSUES.md</a>. Een complete inhoudsroute bewijst niet dat een gebruiker haar heeft afgerond.</p></article>
+<p>Geen onafhankelijke review van iedere les, volledige WCAG-audit, screenreadertest, Safari/Firefox-controle of echte bedrijfspraktijk uitgevoerd. AI blijft optioneel en niet gebouwd. Bekende opslag-, zelfreview-, licentie- en publicatiegrenzen staan in <a href="#doc-243">KNOWN-ISSUES.md</a>. Een complete inhoudsroute bewijst niet dat een gebruiker haar heeft afgerond.</p>
+<h3>Eindafwerking 0.11.1 — aanvullende controle</h3>
+<p>De extra review vond en herstelde drie gebruikersproblemen: de capstone bleef afgerond na wijziging van een eerdere fase; open werk kon via links/fasewisseling/reset verdwijnen; een kennisherkansing liet de afzonderlijke praktijkzelfreview in het examenoverzicht oningevuld lijken. De 99 nieuwe quizverklaringen zijn bovendien herschreven met concrete redenering en uitleg van de afleiders. IDs, correcte opties, drempels en XP zijn behouden.</p>
+<div class="table-wrap"><table>
+<tr><th>Controle</th><th>Resultaat</th></tr>
+<tr><td><code>npm run check</code></td><td>Contentvalidatie, TypeScript, lint en 121 tests geslaagd</td></tr>
+<tr><td>Capstone</td><td>Import bestaande MP11-backup; wijzig fase 1; score 18/24 blijft behouden maar afronding vraagt herbevestiging; na opnieuw bewaren fase 4 weer geldig</td></tr>
+<tr><td>Chronologie en herstel</td><td>Eventvolgorde blijft bepalend bij anders geordende notities; overschrijven van een snapshot en ontbrekende herstelnotitie worden geweigerd</td></tr>
+<tr><td>Open invoer</td><td>Annuleren bij capstonefasewisseling, volgen van een link, arena-reset, scenario-navigatie en lesreflectie houdt invoer op de pagina; na bewaren kan navigatie door</td></tr>
+<tr><td>Nieuwe gebruiker, 360px</td><td>Q01 gelezen, quiz 3/3, twee volledige scenariopogingen met zelfreview, reflectie bewaren en herladen; samen 40 XP; geen overflow of pageerrors</td></tr>
+<tr><td>Tijdelijke sessie</td><td>QuotaException; arena in sessie bewaard; echt browser-beforeunload-dialoog bij sluiten; annuleren houdt tabblad en werk beschikbaar</td></tr>
+<tr><td>Examenoverzicht</td><td>Eerder geslaagde praktijkzelfreview blijft zichtbaar na nieuwe Capital-kennispoging met 4/10; kennis en praktijk afzonderlijk</td></tr>
+<tr><td>Backup</td><td>105 events en 32 notities geïmporteerd; na één kennisretry opnieuw geëxporteerd; tweede import/download geeft JSON-identieke progress</td></tr>
+<tr><td>Laatste schermcontrole</td><td>Vijf gewijzigde routes op elk 360/768/1440px: geen paginaoverflow, geen frameworkoverlay; geen pageerrors</td></tr>
+<tr><td>Quizfeedback</td><td>Drie vragen in de werkelijke eerste integratieles beantwoord; concrete verklaringen zichtbaar in plaats van generieke feedback</td></tr>
+</table></div>
+<p>Aanvullende screenshots buiten de repo: <code>/private/tmp/rsa-final-capstone-desktop.png</code>, <code>rsa-final-capstone-mobile.png</code>, <code>rsa-final-first-cycle-mobile.png</code> en <code>rsa-final-quiz-feedback.png</code>. Een eerste mobiele guardtest probeerde een link in een gesloten menu te bedienen; na correct openen van het menu is dezelfde gebruikersroute geslaagd. Browserhistorie en overige werkbladen vragen nog bewust bewaren; er is geen automatische conceptopslag toegevoegd. De eerdere onderzoeks-, zelfreview-, browser- en publicatiegrenzen blijven gelden.</p></article>
 <article id="doc-243"><div class="file">docs/KNOWN-ISSUES.md</div><h2>Bekende grenzen en open keuzes</h2>
-<p>17 december 2026, MP11 / 0.11.0. Geen gevonden blokker in de geteste lokale kernroutes.</p>
+<p>17 december 2026, MP11 / 0.11.1. Geen gevonden blokker in de geteste lokale kernroutes.</p>
 <ul>
 <li>Voortgang leeft in één browserorigin, zonder versleuteling, account of sync. JSON-backup maximaal 1 MB; nieuwe opslagacties worden begrensd vóór onherstelbare overschrijding. Exporteer regelmatig.</li>
-<li>Open werk wordt pas na bewust bewaren vastgelegd. Arena bewaart een volledige ronde plus nabespreking, geen halve ronde. Fase-/venturewisseling kan onbewaarde invoer verliezen; de interface waarschuwt hiervoor.</li>
+<li>Open werk wordt pas na bewust bewaren vastgelegd. Arena bewaart een volledige ronde plus nabespreking, geen halve ronde. Bij fasewisseling, reset en het volgen van links vanuit capstone, arena, scenario’s en reflecties vraagt de app om open invoer eerst te bewaren of bewust te verlaten. Browserhistorie en overige werkbladen vragen nog bewust bewaren; dit is geen automatische conceptopslag.</li>
 <li>Bij quota- of tabconflict blijft nieuw werk tijdelijk in het huidige tabblad. Exporteer vóór herladen/sluiten. De site is geen volledig gecachete offline app.</li>
-<li>Capstone, praktijkexamens en vrije tekst gebruiken zelfreview. Geen docent, modelscore, onafhankelijke waarheidstoets of accreditatie. Een eerdere volledige fase kan de samenhang met de verdediging veranderen; herbeoordeel die zelf.</li>
+<li>Capstone, praktijkexamens en vrije tekst gebruiken zelfreview. Geen docent, modelscore, onafhankelijke waarheidstoets of accreditatie. Een gewijzigde eerdere fase markeert de verdediging als opnieuw te bevestigen; de app beoordeelt de inhoudelijke samenhang niet zelfstandig.</li>
 <li>Portfolio bevat standaard alleen aantallen en openbare lesbronnen. Opt-in neemt private tekst uit alle opgeslagen ventures op. Preview controleren blijft nodig; er is geen automatische anonimisatie. Markdown is geen herstelbestand.</li>
 <li>Arena-gevolgen zijn geschreven fictieve regels, geen marktmodel. Cases, buffers en financiële aannames zijn onderwijskeuzes; geen professionele investerings- of fiscale goedkeuring.</li>
 <li>Alleen Chromium via gedeelde Playwright is daadwerkelijk browsergetest. Geen volledige WCAG-audit, screenreaderonderzoek, Safari/Firefox-matrix of onafhankelijke review van iedere les uitgevoerd.</li>
@@ -12020,13 +12041,16 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <p>Existing Next.js static app extended with weeks 42–52: 33 original lessons/99 questions, eleven missions, seven integrated fictional cases, a three-round rule-based arena, 35-term Knowledge Vault, Exam Center, four-stage capstone, private-by-default Markdown portfolio preview and full local published-content search. Total: 156 lessons/468 lesson questions/52 missions/seven exams/fourteen scenarios. Seven academies retain their identities; integration and graduation are additional learning paths.</p>
 <p>Core files: <code>curriculum/integration-*</code>, <code>graduation-i*.md</code>, <code>integrated-cases.json</code>, <code>knowledge-vault.json</code>; <code>lib/mastery/*</code>; matching components and routes. Storage remains v1; strict <code>mastery:</code> reflection snapshots are backward compatible with existing backups. See <code>docs/MP11-STORAGE.md</code>.</p>
 <h3>Validation</h3>
-<p><code>npm run check</code>: content, types, lint and 116 tests. <code>npm run build</code>: 221 static pages. Production dependency audit: zero known vulnerabilities. Chromium through shared Playwright: fifteen desktop routes, eight routes across 360/768/1440 widths, old-backup preservation, capstone/reload, arena/replay/offline, export/import, malformed imports, quota failure, search, case reflection, exam retries, keyboard and 404. Full details in <code>docs/MP11-VERIFICATION.md</code>.</p>
+<p><code>npm run check</code>: content, types, lint and 121 tests. <code>npm run build</code>: 221 static pages. Production dependency audit: zero known vulnerabilities. Chromium through shared Playwright: fifteen desktop routes, eight routes across 360/768/1440 widths, old-backup preservation, capstone/reload, arena/replay/offline, export/import, malformed imports, quota failure, search, case reflection, exam retries, keyboard and 404. Full details in <code>docs/MP11-VERIFICATION.md</code>.</p>
 <h3>Resume and use</h3>
 <p><code>npm ci</code>, <code>npm run build</code>, <code>npm start</code>; exact origin <code>http://127.0.0.1:3017</code>. <code>/practice/</code> continues the scenario library. <code>/mastery/</code> links new integration surfaces. A returning learner can start <code>/learn/integration-i01/</code>; a fresh learner starts Q01 from Today. Back up browser progress before changing origin.</p>
 <p>Release artifacts: <code>DOSSIER.html</code>, <code>MASTERPROMPTS-01-11.md</code>, <code>../royal-skills-academy-mp11.zip</code>, and local download links. Regenerate with <code>python3 scripts/build_packet.py</code>; verify with <code>python3 scripts/verify_packet.py</code>.</p>
-<p>No new SaaS roadmap required. Next work is real usage and reviewing specific observed issues. AI runtime, publication, paid services and definitive licensing remain outside this local implementation. Known limits are in <code>docs/KNOWN-ISSUES.md</code>. User&#x27;s original work was clean at commit 3d79504 and retained. Browser QA used isolated synthetic contexts; no private data entered the repo.</p></article>
+<p>No new SaaS roadmap required. Next work is real usage and reviewing specific observed issues. AI runtime, publication, paid services and definitive licensing remain outside this local implementation. Known limits are in <code>docs/KNOWN-ISSUES.md</code>. User&#x27;s original work was clean at commit 3d79504 and retained. Browser QA used isolated synthetic contexts; no private data entered the repo.</p>
+<h3>Final review — 0.11.1</h3>
+<p>Fixed stale capstone completion after changes to earlier phases, snapshot chronology/immutability, separate practical exam history and protection for open capstone/arena/scenario/reflection input. Session-only progress triggers a real close/reload warning. Refined all 99 MP11 quiz rationales without changing answers, IDs, score thresholds or XP. Existing schema/export version 1 retained.</p>
+<p>121 tests pass. Additional browser evidence includes a new user&#x27;s entire Q01 cycle at 360px, scenario replay preserving 40 XP, cancelable unsaved-input dialogs, defense invalidation/reconfirmation, retained practical results after a 4/10 knowledge retry, real session beforeunload cancellation, and JSON-identical UI roundtrip. Five changed routes tested at all three widths. Updated final report: <code>docs/MP11-VERIFICATION.md</code>.</p></article>
 <article id="doc-245"><div class="file">master-prompts/README.md</div><h2>Masterprompts MP01–MP11</h2>
-<p><strong>Dit zijn uitvoerbare bouwopdrachten. MP01 en MP02 zijn uitgevoerd; MP03–MP11 nog niet.</strong> Gebruik de prompts in deze repository. Ze verwijzen naar de specificaties en hoeven niet samen in één chat geplakt te worden. De actuele implementatiestatus staat in PROGRESS.md.</p>
+<p><strong>Dit zijn uitvoerbare bouwopdrachten. MP01–MP11 zijn lokaal uitgevoerd; de oorspronkelijke opdrachten hieronder blijven het uitvoeringsplan.</strong> Gebruik de prompts in deze repository. Ze verwijzen naar de specificaties en hoeven niet samen in één chat geplakt te worden. De actuele implementatiestatus staat in PROGRESS.md.</p>
 <h3>Gebruik</h3>
 <ol>
 <li>Open de map <code>royal-skills-academy</code> in je coding agent.</li>
@@ -12475,8 +12499,19 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <p>MP01–MP11 zijn beschikbaar. Queen en King hebben elk twaalf lessen; Emperor vijftien; Financial en Leverage elk achttien; Leadership en Capital elk 24. In de zeven academies 123 lessen, zeven examens, zes labs en 41 modulecases/missies. Oorspronkelijke besluiten en latere reviews blijven afzonderlijk; allocatiememo’s zijn wijzigbaar met eerdere bewaarde events in de backup. Geen echte samenwerking, investeringsactie, modelrun of bedrijfsverbetering aangeleverd. Synthetische tests zijn geen persoonlijke leerresultaten. Weken 42–52 hebben 33 gepubliceerde integratie-/capstonelessen en elf missies.</p>
 <p>MP10 voegt veertien scenario’s, begeleide reflectie en gekoppeld venture-overzicht met weekbrief toe. AI-runtime niet gebouwd, optioneel. Geen echte leer-/bedrijfsresultaten aangeleverd.</p>
 <h3>MP11 lokale release</h3>
-<p>156 gepubliceerde lessen, 468 lesvragen en 52 weekmissies; zeven bestaande examens en veertien scenario’s. Nieuw: zeven complete geïntegreerde cases, drie-rondenarena, 35 naslagbegrippen, examenoverzicht met retries, twaalf capstonelessen/vier dossierfasen, privacyarme portfolio-preview en lokale zoekfunctie. 116 tests en 221 statische pagina’s gecontroleerd. Oude MP10-backup en MP11-roundtrip behouden gegevens. Geen onafhankelijke leerbeoordeling of externe publicatie; AI blijft optioneel en niet aangesloten.</p></article>
+<p>156 gepubliceerde lessen, 468 lesvragen en 52 weekmissies; zeven bestaande examens en veertien scenario’s. Nieuw: zeven complete geïntegreerde cases, drie-rondenarena, 35 naslagbegrippen, examenoverzicht met retries, twaalf capstonelessen/vier dossierfasen, privacyarme portfolio-preview en lokale zoekfunctie. 121 tests en 221 statische pagina’s gecontroleerd. Oude MP10-backup en MP11-roundtrip behouden gegevens. Geen onafhankelijke leerbeoordeling of externe publicatie; AI blijft optioneel en niet aangesloten.</p>
+<h3>Laatste afwerking — 0.11.1</h3>
+<p>Eindcontrole herstelt capstonesamenhang na eerdere fasewijzigingen, maakt de eventhistoriek bepalend voor versies en behoudt praktijkzelfreview bij kennisherkansing. Open capstone-, arena-, scenario- en reflectie-invoer krijgt bescherming bij links/reset/fasewisseling en herladen/sluiten. Alle 99 nieuwe quizverklaringen zijn inhoudelijk aangescherpt zonder antwoord-ID’s, scores of XP te veranderen. Zie de aanvullende controles in het MP11-verificatieverslag.</p></article>
 <article id="doc-259"><div class="file">CHANGELOG.md</div><h2>Changelog</h2>
+<h3>0.11.1 — 2026-12-17 · Eindafwerking</h3>
+<ul>
+<li>Een wijziging na de capstoneverdediging vraagt herbevestiging; eerdere score en versies blijven behouden.</li>
+<li>Versies volgen de eventhistoriek, ook wanneer een backup notities anders ordent; snapshots zijn onveranderlijk.</li>
+<li>Praktijkzelfreview blijft apart zichtbaar na een nieuwe kennispoging; behaalde kennis/praktijk mogen uit afzonderlijke pogingen komen.</li>
+<li>Bescherming van open invoer bij capstone, arena, scenario’s en les-/casereflecties; tijdelijke sessie krijgt sluitwaarschuwing.</li>
+<li>99 inhoudelijk uitgewerkte quizverklaringen; passende labels en werklinks voor integratie/capstone.</li>
+<li>Verouderde planningsstatus in inhoudsrichtlijn, QA en promptindex gecorrigeerd. 121 regressietests geslaagd.</li>
+</ul>
 <h3>0.11.0 — 2026-12-17 · MP11</h3>
 <ul>
 <li>33 integratie-/capstonelessen, 99 vragen en elf missies: totaal 156/468/52.</li>

@@ -1,6 +1,6 @@
 # MP11 — verificatie en lokale release
 
-17 december 2026. Royal Skills Academy 0.11.0, lokale productiepreview **http://127.0.0.1:3017**. Browser plugin not available; gedeelde Playwright MCP gebruikt. Geen nieuwe dependencies, betaalde diensten of externe publicatie.
+17 december 2026. Royal Skills Academy 0.11.1, lokale productiepreview **http://127.0.0.1:3017**. Browser plugin not available; gedeelde Playwright MCP gebruikt. Geen nieuwe dependencies, betaalde diensten of externe publicatie.
 
 ## Gebouwd
 
@@ -10,12 +10,12 @@
 
 | Controle | Werkelijk resultaat |
 |---|---|
-| `npm run check` | Contentvalidatie, TypeScript, lint en 116 tests geslaagd; 104 bestaande plus twaalf MP11-regressietests |
+| `npm run check` | Contentvalidatie, TypeScript, lint en 121 tests geslaagd; 104 bestaande plus zeventien MP11-regressietests |
 | `npm run build` | 221 statische HTML-pagina’s; geen build- of typefouten |
 | `npm audit --omit=dev --json` | Nul bekende productieafhankelijkheidskwetsbaarheden op controledatum |
 | `python3 scripts/verify_packet.py` | Alle lokale Markdownverwijzingen, elf masterprompts, jaarplan en referentiegevallen geldig |
-| ZIP | Intact archief met 417 bronbestanden, elf MP’s en 33 nieuwe lessen; geen Git, dependencies, buildoutput of privémap |
-| Lokale links | 222 HTML-bestanden inclusief downloadbaar dossier, 6889 interne links/ankers, nul ontbrekend |
+| ZIP | Intact archief met alle bronbestanden, elf MP’s en 33 nieuwe lessen; geen Git, dependencies, buildoutput of privémap |
+| Lokale links | Alle statische HTML-bestanden inclusief downloadbaar dossier en interne links/ankers gecontroleerd, nul ontbrekend |
 | Inhoud | Exacte 33 lesbriefstitels/weken, 99 vragen, elf missies en alle les-/bronverwijzingen gevalideerd; minimale 500-woordenregel behouden |
 | Arena | Alle acht volledige paden op rekenregels getest; verkeerde rondekeuzes en onvolledige records geweigerd |
 | Capstonerubric | Vier volledige fasen, minimaal 18/24 en geen nulcriterium; gedocumenteerde stop kan slagen; dubbele rubric-ID’s geweigerd |
@@ -44,3 +44,22 @@ Synthetische browserdata en screenshots staan buiten de repository, onder `/priv
 Tijdens de eerste controle zijn twee lintfouten en een verkeerde testaanname over tijdelijke sessieopslag gecorrigeerd. Browserproeven hadden enkele testlocator-/verwachtingsfouten (meerdere zoekmatches, dubbele linknaam, framework-routeannouncer); de gerichte controles zijn daarna opnieuw geslaagd. Deze fouten zijn niet als geslaagde gebruikersflows meegeteld. De Playwright-runtime ondersteunt geen dynamische Node-import; legacy-import en downloads zijn daarom via de echte interface uitgevoerd.
 
 Geen onafhankelijke review van iedere les, volledige WCAG-audit, screenreadertest, Safari/Firefox-controle of echte bedrijfspraktijk uitgevoerd. AI blijft optioneel en niet gebouwd. Bekende opslag-, zelfreview-, licentie- en publicatiegrenzen staan in [KNOWN-ISSUES.md](KNOWN-ISSUES.md). Een complete inhoudsroute bewijst niet dat een gebruiker haar heeft afgerond.
+
+## Eindafwerking 0.11.1 — aanvullende controle
+
+De extra review vond en herstelde drie gebruikersproblemen: de capstone bleef afgerond na wijziging van een eerdere fase; open werk kon via links/fasewisseling/reset verdwijnen; een kennisherkansing liet de afzonderlijke praktijkzelfreview in het examenoverzicht oningevuld lijken. De 99 nieuwe quizverklaringen zijn bovendien herschreven met concrete redenering en uitleg van de afleiders. IDs, correcte opties, drempels en XP zijn behouden.
+
+| Controle | Resultaat |
+|---|---|
+| `npm run check` | Contentvalidatie, TypeScript, lint en 121 tests geslaagd |
+| Capstone | Import bestaande MP11-backup; wijzig fase 1; score 18/24 blijft behouden maar afronding vraagt herbevestiging; na opnieuw bewaren fase 4 weer geldig |
+| Chronologie en herstel | Eventvolgorde blijft bepalend bij anders geordende notities; overschrijven van een snapshot en ontbrekende herstelnotitie worden geweigerd |
+| Open invoer | Annuleren bij capstonefasewisseling, volgen van een link, arena-reset, scenario-navigatie en lesreflectie houdt invoer op de pagina; na bewaren kan navigatie door |
+| Nieuwe gebruiker, 360px | Q01 gelezen, quiz 3/3, twee volledige scenariopogingen met zelfreview, reflectie bewaren en herladen; samen 40 XP; geen overflow of pageerrors |
+| Tijdelijke sessie | QuotaException; arena in sessie bewaard; echt browser-beforeunload-dialoog bij sluiten; annuleren houdt tabblad en werk beschikbaar |
+| Examenoverzicht | Eerder geslaagde praktijkzelfreview blijft zichtbaar na nieuwe Capital-kennispoging met 4/10; kennis en praktijk afzonderlijk |
+| Backup | 105 events en 32 notities geïmporteerd; na één kennisretry opnieuw geëxporteerd; tweede import/download geeft JSON-identieke progress |
+| Laatste schermcontrole | Vijf gewijzigde routes op elk 360/768/1440px: geen paginaoverflow, geen frameworkoverlay; geen pageerrors |
+| Quizfeedback | Drie vragen in de werkelijke eerste integratieles beantwoord; concrete verklaringen zichtbaar in plaats van generieke feedback |
+
+Aanvullende screenshots buiten de repo: `/private/tmp/rsa-final-capstone-desktop.png`, `rsa-final-capstone-mobile.png`, `rsa-final-first-cycle-mobile.png` en `rsa-final-quiz-feedback.png`. Een eerste mobiele guardtest probeerde een link in een gesloten menu te bedienen; na correct openen van het menu is dezelfde gebruikersroute geslaagd. Browserhistorie en overige werkbladen vragen nog bewust bewaren; er is geen automatische conceptopslag toegevoegd. De eerdere onderzoeks-, zelfreview-, browser- en publicatiegrenzen blijven gelden.

@@ -42,21 +42,21 @@ Wat gebeurt vóór verzending? Leg het antwoord uit zonder alleen het juiste woo
 - B: Volledige menselijke goedkeuring
 - C: Alleen controleren bij klacht
 
-Antwoord B: Volledige menselijke goedkeuring past bij de afgebakende gegevens. Alleen controleren bij klacht verwart de gegeven definitie, berekening of bewijsgrens; Automatisch de zekerste toon kiezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: De gekozen begrenzing vereist volledige menselijke goedkeuring vóór verzending. Wachten op een klacht laat fouten al door; een zelfverzekerde toon zegt niets over juistheid.
 
 2. Wat past bij ontbrekende bron?
 - A: Een toezegging aanvullen
 - B: De twijfel verwijderen
 - C: Stoppen en verduidelijken
 
-Antwoord C: Stoppen en verduidelijken past bij de afgebakende gegevens. Een toezegging aanvullen verwart de gegeven definitie, berekening of bewijsgrens; De twijfel verwijderen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Bij een ontbrekende bron stop je en vraag je verduidelijking. Een toezegging aanvullen verzint informatie; twijfel uit de tekst verwijderen herstelt de ontbrekende onderbouwing niet.
 
 3. Wat moet een fallback hebben?
 - A: Eigenaar en concreet vervolg
 - B: Alleen een foutlabel
 - C: Een garantie op correcte output
 
-Antwoord A: Eigenaar en concreet vervolg past bij de afgebakende gegevens. Alleen een foutlabel verwart de gegeven definitie, berekening of bewijsgrens; Een garantie op correcte output volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Een fallback noemt wie welke vervolghandeling uitvoert. Een foutlabel zonder eigenaar laat werk liggen; een correctheidsgarantie is zonder bewijs geen uitvoerbaar herstelpad.
 
 ## Oefening
 

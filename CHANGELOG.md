@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.11.1 — 2026-12-17 · Eindafwerking
+
+- Een wijziging na de capstoneverdediging vraagt herbevestiging; eerdere score en versies blijven behouden.
+- Versies volgen de eventhistoriek, ook wanneer een backup notities anders ordent; snapshots zijn onveranderlijk.
+- Praktijkzelfreview blijft apart zichtbaar na een nieuwe kennispoging; behaalde kennis/praktijk mogen uit afzonderlijke pogingen komen.
+- Bescherming van open invoer bij capstone, arena, scenario’s en les-/casereflecties; tijdelijke sessie krijgt sluitwaarschuwing.
+- 99 inhoudelijk uitgewerkte quizverklaringen; passende labels en werklinks voor integratie/capstone.
+- Verouderde planningsstatus in inhoudsrichtlijn, QA en promptindex gecorrigeerd. 121 regressietests geslaagd.
+
+
 ## 0.11.0 — 2026-12-17 · MP11
 
 - 33 integratie-/capstonelessen, 99 vragen en elf missies: totaal 156/468/52.

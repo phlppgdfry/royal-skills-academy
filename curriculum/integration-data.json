@@ -40,7 +40,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "20 aanvragen past bij de afgebakende gegevens. 8 demo’s verwart de gegeven definitie, berekening of bewijsgrens; 2 proefgebruikers volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Demo-opkomst is acht gevoerde demo’s gedeeld door twintig aanvragen. Acht is hier de teller; twee proefgebruikers horen bij een andere vervolgstap.",
         "difficulty": 3
       },
       {
@@ -62,7 +62,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Een gerichte observatievraag past bij de afgebakende gegevens. Een omzetprognose verwart de gegeven definitie, berekening of bewijsgrens; Een bewezen marktpercentage volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Drie meldingen geven aanleiding om het probleem te observeren. Ze bevatten geen gecontroleerde schade, betaalgedrag of representatieve marktsteekproef; omzet en marktpercentages volgen er dus niet uit.",
         "difficulty": 3
       },
       {
@@ -84,7 +84,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Controle van concreet verlies past bij de afgebakende gegevens. Meer paginaweergaven verwart de gegeven definitie, berekening of bewijsgrens; Een productnaam volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Controleer het concrete verlies en de herkomst van de schatting. Paginaweergaven meten aandacht; een productnaam zegt niets over omvang of oorzaak van schade.",
         "difficulty": 3
       }
     ],
@@ -108,7 +108,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "20 aanvragen past bij de afgebakende gegevens. 8 demo’s verwart de gegeven definitie, berekening of bewijsgrens; 2 proefgebruikers volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Demo-opkomst is acht gevoerde demo’s gedeeld door twintig aanvragen. Acht is hier de teller; twee proefgebruikers horen bij een andere vervolgstap.",
         "difficulty": 3
       },
       {
@@ -130,7 +130,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Een gerichte observatievraag past bij de afgebakende gegevens. Een omzetprognose verwart de gegeven definitie, berekening of bewijsgrens; Een bewezen marktpercentage volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Drie meldingen geven aanleiding om het probleem te observeren. Ze bevatten geen gecontroleerde schade, betaalgedrag of representatieve marktsteekproef; omzet en marktpercentages volgen er dus niet uit.",
         "difficulty": 3
       }
     ]
@@ -178,7 +178,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Controle van één overdracht past bij de afgebakende gegevens. Gegarandeerde halvering van kosten verwart de gegeven definitie, berekening of bewijsgrens; Een onbeperkt jaarpakket volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De waarnemingen gaan over overdracht. Een afgebakende controle kan dat probleem onderzoeken; een gegarandeerde halvering of onbeperkt pakket gaat verder dan het bewijs en de beschikbare levergrens.",
         "difficulty": 3
       },
       {
@@ -200,7 +200,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Toegang en toestemming controleren past bij de afgebakende gegevens. Alle contacten als koper tellen verwart de gegeven definitie, berekening of bewijsgrens; Zonder context massaal berichten volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een kanaal werkt pas wanneer je de bedoelde personen daadwerkelijk en met toestemming kunt bereiken. Een contact is nog geen koper; massaal benaderen zonder context onderzoekt de gekozen probleemgroep niet gericht.",
         "difficulty": 3
       },
       {
@@ -222,7 +222,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Een concrete afwijzing past bij de afgebakende gegevens. Alleen een compliment verwart de gegeven definitie, berekening of bewijsgrens; Alleen aankoop volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een concrete afwijzing kan aannames over nut, timing of toegang verzwakken. Een compliment is nog geen koopbewijs; aankoop is niet de enige informatieve of legitieme uitkomst.",
         "difficulty": 3
       }
     ],
@@ -246,7 +246,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Controle van één overdracht past bij de afgebakende gegevens. Gegarandeerde halvering van kosten verwart de gegeven definitie, berekening of bewijsgrens; Een onbeperkt jaarpakket volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De waarnemingen gaan over overdracht. Een afgebakende controle kan dat probleem onderzoeken; een gegarandeerde halvering of onbeperkt pakket gaat verder dan het bewijs en de beschikbare levergrens.",
         "difficulty": 3
       },
       {
@@ -268,7 +268,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Toegang en toestemming controleren past bij de afgebakende gegevens. Alle contacten als koper tellen verwart de gegeven definitie, berekening of bewijsgrens; Zonder context massaal berichten volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een kanaal werkt pas wanneer je de bedoelde personen daadwerkelijk en met toestemming kunt bereiken. Een contact is nog geen koper; massaal benaderen zonder context onderzoekt de gekozen probleemgroep niet gericht.",
         "difficulty": 3
       }
     ]
@@ -316,7 +316,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "10 uur past bij de afgebakende gegevens. 28 uur verwart de gegeven definitie, berekening of bewijsgrens; 40 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Veertig beschikbare uren min dertig bouwuren laat tien uur over. Achtentwintig hoort bij de twaalf uur durende observatieproef; veertig zou de bouwtijd helemaal negeren.",
         "difficulty": 3
       },
       {
@@ -338,7 +338,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "1050 EUR past bij de afgebakende gegevens. 1200 EUR verwart de gegeven definitie, berekening of bewijsgrens; 150 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Van de 1200 EUR vrij besteedbaar budget gaat 150 EUR naar de proef: 1050 blijft over. Het oorspronkelijke budget en de proefkosten zelf zijn geen resterende kasruimte.",
         "difficulty": 3
       },
       {
@@ -360,7 +360,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Zelfde horizon en expliciete doelen past bij de afgebakende gegevens. Alleen geschreven code tellen verwart de gegeven definitie, berekening of bewijsgrens; Vrije uren als omzet boeken volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Gebruik voor beide opties dezelfde vier weken en benoem welk risico ze onderzoeken. Alleen code tellen negeert klantbewijs; vrije uren worden pas omzet als er werkelijk betaald werk ontstaat.",
         "difficulty": 3
       }
     ],
@@ -384,7 +384,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "10 uur past bij de afgebakende gegevens. 28 uur verwart de gegeven definitie, berekening of bewijsgrens; 40 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Veertig beschikbare uren min dertig bouwuren laat tien uur over. Achtentwintig hoort bij de twaalf uur durende observatieproef; veertig zou de bouwtijd helemaal negeren.",
         "difficulty": 3
       },
       {
@@ -406,7 +406,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "1050 EUR past bij de afgebakende gegevens. 1200 EUR verwart de gegeven definitie, berekening of bewijsgrens; 150 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Van de 1200 EUR vrij besteedbaar budget gaat 150 EUR naar de proef: 1050 blijft over. Het oorspronkelijke budget en de proefkosten zelf zijn geen resterende kasruimte.",
         "difficulty": 3
       }
     ]
@@ -451,7 +451,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "15 EUR past bij de afgebakende gegevens. 25 EUR verwart de gegeven definitie, berekening of bewijsgrens; 50 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "50 min 25 inkoop, 6 verzending en 4 betaling/retourvoorziening is 15 EUR. De 25 trekt alleen inkoop af; 50 is de omzet zonder enige variabele kost.",
         "difficulty": 3
       },
       {
@@ -473,7 +473,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "5 EUR past bij de afgebakende gegevens. 15 EUR verwart de gegeven definitie, berekening of bewijsgrens; 40 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "1000 EUR acquisitie verdeeld over honderd orders is 10 EUR per order. Van de bijdrage van 15 blijft dus 5 over. Vijftien laat acquisitie weg; veertig volgt niet uit het kostenpakket.",
         "difficulty": 3
       },
       {
@@ -495,7 +495,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Een groter aandeel aankopen bij die noemer past bij de afgebakende gegevens. Hogere winst verwart de gegeven definitie, berekening of bewijsgrens; Voldoende kasruimte volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Conversie beschrijft het aandeel dat een gedefinieerde stap zet. Winst vraagt ook kosten; kasruimte vraagt betaalmomenten. Geen van beide volgt uit een hoger aankooppercentage alleen.",
         "difficulty": 3
       }
     ],
@@ -519,7 +519,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "15 EUR past bij de afgebakende gegevens. 25 EUR verwart de gegeven definitie, berekening of bewijsgrens; 50 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "50 min 25 inkoop, 6 verzending en 4 betaling/retourvoorziening is 15 EUR. De 25 trekt alleen inkoop af; 50 is de omzet zonder enige variabele kost.",
         "difficulty": 3
       },
       {
@@ -541,7 +541,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "5 EUR past bij de afgebakende gegevens. 15 EUR verwart de gegeven definitie, berekening of bewijsgrens; 40 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "1000 EUR acquisitie verdeeld over honderd orders is 10 EUR per order. Van de bijdrage van 15 blijft dus 5 over. Vijftien laat acquisitie weg; veertig volgt niet uit het kostenpakket.",
         "difficulty": 3
       }
     ]
@@ -588,7 +588,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "500 EUR past bij de afgebakende gegevens. 1500 EUR verwart de gegeven definitie, berekening of bewijsgrens; 3500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "3500 EUR beschikbare kas min 3000 voorraadbetaling is 500. De 1500 is het gewenste bufferdoel; 3500 is de kas vóór betaling, niet erna.",
         "difficulty": 3
       },
       {
@@ -610,7 +610,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "1000 EUR past bij de afgebakende gegevens. 500 EUR verwart de gegeven definitie, berekening of bewijsgrens; 3000 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De eigen grens is 1500 EUR en de resterende kas 500: het verschil is 1000. Vijfhonderd is wat overblijft; drieduizend is de betaling, niet het buffertekort.",
         "difficulty": 3
       },
       {
@@ -632,7 +632,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Een open onzekerheid past bij de afgebakende gegevens. Ontvangst op besteldatum verwart de gegeven definitie, berekening of bewijsgrens; Nul debiteuren bewezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een onbekende ontvangstdatum blijft open totdat er bewijs is. Betaling op besteldatum veronderstellen maakt de planning kunstmatig gunstig; het ontbreken van een datum bewijst evenmin nul vorderingen.",
         "difficulty": 3
       }
     ],
@@ -656,7 +656,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "500 EUR past bij de afgebakende gegevens. 1500 EUR verwart de gegeven definitie, berekening of bewijsgrens; 3500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "3500 EUR beschikbare kas min 3000 voorraadbetaling is 500. De 1500 is het gewenste bufferdoel; 3500 is de kas vóór betaling, niet erna.",
         "difficulty": 3
       },
       {
@@ -678,7 +678,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "1000 EUR past bij de afgebakende gegevens. 500 EUR verwart de gegeven definitie, berekening of bewijsgrens; 3000 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De eigen grens is 1500 EUR en de resterende kas 500: het verschil is 1000. Vijfhonderd is wat overblijft; drieduizend is de betaling, niet het buffertekort.",
         "difficulty": 3
       }
     ]
@@ -725,7 +725,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Min 700 EUR past bij de afgebakende gegevens. Plus 500 EUR verwart de gegeven definitie, berekening of bewijsgrens; Plus 1500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "5000 omzet min 3500 variabele kosten min 1000 acquisitie min 1200 vast geeft min 700 EUR. De 1500 en 500 zijn eerdere stappen in de waterval, vóór alle opgenomen kosten.",
         "difficulty": 3
       },
       {
@@ -747,7 +747,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Andere betaalplanning bij leverancier past bij de afgebakende gegevens. Automatische instemming leverancier verwart de gegeven definitie, berekening of bewijsgrens; Dubbele campagne met gelijke CAC volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een andere betaalplanning hangt af van expliciete instemming van de leverancier. Die instemming mag je niet invullen; gelijke acquisitiekosten bij een verdubbelde campagne zijn evenmin bevestigd.",
         "difficulty": 3
       },
       {
@@ -769,7 +769,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Werkelijke retourlast en betaalmomenten past bij de afgebakende gegevens. Alleen een omzetdoel verwart de gegeven definitie, berekening of bewijsgrens; Meer volgers zonder orders volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Retours en betaalmomenten veranderen bijdrage en kas. Een omzetdoel beschrijft een wens; volgers zonder orders bevestigen geen geldontvangsten of uitvoerbare voorraadbetaling.",
         "difficulty": 3
       }
     ],
@@ -793,7 +793,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Min 700 EUR past bij de afgebakende gegevens. Plus 500 EUR verwart de gegeven definitie, berekening of bewijsgrens; Plus 1500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "5000 omzet min 3500 variabele kosten min 1000 acquisitie min 1200 vast geeft min 700 EUR. De 1500 en 500 zijn eerdere stappen in de waterval, vóór alle opgenomen kosten.",
         "difficulty": 3
       },
       {
@@ -815,7 +815,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Andere betaalplanning bij leverancier past bij de afgebakende gegevens. Automatische instemming leverancier verwart de gegeven definitie, berekening of bewijsgrens; Dubbele campagne met gelijke CAC volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een andere betaalplanning hangt af van expliciete instemming van de leverancier. Die instemming mag je niet invullen; gelijke acquisitiekosten bij een verdubbelde campagne zijn evenmin bevestigd.",
         "difficulty": 3
       }
     ]
@@ -861,7 +861,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Weekplanning met voorbeeld past bij de afgebakende gegevens. Complete facturatie verwart de gegeven definitie, berekening of bewijsgrens; Gegarandeerd efficiënter ondernemen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Het pakket levert weekplanning. Facturatie beloven trekt verwachtingen die het niet kan waarmaken; algemene efficiëntie garanderen vraagt effectbewijs dat hier ontbreekt.",
         "difficulty": 3
       },
       {
@@ -883,7 +883,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "50 past bij de afgebakende gegevens. 60 verwart de gegeven definitie, berekening of bewijsgrens; 70 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Zestig aankopen min tien terugbetalingen geeft vijftig behouden aankopen. Zestig negeert de terugbetalingen; zeventig telt verlies aan aankopen ten onrechte erbij.",
         "difficulty": 3
       },
       {
@@ -905,7 +905,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Retourreden naast aankopen past bij de afgebakende gegevens. Alleen bezoeken verwart de gegeven definitie, berekening of bewijsgrens; Alleen positie op zoekwoord volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Retourredenen helpen onderzoeken of de belofte bij gebruik past; combineer ze met aantallen aankopen. Bezoeken en zoekpositie meten vindbaarheid, maar verklaren niet waarom een koper terugbetaling vraagt.",
         "difficulty": 3
       }
     ],
@@ -929,7 +929,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Weekplanning met voorbeeld past bij de afgebakende gegevens. Complete facturatie verwart de gegeven definitie, berekening of bewijsgrens; Gegarandeerd efficiënter ondernemen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Het pakket levert weekplanning. Facturatie beloven trekt verwachtingen die het niet kan waarmaken; algemene efficiëntie garanderen vraagt effectbewijs dat hier ontbreekt.",
         "difficulty": 3
       },
       {
@@ -951,7 +951,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "50 past bij de afgebakende gegevens. 60 verwart de gegeven definitie, berekening of bewijsgrens; 70 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Zestig aankopen min tien terugbetalingen geeft vijftig behouden aankopen. Zestig negeert de terugbetalingen; zeventig telt verlies aan aankopen ten onrechte erbij.",
         "difficulty": 3
       }
     ]
@@ -999,7 +999,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "800 EUR past bij de afgebakende gegevens. 1000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 1200 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Vijftig behouden aankopen maal twintig EUR min vier EUR fictieve kosten geeft 800 EUR. Duizend negeert die kosten; 1200 telt bovendien alle zestig oorspronkelijke aankopen mee.",
         "difficulty": 3
       },
       {
@@ -1021,7 +1021,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Andere kosten en afhankelijkheden past bij de afgebakende gegevens. Gratis acquisitie verwart de gegeven definitie, berekening of bewijsgrens; Automatisch dezelfde kopers volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een eigen kanaal brengt eigen acquisitie, techniek en onderhoud mee. Het maakt bereik niet gratis en verhuist bestaande kopers niet automatisch of zonder hun toestemming.",
         "difficulty": 3
       },
       {
@@ -1043,7 +1043,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Als gelabelde case-aanname past bij de afgebakende gegevens. Als actueel platformtarief verwart de gegeven definitie, berekening of bewijsgrens; Als gegarandeerd toekomsttarief volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De vier EUR geldt alleen als fictieve kostenregel van deze case. Zonder actuele platformdocumentatie mag je dat bedrag niet als werkelijk huidig of gegarandeerd toekomstig tarief tonen.",
         "difficulty": 3
       }
     ],
@@ -1067,7 +1067,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "800 EUR past bij de afgebakende gegevens. 1000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 1200 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Vijftig behouden aankopen maal twintig EUR min vier EUR fictieve kosten geeft 800 EUR. Duizend negeert die kosten; 1200 telt bovendien alle zestig oorspronkelijke aankopen mee.",
         "difficulty": 3
       },
       {
@@ -1089,7 +1089,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Andere kosten en afhankelijkheden past bij de afgebakende gegevens. Gratis acquisitie verwart de gegeven definitie, berekening of bewijsgrens; Automatisch dezelfde kopers volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een eigen kanaal brengt eigen acquisitie, techniek en onderhoud mee. Het maakt bereik niet gratis en verhuist bestaande kopers niet automatisch of zonder hun toestemming.",
         "difficulty": 3
       }
     ]
@@ -1137,7 +1137,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "4% past bij de afgebakende gegevens. 3% verwart de gegeven definitie, berekening of bewijsgrens; 2,5% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Twintig aankopen op vijfhonderd bezoeken is 4%. Drie procent hoort bij zestig op tweeduizend; 2,5% hoort bij vijftig behouden aankopen op tweeduizend.",
         "difficulty": 3
       },
       {
@@ -1159,7 +1159,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Andere dagen en onbekende bezoekersmix past bij de afgebakende gegevens. Omdat percentages nooit bruikbaar zijn verwart de gegeven definitie, berekening of bewijsgrens; Omdat B vijftien aankopen heeft volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De varianten liepen op andere dagen en de bezoekersmix is onbekend. Dat biedt alternatieve verklaringen. Percentages blijven bruikbaar als beschrijving; het aantal vijftien maakt causaliteit op zichzelf niet onzeker.",
         "difficulty": 3
       },
       {
@@ -1181,7 +1181,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Uitkomst, toewijzing en grens past bij de afgebakende gegevens. Achteraf het gunstigste cijfer verwart de gegeven definitie, berekening of bewijsgrens; Alleen gewenste omzet volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Bepaal uitkomst, toewijzing en grenzen vóór je resultaten ziet. Achteraf het gunstigste cijfer kiezen verandert de toets; een omzetwens alleen bevat geen meetdefinitie of stopregel.",
         "difficulty": 3
       }
     ],
@@ -1205,7 +1205,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "4% past bij de afgebakende gegevens. 3% verwart de gegeven definitie, berekening of bewijsgrens; 2,5% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Twintig aankopen op vijfhonderd bezoeken is 4%. Drie procent hoort bij zestig op tweeduizend; 2,5% hoort bij vijftig behouden aankopen op tweeduizend.",
         "difficulty": 3
       },
       {
@@ -1227,7 +1227,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Andere dagen en onbekende bezoekersmix past bij de afgebakende gegevens. Omdat percentages nooit bruikbaar zijn verwart de gegeven definitie, berekening of bewijsgrens; Omdat B vijftien aankopen heeft volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De varianten liepen op andere dagen en de bezoekersmix is onbekend. Dat biedt alternatieve verklaringen. Percentages blijven bruikbaar als beschrijving; het aantal vijftien maakt causaliteit op zichzelf niet onzeker.",
         "difficulty": 3
       }
     ]
@@ -1272,7 +1272,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "60% past bij de afgebakende gegevens. 20% verwart de gegeven definitie, berekening of bewijsgrens; 33,3% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Zestig van honderd starters maken de eerste planning: 60% activatie. Twintig procent beschrijft terugkeer uit het startcohort; 33,3% zou een andere noemer gebruiken.",
         "difficulty": 3
       },
       {
@@ -1294,7 +1294,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "20% past bij de afgebakende gegevens. 60% verwart de gegeven definitie, berekening of bewijsgrens; 80% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Twintig terugkerende planners gedeeld door honderd startaccounts is 20%. Zestig procent is activatie; tachtig procent zijn de starters zonder de gedefinieerde terugkeerhandeling.",
         "difficulty": 3
       },
       {
@@ -1316,7 +1316,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Opnieuw een planning maken past bij de afgebakende gegevens. Alleen een account houden verwart de gegeven definitie, berekening of bewijsgrens; Alleen een herinnering openen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Terugkeer is hier opnieuw een planning maken. Een slapend account of geopende herinnering kan zonder afgeronde planning bestaan en telt binnen deze definitie niet mee.",
         "difficulty": 3
       }
     ],
@@ -1340,7 +1340,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "60% past bij de afgebakende gegevens. 20% verwart de gegeven definitie, berekening of bewijsgrens; 33,3% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Zestig van honderd starters maken de eerste planning: 60% activatie. Twintig procent beschrijft terugkeer uit het startcohort; 33,3% zou een andere noemer gebruiken.",
         "difficulty": 3
       },
       {
@@ -1362,7 +1362,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "20% past bij de afgebakende gegevens. 60% verwart de gegeven definitie, berekening of bewijsgrens; 80% volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Twintig terugkerende planners gedeeld door honderd startaccounts is 20%. Zestig procent is activatie; tachtig procent zijn de starters zonder de gedefinieerde terugkeerhandeling.",
         "difficulty": 3
       }
     ]
@@ -1409,7 +1409,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Niet-actieve afhakers past bij de afgebakende gegevens. Alle geactiveerde vrijwilligers verwart de gegeven definitie, berekening of bewijsgrens; Iedere geïnterviewde volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De tien interviews zijn vrijwillig en komen uit de actieve makers. Stille afhakers kunnen daardoor ontbreken. De actieve vrijwilligers zijn juist wél gehoord; niet iedere geïnterviewde ontbreekt.",
         "difficulty": 3
       },
       {
@@ -1431,7 +1431,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Een mogelijk ander taakritme past bij de afgebakende gegevens. Drie bewezen ontevreden klanten verwart de gegeven definitie, berekening of bewijsgrens; Bewijs dat herinneringen werken volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Drie mensen gebruiken een planning maandelijks. Dat maakt een ander taakritme plausibel, maar bewijst geen ontevredenheid en zegt niets over het effect van nog niet geteste herinneringen.",
         "difficulty": 3
       },
       {
@@ -1453,7 +1453,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Selectie en ontbrekende perspectieven past bij de afgebakende gegevens. Alleen aantallen positieve reacties verwart de gegeven definitie, berekening of bewijsgrens; Een universele retentienorm volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Noem wie geselecteerd is en welke stemmen ontbreken. Alleen positieve reacties verbergen selectie; een universele retentienorm zou de verschillende taakritmes zonder onderbouwing gelijkstellen.",
         "difficulty": 3
       }
     ],
@@ -1477,7 +1477,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Niet-actieve afhakers past bij de afgebakende gegevens. Alle geactiveerde vrijwilligers verwart de gegeven definitie, berekening of bewijsgrens; Iedere geïnterviewde volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De tien interviews zijn vrijwillig en komen uit de actieve makers. Stille afhakers kunnen daardoor ontbreken. De actieve vrijwilligers zijn juist wél gehoord; niet iedere geïnterviewde ontbreekt.",
         "difficulty": 3
       },
       {
@@ -1499,7 +1499,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Een mogelijk ander taakritme past bij de afgebakende gegevens. Drie bewezen ontevreden klanten verwart de gegeven definitie, berekening of bewijsgrens; Bewijs dat herinneringen werken volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Drie mensen gebruiken een planning maandelijks. Dat maakt een ander taakritme plausibel, maar bewijst geen ontevredenheid en zegt niets over het effect van nog niet geteste herinneringen.",
         "difficulty": 3
       }
     ]
@@ -1546,7 +1546,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Vergeten gebruik past bij de afgebakende gegevens. Een ontbrekende export verwart de gegeven definitie, berekening of bewijsgrens; Betalingsbereidheid bewezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een herinnering richt zich op vergeten gebruik. Ze maakt geen export mogelijk en laat zonder werkelijk betaalgedrag niet zien of iemand wil betalen.",
         "difficulty": 3
       },
       {
@@ -1568,7 +1568,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Nuttig afgeronde taak past bij de afgebakende gegevens. Alleen geopende meldingen verwart de gegeven definitie, berekening of bewijsgrens; Aantal verstuurde meldingen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Kijk of de beoogde taak nuttig wordt afgerond. Een geopend bericht meet aandacht; het aantal verstuurde berichten meet alleen jouw activiteit, niet de waarde voor de gebruiker.",
         "difficulty": 3
       },
       {
@@ -1590,7 +1590,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Representativiteit past bij de afgebakende gegevens. Of er dertig deelnemers zijn verwart de gegeven definitie, berekening of bewijsgrens; De vooraf gekozen proefduur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De dertig vrijwilligers kunnen verschillen van overige gebruikers. Hun aantal en afgesproken proefduur zijn bekend; hun representativiteit moet nog worden onderzocht.",
         "difficulty": 3
       }
     ],
@@ -1614,7 +1614,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Vergeten gebruik past bij de afgebakende gegevens. Een ontbrekende export verwart de gegeven definitie, berekening of bewijsgrens; Betalingsbereidheid bewezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een herinnering richt zich op vergeten gebruik. Ze maakt geen export mogelijk en laat zonder werkelijk betaalgedrag niet zien of iemand wil betalen.",
         "difficulty": 3
       },
       {
@@ -1636,7 +1636,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Nuttig afgeronde taak past bij de afgebakende gegevens. Alleen geopende meldingen verwart de gegeven definitie, berekening of bewijsgrens; Aantal verstuurde meldingen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Kijk of de beoogde taak nuttig wordt afgerond. Een geopend bericht meet aandacht; het aantal verstuurde berichten meet alleen jouw activiteit, niet de waarde voor de gebruiker.",
         "difficulty": 3
       }
     ]
@@ -1682,7 +1682,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "8 past bij de afgebakende gegevens. 12 verwart de gegeven definitie, berekening of bewijsgrens; 16 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "32 leveruren gedeeld door vier uur per opdracht geeft acht. Twaalf opdrachten vragen meer uren dan beschikbaar; zestien zou de capaciteit verdubbelen zonder nieuwe middelen.",
         "difficulty": 3
       },
       {
@@ -1704,7 +1704,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "48 past bij de afgebakende gegevens. 32 verwart de gegeven definitie, berekening of bewijsgrens; 40 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Twaalf opdrachten maal vier uur is 48 leveruren. 32 is de beschikbare capaciteit; veertig houdt acht benodigde uren buiten beeld.",
         "difficulty": 3
       },
       {
@@ -1726,7 +1726,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Wachttijd en capaciteit expliciet maken past bij de afgebakende gegevens. Overwerk aannemen verwart de gegeven definitie, berekening of bewijsgrens; Administratie vergeten volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Maak capaciteit en wachttijd expliciet voordat je toezegt. Overwerk is niet beschikbaar in de case; administratie vergeten maakt de totale werkdruk kunstmatig kleiner.",
         "difficulty": 3
       }
     ],
@@ -1750,7 +1750,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "8 past bij de afgebakende gegevens. 12 verwart de gegeven definitie, berekening of bewijsgrens; 16 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "32 leveruren gedeeld door vier uur per opdracht geeft acht. Twaalf opdrachten vragen meer uren dan beschikbaar; zestien zou de capaciteit verdubbelen zonder nieuwe middelen.",
         "difficulty": 3
       },
       {
@@ -1772,7 +1772,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "48 past bij de afgebakende gegevens. 32 verwart de gegeven definitie, berekening of bewijsgrens; 40 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Twaalf opdrachten maal vier uur is 48 leveruren. 32 is de beschikbare capaciteit; veertig houdt acht benodigde uren buiten beeld.",
         "difficulty": 3
       }
     ]
@@ -1820,7 +1820,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "28 uur past bij de afgebakende gegevens. 36 uur verwart de gegeven definitie, berekening of bewijsgrens; 32 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De opzet vraagt vier van de 32 beschikbare uren, dus 28 blijven over vóór eventuele besparing. 32 negeert de opzet; 36 telt een kost ten onrechte als capaciteit erbij.",
         "difficulty": 3
       },
       {
@@ -1842,7 +1842,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Begeleiding en kwaliteitscontrole past bij de afgebakende gegevens. Alleen acht overgenomen uren verwart de gegeven definitie, berekening of bewijsgrens; Alleen het uurtarief volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Hulp vraagt begeleiding en kwaliteitscontrole naast vergoeding en overgenomen werk. Alleen acht uren of alleen het uurtarief meenemen kan de netto tijdwinst en kwaliteit verkeerd voorstellen.",
         "difficulty": 3
       },
       {
@@ -1864,7 +1864,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Na vergelijkbare observaties met kwaliteit past bij de afgebakende gegevens. Bij het schrijven van de SOP verwart de gegeven definitie, berekening of bewijsgrens; Bij aanschaf van hulpmiddel volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Vergelijk waarnemingen van totale tijd én kwaliteit bij vergelijkbaar werk. Een geschreven SOP of aangeschaft hulpmiddel is voorbereiding, nog geen gemeten besparing.",
         "difficulty": 3
       }
     ],
@@ -1888,7 +1888,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "28 uur past bij de afgebakende gegevens. 36 uur verwart de gegeven definitie, berekening of bewijsgrens; 32 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De opzet vraagt vier van de 32 beschikbare uren, dus 28 blijven over vóór eventuele besparing. 32 negeert de opzet; 36 telt een kost ten onrechte als capaciteit erbij.",
         "difficulty": 3
       },
       {
@@ -1910,7 +1910,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Begeleiding en kwaliteitscontrole past bij de afgebakende gegevens. Alleen acht overgenomen uren verwart de gegeven definitie, berekening of bewijsgrens; Alleen het uurtarief volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Hulp vraagt begeleiding en kwaliteitscontrole naast vergoeding en overgenomen werk. Alleen acht uren of alleen het uurtarief meenemen kan de netto tijdwinst en kwaliteit verkeerd voorstellen.",
         "difficulty": 3
       }
     ]
@@ -1958,7 +1958,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "240 EUR past bij de afgebakende gegevens. 300 EUR verwart de gegeven definitie, berekening of bewijsgrens; 60 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "300 EUR omzet min 60 externe variabele kosten geeft 240 vóór eigen arbeid en vaste kosten. Driehonderd is omzet; zestig is de afgetrokken kost, niet de resterende bijdrage.",
         "difficulty": 3
       },
       {
@@ -1980,7 +1980,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Stoppen bij onbeheerste fouten past bij de afgebakende gegevens. Alle werk altijd accepteren verwart de gegeven definitie, berekening of bewijsgrens; Herwerk buiten kosten houden volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Onbeheerste fouten vragen een stop of beperking van nieuwe toezeggingen. Altijd accepteren kan levering onhaalbaar maken; herwerk buiten de kosten houden verbergt een werkelijke last.",
         "difficulty": 3
       },
       {
@@ -2002,7 +2002,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Levering, herwerk en totale tijd past bij de afgebakende gegevens. Alleen aangenomen orders verwart de gegeven definitie, berekening of bewijsgrens; Alleen omzetaanvragen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Beoordeel wat is geleverd, hoeveel herstel nodig was en hoeveel totale tijd dat vroeg. Aangenomen orders en omzetaanvragen laten niet zien of de uitvoering de belofte aankon.",
         "difficulty": 3
       }
     ],
@@ -2026,7 +2026,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "240 EUR past bij de afgebakende gegevens. 300 EUR verwart de gegeven definitie, berekening of bewijsgrens; 60 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "300 EUR omzet min 60 externe variabele kosten geeft 240 vóór eigen arbeid en vaste kosten. Driehonderd is omzet; zestig is de afgetrokken kost, niet de resterende bijdrage.",
         "difficulty": 3
       },
       {
@@ -2048,7 +2048,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Stoppen bij onbeheerste fouten past bij de afgebakende gegevens. Alle werk altijd accepteren verwart de gegeven definitie, berekening of bewijsgrens; Herwerk buiten kosten houden volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Onbeheerste fouten vragen een stop of beperking van nieuwe toezeggingen. Altijd accepteren kan levering onhaalbaar maken; herwerk buiten de kosten houden verbergt een werkelijke last.",
         "difficulty": 3
       }
     ]
@@ -2093,7 +2093,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "14 van 20 past bij de afgebakende gegevens. 18 van 20 verwart de gegeven definitie, berekening of bewijsgrens; 20 van 20 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Veertien gevallen zijn direct bruikbaar. De vier kleine correcties brengen het aantal naar achttien na aanpassing; de twee ernstige fouten maken niet alle twintig bruikbaar.",
         "difficulty": 3
       },
       {
@@ -2115,7 +2115,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Verzonnen toezegging past bij de afgebakende gegevens. Kleine formulering verwart de gegeven definitie, berekening of bewijsgrens; Een extra spatie volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een verzonnen toezegging kan een onjuiste verplichting suggereren en vraagt daarom een aparte blokkade. Formulering en spaties kunnen correctie vragen, maar hebben in deze case een andere ernst.",
         "difficulty": 3
       },
       {
@@ -2137,7 +2137,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Algemene productienauwkeurigheid past bij de afgebakende gegevens. Dat twee ernstige fouten zijn gezien verwart de gegeven definitie, berekening of bewijsgrens; Dat twintig gevallen bekeken zijn volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De set toont de twintig beoordeelde voorbeelden en twee ernstige fouten. Dat beperkte, vooraf gekozen materiaal bewijst geen algemene nauwkeurigheid bij onbekende productievragen.",
         "difficulty": 3
       }
     ],
@@ -2161,7 +2161,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "14 van 20 past bij de afgebakende gegevens. 18 van 20 verwart de gegeven definitie, berekening of bewijsgrens; 20 van 20 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Veertien gevallen zijn direct bruikbaar. De vier kleine correcties brengen het aantal naar achttien na aanpassing; de twee ernstige fouten maken niet alle twintig bruikbaar.",
         "difficulty": 3
       },
       {
@@ -2183,7 +2183,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Verzonnen toezegging past bij de afgebakende gegevens. Kleine formulering verwart de gegeven definitie, berekening of bewijsgrens; Een extra spatie volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een verzonnen toezegging kan een onjuiste verplichting suggereren en vraagt daarom een aparte blokkade. Formulering en spaties kunnen correctie vragen, maar hebben in deze case een andere ernst.",
         "difficulty": 3
       }
     ]
@@ -2230,7 +2230,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Volledige menselijke goedkeuring past bij de afgebakende gegevens. Alleen controleren bij klacht verwart de gegeven definitie, berekening of bewijsgrens; Automatisch de zekerste toon kiezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De gekozen begrenzing vereist volledige menselijke goedkeuring vóór verzending. Wachten op een klacht laat fouten al door; een zelfverzekerde toon zegt niets over juistheid.",
         "difficulty": 3
       },
       {
@@ -2252,7 +2252,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Stoppen en verduidelijken past bij de afgebakende gegevens. Een toezegging aanvullen verwart de gegeven definitie, berekening of bewijsgrens; De twijfel verwijderen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Bij een ontbrekende bron stop je en vraag je verduidelijking. Een toezegging aanvullen verzint informatie; twijfel uit de tekst verwijderen herstelt de ontbrekende onderbouwing niet.",
         "difficulty": 3
       },
       {
@@ -2274,7 +2274,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Eigenaar en concreet vervolg past bij de afgebakende gegevens. Alleen een foutlabel verwart de gegeven definitie, berekening of bewijsgrens; Een garantie op correcte output volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een fallback noemt wie welke vervolghandeling uitvoert. Een foutlabel zonder eigenaar laat werk liggen; een correctheidsgarantie is zonder bewijs geen uitvoerbaar herstelpad.",
         "difficulty": 3
       }
     ],
@@ -2298,7 +2298,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Volledige menselijke goedkeuring past bij de afgebakende gegevens. Alleen controleren bij klacht verwart de gegeven definitie, berekening of bewijsgrens; Automatisch de zekerste toon kiezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De gekozen begrenzing vereist volledige menselijke goedkeuring vóór verzending. Wachten op een klacht laat fouten al door; een zelfverzekerde toon zegt niets over juistheid.",
         "difficulty": 3
       },
       {
@@ -2320,7 +2320,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Stoppen en verduidelijken past bij de afgebakende gegevens. Een toezegging aanvullen verwart de gegeven definitie, berekening of bewijsgrens; De twijfel verwijderen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Bij een ontbrekende bron stop je en vraag je verduidelijking. Een toezegging aanvullen verzint informatie; twijfel uit de tekst verwijderen herstelt de ontbrekende onderbouwing niet.",
         "difficulty": 3
       }
     ]
@@ -2367,7 +2367,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "500 minuten past bij de afgebakende gegevens. 300 minuten verwart de gegeven definitie, berekening of bewijsgrens; 380 minuten volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "300 minuten concept/controle plus 80 herstel plus 120 opzet en onderhoud geeft 500. Driehonderd en 380 laten respectievelijk herstel/onderhoud of alleen onderhoud weg.",
         "difficulty": 3
       },
       {
@@ -2389,7 +2389,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Hypothetisch tien keer acht past bij de afgebakende gegevens. Twintig keer vier verwart de gegeven definitie, berekening of bewijsgrens; Bewezen productiemeting volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Het voorbeeld trekt het patroon hypothetisch door naar tien ernstige fouten per honderd, elk acht minuten. Twintig keer vier is een andere berekening; er is geen productie gemeten.",
         "difficulty": 3
       },
       {
@@ -2411,7 +2411,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Begrenzen of handwerk behouden past bij de afgebakende gegevens. Volledig automatisch verzenden verwart de gegeven definitie, berekening of bewijsgrens; Onderhoud als nul boeken volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Begrenzen of handwerk behouden past bij ontbrekende nettowinst en ernstige fouten. Volledige verzending vergroot het gevolg van fouten; onderhoud op nul zetten verandert de werkelijke vergelijking.",
         "difficulty": 3
       }
     ],
@@ -2435,7 +2435,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "500 minuten past bij de afgebakende gegevens. 300 minuten verwart de gegeven definitie, berekening of bewijsgrens; 380 minuten volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "300 minuten concept/controle plus 80 herstel plus 120 opzet en onderhoud geeft 500. Driehonderd en 380 laten respectievelijk herstel/onderhoud of alleen onderhoud weg.",
         "difficulty": 3
       },
       {
@@ -2457,7 +2457,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Hypothetisch tien keer acht past bij de afgebakende gegevens. Twintig keer vier verwart de gegeven definitie, berekening of bewijsgrens; Bewezen productiemeting volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Het voorbeeld trekt het patroon hypothetisch door naar tien ernstige fouten per honderd, elk acht minuten. Twintig keer vier is een andere berekening; er is geen productie gemeten.",
         "difficulty": 3
       }
     ]
@@ -2503,7 +2503,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Circa 256,20 EUR past bij de afgebakende gegevens. 600 EUR verwart de gegeven definitie, berekening of bewijsgrens; 2600 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "A: min 2000 plus 1300/1,1 plus 1300/1,21 is circa 256,20 EUR. Zeshonderd negeert discontering; 2600 telt ontvangsten op zonder initiële inzet af te trekken.",
         "difficulty": 3
       },
       {
@@ -2525,7 +2525,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Circa 338,84 EUR past bij de afgebakende gegevens. 1000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 5000 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "B: min 4000 plus 2500/1,1 plus 2500/1,21 is circa 338,84 EUR. Duizend is de ongedisconteerde netto som; 5000 zijn alleen ontvangsten vóór inzet en timing.",
         "difficulty": 3
       },
       {
@@ -2547,7 +2547,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Jaar past bij de afgebakende gegevens. Maand zonder omzetting verwart de gegeven definitie, berekening of bewijsgrens; Iedere willekeurige periode volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De stromen komen op jaareinden en de voet is per jaar. Maanden zonder renteomzetting of willekeurige perioden veranderen de betekenis van de formule.",
         "difficulty": 3
       }
     ],
@@ -2571,7 +2571,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Circa 256,20 EUR past bij de afgebakende gegevens. 600 EUR verwart de gegeven definitie, berekening of bewijsgrens; 2600 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "A: min 2000 plus 1300/1,1 plus 1300/1,21 is circa 256,20 EUR. Zeshonderd negeert discontering; 2600 telt ontvangsten op zonder initiële inzet af te trekken.",
         "difficulty": 3
       },
       {
@@ -2593,7 +2593,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Circa 338,84 EUR past bij de afgebakende gegevens. 1000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 5000 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "B: min 4000 plus 2500/1,1 plus 2500/1,21 is circa 338,84 EUR. Duizend is de ongedisconteerde netto som; 5000 zijn alleen ontvangsten vóór inzet en timing.",
         "difficulty": 3
       }
     ]
@@ -2641,7 +2641,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past bij de afgebakende gegevens. A verwart de gegeven definitie, berekening of bewijsgrens; Reserve volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "B laat 6000 min 4000 = 2000 EUR over, onder de grens van 2500. A laat 4000 over en reserve behoudt 6000; die twee schenden deze t=0-grens niet.",
         "difficulty": 3
       },
       {
@@ -2663,7 +2663,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "500 EUR past bij de afgebakende gegevens. 2000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 2500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "2500 gewenste minimumkas min 2000 resterende kas is 500 EUR tekort. Tweeduizend is de kas zelf; 2500 is de volledige grens, niet het verschil.",
         "difficulty": 3
       },
       {
@@ -2685,7 +2685,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Beschikbare capaciteit past bij de afgebakende gegevens. Gerealiseerde omzet verwart de gegeven definitie, berekening of bewijsgrens; Automatische NPV volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Resterende uren zijn beschikbare capaciteit. Zonder concreet betaald vervolgwerk zijn ze geen omzet; zonder extra kasstromen voegen ze geen automatische NPV toe.",
         "difficulty": 3
       }
     ],
@@ -2709,7 +2709,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past bij de afgebakende gegevens. A verwart de gegeven definitie, berekening of bewijsgrens; Reserve volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "B laat 6000 min 4000 = 2000 EUR over, onder de grens van 2500. A laat 4000 over en reserve behoudt 6000; die twee schenden deze t=0-grens niet.",
         "difficulty": 3
       },
       {
@@ -2731,7 +2731,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "500 EUR past bij de afgebakende gegevens. 2000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 2500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "2500 gewenste minimumkas min 2000 resterende kas is 500 EUR tekort. Tweeduizend is de kas zelf; 2500 is de volledige grens, niet het verschil.",
         "difficulty": 3
       }
     ]
@@ -2779,7 +2779,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Afgewezen alternatief en reden past bij de afgebakende gegevens. Alleen hoogste NPV verwart de gegeven definitie, berekening of bewijsgrens; Een gegarandeerde opbrengst volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een verdediging noemt keuze, beste afgewezen alternatief en reden. Alleen de hoogste NPV negeert kas en bewijs; geen van de berekende uitkomsten garandeert ontvangst.",
         "difficulty": 3
       },
       {
@@ -2801,7 +2801,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Bij vooraf genoemd nieuw bewijs past bij de afgebakende gegevens. Alleen bij een gunstige uitkomst verwart de gegeven definitie, berekening of bewijsgrens; Nooit na het eerste memo volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Nieuw bewijs dat een vooraf genoemd signaal raakt kan herziening rechtvaardigen. Alleen gunstige uitkomsten toelaten verbergt tegenbewijs; nooit herzien houdt ook onjuiste aannames vast.",
         "difficulty": 3
       },
       {
@@ -2823,7 +2823,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Een volwaardig alternatief past bij de afgebakende gegevens. Bewezen slechte allocatie verwart de gegeven definitie, berekening of bewijsgrens; Automatische renteopbrengst volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Reserve behoudt in deze case middelen en is dus een reëel alternatief. De case geeft geen bewijs dat uitstel altijd slecht is en kent aan reserve geen rente toe.",
         "difficulty": 3
       }
     ],
@@ -2847,7 +2847,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Afgewezen alternatief en reden past bij de afgebakende gegevens. Alleen hoogste NPV verwart de gegeven definitie, berekening of bewijsgrens; Een gegarandeerde opbrengst volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een verdediging noemt keuze, beste afgewezen alternatief en reden. Alleen de hoogste NPV negeert kas en bewijs; geen van de berekende uitkomsten garandeert ontvangst.",
         "difficulty": 3
       },
       {
@@ -2869,7 +2869,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Bij vooraf genoemd nieuw bewijs past bij de afgebakende gegevens. Alleen bij een gunstige uitkomst verwart de gegeven definitie, berekening of bewijsgrens; Nooit na het eerste memo volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Nieuw bewijs dat een vooraf genoemd signaal raakt kan herziening rechtvaardigen. Alleen gunstige uitkomsten toelaten verbergt tegenbewijs; nooit herzien houdt ook onjuiste aannames vast.",
         "difficulty": 3
       }
     ]
@@ -2915,7 +2915,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Eén segment en overdrachtsmoment past bij de afgebakende gegevens. Iedere ondernemer met tijdgebrek verwart de gegeven definitie, berekening of bewijsgrens; Iedereen die software gebruikt volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Eén segment en overdrachtsmoment maken observatie en bewijs interpreteerbaar. Tijdgebrek bij alle ondernemers of softwaregebruik door iedereen zijn te brede grenzen voor deze eerste proef.",
         "difficulty": 3
       },
       {
@@ -2937,7 +2937,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Context voor verder onderzoek past bij de afgebakende gegevens. Een bewezen gemiddelde markt verwart de gegeven definitie, berekening of bewijsgrens; Een zekere wekelijkse behoefte volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De verschillende frequenties vragen onderzoek naar context en taakritme. Twee gesprekken vormen geen marktgemiddelde en bewijzen geen wekelijkse behoefte bij iedereen.",
         "difficulty": 3
       },
       {
@@ -2959,7 +2959,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Andere taken en segmenten past bij de afgebakende gegevens. Alleen concurrenten verwart de gegeven definitie, berekening of bewijsgrens; Alleen marketingkanalen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Benoem andere taken en segmenten die je nu niet onderzoekt. Alleen concurrenten of kanalen opsommen begrenst niet welk klantprobleem je werkelijk gaat toetsen.",
         "difficulty": 3
       }
     ],
@@ -2983,7 +2983,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Eén segment en overdrachtsmoment past bij de afgebakende gegevens. Iedere ondernemer met tijdgebrek verwart de gegeven definitie, berekening of bewijsgrens; Iedereen die software gebruikt volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Eén segment en overdrachtsmoment maken observatie en bewijs interpreteerbaar. Tijdgebrek bij alle ondernemers of softwaregebruik door iedereen zijn te brede grenzen voor deze eerste proef.",
         "difficulty": 3
       },
       {
@@ -3005,7 +3005,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Context voor verder onderzoek past bij de afgebakende gegevens. Een bewezen gemiddelde markt verwart de gegeven definitie, berekening of bewijsgrens; Een zekere wekelijkse behoefte volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De verschillende frequenties vragen onderzoek naar context en taakritme. Twee gesprekken vormen geen marktgemiddelde en bewijzen geen wekelijkse behoefte bij iedereen.",
         "difficulty": 3
       }
     ]
@@ -3053,7 +3053,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Gemeten doorlooptijd past bij de afgebakende gegevens. Aantal genoemde gesprekken verwart de gegeven definitie, berekening of bewijsgrens; Aanwezigheid van oude offerte volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Er is nog geen gemeten doorlooptijd. Het aantal gesprekken en de aanwezigheid van de offerte zijn wel als casegegevens gegeven; ze vervangen de ontbrekende tijdmeting niet.",
         "difficulty": 3
       },
       {
@@ -3075,7 +3075,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Een gedaan voorstel past bij de afgebakende gegevens. Betaalde uitvoering verwart de gegeven definitie, berekening of bewijsgrens; Bewezen klantwaarde volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een offerte bewijst een gedaan voorstel. Aanvaarding, betaling, uitvoering en klantwaarde vragen elk andere waarnemingen die niet uit het document alleen volgen.",
         "difficulty": 3
       },
       {
@@ -3097,7 +3097,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Als ontbrekend met meetplan past bij de afgebakende gegevens. Als nul verwart de gegeven definitie, berekening of bewijsgrens; Als gegarandeerde besparing volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Laat tijd onbekend en benoem hoe je gaat meten. Nul is een concrete meetwaarde; een gegarandeerde besparing veronderstelt zowel baseline als effect die hier ontbreken.",
         "difficulty": 3
       }
     ],
@@ -3121,7 +3121,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Gemeten doorlooptijd past bij de afgebakende gegevens. Aantal genoemde gesprekken verwart de gegeven definitie, berekening of bewijsgrens; Aanwezigheid van oude offerte volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Er is nog geen gemeten doorlooptijd. Het aantal gesprekken en de aanwezigheid van de offerte zijn wel als casegegevens gegeven; ze vervangen de ontbrekende tijdmeting niet.",
         "difficulty": 3
       },
       {
@@ -3143,7 +3143,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Een gedaan voorstel past bij de afgebakende gegevens. Betaalde uitvoering verwart de gegeven definitie, berekening of bewijsgrens; Bewezen klantwaarde volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een offerte bewijst een gedaan voorstel. Aanvaarding, betaling, uitvoering en klantwaarde vragen elk andere waarnemingen die niet uit het document alleen volgen.",
         "difficulty": 3
       }
     ]
@@ -3191,7 +3191,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Vraag, grens en beslisregel past bij de afgebakende gegevens. Alleen gewenste uitkomst verwart de gegeven definitie, berekening of bewijsgrens; Een succesverhaal volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Leg onderzoeksvraag, middelen en beslisregel vast vóór de uitkomst. Alleen wensen of een succesverhaal geven geen criterium waarmee je eigen voorkeur kan worden tegengesproken.",
         "difficulty": 3
       },
       {
@@ -3213,7 +3213,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Een relevante beperking past bij de afgebakende gegevens. Dat het probleem bewezen afwezig is verwart de gegeven definitie, berekening of bewijsgrens; Dat interviews mogen worden verzonnen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Geen toegang beperkt de uitvoerbaarheid van je onderzoek. Het bewijst niet dat het probleem ontbreekt; interviews verzinnen zou de leemte verhullen in plaats van oplossen.",
         "difficulty": 3
       },
       {
@@ -3235,7 +3235,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Tijd, budget en reviewmoment past bij de afgebakende gegevens. Een onbeperkte roadmap verwart de gegeven definitie, berekening of bewijsgrens; Een omzetgarantie volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Tijd, budget en reviewmoment maken het plan beëindigbaar en toetsbaar. Een onbeperkte roadmap heeft geen stopgrens; een omzetgarantie is geen uitvoerbare proefplanning.",
         "difficulty": 3
       }
     ],
@@ -3259,7 +3259,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Vraag, grens en beslisregel past bij de afgebakende gegevens. Alleen gewenste uitkomst verwart de gegeven definitie, berekening of bewijsgrens; Een succesverhaal volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Leg onderzoeksvraag, middelen en beslisregel vast vóór de uitkomst. Alleen wensen of een succesverhaal geven geen criterium waarmee je eigen voorkeur kan worden tegengesproken.",
         "difficulty": 3
       },
       {
@@ -3281,7 +3281,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Een relevante beperking past bij de afgebakende gegevens. Dat het probleem bewezen afwezig is verwart de gegeven definitie, berekening of bewijsgrens; Dat interviews mogen worden verzonnen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Geen toegang beperkt de uitvoerbaarheid van je onderzoek. Het bewijst niet dat het probleem ontbreekt; interviews verzinnen zou de leemte verhullen in plaats van oplossen.",
         "difficulty": 3
       }
     ]
@@ -3327,7 +3327,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Controle van één overdracht past bij de afgebakende gegevens. Gegarandeerde structurele besparing verwart de gegeven definitie, berekening of bewijsgrens; Een bewezen marktstandaard volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De observaties kunnen een beperkte overdrachtscontrole onderbouwen. Structurele besparing vraagt effectmetingen; een marktstandaard vergt breder bewijs dan deze drie gevallen.",
         "difficulty": 3
       },
       {
@@ -3349,7 +3349,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Een te toetsen prijskeuze past bij de afgebakende gegevens. Bewezen betaalbereidheid verwart de gegeven definitie, berekening of bewijsgrens; Een wettelijk minimum volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De 80 EUR is een eigen te toetsen prijs. Niemand heeft het aanbod nog aanvaard; er is evenmin een wettelijke prijsvloer gegeven in deze fictieve case.",
         "difficulty": 3
       },
       {
@@ -3371,7 +3371,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "De werkelijk genoemde reden past bij de afgebakende gegevens. Een zelf verzonnen bezwaar verwart de gegeven definitie, berekening of bewijsgrens; De persoon als koper tellen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Bewaar de reden die de persoon werkelijk geeft. Een zelf verzonnen bezwaar is interpretatie; een weigeraar als koper tellen maakt de verkoopnoemer onjuist.",
         "difficulty": 3
       }
     ],
@@ -3395,7 +3395,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Controle van één overdracht past bij de afgebakende gegevens. Gegarandeerde structurele besparing verwart de gegeven definitie, berekening of bewijsgrens; Een bewezen marktstandaard volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De observaties kunnen een beperkte overdrachtscontrole onderbouwen. Structurele besparing vraagt effectmetingen; een marktstandaard vergt breder bewijs dan deze drie gevallen.",
         "difficulty": 3
       },
       {
@@ -3417,7 +3417,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Een te toetsen prijskeuze past bij de afgebakende gegevens. Bewezen betaalbereidheid verwart de gegeven definitie, berekening of bewijsgrens; Een wettelijk minimum volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De 80 EUR is een eigen te toetsen prijs. Niemand heeft het aanbod nog aanvaard; er is evenmin een wettelijke prijsvloer gegeven in deze fictieve case.",
         "difficulty": 3
       }
     ]
@@ -3465,7 +3465,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Vijf studio’s, tien uur, 150 EUR past bij de afgebakende gegevens. Alle beschikbare contacten verwart de gegeven definitie, berekening of bewijsgrens; Onbeperkt tot de eerste verkoop volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De proef is begrensd tot vijf passende studio’s, tien uur en 150 EUR. Alle contacten benaderen verandert de doelgroep; doorgaan tot verkoop laat tijd en budget onbegrensd.",
         "difficulty": 3
       },
       {
@@ -3487,7 +3487,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Benaderd en de bedoelde vervolgstap past bij de afgebakende gegevens. Alleen positieve antwoorden verwart de gegeven definitie, berekening of bewijsgrens; Alleen bereik volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Benoem de benaderde groep en naar welke concrete vervolgstap je de overgang meet. Alleen positieve antwoorden selecteren verbergt weigeringen; bereik alleen is geen aankoopconversie.",
         "difficulty": 3
       },
       {
@@ -3509,7 +3509,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Een werkelijk uitgevoerde handeling past bij de afgebakende gegevens. Een ingevuld plan verwart de gegeven definitie, berekening of bewijsgrens; Een verstuurklaar concept volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Uitvoering vereist een werkelijk uitgevoerde handeling. Een plan of verstuurklaar concept kan nog worden afgezegd en hoort daarom apart als voorbereiding in het log.",
         "difficulty": 3
       }
     ],
@@ -3533,7 +3533,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Vijf studio’s, tien uur, 150 EUR past bij de afgebakende gegevens. Alle beschikbare contacten verwart de gegeven definitie, berekening of bewijsgrens; Onbeperkt tot de eerste verkoop volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De proef is begrensd tot vijf passende studio’s, tien uur en 150 EUR. Alle contacten benaderen verandert de doelgroep; doorgaan tot verkoop laat tijd en budget onbegrensd.",
         "difficulty": 3
       },
       {
@@ -3555,7 +3555,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Benaderd en de bedoelde vervolgstap past bij de afgebakende gegevens. Alleen positieve antwoorden verwart de gegeven definitie, berekening of bewijsgrens; Alleen bereik volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Benoem de benaderde groep en naar welke concrete vervolgstap je de overgang meet. Alleen positieve antwoorden selecteren verbergt weigeringen; bereik alleen is geen aankoopconversie.",
         "difficulty": 3
       }
     ]
@@ -3603,7 +3603,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Datum, handeling, bron en uitkomst past bij de afgebakende gegevens. Alleen conclusie verwart de gegeven definitie, berekening of bewijsgrens; Alleen score volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een log koppelt datum, handeling, bron en uitkomst. Alleen een conclusie mist de waarneembare basis; alleen een score laat niet zien wat werkelijk is gebeurd.",
         "difficulty": 3
       },
       {
@@ -3625,7 +3625,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Een observatie met meerdere verklaringen past bij de afgebakende gegevens. Zeker geen behoefte verwart de gegeven definitie, berekening of bewijsgrens; Zeker een fout kanaal volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Geen antwoord is waarneembaar, maar kent meerdere mogelijke verklaringen. Zonder nader onderzoek staat noch ontbrekende behoefte noch een verkeerd kanaal vast.",
         "difficulty": 3
       },
       {
@@ -3647,7 +3647,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Oefening past bij de afgebakende gegevens. Echt klantgesprek verwart de gegeven definitie, berekening of bewijsgrens; Betaalde proef volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een rollenspel is een oefening. Een echte klantreactie of betaalde proef vereist een externe gebeurtenis; de gelabelde simulatie mag die niet vervangen.",
         "difficulty": 3
       }
     ],
@@ -3671,7 +3671,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Datum, handeling, bron en uitkomst past bij de afgebakende gegevens. Alleen conclusie verwart de gegeven definitie, berekening of bewijsgrens; Alleen score volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een log koppelt datum, handeling, bron en uitkomst. Alleen een conclusie mist de waarneembare basis; alleen een score laat niet zien wat werkelijk is gebeurd.",
         "difficulty": 3
       },
       {
@@ -3693,7 +3693,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Een observatie met meerdere verklaringen past bij de afgebakende gegevens. Zeker geen behoefte verwart de gegeven definitie, berekening of bewijsgrens; Zeker een fout kanaal volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Geen antwoord is waarneembaar, maar kent meerdere mogelijke verklaringen. Zonder nader onderzoek staat noch ontbrekende behoefte noch een verkeerd kanaal vast.",
         "difficulty": 3
       }
     ]
@@ -3739,7 +3739,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "140 EUR past bij de afgebakende gegevens. 160 EUR verwart de gegeven definitie, berekening of bewijsgrens; 20 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Twee maal 80 EUR min twee maal 10 EUR is 140 EUR bijdrage vóór eigen tijd. 160 is omzet; twintig zijn de externe kosten. Arbeid en overige kosten zijn nog niet afgetrokken.",
         "difficulty": 3
       },
       {
@@ -3761,7 +3761,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "10 uur past bij de afgebakende gegevens. 4 uur verwart de gegeven definitie, berekening of bewijsgrens; 6 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Vier leveruren plus zes uur werving en voorbereiding is tien uur. Alleen vier of alleen zes telt slechts een deel van het proefwerk en maakt de vergelijking onvolledig.",
         "difficulty": 3
       },
       {
@@ -3783,7 +3783,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "14 EUR past bij de afgebakende gegevens. 35 EUR verwart de gegeven definitie, berekening of bewijsgrens; 80 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "140 EUR bijdrage gedeeld door tien eigen uren is 14 per uur in deze proef. 35 deelt alleen door levering; tachtig is de prijs per controle, geen uurwaarde.",
         "difficulty": 3
       }
     ],
@@ -3807,7 +3807,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "140 EUR past bij de afgebakende gegevens. 160 EUR verwart de gegeven definitie, berekening of bewijsgrens; 20 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Twee maal 80 EUR min twee maal 10 EUR is 140 EUR bijdrage vóór eigen tijd. 160 is omzet; twintig zijn de externe kosten. Arbeid en overige kosten zijn nog niet afgetrokken.",
         "difficulty": 3
       },
       {
@@ -3829,7 +3829,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "10 uur past bij de afgebakende gegevens. 4 uur verwart de gegeven definitie, berekening of bewijsgrens; 6 uur volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Vier leveruren plus zes uur werving en voorbereiding is tien uur. Alleen vier of alleen zes telt slechts een deel van het proefwerk en maakt de vergelijking onvolledig.",
         "difficulty": 3
       }
     ]
@@ -3877,7 +3877,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Een ongetoetste aanname past bij de afgebakende gegevens. Een gemeten halvering verwart de gegeven definitie, berekening of bewijsgrens; Een prestatiegarantie volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Eén uur per controle is een nog ongetoetste procesaanname. Er is geen nieuwe meting uitgevoerd die een halvering of garantie kan onderbouwen.",
         "difficulty": 3
       },
       {
@@ -3899,7 +3899,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Eigenaar, acceptatie en terugval past bij de afgebakende gegevens. Alleen stappen verwart de gegeven definitie, berekening of bewijsgrens; Alleen toolkeuze volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een procesblad geeft naast stappen ook acceptatie, eigenaar en terugval. Alleen een tool of stappenlijst laat onduidelijk wie twijfels beoordeelt en wat er bij fouten gebeurt.",
         "difficulty": 3
       },
       {
@@ -3921,7 +3921,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Totale tijd én kwaliteit past bij de afgebakende gegevens. Alleen snelheid verwart de gegeven definitie, berekening of bewijsgrens; Alleen aantal dossiers volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Vergelijk totale tijd én kwaliteit bij vergelijkbaar werk. Alleen snelheid kan extra herstel verbergen; het aantal dossiers zegt zonder tijd en kwaliteit weinig over verbetering.",
         "difficulty": 3
       }
     ],
@@ -3945,7 +3945,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Een ongetoetste aanname past bij de afgebakende gegevens. Een gemeten halvering verwart de gegeven definitie, berekening of bewijsgrens; Een prestatiegarantie volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Eén uur per controle is een nog ongetoetste procesaanname. Er is geen nieuwe meting uitgevoerd die een halvering of garantie kan onderbouwen.",
         "difficulty": 3
       },
       {
@@ -3967,7 +3967,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Eigenaar, acceptatie en terugval past bij de afgebakende gegevens. Alleen stappen verwart de gegeven definitie, berekening of bewijsgrens; Alleen toolkeuze volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een procesblad geeft naast stappen ook acceptatie, eigenaar en terugval. Alleen een tool of stappenlijst laat onduidelijk wie twijfels beoordeelt en wat er bij fouten gebeurt.",
         "difficulty": 3
       }
     ]
@@ -4015,7 +4015,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "200 EUR past bij de afgebakende gegevens. 250 EUR verwart de gegeven definitie, berekening of bewijsgrens; 500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "500 EUR kas min 300 EUR abonnement laat 200 over. De 250 is het bufferdoel; 500 is de kas vóór betaling, niet erna.",
         "difficulty": 3
       },
       {
@@ -4037,7 +4037,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "50 EUR past bij de afgebakende gegevens. 200 EUR verwart de gegeven definitie, berekening of bewijsgrens; 300 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "250 EUR eigen grens min 200 resterend geeft 50 EUR tekort. Tweehonderd is wat overblijft; driehonderd is de aanschaf, niet het verschil met de grens.",
         "difficulty": 3
       },
       {
@@ -4059,7 +4059,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Onderbouwd stoppen past bij de afgebakende gegevens. Alleen opschalen verwart de gegeven definitie, berekening of bewijsgrens; Altijd de software kopen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een onderbouwde stop kan middelen beschermen wanneer herhaalbaar nut ontbreekt. Opschalen of software kopen is niet verplicht om de proef leerzaam of de capstone geslaagd te maken.",
         "difficulty": 3
       }
     ],
@@ -4083,7 +4083,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "200 EUR past bij de afgebakende gegevens. 250 EUR verwart de gegeven definitie, berekening of bewijsgrens; 500 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "500 EUR kas min 300 EUR abonnement laat 200 over. De 250 is het bufferdoel; 500 is de kas vóór betaling, niet erna.",
         "difficulty": 3
       },
       {
@@ -4105,7 +4105,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "50 EUR past bij de afgebakende gegevens. 200 EUR verwart de gegeven definitie, berekening of bewijsgrens; 300 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "250 EUR eigen grens min 200 resterend geeft 50 EUR tekort. Tweehonderd is wat overblijft; driehonderd is de aanschaf, niet het verschil met de grens.",
         "difficulty": 3
       }
     ]
@@ -4151,7 +4151,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Twee deelnemers betaalden past bij de afgebakende gegevens. Het aanbod is schaalbaar verwart de gegeven definitie, berekening of bewijsgrens; De markt is bewezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Twee betalingen ondersteunen dat twee deelnemers betaalden. Schaalbaarheid en marktvraag vereisen extra bewijs over herhaalbaarheid, kosten en een bredere doelgroep.",
         "difficulty": 3
       },
       {
@@ -4173,7 +4173,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Bron, datum en beperking past bij de afgebakende gegevens. Alleen zelfscore verwart de gegeven definitie, berekening of bewijsgrens; Alleen een grafiek volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een claim vraagt een herleidbare bron, datum en beperking. Een zelfscore is een oordeel; een grafiek zonder definities en herkomst maakt een gevolgtrekking niet controleerbaar.",
         "difficulty": 3
       },
       {
@@ -4195,7 +4195,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Zelfbeoordeling past bij de afgebakende gegevens. Onafhankelijke accreditatie verwart de gegeven definitie, berekening of bewijsgrens; Automatisch bewezen uitvoering volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Praktijkreview blijft zelfbeoordeling door de gebruiker. De app verleent geen onafhankelijke accreditatie en controleert niet automatisch of een beschreven handeling werkelijk plaatsvond.",
         "difficulty": 3
       }
     ],
@@ -4219,7 +4219,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Twee deelnemers betaalden past bij de afgebakende gegevens. Het aanbod is schaalbaar verwart de gegeven definitie, berekening of bewijsgrens; De markt is bewezen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Twee betalingen ondersteunen dat twee deelnemers betaalden. Schaalbaarheid en marktvraag vereisen extra bewijs over herhaalbaarheid, kosten en een bredere doelgroep.",
         "difficulty": 3
       },
       {
@@ -4241,7 +4241,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Bron, datum en beperking past bij de afgebakende gegevens. Alleen zelfscore verwart de gegeven definitie, berekening of bewijsgrens; Alleen een grafiek volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een claim vraagt een herleidbare bron, datum en beperking. Een zelfscore is een oordeel; een grafiek zonder definities en herkomst maakt een gevolgtrekking niet controleerbaar.",
         "difficulty": 3
       }
     ]
@@ -4289,7 +4289,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Zichtbaar houden past bij de afgebakende gegevens. Achteraf verlagen verwart de gegeven definitie, berekening of bewijsgrens; Weglaten uit export volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Bewaar de oorspronkelijke niet-gehaalde regel zodat de proef eerlijk terug te lezen blijft. Achteraf verlagen of weglaten maakt het verleden gunstiger dan de vastgelegde uitvoering.",
         "difficulty": 3
       },
       {
@@ -4311,7 +4311,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Herhaalbaarheid ontbreekt past bij de afgebakende gegevens. De titel is niet mooi verwart de gegeven definitie, berekening of bewijsgrens; Er is al een dossier volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Ontbrekende herhaalbaarheid raakt het verdienmodel rechtstreeks. Een titel is geen bewijsprobleem; de aanwezigheid van een dossier weerlegt evenmin inhoudelijke onzekerheid.",
         "difficulty": 3
       },
       {
@@ -4333,7 +4333,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Nieuwe regel en versie past bij de afgebakende gegevens. Overschrijven van baseline verwart de gegeven definitie, berekening of bewijsgrens; Verwijderen van tegenbewijs volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een nieuwe proef krijgt een nieuwe regel en versie naast de oorspronkelijke baseline. Overschrijven of tegenbewijs verwijderen maakt niet meer zichtbaar waarop het eerdere besluit rustte.",
         "difficulty": 3
       }
     ],
@@ -4357,7 +4357,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Zichtbaar houden past bij de afgebakende gegevens. Achteraf verlagen verwart de gegeven definitie, berekening of bewijsgrens; Weglaten uit export volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Bewaar de oorspronkelijke niet-gehaalde regel zodat de proef eerlijk terug te lezen blijft. Achteraf verlagen of weglaten maakt het verleden gunstiger dan de vastgelegde uitvoering.",
         "difficulty": 3
       },
       {
@@ -4379,7 +4379,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "Herhaalbaarheid ontbreekt past bij de afgebakende gegevens. De titel is niet mooi verwart de gegeven definitie, berekening of bewijsgrens; Er is al een dossier volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Ontbrekende herhaalbaarheid raakt het verdienmodel rechtstreeks. Een titel is geen bewijsprobleem; de aanwezigheid van een dossier weerlegt evenmin inhoudelijke onzekerheid.",
         "difficulty": 3
       }
     ]
@@ -4427,7 +4427,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "18/24 zonder nulcriterium past bij de afgebakende gegevens. 12/24 ongeacht nul verwart de gegeven definitie, berekening of bewijsgrens; Alleen omzet telt volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De eigen rubric vraagt minstens 18 van 24 én geen nulcriterium. Twaalf is een andere grens; omzet vervangt geen van de zes inhoudelijke criteria.",
         "difficulty": 3
       },
       {
@@ -4449,7 +4449,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Een goed onderbouwde stop past bij de afgebakende gegevens. Alleen omzetgroei verwart de gegeven definitie, berekening of bewijsgrens; Alleen een lancering volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een goed onderbouwde stop kan de rubric halen. Groei of lancering alleen zegt niet of bewijs, samenhang, uitvoering, onzekerheid, financiële logica en reflectie op orde zijn.",
         "difficulty": 3
       },
       {
@@ -4471,7 +4471,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Preview en privacy controleren past bij de afgebakende gegevens. Alle browsernotities meesturen verwart de gegeven definitie, berekening of bewijsgrens; Zelfscore als certificaat tonen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Controleer de exacte preview en de privacykeuze vóór delen. Alle browsernotities bevatten mogelijk privégegevens; een zelfscore is geen onafhankelijk certificaat.",
         "difficulty": 3
       }
     ],
@@ -4495,7 +4495,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "18/24 zonder nulcriterium past bij de afgebakende gegevens. 12/24 ongeacht nul verwart de gegeven definitie, berekening of bewijsgrens; Alleen omzet telt volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "De eigen rubric vraagt minstens 18 van 24 én geen nulcriterium. Twaalf is een andere grens; omzet vervangt geen van de zes inhoudelijke criteria.",
         "difficulty": 3
       },
       {
@@ -4517,7 +4517,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Een goed onderbouwde stop past bij de afgebakende gegevens. Alleen omzetgroei verwart de gegeven definitie, berekening of bewijsgrens; Alleen een lancering volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.",
+        "rationale": "Een goed onderbouwde stop kan de rubric halen. Groei of lancering alleen zegt niet of bewijs, samenhang, uitvoering, onzekerheid, financiële logica en reflectie op orde zijn.",
         "difficulty": 3
       }
     ]

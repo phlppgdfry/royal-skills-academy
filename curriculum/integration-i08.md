@@ -42,21 +42,21 @@ Wat is bijdrage onder de fictieve regel? Leg het antwoord uit zonder alleen het 
 - B: 800 EUR
 - C: 1000 EUR
 
-Antwoord B: 800 EUR past bij de afgebakende gegevens. 1000 EUR verwart de gegeven definitie, berekening of bewijsgrens; 1200 EUR volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Vijftig behouden aankopen maal twintig EUR min vier EUR fictieve kosten geeft 800 EUR. Duizend negeert die kosten; 1200 telt bovendien alle zestig oorspronkelijke aankopen mee.
 
 2. Wat betekent een eigen kanaal?
 - A: Gratis acquisitie
 - B: Automatisch dezelfde kopers
 - C: Andere kosten en afhankelijkheden
 
-Antwoord C: Andere kosten en afhankelijkheden past bij de afgebakende gegevens. Gratis acquisitie verwart de gegeven definitie, berekening of bewijsgrens; Automatisch dezelfde kopers volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Een eigen kanaal brengt eigen acquisitie, techniek en onderhoud mee. Het maakt bereik niet gratis en verhuist bestaande kopers niet automatisch of zonder hun toestemming.
 
 3. Hoe behandel je de 4 EUR?
 - A: Als gelabelde case-aanname
 - B: Als actueel platformtarief
 - C: Als gegarandeerd toekomsttarief
 
-Antwoord A: Als gelabelde case-aanname past bij de afgebakende gegevens. Als actueel platformtarief verwart de gegeven definitie, berekening of bewijsgrens; Als gegarandeerd toekomsttarief volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: De vier EUR geldt alleen als fictieve kostenregel van deze case. Zonder actuele platformdocumentatie mag je dat bedrag niet als werkelijk huidig of gegarandeerd toekomstig tarief tonen.
 
 ## Oefening
 

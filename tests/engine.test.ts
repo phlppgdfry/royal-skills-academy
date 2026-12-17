@@ -376,7 +376,7 @@ test("Vandaag kiest hervatten, daarna herhalen en daarna de weekmissie", () => {
       contentVersion: 1,
     },
   });
-  assert.equal(nextAction(state, "2026-03-30").label, "Oefen het gesprek");
+  assert.equal(nextAction(state, "2026-03-30").label, "Oefen het scenario");
   state = appendEvent(state, {
     id: "practice",
     type: "scenario-completed",

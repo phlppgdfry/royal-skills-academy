@@ -2,14 +2,18 @@
 import { useState, type FormEvent } from "react";
 import Link from "next/link";
 import { useProgress } from "./progress-provider";
-import { capstoneStages, capstoneCriteria, capstoneResult, parseMastery, masterySchema, masteryId, type CapstoneRecord } from "@/lib/mastery/records";
+import { capstoneStages, capstoneCriteria, capstoneResult, masteryHistory, masterySchema, masteryId, type CapstoneRecord } from "@/lib/mastery/records";
+import { useUnsavedChanges, UNSAVED_MESSAGE } from "@/lib/progress/use-unsaved-changes";
 import { eventBase } from "@/lib/progress/model";
-function StageForm({ stage, ventureId, previous, onSaved }: { stage: number; ventureId: string; previous?: CapstoneRecord; onSaved: (text: string) => void }) {
+function StageForm({ stage, ventureId, previous, onSaved, onStageChange }: { stage: number; ventureId: string; previous?: CapstoneRecord; onSaved: (text: string) => void; onStageChange: (stage: number) => void }) {
   const { store, status } = useProgress();
   const [fields, setFields] = useState<string[]>(previous?.fields ?? ["", "", ""]), [sources, setSources] = useState(previous?.sources ?? ""), [assumptions, setAssumptions] = useState(previous?.assumptions ?? "");
   const [kind, setKind] = useState(previous?.kind ?? "practice"), [decision, setDecision] = useState(previous?.decision ?? "pending");
   const [criteria, setCriteria] = useState(capstoneCriteria.map(c => previous?.criteria?.find(r => r.id === c.id) ?? ({ id: c.id, score: 0, evidence: "" })));
   const [error, setError] = useState("");
+  const [initial] = useState(() => JSON.stringify({ fields: previous?.fields ?? ["", "", ""], sources: previous?.sources ?? "", assumptions: previous?.assumptions ?? "", kind: previous?.kind ?? "practice", decision: previous?.decision ?? "pending", criteria: capstoneCriteria.map(c => previous?.criteria?.find(r => r.id === c.id) ?? { id: c.id, score: 0, evidence: "" }) }));
+  const dirty = JSON.stringify({ fields, sources, assumptions, kind, decision, criteria }) !== initial;
+  useUnsavedChanges(dirty);
   const spec = capstoneStages[stage - 1];
   function save(e: FormEvent, ready: boolean) {
     e.preventDefault();
@@ -19,7 +23,9 @@ function StageForm({ stage, ventureId, previous, onSaved }: { stage: number; ven
       onSaved(store.getSnapshot().status === "session" ? "Fase alleen in dit tabblad bewaard; exporteer vóór sluiten." : `Fase ${stage} als nieuwe ${ready ? "volledige zelfreview" : "conceptversie"} bewaard, zonder XP.`);
     } catch {setError("Bewaren lukte niet. Volledig vraagt alle velden, bronnen en aannames; fase vier ook besluit en zes onderbouwde scores. Houd de volledige fase onder 4000 tekens en controleer opslag. Invoer blijft staan.");}
   }
-  return <form className="workspace-form module-panel" onSubmit={e => save(e, false)}><fieldset disabled={status === "loading" || status === "blocked"}>
+  return <form className="workspace-form module-panel" onSubmit={e => save(e, false)}>
+    <div className="button-row">{capstoneStages.map(s => <button type="button" className="button button-secondary" key={s.id} aria-pressed={stage === s.id} onClick={() => { if (s.id !== stage && (!dirty || window.confirm(UNSAVED_MESSAGE))) onStageChange(s.id); }}>Fase {s.id}: {s.title}</button>)}</div>
+    <fieldset disabled={status === "loading" || status === "blocked"}>
     <h2>Week {spec.week} · {spec.title}</h2><p>Maximaal 600 tekens per kernveld, 4000 tekens per volledige fase. Nieuwe versies behouden eerdere vastleggingen. Open invoer bewaren vóór fase-, venture- of paginawisseling.</p>
     <label htmlFor="cap-kind">Soort bewijs in deze fase</label><select id="cap-kind" value={kind} onChange={e => setKind(e.target.value as typeof kind)}><option value="practice">Fictieve oefening</option><option value="real">Werkelijk, zelfgerapporteerd</option><option value="mixed">Gemengd, licht per claim toe</option></select>
     {spec.fields.map((label,i) => <div key={label}><label htmlFor={`cap-field-${i}`}>{label}</label><textarea id={`cap-field-${i}`} rows={4} maxLength={600} value={fields[i]} onChange={e => setFields(fields.map((v,j) => i === j ? e.target.value : v))}/></div>)}
@@ -36,17 +42,17 @@ export function Capstone() {
   const { progress } = useProgress();
   const [stage, setStage] = useState(1), [message, setMessage] = useState("");
   const ventureId = progress.profile.activeVentureId;
-  const records = progress.notes.filter(n => n.entityId.startsWith("mastery:")).map(n => ({...n,data:parseMastery(n.text)})).filter((n): n is typeof n & {data:CapstoneRecord} => n.data.mode === "capstone" && n.data.ventureId === ventureId);
+  const records = masteryHistory(progress.events).filter((n): n is typeof n & {data:CapstoneRecord} => n.data.mode === "capstone" && n.data.ventureId === ventureId);
   const result = capstoneResult(records.map(n => n.data));
   const previous = records.filter(n => n.data.stage === stage).at(-1);
   return <>
     <p className="note-box">Vier fasen bij één bestaande focusventure. Een onderbouwde stop kan een sterke uitkomst zijn. Volledige velden en scores bewijzen geen externe goedkeuring. Bewaar geen gevoelige gegevens.</p>
     {!ventureId ? <p><Link className="button button-primary" href="/ventures/">Kies eerst je focusventure</Link></p> : <>
       <p>Context: {progress.ventures.find(v => v.id === ventureId)?.name}. <Link href="/ventures/">Venture wijzigen</Link></p>
-      <section className="module-panel"><h2>{result.completed}/4 fasen met volledige zelfreview</h2><p>{result.score === null ? "Nog geen eindscore." : `${result.score}/24 · ${result.passed ? "Zelfreviewdrempel gehaald" : "Zelfreviewdrempel nog niet gehaald"}`} · {result.kind}</p><p>Bij een gewijzigde eerdere fase controleer je de samenhang met je verdediging opnieuw.</p>
-      <div className="button-row">{capstoneStages.map(s => <button className="button button-secondary" key={s.id} aria-pressed={stage === s.id} onClick={() => {setStage(s.id);setMessage("");}}>Fase {s.id}: {s.title}</button>)}</div></section>
+      <section className="module-panel"><h2>{result.completed}/4 fasen met volledige zelfreview</h2><p>{result.score === null ? "Nog geen eindscore." : `${result.score}/24 · ${result.passed ? "Zelfreviewdrempel gehaald" : "Zelfreviewdrempel nog niet gehaald"}`} · {result.kind}</p>{result.needsDefenseReview && <p className="note-box" role="status">Een eerdere fase is na je verdediging gewijzigd. Controleer fase 4 en bewaar die opnieuw; je eerdere score en alle versies blijven behouden.</p>}
+</section>
       {message && <p role="status">{message}</p>}
-      <StageForm key={`${ventureId}:${stage}:${previous?.id ?? "new"}`} stage={stage} ventureId={ventureId} previous={previous?.data} onSaved={setMessage}/>
+      <StageForm key={`${ventureId}:${stage}:${previous?.id ?? "new"}`} stage={stage} ventureId={ventureId} previous={previous?.data} onSaved={setMessage} onStageChange={s => {setStage(s);setMessage("");}}/>
       <section className="module-panel"><h2>Bewaarde faseversies ({records.length})</h2>{records.slice().reverse().map(n => <details key={n.id}><summary>Fase {n.data.stage} · {n.data.status === "ready" ? "Volledige zelfreview" : "Concept"} · {n.updatedAt.slice(0,10)}</summary>{n.data.fields.map((v,i) => <p key={i} style={{whiteSpace:"pre-wrap"}}>{capstoneStages[n.data.stage-1].fields[i]}: {v || "Niet ingevuld"}</p>)}<p>Bronnen: {n.data.sources || "Niet ingevuld"}</p><p>Aannames: {n.data.assumptions || "Niet ingevuld"}</p></details>)}</section>
     </>}
     <p className="button-row"><Link href="/academies/graduation/">Twaalf capstonelessen</Link><Link href="/ventures/">Weekmissies en praktijkbewijs</Link><Link className="button button-primary" href="/portfolio/">Bekijk portfolio-export</Link></p>

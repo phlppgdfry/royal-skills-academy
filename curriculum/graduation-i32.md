@@ -42,21 +42,21 @@ Hoe behandel je de niet-gehaalde regel? Leg het antwoord uit zonder alleen het j
 - B: Zichtbaar houden
 - C: Achteraf verlagen
 
-Antwoord B: Zichtbaar houden past bij de afgebakende gegevens. Achteraf verlagen verwart de gegeven definitie, berekening of bewijsgrens; Weglaten uit export volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Bewaar de oorspronkelijke niet-gehaalde regel zodat de proef eerlijk terug te lezen blijft. Achteraf verlagen of weglaten maakt het verleden gunstiger dan de vastgelegde uitvoering.
 
 2. Wat is een relevant tegenargument?
 - A: De titel is niet mooi
 - B: Er is al een dossier
 - C: Herhaalbaarheid ontbreekt
 
-Antwoord C: Herhaalbaarheid ontbreekt past bij de afgebakende gegevens. De titel is niet mooi verwart de gegeven definitie, berekening of bewijsgrens; Er is al een dossier volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Ontbrekende herhaalbaarheid raakt het verdienmodel rechtstreeks. Een titel is geen bewijsprobleem; de aanwezigheid van een dossier weerlegt evenmin inhoudelijke onzekerheid.
 
 3. Wat vraagt een nieuwe proef?
 - A: Nieuwe regel en versie
 - B: Overschrijven van baseline
 - C: Verwijderen van tegenbewijs
 
-Antwoord A: Nieuwe regel en versie past bij de afgebakende gegevens. Overschrijven van baseline verwart de gegeven definitie, berekening of bewijsgrens; Verwijderen van tegenbewijs volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Een nieuwe proef krijgt een nieuwe regel en versie naast de oorspronkelijke baseline. Overschrijven of tegenbewijs verwijderen maakt niet meer zichtbaar waarop het eerdere besluit rustte.
 
 ## Oefening
 

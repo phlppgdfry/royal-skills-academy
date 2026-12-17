@@ -98,3 +98,11 @@ Scenario’s, begeleide reflectie en weekbrief werken lokaal. Nieuwe optionele p
 De zeven academies blijven apart; integratie en capstone zijn twee aanvullende leerpaden in dezelfde registry. Geen achtste/negende academy-examen of gewijzigde slaagdrempel. Arena gebruikt drie vaste fictieve ronden en geeft geen XP. Capstone bewaart expliciete fasesnapshots binnen v1 reflection-events, met een onderbouwde stop als volwaardige uitkomst. Nieuwe veldlimieten passen binnen het bestaande backupcontract.
 
 Portfolio is Markdown met verplichte preview en standaard zonder private tekst. Opt-in neemt eigen dossierinhoud bewust op; dat is geen automatische anonimisatie of herstelbackup. Zoekfunctie gebruikt alleen gepubliceerde repo-inhoud, zonder externe service of zoekindex van privénotities. Geen nieuwe dependencies, hosting of AI-runtime. Definitieve licentiekeuze en externe publicatie blijven open; de lokale implementatie is afgerond.
+
+## Eindafwerking — 0.11.1
+
+Capstoneversies volgen de oorspronkelijke eventvolgorde; de volgorde van notities in een backup bepaalt geen uitslag. Een eerdere fase die na de verdediging wordt bewaard vraagt expliciete herbevestiging van fase vier. De bestaande score blijft historisch leesbaar; geen schema- of drempelwijziging. Masterysnapshots kunnen niet onder hetzelfde record-ID worden herschreven.
+
+Kennis en praktijk tellen als afzonderlijke examenhistorieken. Een nieuwe kennispoging wist een eerder bewaarde praktijkzelfreview niet. Quizantwoord-ID’s, correcte opties, XP en inhoudsversies blijven stabiel; uitsluitend de uitleg bij de 99 MP11-vragen is concreter gemaakt.
+
+Openwerkbescherming gebruikt bevestiging bij links en expliciete fase-/resetacties, plus de browserwaarschuwing bij herladen/sluiten. Dit is geen automatische bewaring. Ook tijdelijk sessiewerk vraagt een export vóór het tabblad verdwijnt.

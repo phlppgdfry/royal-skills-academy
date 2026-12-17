@@ -42,21 +42,21 @@ Welke belofte past bij het product? Leg het antwoord uit zonder alleen het juist
 - B: Complete facturatie
 - C: Gegarandeerd efficiënter ondernemen
 
-Antwoord A: Weekplanning met voorbeeld past bij de afgebakende gegevens. Complete facturatie verwart de gegeven definitie, berekening of bewijsgrens; Gegarandeerd efficiënter ondernemen volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Het pakket levert weekplanning. Facturatie beloven trekt verwachtingen die het niet kan waarmaken; algemene efficiëntie garanderen vraagt effectbewijs dat hier ontbreekt.
 
 2. Hoeveel aankopen blijven behouden?
 - A: 70
 - B: 50
 - C: 60
 
-Antwoord B: 50 past bij de afgebakende gegevens. 60 verwart de gegeven definitie, berekening of bewijsgrens; 70 volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Zestig aankopen min tien terugbetalingen geeft vijftig behouden aankopen. Zestig negeert de terugbetalingen; zeventig telt verlies aan aankopen ten onrechte erbij.
 
 3. Welke maat helpt bij verwachtingsmatch?
 - A: Alleen bezoeken
 - B: Alleen positie op zoekwoord
 - C: Retourreden naast aankopen
 
-Antwoord C: Retourreden naast aankopen past bij de afgebakende gegevens. Alleen bezoeken verwart de gegeven definitie, berekening of bewijsgrens; Alleen positie op zoekwoord volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Retourredenen helpen onderzoeken of de belofte bij gebruik past; combineer ze met aantallen aankopen. Bezoeken en zoekpositie meten vindbaarheid, maar verklaren niet waarom een koper terugbetaling vraagt.
 
 ## Oefening
 

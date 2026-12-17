@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { arenaResult, arenaRounds } from "../lib/mastery/arena";
-import { masterySchema, masteryId, capstoneResult, type CapstoneRecord } from "../lib/mastery/records";
+import { masterySchema, masteryId, capstoneResult, masteryHistory, type CapstoneRecord } from "../lib/mastery/records";
 import { emptyProgress, progressSchema, createExport, parseImport, eventSchema, orphanedIds } from "../lib/progress/schema";
 import { appendEvent, eventBase, totalXP, quizPayload } from "../lib/progress/model";
 import { ProgressStore, type StoragePort } from "../lib/progress/store";
@@ -71,4 +71,35 @@ test("Search handles accents, combined filters and zero results locally",()=>{
 });
 test("Returning learner with an integration lesson gets a valid next route",()=>{
  const l=publishedLessons().find(l=>l.id === "integration-i01")!;const p=appendEvent(emptyProgress(),{...eventBase(l.id),type:"lesson-read",payload:{}});assert.equal(nextAction(p).href,`/learn/${l.id}/#quiz`);
+});
+
+test("A changed earlier capstone phase invalidates defense status without erasing its score", () => {
+ const records=[cap(1),cap(2),cap(3),cap(4)];
+ assert.equal(capstoneResult(records).passed,true);
+ records.push(cap(2));
+ const stale=capstoneResult(records);
+ assert.equal(stale.score,18);assert.equal(stale.completed,4);assert.equal(stale.needsDefenseReview,true);assert.equal(stale.passed,false);
+ records.push(cap(4));assert.equal(capstoneResult(records).passed,true);
+});
+test("Snapshot chronology follows events after a backup reorders presentation notes", () => {
+ const p=capProgress(), changed=cap(1);
+ const next=appendEvent(p,{...eventBase(masteryId(changed)),type:"reflection-saved",payload:{text:JSON.stringify(changed)}});
+ next.notes.reverse();
+ const restored=parseImport(JSON.stringify(createExport(next)));
+ const records=masteryHistory(restored.events).map(n=>n.data).filter((d):d is CapstoneRecord=>d.mode === "capstone");
+ assert.equal(capstoneResult(records).needsDefenseReview,true);
+ assert.ok(portfolioMarkdown(restored,true).includes("De score is historisch"));
+});
+test("Snapshots cannot be rewritten or silently detached from their restore notes", () => {
+ const p=capProgress(), d=JSON.parse(p.notes[0].text);
+ const changed={...d,fields:["Gewijzigd verleden",...d.fields.slice(1)]};
+ const rewritten=appendEvent(p,{...eventBase(masteryId(d)),type:"reflection-saved",payload:{text:JSON.stringify(changed)}});
+ assert.equal(progressSchema.safeParse(rewritten).success,false);
+ const missing=structuredClone(p);missing.notes.shift();assert.equal(progressSchema.safeParse(missing).success,false);
+ const replay=appendEvent(p,{...eventBase(masteryId(d)),type:"reflection-saved",payload:{text:JSON.stringify(d)}});
+ assert.equal(progressSchema.safeParse(replay).success,false);
+});
+test("Capstone never combines phases from unrelated ventures", () => {
+ assert.throws(()=>capstoneResult([cap(1),{...cap(2),ventureId:"solrio"}]));
+ assert.equal(capstoneResult([]).kind,"Nog geen bewijs vastgelegd");
 });

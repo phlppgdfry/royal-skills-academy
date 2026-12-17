@@ -1,4 +1,4 @@
-import { examResult, type ExamEvent } from "./exam";
+import { examHistory, type ExamEvent } from "./exam";
 import { registry } from "../content/registry";
 import { lessonStatus } from "./model";
 import { reviewQueue } from "./reviews";
@@ -33,7 +33,7 @@ export function nextAction(progress: Progress, today = localDate()) {
     return {
       lessonId: started.id,
       title: started.title,
-      label: "Oefen het gesprek",
+      label: "Oefen het scenario",
       href: `/practice/${started.scenarioId}/`,
       reason: "Oefen de keuze en bewaar je reflectie.",
     };
@@ -78,13 +78,10 @@ export function nextAction(progress: Progress, today = localDate()) {
         const state = lessonStatus(progress, l.id);
         return state.read && state.quizPassed;
       }) &&
-      !progress.events.some(
-        (e) =>
-          e.type === "exam-submitted" &&
-          e.entityId === exam.id &&
-          examResult(e as ExamEvent).knowledgePassed &&
-          examResult(e as ExamEvent).practicalPassed,
-      )
+      !(() => {
+        const history = examHistory(progress.events.filter((e): e is ExamEvent => e.type === "exam-submitted" && e.entityId === exam.id));
+        return history.knowledgePassed && history.practicalPassed;
+      })()
     );
   });
   if (pendingExam)

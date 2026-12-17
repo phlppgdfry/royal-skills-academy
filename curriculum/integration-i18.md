@@ -42,21 +42,21 @@ Wat is totale hypothetische automatische tijd? Leg het antwoord uit zonder allee
 - B: 380 minuten
 - C: 500 minuten
 
-Antwoord C: 500 minuten past bij de afgebakende gegevens. 300 minuten verwart de gegeven definitie, berekening of bewijsgrens; 380 minuten volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: 300 minuten concept/controle plus 80 herstel plus 120 opzet en onderhoud geeft 500. Driehonderd en 380 laten respectievelijk herstel/onderhoud of alleen onderhoud weg.
 
 2. Waardoor ontstaat 80 minuten herstel?
 - A: Hypothetisch tien keer acht
 - B: Twintig keer vier
 - C: Bewezen productiemeting
 
-Antwoord A: Hypothetisch tien keer acht past bij de afgebakende gegevens. Twintig keer vier verwart de gegeven definitie, berekening of bewijsgrens; Bewezen productiemeting volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Het voorbeeld trekt het patroon hypothetisch door naar tien ernstige fouten per honderd, elk acht minuten. Twintig keer vier is een andere berekening; er is geen productie gemeten.
 
 3. Wat is een verdedigbaar besluit?
 - A: Onderhoud als nul boeken
 - B: Begrenzen of handwerk behouden
 - C: Volledig automatisch verzenden
 
-Antwoord B: Begrenzen of handwerk behouden past bij de afgebakende gegevens. Volledig automatisch verzenden verwart de gegeven definitie, berekening of bewijsgrens; Onderhoud als nul boeken volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Begrenzen of handwerk behouden past bij ontbrekende nettowinst en ernstige fouten. Volledige verzending vergroot het gevolg van fouten; onderhoud op nul zetten verandert de werkelijke vergelijking.
 
 ## Oefening
 

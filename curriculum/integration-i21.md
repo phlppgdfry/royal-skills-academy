@@ -42,21 +42,21 @@ Wat hoort bij de verdediging? Leg het antwoord uit zonder alleen het juiste woor
 - B: Een gegarandeerde opbrengst
 - C: Afgewezen alternatief en reden
 
-Antwoord C: Afgewezen alternatief en reden past bij de afgebakende gegevens. Alleen hoogste NPV verwart de gegeven definitie, berekening of bewijsgrens; Een gegarandeerde opbrengst volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Een verdediging noemt keuze, beste afgewezen alternatief en reden. Alleen de hoogste NPV negeert kas en bewijs; geen van de berekende uitkomsten garandeert ontvangst.
 
 2. Wanneer herzie je de keuze?
 - A: Bij vooraf genoemd nieuw bewijs
 - B: Alleen bij een gunstige uitkomst
 - C: Nooit na het eerste memo
 
-Antwoord A: Bij vooraf genoemd nieuw bewijs past bij de afgebakende gegevens. Alleen bij een gunstige uitkomst verwart de gegeven definitie, berekening of bewijsgrens; Nooit na het eerste memo volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Nieuw bewijs dat een vooraf genoemd signaal raakt kan herziening rechtvaardigen. Alleen gunstige uitkomsten toelaten verbergt tegenbewijs; nooit herzien houdt ook onjuiste aannames vast.
 
 3. Wat is reserve in deze case?
 - A: Automatische renteopbrengst
 - B: Een volwaardig alternatief
 - C: Bewezen slechte allocatie
 
-Antwoord B: Een volwaardig alternatief past bij de afgebakende gegevens. Bewezen slechte allocatie verwart de gegeven definitie, berekening of bewijsgrens; Automatische renteopbrengst volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Reserve behoudt in deze case middelen en is dus een reëel alternatief. De case geeft geen bewijs dat uitstel altijd slecht is en kent aan reserve geen rente toe.
 
 ## Oefening
 

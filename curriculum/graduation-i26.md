@@ -42,21 +42,21 @@ Wat is een passende proefgrens? Leg het antwoord uit zonder alleen het juiste wo
 - B: Vijf studio’s, tien uur, 150 EUR
 - C: Alle beschikbare contacten
 
-Antwoord B: Vijf studio’s, tien uur, 150 EUR past bij de afgebakende gegevens. Alle beschikbare contacten verwart de gegeven definitie, berekening of bewijsgrens; Onbeperkt tot de eerste verkoop volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: De proef is begrensd tot vijf passende studio’s, tien uur en 150 EUR. Alle contacten benaderen verandert de doelgroep; doorgaan tot verkoop laat tijd en budget onbegrensd.
 
 2. Welke noemers moet je benoemen?
 - A: Alleen positieve antwoorden
 - B: Alleen bereik
 - C: Benaderd en de bedoelde vervolgstap
 
-Antwoord C: Benaderd en de bedoelde vervolgstap past bij de afgebakende gegevens. Alleen positieve antwoorden verwart de gegeven definitie, berekening of bewijsgrens; Alleen bereik volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Benoem de benaderde groep en naar welke concrete vervolgstap je de overgang meet. Alleen positieve antwoorden selecteren verbergt weigeringen; bereik alleen is geen aankoopconversie.
 
 3. Wat telt als uitvoering?
 - A: Een werkelijk uitgevoerde handeling
 - B: Een ingevuld plan
 - C: Een verstuurklaar concept
 
-Antwoord A: Een werkelijk uitgevoerde handeling past bij de afgebakende gegevens. Een ingevuld plan verwart de gegeven definitie, berekening of bewijsgrens; Een verstuurklaar concept volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Uitvoering vereist een werkelijk uitgevoerde handeling. Een plan of verstuurklaar concept kan nog worden afgezegd en hoort daarom apart als voorbereiding in het log.
 
 ## Oefening
 

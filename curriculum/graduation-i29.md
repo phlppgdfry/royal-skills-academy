@@ -42,21 +42,21 @@ Wat blijft de uurprognose? Leg het antwoord uit zonder alleen het juiste woord o
 - B: Een ongetoetste aanname
 - C: Een gemeten halvering
 
-Antwoord B: Een ongetoetste aanname past bij de afgebakende gegevens. Een gemeten halvering verwart de gegeven definitie, berekening of bewijsgrens; Een prestatiegarantie volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord B: Eén uur per controle is een nog ongetoetste procesaanname. Er is geen nieuwe meting uitgevoerd die een halvering of garantie kan onderbouwen.
 
 2. Wat hoort in het procesblad?
 - A: Alleen stappen
 - B: Alleen toolkeuze
 - C: Eigenaar, acceptatie en terugval
 
-Antwoord C: Eigenaar, acceptatie en terugval past bij de afgebakende gegevens. Alleen stappen verwart de gegeven definitie, berekening of bewijsgrens; Alleen toolkeuze volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord C: Een procesblad geeft naast stappen ook acceptatie, eigenaar en terugval. Alleen een tool of stappenlijst laat onduidelijk wie twijfels beoordeelt en wat er bij fouten gebeurt.
 
 3. Wat vergelijk je bij verbetering?
 - A: Totale tijd én kwaliteit
 - B: Alleen snelheid
 - C: Alleen aantal dossiers
 
-Antwoord A: Totale tijd én kwaliteit past bij de afgebakende gegevens. Alleen snelheid verwart de gegeven definitie, berekening of bewijsgrens; Alleen aantal dossiers volgt evenmin uit deze case. Controleer de noemer, tijd en aannames in de redenering voordat je dit naar je eigen venture vertaalt.
+Antwoord A: Vergelijk totale tijd én kwaliteit bij vergelijkbaar werk. Alleen snelheid kan extra herstel verbergen; het aantal dossiers zegt zonder tijd en kwaliteit weinig over verbetering.
 
 ## Oefening
 
