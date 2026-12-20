@@ -1,6 +1,6 @@
 # Bekende grenzen en open keuzes
 
-19 december 2026, MP11 / 0.11.2. Geen gevonden blokker in de geteste lokale kernroutes.
+20 december 2026, MP11 / 0.11.3. Geen gevonden blokker in de geteste lokale kernroutes.
 
 - Voortgang leeft in één browserorigin, zonder versleuteling, account of sync. JSON-backup maximaal 1 MB; nieuwe opslagacties worden begrensd vóór onherstelbare overschrijding. Exporteer regelmatig.
 - Open werk wordt pas na bewust bewaren vastgelegd. Arena bewaart een volledige ronde plus nabespreking, geen halve ronde. Bij fasewisseling, reset en het volgen van links vanuit capstone, arena, scenario’s en reflecties vraagt de app om open invoer eerst te bewaren of bewust te verlaten. Browserhistorie en overige werkbladen vragen nog bewust bewaren; dit is geen automatische conceptopslag.
@@ -10,5 +10,5 @@
 - Arena-gevolgen zijn geschreven fictieve regels, geen marktmodel. Cases, buffers en financiële aannames zijn onderwijskeuzes; geen professionele investerings- of fiscale goedkeuring.
 - Alleen Chromium via gedeelde Playwright is daadwerkelijk browsergetest. Geen volledige WCAG-audit, screenreaderonderzoek, Safari/Firefox-matrix of onafhankelijke review van iedere les uitgevoerd.
 - Bereikbaarheid van 24 bronverwijzingen onderzocht vóór bronopschoning: 22 direct HTTP 200; SEC gaf de eenvoudige checker 403 maar opende via webtool. De oude SBA-calculatorhostname had een DNS-fout en is vervangen door de geopende officiële landingspagina. Na hergebruik van bestaande S24 zijn er 23 bronrecords. Een bereikbare bron is geen onafhankelijke validatie van alle lesclaims.
-- AI is optioneel en niet aangesloten. Geen betaalde integratie, database, analytics, login, echte acquisitie of transacties. Geen externe publicatie uitgevoerd.
-- Werktitel/merkrechten, definitieve licentie en eventuele publicatiehost zijn nog niet gekozen. Een lokale release is geen opdracht tot publicatie of commerciële uitbreiding.
+- AI is optioneel en niet aangesloten. Geen betaalde integratie, database, analytics, login, echte acquisitie of transacties. GitHub Pages is gepubliceerd en live gecontroleerd; bewijs staat in het MP11-verificatieverslag. Je leerinvoer blijft browsergebonden.
+- Er is geen nieuwe open-sourcelicentie toegekend; eigen en externe rechten blijven behouden. GitHub Pages is gekozen onder phlppgdfry. De publicatieopdracht omvat geen commerciële uitbreiding. Andere projecten op dezelfde github.io-origin delen browseropslag; gebruik daar alleen vertrouwde code. Zie [hosting en bewaren](GITHUB-PAGES.md).

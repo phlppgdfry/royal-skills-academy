@@ -97,4 +97,19 @@ De gebruiker heeft GitHub Pages-publicatie onder het bestaande account expliciet
 
 Screenshots buiten de repo: `/private/tmp/rsa-settings-360.png`, `rsa-settings-768.png` en `rsa-settings-1440.png`. Een browserassertie gebruikte aanvankelijk de verkorte knopnaam Gelezen; met de werkelijke naam Als gelezen gemarkeerd is herladen bevestigd. Remote Playwright ondersteunt geen download.path(); het downloadstream is rechtstreeks als upload gebruikt. De eerste build werd door sandbox-IPC geweigerd; dezelfde build buiten de sandbox is geslaagd.
 
-Publicatiestatus: repository aangemaakt; de externe deployment en livecontrole volgen op deze lokale voorbereiding. Alleen Chromium getest; opslag blijft browsergebonden en AI blijft niet aangesloten.
+Publicatiestatus: [repository](https://github.com/phlppgdfry/royal-skills-academy) en [website](https://phlppgdfry.github.io/royal-skills-academy/) gepubliceerd. [Eerste workflow](https://github.com/phlppgdfry/royal-skills-academy/actions/runs/50649011490) heeft build en deployment succesvol afgerond voor commit 1490ee9. Alleen Chromium getest; opslag blijft browsergebonden en AI blijft niet aangesloten.
+
+### Werkelijke GitHub Pages-controle
+
+| Controle | Uitkomst |
+|---|---|
+| Publieke origin | `https://phlppgdfry.github.io/royal-skills-academy/` |
+| Vandaag, Instellingen, Mastery en Q01 | Alle vier routes HTTP 200 op 360/768/1440px; juiste titels en betekenisvolle inhoud; geen overflow of frameworkoverlay |
+| Bewaren op publieke origin | Q01 gemarkeerd; na herladen blijft de gelezen-status met één event behouden |
+| Publiek backup/herstel | Echte JSON-download opnieuw geüpload; preview zonder mutatie; bevestiging en herladen geven JSON-identieke progress |
+| Drie publieke downloads | ZIP, dossier en verificatieverslag HTTP 200 met niet-lege inhoud |
+| Onbekend adres | HTTP 404 met eigen Royal Skills Academy-pagina |
+| Browsergezondheid | Geen app-consolefouten, pageerrors of mislukte requests tijdens de kernflow |
+| Audit | `npm audit --omit=dev --audit-level=high`: 0 bekende kwetsbaarheden |
+
+Dit zijn synthetische browserproeven, geen eigen leerresultaten. De echte gebruikersbackup op poort 3017 is niet geopend, gedownload of naar de website verplaatst. De gebruiker moet die eigen overdracht eenmaal uitvoeren. Geen Safari/Firefox-, volledige WCAG- of onafhankelijke cursusreview uitgevoerd.

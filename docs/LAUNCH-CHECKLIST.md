@@ -1,6 +1,6 @@
 # Releasechecklist — MP11
 
-20 december 2026. Lokale release 0.11.2; publicatie is een aparte concrete opdracht.
+20 december 2026. Release 0.11.3; GitHub Pages-publicatie is expliciet opgedragen op 20 december 2026.
 
 ## Lokale release
 
@@ -12,7 +12,7 @@
 - [x] Nieuwe en terugkerende gebruiker, MP10-backup, export/import en privacyarme portfolio-preview gecontroleerd.
 - [x] Desktop/mobiel/toetsenbord, bekende 404 en reeds geladen oefening zonder netwerk gecontroleerd.
 - [x] Opslagfout en ongeldige/toekomstige/te grote imports behouden eerdere gegevens.
-- [x] Geen nieuwe dependency of externe dienst; productieaudit zonder bekende kwetsbaarheden op controledatum.
+- [x] Geen nieuwe dependency of betaalde dienst; productieaudit zonder bekende kwetsbaarheden op controledatum.
 - [x] README, opslagcontract, changelog, inhoudsreview, verificatie en handoff bijgewerkt.
 
 ## Eerstvolgende echte leerperiode — gebruiker
@@ -24,11 +24,11 @@
 
 ## Alleen bij concrete publicatieopdracht
 
-- [ ] Host, gekozen projectaccount en eventuele kosten vaststellen.
-- [ ] Definitieve licentie/merkrechten beslissen; externe rechten intact laten.
-- [ ] Alleen fictieve demo-inhoud publiceren, geen browserbackup of privéportfolio.
-- [ ] Statische export, directory-indexen en 404 op de host controleren.
-- [ ] Backup maken vóór nieuwe origin; herstel op de nieuwe URL controleren.
-- [ ] De echte publieke routes, downloads, privacytekst en kernflow controleren.
+- [x] GitHub Pages gekozen onder phlppgdfry; publieke projectrepository, geen nieuwe betaalde dienst aangeschaft.
+- [x] Bestaande rechten behouden; geen nieuwe open-sourcelicentie toegekend. Definitieve licentie/merkregistratie niet als afgerond geclaimd.
+- [x] Alleen appbron/lesinhoud en generieke contextseeds; geen browserbackup, privéportfolio of credentialpatronen in bron/historiek.
+- [x] Statische export, directory-indexen en eigen 404 op de echte Pages-host gecontroleerd.
+- [x] Herstel met synthetische backup op nieuwe URL gecontroleerd; identiek na herladen. Eigen gebruikersbackup blijft een bewuste lokale download; deze is niet ingezien of verplaatst.
+- [x] Vier publieke routes op drie viewportbreedtes, drie downloads, privacytekst en bewaren/export/import/herladen gecontroleerd.
 
 AI, accounts, betalingen en SaaS-uitbreiding zijn geen releasevereiste. Raadpleeg [bekende grenzen](KNOWN-ISSUES.md) en [MP11-verificatie](MP11-VERIFICATION.md).

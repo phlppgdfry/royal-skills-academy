@@ -287,7 +287,7 @@ blockquote{border-left:3px solid var(--gold);margin:18px 0;padding:10px 18px;bac
 <a href="#doc-258">Voortgang</a>
 <a href="#doc-259">Changelog</a></nav></details></aside>
 <main id="content"><article id="doc-0"><div class="file">README.md</div><h2>Royal Skills Academy</h2>
-<p><strong>MP01–MP11 lokaal gebouwd. Versie 0.11.2.</strong> Een Nederlandstalige persoonlijke ondernemersopleiding met zeven academies, geïntegreerde bedrijfscases en een capstone. Beschikbaar: <strong>156 lessen, 468 lesvragen, 52 weekmissies, zeven academy-examens en veertien scenario-oefeningen</strong>. Dit is gepubliceerde inhoud, geen afgeronde opleiding of onafhankelijke beoordeling van jouw vaardigheden.</p>
+<p><strong>MP01–MP11 lokaal gebouwd. Versie 0.11.3.</strong> Een Nederlandstalige persoonlijke ondernemersopleiding met zeven academies, geïntegreerde bedrijfscases en een capstone. Beschikbaar: <strong>156 lessen, 468 lesvragen, 52 weekmissies, zeven academy-examens en veertien scenario-oefeningen</strong>. Dit is gepubliceerde inhoud, geen afgeronde opleiding of onafhankelijke beoordeling van jouw vaardigheden.</p>
 <h3>Starten</h3>
 <p>Gebruik Node.js 24, Python 3 (standaardbibliotheek voor het pakket) en de vastgelegde lockfile:</p>
 <pre><code>
@@ -300,6 +300,8 @@ npm start
 </code></pre>
 <p>Open <a href="http://127.0.0.1:3017/" rel="noreferrer">Vandaag</a>. <code>npm start</code> serveert de statische productiebuild uit <code>out/</code>, inclusief 404. Voor ontwikkelen: <code>npm run dev</code>. Gebruik steeds <strong>127.0.0.1:3017</strong>; <code>localhost</code> en andere poorten hebben eigen browseropslag.</p>
 <p>Nieuwe gebruiker: begin met <strong>Eerst begrijpen, dan voorstellen</strong>. Markeer bewust als gelezen, beantwoord drie vragen, oefen het gesprek en bewaar een reflectie. Vandaag kiest daarna een volgende leer-, herhaal-, examen- of bewijsactie in het juiste leerpad. Na de afgeronde capstonezelfreview verwijst Vandaag naar je portfolio-preview; verschuldigde herhaling blijft voorrang krijgen. Terugkerende gebruiker: maak eerst een backup via Instellingen; oude MP01–MP10-gegevens blijven bruikbaar in MP11.</p>
+<h3>GitHub Pages</h3>
+<p><a href="https://phlppgdfry.github.io/royal-skills-academy/" rel="noreferrer">Online app</a> (versie 0.11.3). Resultaten worden ook daar in je browser bijgehouden, zonder synchronisatie tussen apparaten. Download lokaal eerst een JSON-backup en zet die op het nieuwe adres terug via Instellingen. <span title="Bestand in het downloadpakket">Uitleg en publicatiecontrole</span>.</p>
 <h3>Wat beschikbaar is</h3>
 <div class="table-wrap"><table>
 <tr><th>Onderdeel</th><th>Inhoud / route</th></tr>
@@ -325,12 +327,14 @@ npm start
 <h3>Beoordeling en grenzen</h3>
 <p>Lezen, kennis, scenario-oefening, praktijkbewijs en zakelijke resultaten zijn afzonderlijke signalen. Een drie-vragenquiz vereist 3/3 om de vaste 80%-regel te halen. Examens houden tien kennisvragen en onderbouwde praktijkzelfreview apart. Retries blijven zichtbaar. XP wordt per leerhandeling eenmaal toegekend; arena, capstone en portfolio geven geen extra XP.</p>
 <p>De capstone gebruikt zes criteria van 0–4; de eigen ontwerpdrempel is minstens 18/24 zonder nulcriterium, na vier volledige fasen. Een onderbouwde stop kan slagen. Zelfreview is geen onafhankelijke certificering; er is geen omzetvereiste of accreditatieclaim.</p>
-<p>AI blijft optioneel en <strong>niet aangesloten</strong>. Begeleide reflectie gebruikt vaste regels. Geen account, analytics, cloud-database, betalingen of betaalde API nodig. Er is niets extern gepubliceerd.</p>
+<p>AI blijft optioneel en <strong>niet aangesloten</strong>. Begeleide reflectie gebruikt vaste regels. Geen account, analytics, cloud-database, betalingen of betaalde API nodig. De app is gepubliceerd op GitHub Pages; de livecontrole staat in het verificatieverslag.</p>
 <h3>Ontwikkelen en controleren</h3>
 <pre><code>
 npm run check
 
 npm run build
+
+npm run verify:export
 
 python3 scripts/verify_packet.py
 
@@ -341,7 +345,7 @@ python3 scripts/build_packet.py
 <p>Gepinde stack: Next.js 16.5.0, React 19.3.1, Tailwind 4.3.5, Zod 4.6.7 en TypeScript 5.9.3. Geen nieuwe dependency voor MP11. Lees <a href="#doc-257">AGENTS.md</a>, <a href="#doc-258">PROGRESS.md</a>, <a href="#doc-16">QA</a>, <a href="#doc-10">gegevenscontract</a> en de <a href="#doc-245">masterprompts</a> vóór wijzigingen.</p>
 <h3>Bronnen, rechten en publicatie</h3>
 <p>Alle lessen, vragen en fictieve cases zijn eigen onderwijsteksten; externe bronnen ondersteunen alleen de beperkte claims in het <a href="#doc-6">bronnenregister</a>. Queen/sales, King/marketing en Emperor/product zijn teruggevonden in een secundair transcript van Tai Lopez bij Russell Brunson; de vier aanvullende domeinen en de uitwerking zijn eigen curriculumontwerp. De metafoor is geen bewezen rangorde van ondernemerschap. Zie <a href="#doc-243">onderzoeksbeperkingen</a>.</p>
-<p>Er is nog <strong>geen definitieve open-sourcelicentie gekozen</strong> voor eigen code en teksten. Externe bronnen en dependencies behouden hun eigen rechten. Een lokale ZIP is geen licentietoekenning. Publicatie vraagt een concrete host/projectkeuze en opdracht; volg dan de <a href="#doc-19">releasechecklist</a>. Een statische host moet directory-indexen en de eigen 404 ondersteunen. Maak vóór een originwijziging een backup en importeer daarna expliciet op de nieuwe origin.</p>
+<p>Er is nog <strong>geen definitieve open-sourcelicentie gekozen</strong> voor eigen code en teksten. Externe bronnen en dependencies behouden hun eigen rechten. Een lokale ZIP is geen licentietoekenning. Publicatie op GitHub Pages is door de gebruiker opgedragen onder <code>phlppgdfry/royal-skills-academy</code>. Zie <span title="Bestand in het downloadpakket">hosting, bewaren en verhuizen</span> en de <a href="#doc-19">releasechecklist</a>. Een statische host moet directory-indexen en de eigen 404 ondersteunen. Maak vóór een originwijziging een backup en importeer daarna expliciet op de nieuwe origin.</p>
 <p>Gebruik de komende leerdag één les en één begrensde praktijkactie. Wie de academies al heeft doorlopen kan beginnen met <a href="http://127.0.0.1:3017/learn/integration-i01/" rel="noreferrer">week 42</a>: beoordeel eerst het koperbewijs van fictief Baken.</p></article>
 <article id="doc-1"><div class="file">START-HERE.md</div><h2>Start hier</h2>
 <p><strong>Actueel: MP01–MP11 lokaal gereed.</strong> Zie <a href="#doc-258">PROGRESS.md</a>, <a href="#doc-0">de apphandleiding</a> en <a href="#doc-242">MP11-verificatie</a>. Oorspronkelijke plannen hieronder zijn geen persoonlijke leerresultaten.</p>
@@ -941,7 +945,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <div class="table-wrap"><table>
 <tr><th>Onderdeel</th><th>MVP</th><th>Latere trigger</th></tr>
 <tr><td>Lokaal ontwikkelen/leren</td><td>Geen verplichte nieuwe betaalde service</td><td>Eigen computer, internet en bestaande tooling hebben wel kosten.</td></tr>
-<tr><td>Hosting</td><td>Optioneel, geen aanbieder of tarief vastgelegd</td><td>Kies actuele voorwaarden bij publicatie.</td></tr>
+<tr><td>Hosting</td><td>GitHub Pages, publieke projectrepository onder phlppgdfry; geen nieuwe betaalde dienst aangeschaft</td><td>Bestaande accountvoorwaarden en gebruikslimieten blijven van toepassing.</td></tr>
 <tr><td>AI</td><td>Uit</td><td>Activeren na nuttigheidstest en budgetkeuze.</td></tr>
 <tr><td>Database/auth</td><td>Uit</td><td>Werkelijk benodigde sync of meerdere gebruikers.</td></tr>
 <tr><td>Menselijke feedback</td><td>Optioneel</td><td>Bij inhoud die externe expertise nodig heeft.</td></tr>
@@ -952,7 +956,9 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>MP10 — gerealiseerde lokale scope</h3>
 <p>Scenario’s, begeleide reflectie en weekbrief werken lokaal. Nieuwe optionele practice-payload en gereserveerde guidance-notities behouden bestaande data; geen extra mentor-/weekbrief-XP. Alleen expliciete venturekoppelingen worden gebundeld. Hosting blijft statische export, geen provider/dataverzending of nieuwe servicekosten. Zie <a href="#doc-203">opslagcontract</a>, <a href="#doc-205">verificatie</a> en <a href="#doc-204">optionele AI-grens</a>.</p>
 <h3>MP11</h3>
-<p>Zoeken doorzoekt alleen gepubliceerde inhoud. Portfolio-download begint zonder venturenamen/private tekst en vereist een preview; bewuste opt-in kan eigen bronnen, bewijs en memo’s uit alle ventures opnemen. Geen automatische anonimisering. JSON-backup blijft nodig voor herstel. Geen nieuwe betaalde dienst, dataverzending of AI-runtime.</p></article>
+<p>Zoeken doorzoekt alleen gepubliceerde inhoud. Portfolio-download begint zonder venturenamen/private tekst en vereist een preview; bewuste opt-in kan eigen bronnen, bewijs en memo’s uit alle ventures opnemen. Geen automatische anonimisering. JSON-backup blijft nodig voor herstel. Geen nieuwe betaalde dienst, dataverzending of AI-runtime.</p>
+<h3>Hostingafwerking 0.11.3</h3>
+<p>GitHub Pages serveert de publieke website en ontvangt gewone HTTP-verzoeken; onder meer IP-adressen worden voor beveiliging gelogd. De app verstuurt geen leerinvoer of voortgang naar GitHub. Browseropslag blijft per origin; github.io-projecten onder dezelfde accountnaam delen die origin. Geen padscheiding, automatische sync of serverbackup. Voor de verhuizing is expliciete JSON-export/import nodig. Zie <span title="Bestand in het downloadpakket">hosting en bewaren</span> en de <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" rel="noreferrer">hostdocumentatie</a>.</p></article>
 <article id="doc-16"><div class="file">docs/QA.md</div><h2>Verificatie en release</h2>
 <p><strong>Cumulatieve QA-specificatie voor de gebouwde app.</strong> MP01–MP11 zijn lokaal uitgevoerd; daadwerkelijke uitkomsten staan in <a href="#doc-242">MP11-verificatie</a>. De matrix hieronder beschrijft wat bij wijzigingen moet blijven werken.</p>
 <h3>Pakketcontrole nu</h3>
@@ -1071,7 +1077,10 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <p>Kennis en praktijk tellen als afzonderlijke examenhistorieken. Een nieuwe kennispoging wist een eerder bewaarde praktijkzelfreview niet. Quizantwoord-ID’s, correcte opties, XP en inhoudsversies blijven stabiel; uitsluitend de uitleg bij de 99 MP11-vragen is concreter gemaakt.</p>
 <p>Openwerkbescherming gebruikt bevestiging bij links en expliciete fase-/resetacties, plus de browserwaarschuwing bij herladen/sluiten. Dit is geen automatische bewaring. Ook tijdelijk sessiewerk vraagt een export vóór het tabblad verdwijnt.</p>
 <h3>Context en afronding — 19 december 2026</h3>
-<p>De volgende actie draagt een expliciet type en leerpad-ID. Een niet-lesactie gebruikt geen terugval naar Queen of de status van Q01. Herhaling toont het gezamenlijke bereik; missies en examens tonen hun eigen domein. Een afgeronde capstone leidt pas naar portfolio nadat eerdere open leeracties zijn afgehandeld; verschuldigde herhaling behoudt prioriteit. De keuze blijft per actieve venture. Voortgang en Exam Center gebruiken dezelfde afzonderlijke kennis-/praktijkhistoriek. Er wijzigen geen IDs, opslagvorm, scores, drempels of XP.</p></article>
+<p>De volgende actie draagt een expliciet type en leerpad-ID. Een niet-lesactie gebruikt geen terugval naar Queen of de status van Q01. Herhaling toont het gezamenlijke bereik; missies en examens tonen hun eigen domein. Een afgeronde capstone leidt pas naar portfolio nadat eerdere open leeracties zijn afgehandeld; verschuldigde herhaling behoudt prioriteit. De keuze blijft per actieve venture. Voortgang en Exam Center gebruiken dezelfde afzonderlijke kennis-/praktijkhistoriek. Er wijzigen geen IDs, opslagvorm, scores, drempels of XP.</p>
+<h3>0.11.3 — GitHub Pages, 20 december 2026</h3>
+<p>De gebruiker heeft publicatie onder het bestaande GitHub-account opgedragen. Het aangemelde account is <code>phlppgdfry</code>; een publieke projectrepository host dezelfde statische app. De build neemt <code>NEXT_PUBLIC_BASE_PATH</code> op; Next Link prefixeert routes, gewone downloadankers krijgen dezelfde prefix expliciet. De workflow publiceert uitsluitend na handmatige start en geslaagde checks. Geen account, database, analytics of nieuwe dependency.</p>
+<p>De v1-opslagsleutel blijft stabiel. Voortgang leeft per browserorigin, zonder padscheiding; dit is nu expliciet uitgelegd voor github.io-projecten. Verhuizen naar een andere origin verloopt via bestaande preview/bevestiging van JSON-import. Publieke hosting verandert de vertrouwelijkheid van browserinvoer niet in een cloudbackup. GitHub ontvangt normale hostingverzoeken. Geen nieuwe licentie toegekend.</p></article>
 <article id="doc-18"><div class="file">docs/BACKLOG.md</div><h2>Startbacklog voor repository-issues</h2>
 <p><strong>Gepland, geen aangemaakte GitHub-issues.</strong> Gebruik <a href="#doc-38">issue-template</a>. Deze lijst splitst het masterpromptplan in reviewbare eenheden; de MP blijft de volledige opdracht.</p>
 <div class="table-wrap"><table>
@@ -1100,7 +1109,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 </table></div>
 <p>Maak issues pas extern aan als die repo-actie is opgedragen. Lokaal mag de coding agent deze lijst bijhouden. Geen groen label zonder het in de laatste kolom genoemde bewijs.</p></article>
 <article id="doc-19"><div class="file">docs/LAUNCH-CHECKLIST.md</div><h2>Releasechecklist — MP11</h2>
-<p>20 december 2026. Lokale release 0.11.2; publicatie is een aparte concrete opdracht.</p>
+<p>20 december 2026. Release 0.11.3; GitHub Pages-publicatie is expliciet opgedragen op 20 december 2026.</p>
 <h3>Lokale release</h3>
 <ul>
 <li>[x] Alle elf MP’s uitgevoerd binnen dezelfde app; verplichte inhoud bereikbaar.</li>
@@ -1111,7 +1120,7 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>[x] Nieuwe en terugkerende gebruiker, MP10-backup, export/import en privacyarme portfolio-preview gecontroleerd.</li>
 <li>[x] Desktop/mobiel/toetsenbord, bekende 404 en reeds geladen oefening zonder netwerk gecontroleerd.</li>
 <li>[x] Opslagfout en ongeldige/toekomstige/te grote imports behouden eerdere gegevens.</li>
-<li>[x] Geen nieuwe dependency of externe dienst; productieaudit zonder bekende kwetsbaarheden op controledatum.</li>
+<li>[x] Geen nieuwe dependency of betaalde dienst; productieaudit zonder bekende kwetsbaarheden op controledatum.</li>
 <li>[x] README, opslagcontract, changelog, inhoudsreview, verificatie en handoff bijgewerkt.</li>
 </ul>
 <h3>Eerstvolgende echte leerperiode — gebruiker</h3>
@@ -1123,12 +1132,12 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 </ul>
 <h3>Alleen bij concrete publicatieopdracht</h3>
 <ul>
-<li>[ ] Host, gekozen projectaccount en eventuele kosten vaststellen.</li>
-<li>[ ] Definitieve licentie/merkrechten beslissen; externe rechten intact laten.</li>
-<li>[ ] Alleen fictieve demo-inhoud publiceren, geen browserbackup of privéportfolio.</li>
-<li>[ ] Statische export, directory-indexen en 404 op de host controleren.</li>
-<li>[ ] Backup maken vóór nieuwe origin; herstel op de nieuwe URL controleren.</li>
-<li>[ ] De echte publieke routes, downloads, privacytekst en kernflow controleren.</li>
+<li>[x] GitHub Pages gekozen onder phlppgdfry; publieke projectrepository, geen nieuwe betaalde dienst aangeschaft.</li>
+<li>[x] Bestaande rechten behouden; geen nieuwe open-sourcelicentie toegekend. Definitieve licentie/merkregistratie niet als afgerond geclaimd.</li>
+<li>[x] Alleen appbron/lesinhoud en generieke contextseeds; geen browserbackup, privéportfolio of credentialpatronen in bron/historiek.</li>
+<li>[x] Statische export, directory-indexen en eigen 404 op de echte Pages-host gecontroleerd.</li>
+<li>[x] Herstel met synthetische backup op nieuwe URL gecontroleerd; identiek na herladen. Eigen gebruikersbackup blijft een bewuste lokale download; deze is niet ingezien of verplaatst.</li>
+<li>[x] Vier publieke routes op drie viewportbreedtes, drie downloads, privacytekst en bewaren/export/import/herladen gecontroleerd.</li>
 </ul>
 <p>AI, accounts, betalingen en SaaS-uitbreiding zijn geen releasevereiste. Raadpleeg <a href="#doc-243">bekende grenzen</a> en <a href="#doc-242">MP11-verificatie</a>.</p></article>
 <article id="doc-20"><div class="file">docs/VERIFICATION-REPORT.md</div><h2>Verificatieoverzicht</h2>
@@ -12034,9 +12043,38 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <tr><td>Responsief</td><td>Vandaag op 360/768/1440px zonder overflow of frameworkoverlay; geen console- of pageerrors</td></tr>
 <tr><td>Portfolio</td><td>Echte volgende-actielink geopend en privacyarme preview gemaakt; fictieve venturenaam standaard afwezig</td></tr>
 </table></div>
-<p>Synthetische gegevens zijn in geïsoleerde browsercontexten via backupimport geladen. De 6000 test-XP, level 61 en 52 oefenmissies zijn geen persoonlijke leerresultaten. Screenshot buiten de repo: <code>/private/tmp/rsa-followup-today-mobile.png</code>. Er is geen nieuwe cursusfase, AI-provider, betaalde dienst of externe publicatie gestart.</p></article>
+<p>Synthetische gegevens zijn in geïsoleerde browsercontexten via backupimport geladen. De 6000 test-XP, level 61 en 52 oefenmissies zijn geen persoonlijke leerresultaten. Screenshot buiten de repo: <code>/private/tmp/rsa-followup-today-mobile.png</code>. Er is geen nieuwe cursusfase, AI-provider, betaalde dienst of externe publicatie gestart.</p>
+<h3>Hostingafwerking 0.11.3 — 20 december 2026</h3>
+<p>De gebruiker heeft GitHub Pages-publicatie onder het bestaande account expliciet opgedragen. Browser-plugin ontbreekt; de gedeelde Playwright is gebruikt. Flow: les markeren → herladen → backup downloaden → importpreview zonder mutatie → bevestigen → identieke v1-data. Alleen synthetische testgegevens gebruikt op poort 3018; gebruikersvoortgang op poort 3017 is niet gewijzigd.</p>
+<div class="table-wrap"><table>
+<tr><th>Controle</th><th>Uitkomst</th></tr>
+<tr><td><code>npm run check</code></td><td>Contentvalidatie, TypeScript, lint en alle 124 tests geslaagd</td></tr>
+<tr><td><code>NEXT_PUBLIC_BASE_PATH=/royal-skills-academy npm run build</code></td><td>221 Next-pagina’s gegenereerd</td></tr>
+<tr><td><code>NEXT_PUBLIC_BASE_PATH=/royal-skills-academy npm run verify:export</code></td><td>222 HTML-bestanden inclusief download-dossier; 8.730 lokale links/assets geldig</td></tr>
+<tr><td><code>python3 scripts/verify_packet.py</code></td><td>Dossierlinks, 11 MPs, 52 weken en referentiegevallen geldig</td></tr>
+<tr><td>Bewaren na herladen</td><td>Gelezen les blijft gemarkeerd; één <code>lesson-read</code>-event, 5 XP</td></tr>
+<tr><td>Backup/import</td><td>Echte download opnieuw geüpload; preview wijzigt niets; progress na bevestiging JSON-identiek</td></tr>
+<tr><td>Projectnavigatie/downloads</td><td>Link naar Mastery blijft onder projectpad; ZIP, dossier en verificatieverslag HTTP 200</td></tr>
+<tr><td>Responsief</td><td>Instellingen op 360/768/1440px: juiste titel, inhoud, geen horizontale overflow of frameworkoverlay; geen pageerrors/consolefouten</td></tr>
+<tr><td>Publicatiebestanden</td><td>Geen credentialpatronen in de bron gevonden; geen getrackte backups, private map of env-bestanden</td></tr>
+</table></div>
+<p>Screenshots buiten de repo: <code>/private/tmp/rsa-settings-360.png</code>, <code>rsa-settings-768.png</code> en <code>rsa-settings-1440.png</code>. Een browserassertie gebruikte aanvankelijk de verkorte knopnaam Gelezen; met de werkelijke naam Als gelezen gemarkeerd is herladen bevestigd. Remote Playwright ondersteunt geen download.path(); het downloadstream is rechtstreeks als upload gebruikt. De eerste build werd door sandbox-IPC geweigerd; dezelfde build buiten de sandbox is geslaagd.</p>
+<p>Publicatiestatus: <a href="https://github.com/phlppgdfry/royal-skills-academy" rel="noreferrer">repository</a> en <a href="https://phlppgdfry.github.io/royal-skills-academy/" rel="noreferrer">website</a> gepubliceerd. <a href="https://github.com/phlppgdfry/royal-skills-academy/actions/runs/50649011490" rel="noreferrer">Eerste workflow</a> heeft build en deployment succesvol afgerond voor commit 1490ee9. Alleen Chromium getest; opslag blijft browsergebonden en AI blijft niet aangesloten.</p>
+<h4>Werkelijke GitHub Pages-controle</h4>
+<div class="table-wrap"><table>
+<tr><th>Controle</th><th>Uitkomst</th></tr>
+<tr><td>Publieke origin</td><td><code>https://phlppgdfry.github.io/royal-skills-academy/</code></td></tr>
+<tr><td>Vandaag, Instellingen, Mastery en Q01</td><td>Alle vier routes HTTP 200 op 360/768/1440px; juiste titels en betekenisvolle inhoud; geen overflow of frameworkoverlay</td></tr>
+<tr><td>Bewaren op publieke origin</td><td>Q01 gemarkeerd; na herladen blijft de gelezen-status met één event behouden</td></tr>
+<tr><td>Publiek backup/herstel</td><td>Echte JSON-download opnieuw geüpload; preview zonder mutatie; bevestiging en herladen geven JSON-identieke progress</td></tr>
+<tr><td>Drie publieke downloads</td><td>ZIP, dossier en verificatieverslag HTTP 200 met niet-lege inhoud</td></tr>
+<tr><td>Onbekend adres</td><td>HTTP 404 met eigen Royal Skills Academy-pagina</td></tr>
+<tr><td>Browsergezondheid</td><td>Geen app-consolefouten, pageerrors of mislukte requests tijdens de kernflow</td></tr>
+<tr><td>Audit</td><td><code>npm audit --omit=dev --audit-level=high</code>: 0 bekende kwetsbaarheden</td></tr>
+</table></div>
+<p>Dit zijn synthetische browserproeven, geen eigen leerresultaten. De echte gebruikersbackup op poort 3017 is niet geopend, gedownload of naar de website verplaatst. De gebruiker moet die eigen overdracht eenmaal uitvoeren. Geen Safari/Firefox-, volledige WCAG- of onafhankelijke cursusreview uitgevoerd.</p></article>
 <article id="doc-243"><div class="file">docs/KNOWN-ISSUES.md</div><h2>Bekende grenzen en open keuzes</h2>
-<p>19 december 2026, MP11 / 0.11.2. Geen gevonden blokker in de geteste lokale kernroutes.</p>
+<p>20 december 2026, MP11 / 0.11.3. Geen gevonden blokker in de geteste lokale kernroutes.</p>
 <ul>
 <li>Voortgang leeft in één browserorigin, zonder versleuteling, account of sync. JSON-backup maximaal 1 MB; nieuwe opslagacties worden begrensd vóór onherstelbare overschrijding. Exporteer regelmatig.</li>
 <li>Open werk wordt pas na bewust bewaren vastgelegd. Arena bewaart een volledige ronde plus nabespreking, geen halve ronde. Bij fasewisseling, reset en het volgen van links vanuit capstone, arena, scenario’s en reflecties vraagt de app om open invoer eerst te bewaren of bewust te verlaten. Browserhistorie en overige werkbladen vragen nog bewust bewaren; dit is geen automatische conceptopslag.</li>
@@ -12046,8 +12084,8 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <li>Arena-gevolgen zijn geschreven fictieve regels, geen marktmodel. Cases, buffers en financiële aannames zijn onderwijskeuzes; geen professionele investerings- of fiscale goedkeuring.</li>
 <li>Alleen Chromium via gedeelde Playwright is daadwerkelijk browsergetest. Geen volledige WCAG-audit, screenreaderonderzoek, Safari/Firefox-matrix of onafhankelijke review van iedere les uitgevoerd.</li>
 <li>Bereikbaarheid van 24 bronverwijzingen onderzocht vóór bronopschoning: 22 direct HTTP 200; SEC gaf de eenvoudige checker 403 maar opende via webtool. De oude SBA-calculatorhostname had een DNS-fout en is vervangen door de geopende officiële landingspagina. Na hergebruik van bestaande S24 zijn er 23 bronrecords. Een bereikbare bron is geen onafhankelijke validatie van alle lesclaims.</li>
-<li>AI is optioneel en niet aangesloten. Geen betaalde integratie, database, analytics, login, echte acquisitie of transacties. Geen externe publicatie uitgevoerd.</li>
-<li>Werktitel/merkrechten, definitieve licentie en eventuele publicatiehost zijn nog niet gekozen. Een lokale release is geen opdracht tot publicatie of commerciële uitbreiding.</li>
+<li>AI is optioneel en niet aangesloten. Geen betaalde integratie, database, analytics, login, echte acquisitie of transacties. GitHub Pages is gepubliceerd en live gecontroleerd; bewijs staat in het MP11-verificatieverslag. Je leerinvoer blijft browsergebonden.</li>
+<li>Er is geen nieuwe open-sourcelicentie toegekend; eigen en externe rechten blijven behouden. GitHub Pages is gekozen onder phlppgdfry. De publicatieopdracht omvat geen commerciële uitbreiding. Andere projecten op dezelfde github.io-origin delen browseropslag; gebruik daar alleen vertrouwde code. Zie <span title="Bestand in het downloadpakket">hosting en bewaren</span>.</li>
 </ul></article>
 <article id="doc-244"><div class="file">docs/handoffs/MP11.md</div><h2>MP11 handoff</h2>
 <p>Date: 2026-12-17. Status: local MP11 implementation and cumulative QA complete. No external actions or deployment.</p>
@@ -12519,8 +12557,18 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>Laatste afwerking — 0.11.1</h3>
 <p>Eindcontrole herstelt capstonesamenhang na eerdere fasewijzigingen, maakt de eventhistoriek bepalend voor versies en behoudt praktijkzelfreview bij kennisherkansing. Open capstone-, arena-, scenario- en reflectie-invoer krijgt bescherming bij links/reset/fasewisseling en herladen/sluiten. Alle 99 nieuwe quizverklaringen zijn inhoudelijk aangescherpt zonder antwoord-ID’s, scores of XP te veranderen. Zie de aanvullende controles in het MP11-verificatieverslag.</p>
 <h3>Hervatting — 0.11.2, 19 december 2026</h3>
-<p>Vandaag gebruikt expliciete context voor les, scenario, missie, examen, herhaling, capstone en portfolio. Algemene herhaling toont gezamenlijke voortgang; praktijkcijfers bij een domein betreffen uitsluitend dat domein. Na een afgeronde capstone gaat de geselecteerde venture naar de portfolio-preview. Praktijkzelfreview blijft ook op Voortgang bewaard na een kennisherkansing. De bestaande visuele rang volgt het level zonder extra XP. 124 tests geslaagd; de volledige fictieve route blijft oefendata, geen persoonlijke opleidingsafronding.</p></article>
+<p>Vandaag gebruikt expliciete context voor les, scenario, missie, examen, herhaling, capstone en portfolio. Algemene herhaling toont gezamenlijke voortgang; praktijkcijfers bij een domein betreffen uitsluitend dat domein. Na een afgeronde capstone gaat de geselecteerde venture naar de portfolio-preview. Praktijkzelfreview blijft ook op Voortgang bewaard na een kennisherkansing. De bestaande visuele rang volgt het level zonder extra XP. 124 tests geslaagd; de volledige fictieve route blijft oefendata, geen persoonlijke opleidingsafronding.</p>
+<h3>Hostingafwerking — 0.11.3, 20 december 2026</h3>
+<p>GitHub Pages-publicatie is expliciet opgedragen onder het aangemelde account <code>phlppgdfry</code>. Projectpad, downloadlinks, handmatige publicatieworkflow en exportcontrole toegevoegd. Instellingen beschrijft gegevensbehoud en verhuizing per JSON-backup. 124 tests slagen; de projectbuild en backup/import zijn lokaal gecontroleerd. GitHub Actions-build en deployment zijn geslaagd. Vandaag, Instellingen, Mastery en Q01 zijn op de echte URL op 360/768/1440px gecontroleerd. Publieke backup/import blijft JSON-identiek en de drie downloads plus eigen 404 werken. Details in het MP11-verificatieverslag. Opslagschema, XP, leerinhoud en AI-grens blijven gelijk.</p></article>
 <article id="doc-259"><div class="file">CHANGELOG.md</div><h2>Changelog</h2>
+<h3>0.11.3 — 2026-12-20 · Statische hosting en gegevensbehoud</h3>
+<ul>
+<li>GitHub Pages-projectpad configureerbaar zonder de lokale URL of v1-opslag te veranderen.</li>
+<li>Downloadlinks volgen het projectpad; <code>.nojekyll</code> en een controle van de werkelijke export zijn toegevoegd.</li>
+<li>Handmatige publicatieworkflow voert de bestaande kwaliteitschecks uit vóór deployment.</li>
+<li>Instellingen legt bewaren, privémodus, backupoverdracht, gedeelde github.io-origin en hostingverzoeken uit.</li>
+<li>124 tests geslaagd; projectbuild, navigatie, drie downloads en JSON-identiek backupherstel gecontroleerd op 360/768/1440px. Geen cloudsync of AI toegevoegd.</li>
+</ul>
 <h3>0.11.2 — 2026-12-19 · Voortgang en afronding</h3>
 <ul>
 <li>Vandaag toont het juiste domein bij examens en missies en een gezamenlijk leerpad bij herhaling.</li>

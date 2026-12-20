@@ -2,7 +2,7 @@
 
 Dezelfde app kan lokaal en op GitHub Pages draaien. De websitebestanden zijn publiek; je ingevulde notities, bewijsstukken en resultaten blijven in browseropslag. GitHub Pages biedt statische hosting, geen persoonlijke voortgangsdatabase.
 
-Beoogd publicatieadres: <https://phlppgdfry.github.io/royal-skills-academy/>. De werkelijke publicatiecontrole staat in [MP11-verificatie](MP11-VERIFICATION.md).
+Gecontroleerd publicatieadres: <https://phlppgdfry.github.io/royal-skills-academy/>. De publicatie is geslaagd; de werkelijke livecontrole staat in [MP11-verificatie](MP11-VERIFICATION.md).
 
 ## Wat wordt bijgehouden?
 

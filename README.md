@@ -18,7 +18,7 @@ Nieuwe gebruiker: begin met **Eerst begrijpen, dan voorstellen**. Markeer bewust
 
 ## GitHub Pages
 
-[Online app](https://phlppgdfry.github.io/royal-skills-academy/) (beschikbaar na geslaagde publicatieworkflow). Resultaten worden ook daar in je browser bijgehouden, zonder synchronisatie tussen apparaten. Download lokaal eerst een JSON-backup en zet die op het nieuwe adres terug via Instellingen. [Uitleg en publicatiecontrole](docs/GITHUB-PAGES.md).
+[Online app](https://phlppgdfry.github.io/royal-skills-academy/) (versie 0.11.3). Resultaten worden ook daar in je browser bijgehouden, zonder synchronisatie tussen apparaten. Download lokaal eerst een JSON-backup en zet die op het nieuwe adres terug via Instellingen. [Uitleg en publicatiecontrole](docs/GITHUB-PAGES.md).
 
 ## Wat beschikbaar is
 
@@ -54,7 +54,7 @@ Lezen, kennis, scenario-oefening, praktijkbewijs en zakelijke resultaten zijn af
 
 De capstone gebruikt zes criteria van 0–4; de eigen ontwerpdrempel is minstens 18/24 zonder nulcriterium, na vier volledige fasen. Een onderbouwde stop kan slagen. Zelfreview is geen onafhankelijke certificering; er is geen omzetvereiste of accreditatieclaim.
 
-AI blijft optioneel en **niet aangesloten**. Begeleide reflectie gebruikt vaste regels. Geen account, analytics, cloud-database, betalingen of betaalde API nodig. GitHub Pages is als statische host voorbereid; de publicatiecontrole staat in het verificatieverslag.
+AI blijft optioneel en **niet aangesloten**. Begeleide reflectie gebruikt vaste regels. Geen account, analytics, cloud-database, betalingen of betaalde API nodig. De app is gepubliceerd op GitHub Pages; de livecontrole staat in het verificatieverslag.
 
 ## Ontwikkelen en controleren
 

@@ -19,7 +19,7 @@ Laat vóór een server-AI-call zien welk tekstdeel wordt verstuurd en naar welke
 | Onderdeel | MVP | Latere trigger |
 |---|---|---|
 | Lokaal ontwikkelen/leren | Geen verplichte nieuwe betaalde service | Eigen computer, internet en bestaande tooling hebben wel kosten. |
-| Hosting | Optioneel, geen aanbieder of tarief vastgelegd | Kies actuele voorwaarden bij publicatie. |
+| Hosting | GitHub Pages, publieke projectrepository onder phlppgdfry; geen nieuwe betaalde dienst aangeschaft | Bestaande accountvoorwaarden en gebruikslimieten blijven van toepassing. |
 | AI | Uit | Activeren na nuttigheidstest en budgetkeuze. |
 | Database/auth | Uit | Werkelijk benodigde sync of meerdere gebruikers. |
 | Menselijke feedback | Optioneel | Bij inhoud die externe expertise nodig heeft. |
@@ -37,3 +37,7 @@ Scenario’s, begeleide reflectie en weekbrief werken lokaal. Nieuwe optionele p
 ## MP11
 
 Zoeken doorzoekt alleen gepubliceerde inhoud. Portfolio-download begint zonder venturenamen/private tekst en vereist een preview; bewuste opt-in kan eigen bronnen, bewijs en memo’s uit alle ventures opnemen. Geen automatische anonimisering. JSON-backup blijft nodig voor herstel. Geen nieuwe betaalde dienst, dataverzending of AI-runtime.
+
+## Hostingafwerking 0.11.3
+
+GitHub Pages serveert de publieke website en ontvangt gewone HTTP-verzoeken; onder meer IP-adressen worden voor beveiliging gelogd. De app verstuurt geen leerinvoer of voortgang naar GitHub. Browseropslag blijft per origin; github.io-projecten onder dezelfde accountnaam delen die origin. Geen padscheiding, automatische sync of serverbackup. Voor de verhuizing is expliciete JSON-export/import nodig. Zie [hosting en bewaren](GITHUB-PAGES.md) en de [hostdocumentatie](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection).
