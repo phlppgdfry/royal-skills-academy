@@ -78,3 +78,23 @@ Vandaag gebruikt nu de leercontext van de werkelijke actie. Een King-examen toon
 | Portfolio | Echte volgende-actielink geopend en privacyarme preview gemaakt; fictieve venturenaam standaard afwezig |
 
 Synthetische gegevens zijn in geïsoleerde browsercontexten via backupimport geladen. De 6000 test-XP, level 61 en 52 oefenmissies zijn geen persoonlijke leerresultaten. Screenshot buiten de repo: `/private/tmp/rsa-followup-today-mobile.png`. Er is geen nieuwe cursusfase, AI-provider, betaalde dienst of externe publicatie gestart.
+
+## Hostingafwerking 0.11.3 — 20 december 2026
+
+De gebruiker heeft GitHub Pages-publicatie onder het bestaande account expliciet opgedragen. Browser-plugin ontbreekt; de gedeelde Playwright is gebruikt. Flow: les markeren → herladen → backup downloaden → importpreview zonder mutatie → bevestigen → identieke v1-data. Alleen synthetische testgegevens gebruikt op poort 3018; gebruikersvoortgang op poort 3017 is niet gewijzigd.
+
+| Controle | Uitkomst |
+|---|---|
+| `npm run check` | Contentvalidatie, TypeScript, lint en alle 124 tests geslaagd |
+| `NEXT_PUBLIC_BASE_PATH=/royal-skills-academy npm run build` | 221 Next-pagina’s gegenereerd |
+| `NEXT_PUBLIC_BASE_PATH=/royal-skills-academy npm run verify:export` | 222 HTML-bestanden inclusief download-dossier; 8.730 lokale links/assets geldig |
+| `python3 scripts/verify_packet.py` | Dossierlinks, 11 MPs, 52 weken en referentiegevallen geldig |
+| Bewaren na herladen | Gelezen les blijft gemarkeerd; één `lesson-read`-event, 5 XP |
+| Backup/import | Echte download opnieuw geüpload; preview wijzigt niets; progress na bevestiging JSON-identiek |
+| Projectnavigatie/downloads | Link naar Mastery blijft onder projectpad; ZIP, dossier en verificatieverslag HTTP 200 |
+| Responsief | Instellingen op 360/768/1440px: juiste titel, inhoud, geen horizontale overflow of frameworkoverlay; geen pageerrors/consolefouten |
+| Publicatiebestanden | Geen credentialpatronen in de bron gevonden; geen getrackte backups, private map of env-bestanden |
+
+Screenshots buiten de repo: `/private/tmp/rsa-settings-360.png`, `rsa-settings-768.png` en `rsa-settings-1440.png`. Een browserassertie gebruikte aanvankelijk de verkorte knopnaam Gelezen; met de werkelijke naam Als gelezen gemarkeerd is herladen bevestigd. Remote Playwright ondersteunt geen download.path(); het downloadstream is rechtstreeks als upload gebruikt. De eerste build werd door sandbox-IPC geweigerd; dezelfde build buiten de sandbox is geslaagd.
+
+Publicatiestatus: repository aangemaakt; de externe deployment en livecontrole volgen op deze lokale voorbereiding. Alleen Chromium getest; opslag blijft browsergebonden en AI blijft niet aangesloten.

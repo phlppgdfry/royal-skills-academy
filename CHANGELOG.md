@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.11.3 — 2026-12-20 · Statische hosting en gegevensbehoud
+
+- GitHub Pages-projectpad configureerbaar zonder de lokale URL of v1-opslag te veranderen.
+- Downloadlinks volgen het projectpad; `.nojekyll` en een controle van de werkelijke export zijn toegevoegd.
+- Handmatige publicatieworkflow voert de bestaande kwaliteitschecks uit vóór deployment.
+- Instellingen legt bewaren, privémodus, backupoverdracht, gedeelde github.io-origin en hostingverzoeken uit.
+- 124 tests geslaagd; projectbuild, navigatie, drie downloads en JSON-identiek backupherstel gecontroleerd op 360/768/1440px. Geen cloudsync of AI toegevoegd.
+
 ## 0.11.2 — 2026-12-19 · Voortgang en afronding
 
 - Vandaag toont het juiste domein bij examens en missies en een gezamenlijk leerpad bij herhaling.

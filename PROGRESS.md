@@ -46,3 +46,7 @@ Eindcontrole herstelt capstonesamenhang na eerdere fasewijzigingen, maakt de eve
 ## Hervatting — 0.11.2, 19 december 2026
 
 Vandaag gebruikt expliciete context voor les, scenario, missie, examen, herhaling, capstone en portfolio. Algemene herhaling toont gezamenlijke voortgang; praktijkcijfers bij een domein betreffen uitsluitend dat domein. Na een afgeronde capstone gaat de geselecteerde venture naar de portfolio-preview. Praktijkzelfreview blijft ook op Voortgang bewaard na een kennisherkansing. De bestaande visuele rang volgt het level zonder extra XP. 124 tests geslaagd; de volledige fictieve route blijft oefendata, geen persoonlijke opleidingsafronding.
+
+## Hostingafwerking — 0.11.3, 20 december 2026
+
+GitHub Pages-publicatie is expliciet opgedragen onder het aangemelde account `phlppgdfry`. Projectpad, downloadlinks, handmatige publicatieworkflow en exportcontrole toegevoegd. Instellingen beschrijft gegevensbehoud en verhuizing per JSON-backup. 124 tests slagen; de projectbuild en backup/import zijn lokaal gecontroleerd. De daadwerkelijke publieke controle wordt apart in het MP11-verificatieverslag vastgelegd. Opslagschema, XP, leerinhoud en AI-grens blijven gelijk.

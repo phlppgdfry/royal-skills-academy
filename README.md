@@ -1,6 +1,6 @@
 # Royal Skills Academy
 
-**MP01–MP11 lokaal gebouwd. Versie 0.11.2.** Een Nederlandstalige persoonlijke ondernemersopleiding met zeven academies, geïntegreerde bedrijfscases en een capstone. Beschikbaar: **156 lessen, 468 lesvragen, 52 weekmissies, zeven academy-examens en veertien scenario-oefeningen**. Dit is gepubliceerde inhoud, geen afgeronde opleiding of onafhankelijke beoordeling van jouw vaardigheden.
+**MP01–MP11 lokaal gebouwd. Versie 0.11.3.** Een Nederlandstalige persoonlijke ondernemersopleiding met zeven academies, geïntegreerde bedrijfscases en een capstone. Beschikbaar: **156 lessen, 468 lesvragen, 52 weekmissies, zeven academy-examens en veertien scenario-oefeningen**. Dit is gepubliceerde inhoud, geen afgeronde opleiding of onafhankelijke beoordeling van jouw vaardigheden.
 
 ## Starten
 
@@ -15,6 +15,10 @@ npm start
 Open [Vandaag](http://127.0.0.1:3017/). `npm start` serveert de statische productiebuild uit `out/`, inclusief 404. Voor ontwikkelen: `npm run dev`. Gebruik steeds **127.0.0.1:3017**; `localhost` en andere poorten hebben eigen browseropslag.
 
 Nieuwe gebruiker: begin met **Eerst begrijpen, dan voorstellen**. Markeer bewust als gelezen, beantwoord drie vragen, oefen het gesprek en bewaar een reflectie. Vandaag kiest daarna een volgende leer-, herhaal-, examen- of bewijsactie in het juiste leerpad. Na de afgeronde capstonezelfreview verwijst Vandaag naar je portfolio-preview; verschuldigde herhaling blijft voorrang krijgen. Terugkerende gebruiker: maak eerst een backup via Instellingen; oude MP01–MP10-gegevens blijven bruikbaar in MP11.
+
+## GitHub Pages
+
+[Online app](https://phlppgdfry.github.io/royal-skills-academy/) (beschikbaar na geslaagde publicatieworkflow). Resultaten worden ook daar in je browser bijgehouden, zonder synchronisatie tussen apparaten. Download lokaal eerst een JSON-backup en zet die op het nieuwe adres terug via Instellingen. [Uitleg en publicatiecontrole](docs/GITHUB-PAGES.md).
 
 ## Wat beschikbaar is
 
@@ -50,13 +54,14 @@ Lezen, kennis, scenario-oefening, praktijkbewijs en zakelijke resultaten zijn af
 
 De capstone gebruikt zes criteria van 0–4; de eigen ontwerpdrempel is minstens 18/24 zonder nulcriterium, na vier volledige fasen. Een onderbouwde stop kan slagen. Zelfreview is geen onafhankelijke certificering; er is geen omzetvereiste of accreditatieclaim.
 
-AI blijft optioneel en **niet aangesloten**. Begeleide reflectie gebruikt vaste regels. Geen account, analytics, cloud-database, betalingen of betaalde API nodig. Er is niets extern gepubliceerd.
+AI blijft optioneel en **niet aangesloten**. Begeleide reflectie gebruikt vaste regels. Geen account, analytics, cloud-database, betalingen of betaalde API nodig. GitHub Pages is als statische host voorbereid; de publicatiecontrole staat in het verificatieverslag.
 
 ## Ontwikkelen en controleren
 
 ```sh
 npm run check
 npm run build
+npm run verify:export
 python3 scripts/verify_packet.py
 python3 scripts/build_packet.py
 ```
@@ -69,6 +74,6 @@ Gepinde stack: Next.js 16.5.0, React 19.3.1, Tailwind 4.3.5, Zod 4.6.7 en TypeSc
 
 Alle lessen, vragen en fictieve cases zijn eigen onderwijsteksten; externe bronnen ondersteunen alleen de beperkte claims in het [bronnenregister](docs/research/SOURCES.md). Queen/sales, King/marketing en Emperor/product zijn teruggevonden in een secundair transcript van Tai Lopez bij Russell Brunson; de vier aanvullende domeinen en de uitwerking zijn eigen curriculumontwerp. De metafoor is geen bewezen rangorde van ondernemerschap. Zie [onderzoeksbeperkingen](docs/KNOWN-ISSUES.md).
 
-Er is nog **geen definitieve open-sourcelicentie gekozen** voor eigen code en teksten. Externe bronnen en dependencies behouden hun eigen rechten. Een lokale ZIP is geen licentietoekenning. Publicatie vraagt een concrete host/projectkeuze en opdracht; volg dan de [releasechecklist](docs/LAUNCH-CHECKLIST.md). Een statische host moet directory-indexen en de eigen 404 ondersteunen. Maak vóór een originwijziging een backup en importeer daarna expliciet op de nieuwe origin.
+Er is nog **geen definitieve open-sourcelicentie gekozen** voor eigen code en teksten. Externe bronnen en dependencies behouden hun eigen rechten. Een lokale ZIP is geen licentietoekenning. Publicatie op GitHub Pages is door de gebruiker opgedragen onder `phlppgdfry/royal-skills-academy`. Zie [hosting, bewaren en verhuizen](docs/GITHUB-PAGES.md) en de [releasechecklist](docs/LAUNCH-CHECKLIST.md). Een statische host moet directory-indexen en de eigen 404 ondersteunen. Maak vóór een originwijziging een backup en importeer daarna expliciet op de nieuwe origin.
 
 Gebruik de komende leerdag één les en één begrensde praktijkactie. Wie de academies al heeft doorlopen kan beginnen met [week 42](http://127.0.0.1:3017/learn/integration-i01/): beoordeel eerst het koperbewijs van fictief Baken.

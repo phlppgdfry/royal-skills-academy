@@ -239,8 +239,26 @@ export function SettingsPanel() {
             voortgang.
           </li>
           <li>Wissen van browsergegevens kan je resultaten verwijderen.</li>
+          <li>Privémodus kan je voortgang bij het sluiten wissen.</li>
           <li>Maak regelmatig een backup.</li>
         </ul>
+        <h3>Ook op GitHub Pages</h3>
+        <p>
+          Op een gehoste versie blijven je bewaarde resultaten na herladen in
+          dezelfde browser beschikbaar. GitHub bewaart geen backup van je
+          voortgang. Er is geen synchronisatie tussen telefoon en computer.
+        </p>
+        <p>
+          Verhuis je van de lokale app naar een webadres? Download hier eerst
+          je backup. Open op het nieuwe adres Instellingen, selecteer het
+          bestand, controleer de preview en bevestig het terugzetten.
+        </p>
+        <p className="small">
+          Gebruik één vaste URL. Andere projecten op hetzelfde github.io-domein
+          delen de browseropslag; een mappad is geen aparte privacygrens.
+          Bij hosting ontvangt de host normale webverzoeken, waaronder je
+          IP-adres. Je leerinvoer wordt door deze app niet verstuurd.
+        </p>
         <p className="small">
           Deze website heeft geen AI-provider aangesloten. Er worden geen
           reflecties naar een model verstuurd.

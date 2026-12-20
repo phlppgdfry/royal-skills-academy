@@ -7,7 +7,11 @@ const root = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
   "../out",
 );
-const port = 3017;
+const port = Number(process.env.PORT ?? 3017);
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+if (basePath && !/^\/[A-Za-z0-9_-]+(?:\/[A-Za-z0-9_-]+)*$/.test(basePath)) {
+  throw new Error("Ongeldige NEXT_PUBLIC_BASE_PATH; gebruik hetzelfde pad als bij de build.");
+}
 const mime = {
   ".html": "text/html; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
@@ -36,7 +40,18 @@ const server = http.createServer(async (request, response) => {
   let file;
   try {
     const url = new URL(request.url, "http://127.0.0.1");
-    file = path.resolve(root, "." + decodeURIComponent(url.pathname));
+    const pathname = decodeURIComponent(url.pathname);
+    if (basePath && pathname === basePath) {
+      response.writeHead(308, { Location: basePath + "/" + url.search });
+      response.end();
+      return;
+    }
+    if (basePath && !pathname.startsWith(basePath + "/")) {
+      response.writeHead(404);
+      response.end("Dit adres valt buiten de app.");
+      return;
+    }
+    file = path.resolve(root, "." + (pathname.slice(basePath.length) || "/"));
     if (file !== root && !file.startsWith(root + path.sep))
       throw new Error("Invalid path");
   } catch {
@@ -67,7 +82,7 @@ const server = http.createServer(async (request, response) => {
 });
 
 server.listen(port, "127.0.0.1", () =>
-  console.log(`Royal Skills Academy: http://127.0.0.1:${port}`),
+  console.log(`Royal Skills Academy: http://127.0.0.1:${port}${basePath}/`),
 );
 server.on("error", (error) => {
   console.error(error.message);

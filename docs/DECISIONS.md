@@ -110,3 +110,9 @@ Openwerkbescherming gebruikt bevestiging bij links en expliciete fase-/resetacti
 ## Context en afronding — 19 december 2026
 
 De volgende actie draagt een expliciet type en leerpad-ID. Een niet-lesactie gebruikt geen terugval naar Queen of de status van Q01. Herhaling toont het gezamenlijke bereik; missies en examens tonen hun eigen domein. Een afgeronde capstone leidt pas naar portfolio nadat eerdere open leeracties zijn afgehandeld; verschuldigde herhaling behoudt prioriteit. De keuze blijft per actieve venture. Voortgang en Exam Center gebruiken dezelfde afzonderlijke kennis-/praktijkhistoriek. Er wijzigen geen IDs, opslagvorm, scores, drempels of XP.
+
+## 0.11.3 — GitHub Pages, 20 december 2026
+
+De gebruiker heeft publicatie onder het bestaande GitHub-account opgedragen. Het aangemelde account is `phlppgdfry`; een publieke projectrepository host dezelfde statische app. De build neemt `NEXT_PUBLIC_BASE_PATH` op; Next Link prefixeert routes, gewone downloadankers krijgen dezelfde prefix expliciet. De workflow publiceert uitsluitend na handmatige start en geslaagde checks. Geen account, database, analytics of nieuwe dependency.
+
+De v1-opslagsleutel blijft stabiel. Voortgang leeft per browserorigin, zonder padscheiding; dit is nu expliciet uitgelegd voor github.io-projecten. Verhuizen naar een andere origin verloopt via bestaande preview/bevestiging van JSON-import. Publieke hosting verandert de vertrouwelijkheid van browserinvoer niet in een cloudbackup. GitHub ontvangt normale hostingverzoeken. Geen nieuwe licentie toegekend.

@@ -1,6 +1,6 @@
 {
   "name": "royal-skills-academy",
-  "version": "0.11.2",
+  "version": "0.11.3",
   "private": true,
   "type": "module",
   "scripts": {
@@ -12,7 +12,8 @@
     "lint": "eslint app components lib tests scripts/validate-content.ts",
     "test": "tsx --test tests/*.test.ts",
     "validate:content": "tsx scripts/validate-content.ts",
-    "check": "npm run validate:content && npm run typecheck && npm run lint && npm test"
+    "check": "npm run validate:content && npm run typecheck && npm run lint && npm test",
+    "verify:export": "python3 scripts/verify_export.py"
   },
   "dependencies": {
     "@tailwindcss/postcss": "4.3.5",
