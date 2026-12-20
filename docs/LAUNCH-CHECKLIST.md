@@ -1,13 +1,13 @@
 # Releasechecklist — MP11
 
-17 december 2026. Lokale release 0.11.1; publicatie is een aparte concrete opdracht.
+20 december 2026. Lokale release 0.11.2; publicatie is een aparte concrete opdracht.
 
 ## Lokale release
 
 - [x] Alle elf MP’s uitgevoerd binnen dezelfde app; verplichte inhoud bereikbaar.
 - [x] Runtime-dekking: 156 lessen, 468 lesvragen, 52 missies, zeven examens en veertien scenario’s.
 - [x] Zeven geïntegreerde cases, drie arena-ronden, 35 naslagbegrippen en vier capstonefasen.
-- [x] `npm run check`: content, TypeScript, lint en 121 tests.
+- [x] `npm run check`: content, TypeScript, lint en 124 tests.
 - [x] `npm run build`: 221 statische pagina’s.
 - [x] Nieuwe en terugkerende gebruiker, MP10-backup, export/import en privacyarme portfolio-preview gecontroleerd.
 - [x] Desktop/mobiel/toetsenbord, bekende 404 en reeds geladen oefening zonder netwerk gecontroleerd.

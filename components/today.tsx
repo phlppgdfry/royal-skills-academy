@@ -18,12 +18,10 @@ export function Today() {
   );
   const next = nextAction(progress);
   const lesson = registry.lessons.find((l) => l.id === next.lessonId);
-  const state = lessonStatus(progress, lesson?.id);
-  const academyId =
-    registry.modules.find((m) => m.id === lesson?.moduleId)?.academyId ??
-    "queen";
-  const academy = allLearningPaths.find((a) => a.id === academyId)!;
-  const academyState = academyProgress(progress, academyId);
+  const state = lesson ? lessonStatus(progress, lesson.id) : { read: false, quizPassed: false, practiced: false };
+  const academyId = next.academyId;
+  const academy = allLearningPaths.find(a => a.id === academyId);
+  const academyState = academyProgress(progress, academyId ?? undefined);
   const dueCount = reviewQueue(progress).filter((card) => card.isDue).length;
 
   return (
@@ -74,8 +72,8 @@ export function Today() {
         <section className="lesson-feature" aria-labelledby="next-lesson">
           <div className="feature-top">
             <span className="feature-label">
-              <Icon name={academy.symbol} size={20} />
-              {academy.title} Academy
+              <Icon name={academy?.symbol ?? "clock"} size={20} />
+              {academy ? `${academy.title}${academies.some(a => a.id === academy.id) ? " Academy" : ""}` : "Herhalen · alle leerpaden"}
             </span>
             <span className="feature-time">
               <Icon name="clock" size={16} />
@@ -109,7 +107,7 @@ export function Today() {
         <section className="session-plan" aria-labelledby="session-plan">
           <h2 id="session-plan">Jouw leersessie</h2>
           <p className="muted">Eén onderwerp. Een stap verder.</p>
-          <ol className="session-steps">
+          {lesson ? <ol className="session-steps">
             <li>
               <span className={state.read ? "step done" : "step"}>
                 {state.read ? <Icon name="check" size={16} /> : "1"}
@@ -155,15 +153,17 @@ export function Today() {
               </div>
               <span className="duration">20 min</span>
             </li>
-          </ol>
+          </ol> : <ol className="session-steps">
+            {[next.label, next.kind === "exam" ? "Beoordeel kennis en praktijk afzonderlijk" : next.kind === "review" ? "Beantwoord eerst, lees daarna de uitleg" : "Controleer bewijs, aannames en beperkingen", next.kind === "portfolio" ? "Controleer de preview vóór je downloadt" : "Bewaar bewust en kies je volgende stap"].map((step, i) => <li key={step}><span className="step">{i + 1}</span><div><strong>{step}</strong></div></li>)}
+          </ol>}
           <p className="session-note">
-            De tijden zijn een richtlijn. Een goede oefening mag langer duren.
+            {lesson ? "De tijden zijn een richtlijn. Een goede oefening mag langer duren." : "Werk op je eigen tempo en bewaar je werk bewust."}
           </p>
         </section>
       </div>
       <section className="progress-section" aria-labelledby="progress-title">
         <div className="section-heading">
-          <h2 id="progress-title">Je {academy.title}-leerpad</h2>
+          <h2 id="progress-title">{academy ? `Je ${academy.title}-leerpad` : "Je gehele leerpad"}</h2>
           <span>
             {ready ? "Op basis van jouw acties" : "Lokale voortgang laden…"}
           </span>
@@ -188,11 +188,13 @@ export function Today() {
             </strong>
           </div>
           <div>
-            <span className="metric-label">Oefening</span>
+            <span className="metric-label">Scenario-oefeningen</span>
             <strong>
               {!ready
                 ? "—"
-                : academyState.practiced
+                : academyState.availableScenarios === 0
+                  ? "Geen gekoppelde scenario’s"
+                  : academyState.practiced
                   ? `${academyState.practiced} scenario’s afgerond`
                   : "Nog niet geoefend"}
             </strong>
@@ -200,8 +202,8 @@ export function Today() {
           <div>
             <span className="metric-label">Praktijk</span>
             <strong>
-              {progress.evidence.length
-                ? `${progress.evidence.filter((e) => e.kind === "real").length} echt · ${progress.evidence.filter((e) => e.kind === "practice").length} oefening`
+              {academyState.realEvidence + academyState.practiceEvidence
+                ? `${academyState.realEvidence} echt · ${academyState.practiceEvidence} oefening`
                 : "Nog niet beoordeeld"}
             </strong>
           </div>
@@ -212,7 +214,7 @@ export function Today() {
           {next.reason}{" "}
           {dueCount
             ? `${dueCount} concepten staan open voor herhaling.`
-            : "Je herhaalplanning verschijnt na je eerste les."}
+            : reviewQueue(progress).length ? "Vandaag zijn er geen herhalingen verschuldigd." : "Je herhaalplanning verschijnt na je eerste les."}
         </p>
         <Link className="text-link" href="/progress/">
           Bekijk je voortgang
@@ -228,8 +230,8 @@ export function Today() {
           </span>
           <h2>Neem het mee naar buiten.</h2>
           <p>
-            Vraag iemand uit je doelgroep naar de laatste keer dat het probleem
-            voorkwam. Luister naar wat er echt gebeurde.
+            Kies één begrensde toepassing bij je weekmissie. Noteer wat je
+            werkelijk deed of zag en houd je interpretatie daarvan apart.
           </p>
           <Link href="/ventures/" className="text-link">
             Bekijk je weekmissie en logboek

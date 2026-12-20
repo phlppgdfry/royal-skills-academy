@@ -42,3 +42,7 @@ MP10 voegt veertien scenario’s, begeleide reflectie en gekoppeld venture-overz
 ## Laatste afwerking — 0.11.1
 
 Eindcontrole herstelt capstonesamenhang na eerdere fasewijzigingen, maakt de eventhistoriek bepalend voor versies en behoudt praktijkzelfreview bij kennisherkansing. Open capstone-, arena-, scenario- en reflectie-invoer krijgt bescherming bij links/reset/fasewisseling en herladen/sluiten. Alle 99 nieuwe quizverklaringen zijn inhoudelijk aangescherpt zonder antwoord-ID’s, scores of XP te veranderen. Zie de aanvullende controles in het MP11-verificatieverslag.
+
+## Hervatting — 0.11.2, 19 december 2026
+
+Vandaag gebruikt expliciete context voor les, scenario, missie, examen, herhaling, capstone en portfolio. Algemene herhaling toont gezamenlijke voortgang; praktijkcijfers bij een domein betreffen uitsluitend dat domein. Na een afgeronde capstone gaat de geselecteerde venture naar de portfolio-preview. Praktijkzelfreview blijft ook op Voortgang bewaard na een kennisherkansing. De bestaande visuele rang volgt het level zonder extra XP. 124 tests geslaagd; de volledige fictieve route blijft oefendata, geen persoonlijke opleidingsafronding.

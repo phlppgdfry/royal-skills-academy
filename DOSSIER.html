@@ -287,7 +287,7 @@ blockquote{border-left:3px solid var(--gold);margin:18px 0;padding:10px 18px;bac
 <a href="#doc-258">Voortgang</a>
 <a href="#doc-259">Changelog</a></nav></details></aside>
 <main id="content"><article id="doc-0"><div class="file">README.md</div><h2>Royal Skills Academy</h2>
-<p><strong>MP01–MP11 lokaal gebouwd. Versie 0.11.1.</strong> Een Nederlandstalige persoonlijke ondernemersopleiding met zeven academies, geïntegreerde bedrijfscases en een capstone. Beschikbaar: <strong>156 lessen, 468 lesvragen, 52 weekmissies, zeven academy-examens en veertien scenario-oefeningen</strong>. Dit is gepubliceerde inhoud, geen afgeronde opleiding of onafhankelijke beoordeling van jouw vaardigheden.</p>
+<p><strong>MP01–MP11 lokaal gebouwd. Versie 0.11.2.</strong> Een Nederlandstalige persoonlijke ondernemersopleiding met zeven academies, geïntegreerde bedrijfscases en een capstone. Beschikbaar: <strong>156 lessen, 468 lesvragen, 52 weekmissies, zeven academy-examens en veertien scenario-oefeningen</strong>. Dit is gepubliceerde inhoud, geen afgeronde opleiding of onafhankelijke beoordeling van jouw vaardigheden.</p>
 <h3>Starten</h3>
 <p>Gebruik Node.js 24, Python 3 (standaardbibliotheek voor het pakket) en de vastgelegde lockfile:</p>
 <pre><code>
@@ -299,7 +299,7 @@ npm start
 
 </code></pre>
 <p>Open <a href="http://127.0.0.1:3017/" rel="noreferrer">Vandaag</a>. <code>npm start</code> serveert de statische productiebuild uit <code>out/</code>, inclusief 404. Voor ontwikkelen: <code>npm run dev</code>. Gebruik steeds <strong>127.0.0.1:3017</strong>; <code>localhost</code> en andere poorten hebben eigen browseropslag.</p>
-<p>Nieuwe gebruiker: begin met <strong>Eerst begrijpen, dan voorstellen</strong>. Markeer bewust als gelezen, beantwoord drie vragen, oefen het gesprek en bewaar een reflectie. Vandaag kiest daarna een volgende leer-, herhaal-, examen- of bewijsactie. Terugkerende gebruiker: maak eerst een backup via Instellingen; oude MP01–MP10-gegevens blijven bruikbaar in MP11.</p>
+<p>Nieuwe gebruiker: begin met <strong>Eerst begrijpen, dan voorstellen</strong>. Markeer bewust als gelezen, beantwoord drie vragen, oefen het gesprek en bewaar een reflectie. Vandaag kiest daarna een volgende leer-, herhaal-, examen- of bewijsactie in het juiste leerpad. Na de afgeronde capstonezelfreview verwijst Vandaag naar je portfolio-preview; verschuldigde herhaling blijft voorrang krijgen. Terugkerende gebruiker: maak eerst een backup via Instellingen; oude MP01–MP10-gegevens blijven bruikbaar in MP11.</p>
 <h3>Wat beschikbaar is</h3>
 <div class="table-wrap"><table>
 <tr><th>Onderdeel</th><th>Inhoud / route</th></tr>
@@ -337,7 +337,7 @@ python3 scripts/verify_packet.py
 python3 scripts/build_packet.py
 
 </code></pre>
-<p><code>check</code> valideert content, TypeScript, lint en 121 tests. De gecontroleerde productiebuild bevat 221 statische HTML-pagina’s. De lokale downloadlinks staan onderaan <code>/mastery/</code> en worden bij elke productiebuild vernieuwd. De pakketbouwer genereert <code>DOSSIER.html</code>, <code>MASTERPROMPTS-01-11.md</code> en <code>../royal-skills-academy-mp11.zip</code>; Git-historiek, dependencies, buildoutput, privémap en omgevingsbestanden blijven buiten het archief. <a href="#doc-242">MP11-verificatie</a> beschrijft de werkelijke browserflows en beperkingen; eerdere MP-verslagen blijven historische evidence.</p>
+<p><code>check</code> valideert content, TypeScript, lint en 124 tests. De gecontroleerde productiebuild bevat 221 statische HTML-pagina’s. De lokale downloadlinks staan onderaan <code>/mastery/</code> en worden bij elke productiebuild vernieuwd. De pakketbouwer genereert <code>DOSSIER.html</code>, <code>MASTERPROMPTS-01-11.md</code> en <code>../royal-skills-academy-mp11.zip</code>; Git-historiek, dependencies, buildoutput, privémap en omgevingsbestanden blijven buiten het archief. <a href="#doc-242">MP11-verificatie</a> beschrijft de werkelijke browserflows en beperkingen; eerdere MP-verslagen blijven historische evidence.</p>
 <p>Gepinde stack: Next.js 16.5.0, React 19.3.1, Tailwind 4.3.5, Zod 4.6.7 en TypeScript 5.9.3. Geen nieuwe dependency voor MP11. Lees <a href="#doc-257">AGENTS.md</a>, <a href="#doc-258">PROGRESS.md</a>, <a href="#doc-16">QA</a>, <a href="#doc-10">gegevenscontract</a> en de <a href="#doc-245">masterprompts</a> vóór wijzigingen.</p>
 <h3>Bronnen, rechten en publicatie</h3>
 <p>Alle lessen, vragen en fictieve cases zijn eigen onderwijsteksten; externe bronnen ondersteunen alleen de beperkte claims in het <a href="#doc-6">bronnenregister</a>. Queen/sales, King/marketing en Emperor/product zijn teruggevonden in een secundair transcript van Tai Lopez bij Russell Brunson; de vier aanvullende domeinen en de uitwerking zijn eigen curriculumontwerp. De metafoor is geen bewezen rangorde van ondernemerschap. Zie <a href="#doc-243">onderzoeksbeperkingen</a>.</p>
@@ -1069,7 +1069,9 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>Eindafwerking — 0.11.1</h3>
 <p>Capstoneversies volgen de oorspronkelijke eventvolgorde; de volgorde van notities in een backup bepaalt geen uitslag. Een eerdere fase die na de verdediging wordt bewaard vraagt expliciete herbevestiging van fase vier. De bestaande score blijft historisch leesbaar; geen schema- of drempelwijziging. Masterysnapshots kunnen niet onder hetzelfde record-ID worden herschreven.</p>
 <p>Kennis en praktijk tellen als afzonderlijke examenhistorieken. Een nieuwe kennispoging wist een eerder bewaarde praktijkzelfreview niet. Quizantwoord-ID’s, correcte opties, XP en inhoudsversies blijven stabiel; uitsluitend de uitleg bij de 99 MP11-vragen is concreter gemaakt.</p>
-<p>Openwerkbescherming gebruikt bevestiging bij links en expliciete fase-/resetacties, plus de browserwaarschuwing bij herladen/sluiten. Dit is geen automatische bewaring. Ook tijdelijk sessiewerk vraagt een export vóór het tabblad verdwijnt.</p></article>
+<p>Openwerkbescherming gebruikt bevestiging bij links en expliciete fase-/resetacties, plus de browserwaarschuwing bij herladen/sluiten. Dit is geen automatische bewaring. Ook tijdelijk sessiewerk vraagt een export vóór het tabblad verdwijnt.</p>
+<h3>Context en afronding — 19 december 2026</h3>
+<p>De volgende actie draagt een expliciet type en leerpad-ID. Een niet-lesactie gebruikt geen terugval naar Queen of de status van Q01. Herhaling toont het gezamenlijke bereik; missies en examens tonen hun eigen domein. Een afgeronde capstone leidt pas naar portfolio nadat eerdere open leeracties zijn afgehandeld; verschuldigde herhaling behoudt prioriteit. De keuze blijft per actieve venture. Voortgang en Exam Center gebruiken dezelfde afzonderlijke kennis-/praktijkhistoriek. Er wijzigen geen IDs, opslagvorm, scores, drempels of XP.</p></article>
 <article id="doc-18"><div class="file">docs/BACKLOG.md</div><h2>Startbacklog voor repository-issues</h2>
 <p><strong>Gepland, geen aangemaakte GitHub-issues.</strong> Gebruik <a href="#doc-38">issue-template</a>. Deze lijst splitst het masterpromptplan in reviewbare eenheden; de MP blijft de volledige opdracht.</p>
 <div class="table-wrap"><table>
@@ -1098,13 +1100,13 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 </table></div>
 <p>Maak issues pas extern aan als die repo-actie is opgedragen. Lokaal mag de coding agent deze lijst bijhouden. Geen groen label zonder het in de laatste kolom genoemde bewijs.</p></article>
 <article id="doc-19"><div class="file">docs/LAUNCH-CHECKLIST.md</div><h2>Releasechecklist — MP11</h2>
-<p>17 december 2026. Lokale release 0.11.1; publicatie is een aparte concrete opdracht.</p>
+<p>20 december 2026. Lokale release 0.11.2; publicatie is een aparte concrete opdracht.</p>
 <h3>Lokale release</h3>
 <ul>
 <li>[x] Alle elf MP’s uitgevoerd binnen dezelfde app; verplichte inhoud bereikbaar.</li>
 <li>[x] Runtime-dekking: 156 lessen, 468 lesvragen, 52 missies, zeven examens en veertien scenario’s.</li>
 <li>[x] Zeven geïntegreerde cases, drie arena-ronden, 35 naslagbegrippen en vier capstonefasen.</li>
-<li>[x] <code>npm run check</code>: content, TypeScript, lint en 121 tests.</li>
+<li>[x] <code>npm run check</code>: content, TypeScript, lint en 124 tests.</li>
 <li>[x] <code>npm run build</code>: 221 statische pagina’s.</li>
 <li>[x] Nieuwe en terugkerende gebruiker, MP10-backup, export/import en privacyarme portfolio-preview gecontroleerd.</li>
 <li>[x] Desktop/mobiel/toetsenbord, bekende 404 en reeds geladen oefening zonder netwerk gecontroleerd.</li>
@@ -11968,13 +11970,13 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>Compatibility evidence</h3>
 <p>121 cumulative tests passed, including roundtrip, deduplication, malicious/malformed structured inputs, default privacy, quoted HTML, score thresholds, quota failure and cross-tab conflicts. A synthetic MP10 backup with 96 events and 23 notes was imported through the real UI. All original events and note text remained equal after four capstone saves and two arena saves. A new complete backup restored 102 events and 29 notes in another isolated browser context. User data was never committed.</p></article>
 <article id="doc-242"><div class="file">docs/MP11-VERIFICATION.md</div><h2>MP11 — verificatie en lokale release</h2>
-<p>17 december 2026. Royal Skills Academy 0.11.1, lokale productiepreview <strong>http://127.0.0.1:3017</strong>. Browser plugin not available; gedeelde Playwright MCP gebruikt. Geen nieuwe dependencies, betaalde diensten of externe publicatie.</p>
+<p>17 december 2026. Royal Skills Academy 0.11.2 (bijgewerkt 20 december), lokale productiepreview <strong>http://127.0.0.1:3017</strong>. Browser plugin not available; gedeelde Playwright MCP gebruikt. Geen nieuwe dependencies, betaalde diensten of externe publicatie.</p>
 <h3>Gebouwd</h3>
 <p>33 integratie-/capstonelessen met 99 lesvragen en elf missies, zeven geïntegreerde cases, drie arena-ronden, 35 naslagbegrippen, examenoverzicht, vier capstonefasen, portfolio-preview/export en lokale zoekfunctie. Dezelfde registratie telt totaal 156 lessen, 468 lesvragen, 52 missies, zeven academy-examens en veertien scenario’s. Zie <a href="#doc-240">inhoudsreview</a>.</p>
 <h3>Uitgevoerde checks</h3>
 <div class="table-wrap"><table>
 <tr><th>Controle</th><th>Werkelijk resultaat</th></tr>
-<tr><td><code>npm run check</code></td><td>Contentvalidatie, TypeScript, lint en 121 tests geslaagd; 104 bestaande plus zeventien MP11-regressietests</td></tr>
+<tr><td><code>npm run check</code></td><td>Contentvalidatie, TypeScript, lint en 124 tests geslaagd; 104 bestaande plus twintig MP11-regressietests</td></tr>
 <tr><td><code>npm run build</code></td><td>221 statische HTML-pagina’s; geen build- of typefouten</td></tr>
 <tr><td><code>npm audit --omit=dev --json</code></td><td>Nul bekende productieafhankelijkheidskwetsbaarheden op controledatum</td></tr>
 <tr><td><code>python3 scripts/verify_packet.py</code></td><td>Alle lokale Markdownverwijzingen, elf masterprompts, jaarplan en referentiegevallen geldig</td></tr>
@@ -12020,9 +12022,21 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <tr><td>Laatste schermcontrole</td><td>Vijf gewijzigde routes op elk 360/768/1440px: geen paginaoverflow, geen frameworkoverlay; geen pageerrors</td></tr>
 <tr><td>Quizfeedback</td><td>Drie vragen in de werkelijke eerste integratieles beantwoord; concrete verklaringen zichtbaar in plaats van generieke feedback</td></tr>
 </table></div>
-<p>Aanvullende screenshots buiten de repo: <code>/private/tmp/rsa-final-capstone-desktop.png</code>, <code>rsa-final-capstone-mobile.png</code>, <code>rsa-final-first-cycle-mobile.png</code> en <code>rsa-final-quiz-feedback.png</code>. Een eerste mobiele guardtest probeerde een link in een gesloten menu te bedienen; na correct openen van het menu is dezelfde gebruikersroute geslaagd. Browserhistorie en overige werkbladen vragen nog bewust bewaren; er is geen automatische conceptopslag toegevoegd. De eerdere onderzoeks-, zelfreview-, browser- en publicatiegrenzen blijven gelden.</p></article>
+<p>Aanvullende screenshots buiten de repo: <code>/private/tmp/rsa-final-capstone-desktop.png</code>, <code>rsa-final-capstone-mobile.png</code>, <code>rsa-final-first-cycle-mobile.png</code> en <code>rsa-final-quiz-feedback.png</code>. Een eerste mobiele guardtest probeerde een link in een gesloten menu te bedienen; na correct openen van het menu is dezelfde gebruikersroute geslaagd. Browserhistorie en overige werkbladen vragen nog bewust bewaren; er is geen automatische conceptopslag toegevoegd. De eerdere onderzoeks-, zelfreview-, browser- en publicatiegrenzen blijven gelden.</p>
+<h3>Hervatting 0.11.2 — 19 december 2026</h3>
+<p>Vandaag gebruikt nu de leercontext van de werkelijke actie. Een King-examen toont King; verschuldigde herhaling toont gezamenlijke voortgang; een afgeronde capstonezelfreview van de geselecteerde venture leidt naar portfolio. Niet-lesacties tonen geen vinkjes van Q01. Domeinpraktijkcijfers tellen alleen eigen missies; gezamenlijke herhaling telt alle 52. Een leerpad zonder gekoppelde scenario’s wordt als zodanig benoemd. De bestaande visuele rang volgt het level; er zijn geen XP of kwalificaties toegevoegd.</p>
+<div class="table-wrap"><table>
+<tr><th>Controle</th><th>Uitkomst</th></tr>
+<tr><td><code>npm run check</code></td><td>Contentvalidatie, TypeScript, lint en 124 tests geslaagd</td></tr>
+<tr><td>Volledige fictieve curriculumtest</td><td>156 lesquizzen, veertien scenario’s, 52 oefenmissies, zeven examens en capstone; volgende actie portfolio, per actieve venture; wijziging na verdediging leidt weer naar herbevestiging</td></tr>
+<tr><td>Vandaag in browser</td><td>Verse gebruiker → Q01; volledige synthetische route → portfolio; open King-examen → King; verschuldigde concepten → herhaling met gezamenlijk leerpad</td></tr>
+<tr><td>Voortgang in browser</td><td>Praktijkzelfreview blijft zichtbaar bij Capital na kennisherkansing</td></tr>
+<tr><td>Responsief</td><td>Vandaag op 360/768/1440px zonder overflow of frameworkoverlay; geen console- of pageerrors</td></tr>
+<tr><td>Portfolio</td><td>Echte volgende-actielink geopend en privacyarme preview gemaakt; fictieve venturenaam standaard afwezig</td></tr>
+</table></div>
+<p>Synthetische gegevens zijn in geïsoleerde browsercontexten via backupimport geladen. De 6000 test-XP, level 61 en 52 oefenmissies zijn geen persoonlijke leerresultaten. Screenshot buiten de repo: <code>/private/tmp/rsa-followup-today-mobile.png</code>. Er is geen nieuwe cursusfase, AI-provider, betaalde dienst of externe publicatie gestart.</p></article>
 <article id="doc-243"><div class="file">docs/KNOWN-ISSUES.md</div><h2>Bekende grenzen en open keuzes</h2>
-<p>17 december 2026, MP11 / 0.11.1. Geen gevonden blokker in de geteste lokale kernroutes.</p>
+<p>19 december 2026, MP11 / 0.11.2. Geen gevonden blokker in de geteste lokale kernroutes.</p>
 <ul>
 <li>Voortgang leeft in één browserorigin, zonder versleuteling, account of sync. JSON-backup maximaal 1 MB; nieuwe opslagacties worden begrensd vóór onherstelbare overschrijding. Exporteer regelmatig.</li>
 <li>Open werk wordt pas na bewust bewaren vastgelegd. Arena bewaart een volledige ronde plus nabespreking, geen halve ronde. Bij fasewisseling, reset en het volgen van links vanuit capstone, arena, scenario’s en reflecties vraagt de app om open invoer eerst te bewaren of bewust te verlaten. Browserhistorie en overige werkbladen vragen nog bewust bewaren; dit is geen automatische conceptopslag.</li>
@@ -12048,7 +12062,9 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <p>No new SaaS roadmap required. Next work is real usage and reviewing specific observed issues. AI runtime, publication, paid services and definitive licensing remain outside this local implementation. Known limits are in <code>docs/KNOWN-ISSUES.md</code>. User&#x27;s original work was clean at commit 3d79504 and retained. Browser QA used isolated synthetic contexts; no private data entered the repo.</p>
 <h3>Final review — 0.11.1</h3>
 <p>Fixed stale capstone completion after changes to earlier phases, snapshot chronology/immutability, separate practical exam history and protection for open capstone/arena/scenario/reflection input. Session-only progress triggers a real close/reload warning. Refined all 99 MP11 quiz rationales without changing answers, IDs, score thresholds or XP. Existing schema/export version 1 retained.</p>
-<p>121 tests pass. Additional browser evidence includes a new user&#x27;s entire Q01 cycle at 360px, scenario replay preserving 40 XP, cancelable unsaved-input dialogs, defense invalidation/reconfirmation, retained practical results after a 4/10 knowledge retry, real session beforeunload cancellation, and JSON-identical UI roundtrip. Five changed routes tested at all three widths. Updated final report: <code>docs/MP11-VERIFICATION.md</code>.</p></article>
+<p>121 tests pass. Additional browser evidence includes a new user&#x27;s entire Q01 cycle at 360px, scenario replay preserving 40 XP, cancelable unsaved-input dialogs, defense invalidation/reconfirmation, retained practical results after a 4/10 knowledge retry, real session beforeunload cancellation, and JSON-identical UI roundtrip. Five changed routes tested at all three widths. Updated final report: <code>docs/MP11-VERIFICATION.md</code>.</p>
+<h3>Resumption — 0.11.2, 2026-12-19</h3>
+<p>Fixed Today action context, scoped practice counts, non-lesson session steps and the terminal capstone-to-portfolio action. The Progress dashboard now shares the separate practical-exam history used by Exam Center. Existing rank labels follow the derived level. No storage/ID/score/XP changes. Three new tests cover a complete synthetic curriculum, action contexts and scoped totals; 124 tests pass. Isolated browser contexts verify fresh/exam/review/completed states and a private-by-default portfolio preview at three widths. No external actions.</p></article>
 <article id="doc-245"><div class="file">master-prompts/README.md</div><h2>Masterprompts MP01–MP11</h2>
 <p><strong>Dit zijn uitvoerbare bouwopdrachten. MP01–MP11 zijn lokaal uitgevoerd; de oorspronkelijke opdrachten hieronder blijven het uitvoeringsplan.</strong> Gebruik de prompts in deze repository. Ze verwijzen naar de specificaties en hoeven niet samen in één chat geplakt te worden. De actuele implementatiestatus staat in PROGRESS.md.</p>
 <h3>Gebruik</h3>
@@ -12501,8 +12517,19 @@ strengths[], nextPractice[], uncertainty[], needsHumanReview
 <h3>MP11 lokale release</h3>
 <p>156 gepubliceerde lessen, 468 lesvragen en 52 weekmissies; zeven bestaande examens en veertien scenario’s. Nieuw: zeven complete geïntegreerde cases, drie-rondenarena, 35 naslagbegrippen, examenoverzicht met retries, twaalf capstonelessen/vier dossierfasen, privacyarme portfolio-preview en lokale zoekfunctie. 121 tests en 221 statische pagina’s gecontroleerd. Oude MP10-backup en MP11-roundtrip behouden gegevens. Geen onafhankelijke leerbeoordeling of externe publicatie; AI blijft optioneel en niet aangesloten.</p>
 <h3>Laatste afwerking — 0.11.1</h3>
-<p>Eindcontrole herstelt capstonesamenhang na eerdere fasewijzigingen, maakt de eventhistoriek bepalend voor versies en behoudt praktijkzelfreview bij kennisherkansing. Open capstone-, arena-, scenario- en reflectie-invoer krijgt bescherming bij links/reset/fasewisseling en herladen/sluiten. Alle 99 nieuwe quizverklaringen zijn inhoudelijk aangescherpt zonder antwoord-ID’s, scores of XP te veranderen. Zie de aanvullende controles in het MP11-verificatieverslag.</p></article>
+<p>Eindcontrole herstelt capstonesamenhang na eerdere fasewijzigingen, maakt de eventhistoriek bepalend voor versies en behoudt praktijkzelfreview bij kennisherkansing. Open capstone-, arena-, scenario- en reflectie-invoer krijgt bescherming bij links/reset/fasewisseling en herladen/sluiten. Alle 99 nieuwe quizverklaringen zijn inhoudelijk aangescherpt zonder antwoord-ID’s, scores of XP te veranderen. Zie de aanvullende controles in het MP11-verificatieverslag.</p>
+<h3>Hervatting — 0.11.2, 19 december 2026</h3>
+<p>Vandaag gebruikt expliciete context voor les, scenario, missie, examen, herhaling, capstone en portfolio. Algemene herhaling toont gezamenlijke voortgang; praktijkcijfers bij een domein betreffen uitsluitend dat domein. Na een afgeronde capstone gaat de geselecteerde venture naar de portfolio-preview. Praktijkzelfreview blijft ook op Voortgang bewaard na een kennisherkansing. De bestaande visuele rang volgt het level zonder extra XP. 124 tests geslaagd; de volledige fictieve route blijft oefendata, geen persoonlijke opleidingsafronding.</p></article>
 <article id="doc-259"><div class="file">CHANGELOG.md</div><h2>Changelog</h2>
+<h3>0.11.2 — 2026-12-19 · Voortgang en afronding</h3>
+<ul>
+<li>Vandaag toont het juiste domein bij examens en missies en een gezamenlijk leerpad bij herhaling.</li>
+<li>Sessiestappen en praktijkcijfers volgen de actuele leeractie; er verschijnen geen Q01-checkmarks bij een andere taak.</li>
+<li>Een afgeronde capstonezelfreview leidt naar de portfolio-preview van de geselecteerde venture; een latere fasewijziging leidt weer naar herbevestiging.</li>
+<li>Ook het voortgangsoverzicht bewaart praktijkzelfreview apart van kennisherkansingen.</li>
+<li>Het ranglabel volgt het bestaande levelontwerp in plaats van altijd Apprentice te tonen. Geen nieuwe XP of kwalificatieclaim.</li>
+<li>Drie aanvullende regressietests toetsen een complete fictieve curriculumcyclus, domeincontext en praktijkbereik: totaal 124 tests.</li>
+</ul>
 <h3>0.11.1 — 2026-12-17 · Eindafwerking</h3>
 <ul>
 <li>Een wijziging na de capstoneverdediging vraagt herbevestiging; eerdere score en versies blijven behouden.</li>

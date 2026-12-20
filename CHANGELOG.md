@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.11.2 — 2026-12-19 · Voortgang en afronding
+
+- Vandaag toont het juiste domein bij examens en missies en een gezamenlijk leerpad bij herhaling.
+- Sessiestappen en praktijkcijfers volgen de actuele leeractie; er verschijnen geen Q01-checkmarks bij een andere taak.
+- Een afgeronde capstonezelfreview leidt naar de portfolio-preview van de geselecteerde venture; een latere fasewijziging leidt weer naar herbevestiging.
+- Ook het voortgangsoverzicht bewaart praktijkzelfreview apart van kennisherkansingen.
+- Het ranglabel volgt het bestaande levelontwerp in plaats van altijd Apprentice te tonen. Geen nieuwe XP of kwalificatieclaim.
+- Drie aanvullende regressietests toetsen een complete fictieve curriculumcyclus, domeincontext en praktijkbereik: totaal 124 tests.
+
+
 ## 0.11.1 — 2026-12-17 · Eindafwerking
 
 - Een wijziging na de capstoneverdediging vraagt herbevestiging; eerdere score en versies blijven behouden.

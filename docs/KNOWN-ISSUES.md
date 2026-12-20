@@ -1,6 +1,6 @@
 # Bekende grenzen en open keuzes
 
-17 december 2026, MP11 / 0.11.1. Geen gevonden blokker in de geteste lokale kernroutes.
+19 december 2026, MP11 / 0.11.2. Geen gevonden blokker in de geteste lokale kernroutes.
 
 - Voortgang leeft in één browserorigin, zonder versleuteling, account of sync. JSON-backup maximaal 1 MB; nieuwe opslagacties worden begrensd vóór onherstelbare overschrijding. Exporteer regelmatig.
 - Open werk wordt pas na bewust bewaren vastgelegd. Arena bewaart een volledige ronde plus nabespreking, geen halve ronde. Bij fasewisseling, reset en het volgen van links vanuit capstone, arena, scenario’s en reflecties vraagt de app om open invoer eerst te bewaren of bewust te verlaten. Browserhistorie en overige werkbladen vragen nog bewust bewaren; dit is geen automatische conceptopslag.

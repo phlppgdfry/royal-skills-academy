@@ -7,6 +7,8 @@ import { Icon } from "./icon";
 import { useProgress } from "./progress-provider";
 import { totalXP } from "@/lib/progress/model";
 
+const ranks = ["Apprentice", "Specialist", "Operator", "Strategist", "Entrepreneur", "Founder", "Executive", "Business Architect", "Capital Allocator", "Emperor"];
+
 const links = [
   { href: "/", label: "Vandaag", icon: "today" },
   { href: "/academies/", label: "Academies", icon: "book" },
@@ -32,6 +34,8 @@ export function Shell({ children }: { children: ReactNode }) {
   const [menu, setMenu] = useState(false);
   const { status, progress, message } = useProgress();
   const xp = totalXP(progress);
+  const level = Math.min(100, 1 + Math.floor(xp / 100));
+  const rank = ranks[Math.floor((level - 1) / 10)];
   return (
     <div className="app-shell">
       <a className="skip-link" href="#main">
@@ -98,7 +102,7 @@ export function Shell({ children }: { children: ReactNode }) {
             <span>
               {status === "loading"
                 ? "Voortgang laden…"
-                : `Level ${Math.min(100, 1 + Math.floor(xp / 100))} · Apprentice`}
+                : `Level ${level} · ${rank}`}
               <small>
                 {status === "loading"
                   ? ""

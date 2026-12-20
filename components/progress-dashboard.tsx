@@ -7,7 +7,7 @@ import Link from "next/link";
 import { financeNotes } from "@/lib/finance/draft";
 import { productNotes } from "@/lib/product/drafts";
 import { getMarketingNotes } from "@/lib/marketing/drafts";
-import { examResult, type ExamEvent } from "@/lib/progress/exam";
+import { examResult, examHistory, type ExamEvent } from "@/lib/progress/exam";
 import { useState } from "react";
 import { registry } from "@/lib/content/registry";
 import { academyProgress, totalXP } from "@/lib/progress/model";
@@ -16,13 +16,14 @@ import { useProgress } from "./progress-provider";
 function ExamSummary({ examId }: { examId: string }) {
   const { progress } = useProgress();
   const exam = registry.exams.find((e) => e.id === examId)!;
-  const latest = progress.events
+  const attempts = progress.events
     .filter(
       (e): e is ExamEvent =>
         e.type === "exam-submitted" && e.entityId === examId,
-    )
-    .at(-1);
+    );
+  const history = examHistory(attempts), latest = history.latest, practical = history.latestPractical;
   const state = latest && examResult(latest);
+  const practicalState = practical && examResult(practical);
   return (
     <section className="module-panel">
       <h2>
@@ -37,8 +38,8 @@ function ExamSummary({ examId }: { examId: string }) {
       </p>
       <p>
         Praktijk:{" "}
-        {latest?.payload.practical
-          ? state?.practicalPassed
+        {practical
+          ? practicalState?.practicalPassed
             ? "ingevulde zelfreview voldoet aan de richtdrempel"
             : "zelfreview vraagt gerichte oefening"
           : "nog niet bewaard"}

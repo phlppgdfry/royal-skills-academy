@@ -1,6 +1,6 @@
 # MP11 — verificatie en lokale release
 
-17 december 2026. Royal Skills Academy 0.11.1, lokale productiepreview **http://127.0.0.1:3017**. Browser plugin not available; gedeelde Playwright MCP gebruikt. Geen nieuwe dependencies, betaalde diensten of externe publicatie.
+17 december 2026. Royal Skills Academy 0.11.2 (bijgewerkt 20 december), lokale productiepreview **http://127.0.0.1:3017**. Browser plugin not available; gedeelde Playwright MCP gebruikt. Geen nieuwe dependencies, betaalde diensten of externe publicatie.
 
 ## Gebouwd
 
@@ -10,7 +10,7 @@
 
 | Controle | Werkelijk resultaat |
 |---|---|
-| `npm run check` | Contentvalidatie, TypeScript, lint en 121 tests geslaagd; 104 bestaande plus zeventien MP11-regressietests |
+| `npm run check` | Contentvalidatie, TypeScript, lint en 124 tests geslaagd; 104 bestaande plus twintig MP11-regressietests |
 | `npm run build` | 221 statische HTML-pagina’s; geen build- of typefouten |
 | `npm audit --omit=dev --json` | Nul bekende productieafhankelijkheidskwetsbaarheden op controledatum |
 | `python3 scripts/verify_packet.py` | Alle lokale Markdownverwijzingen, elf masterprompts, jaarplan en referentiegevallen geldig |
@@ -63,3 +63,18 @@ De extra review vond en herstelde drie gebruikersproblemen: de capstone bleef af
 | Quizfeedback | Drie vragen in de werkelijke eerste integratieles beantwoord; concrete verklaringen zichtbaar in plaats van generieke feedback |
 
 Aanvullende screenshots buiten de repo: `/private/tmp/rsa-final-capstone-desktop.png`, `rsa-final-capstone-mobile.png`, `rsa-final-first-cycle-mobile.png` en `rsa-final-quiz-feedback.png`. Een eerste mobiele guardtest probeerde een link in een gesloten menu te bedienen; na correct openen van het menu is dezelfde gebruikersroute geslaagd. Browserhistorie en overige werkbladen vragen nog bewust bewaren; er is geen automatische conceptopslag toegevoegd. De eerdere onderzoeks-, zelfreview-, browser- en publicatiegrenzen blijven gelden.
+
+## Hervatting 0.11.2 — 19 december 2026
+
+Vandaag gebruikt nu de leercontext van de werkelijke actie. Een King-examen toont King; verschuldigde herhaling toont gezamenlijke voortgang; een afgeronde capstonezelfreview van de geselecteerde venture leidt naar portfolio. Niet-lesacties tonen geen vinkjes van Q01. Domeinpraktijkcijfers tellen alleen eigen missies; gezamenlijke herhaling telt alle 52. Een leerpad zonder gekoppelde scenario’s wordt als zodanig benoemd. De bestaande visuele rang volgt het level; er zijn geen XP of kwalificaties toegevoegd.
+
+| Controle | Uitkomst |
+|---|---|
+| `npm run check` | Contentvalidatie, TypeScript, lint en 124 tests geslaagd |
+| Volledige fictieve curriculumtest | 156 lesquizzen, veertien scenario’s, 52 oefenmissies, zeven examens en capstone; volgende actie portfolio, per actieve venture; wijziging na verdediging leidt weer naar herbevestiging |
+| Vandaag in browser | Verse gebruiker → Q01; volledige synthetische route → portfolio; open King-examen → King; verschuldigde concepten → herhaling met gezamenlijk leerpad |
+| Voortgang in browser | Praktijkzelfreview blijft zichtbaar bij Capital na kennisherkansing |
+| Responsief | Vandaag op 360/768/1440px zonder overflow of frameworkoverlay; geen console- of pageerrors |
+| Portfolio | Echte volgende-actielink geopend en privacyarme preview gemaakt; fictieve venturenaam standaard afwezig |
+
+Synthetische gegevens zijn in geïsoleerde browsercontexten via backupimport geladen. De 6000 test-XP, level 61 en 52 oefenmissies zijn geen persoonlijke leerresultaten. Screenshot buiten de repo: `/private/tmp/rsa-followup-today-mobile.png`. Er is geen nieuwe cursusfase, AI-provider, betaalde dienst of externe publicatie gestart.

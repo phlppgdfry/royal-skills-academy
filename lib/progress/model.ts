@@ -150,9 +150,10 @@ export function lessonStatus(progress: Progress, lessonId = LESSON_ID) {
   };
 }
 
-export function academyProgress(progress: Progress, academyId: string) {
-  const moduleIds =
-    registry.academies.find((a) => a.id === academyId)?.moduleIds ?? [];
+export function academyProgress(progress: Progress, academyId?: string) {
+  const moduleIds = academyId === undefined
+    ? registry.modules.filter(m => m.status === "published").map(m => m.id)
+    : registry.academies.find((a) => a.id === academyId)?.moduleIds ?? [];
   const lessons = registry.lessons.filter(
     (l) => moduleIds.includes(l.moduleId) && l.status === "published",
   );
@@ -175,6 +176,7 @@ export function academyProgress(progress: Progress, academyId: string) {
     ).length,
     quizAttempts: attempts.length,
     latestQuiz: attempts.at(-1),
+    availableScenarios: registry.scenarios.filter(s => lessons.some(l => l.id === s.lessonId)).length,
     practiced: registry.scenarios.filter(
       (s) =>
         lessons.some((l) => l.id === s.lessonId) &&

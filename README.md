@@ -1,6 +1,6 @@
 # Royal Skills Academy
 
-**MP01–MP11 lokaal gebouwd. Versie 0.11.1.** Een Nederlandstalige persoonlijke ondernemersopleiding met zeven academies, geïntegreerde bedrijfscases en een capstone. Beschikbaar: **156 lessen, 468 lesvragen, 52 weekmissies, zeven academy-examens en veertien scenario-oefeningen**. Dit is gepubliceerde inhoud, geen afgeronde opleiding of onafhankelijke beoordeling van jouw vaardigheden.
+**MP01–MP11 lokaal gebouwd. Versie 0.11.2.** Een Nederlandstalige persoonlijke ondernemersopleiding met zeven academies, geïntegreerde bedrijfscases en een capstone. Beschikbaar: **156 lessen, 468 lesvragen, 52 weekmissies, zeven academy-examens en veertien scenario-oefeningen**. Dit is gepubliceerde inhoud, geen afgeronde opleiding of onafhankelijke beoordeling van jouw vaardigheden.
 
 ## Starten
 
@@ -14,7 +14,7 @@ npm start
 
 Open [Vandaag](http://127.0.0.1:3017/). `npm start` serveert de statische productiebuild uit `out/`, inclusief 404. Voor ontwikkelen: `npm run dev`. Gebruik steeds **127.0.0.1:3017**; `localhost` en andere poorten hebben eigen browseropslag.
 
-Nieuwe gebruiker: begin met **Eerst begrijpen, dan voorstellen**. Markeer bewust als gelezen, beantwoord drie vragen, oefen het gesprek en bewaar een reflectie. Vandaag kiest daarna een volgende leer-, herhaal-, examen- of bewijsactie. Terugkerende gebruiker: maak eerst een backup via Instellingen; oude MP01–MP10-gegevens blijven bruikbaar in MP11.
+Nieuwe gebruiker: begin met **Eerst begrijpen, dan voorstellen**. Markeer bewust als gelezen, beantwoord drie vragen, oefen het gesprek en bewaar een reflectie. Vandaag kiest daarna een volgende leer-, herhaal-, examen- of bewijsactie in het juiste leerpad. Na de afgeronde capstonezelfreview verwijst Vandaag naar je portfolio-preview; verschuldigde herhaling blijft voorrang krijgen. Terugkerende gebruiker: maak eerst een backup via Instellingen; oude MP01–MP10-gegevens blijven bruikbaar in MP11.
 
 ## Wat beschikbaar is
 
@@ -61,7 +61,7 @@ python3 scripts/verify_packet.py
 python3 scripts/build_packet.py
 ```
 
-`check` valideert content, TypeScript, lint en 121 tests. De gecontroleerde productiebuild bevat 221 statische HTML-pagina’s. De lokale downloadlinks staan onderaan `/mastery/` en worden bij elke productiebuild vernieuwd. De pakketbouwer genereert `DOSSIER.html`, `MASTERPROMPTS-01-11.md` en `../royal-skills-academy-mp11.zip`; Git-historiek, dependencies, buildoutput, privémap en omgevingsbestanden blijven buiten het archief. [MP11-verificatie](docs/MP11-VERIFICATION.md) beschrijft de werkelijke browserflows en beperkingen; eerdere MP-verslagen blijven historische evidence.
+`check` valideert content, TypeScript, lint en 124 tests. De gecontroleerde productiebuild bevat 221 statische HTML-pagina’s. De lokale downloadlinks staan onderaan `/mastery/` en worden bij elke productiebuild vernieuwd. De pakketbouwer genereert `DOSSIER.html`, `MASTERPROMPTS-01-11.md` en `../royal-skills-academy-mp11.zip`; Git-historiek, dependencies, buildoutput, privémap en omgevingsbestanden blijven buiten het archief. [MP11-verificatie](docs/MP11-VERIFICATION.md) beschrijft de werkelijke browserflows en beperkingen; eerdere MP-verslagen blijven historische evidence.
 
 Gepinde stack: Next.js 16.5.0, React 19.3.1, Tailwind 4.3.5, Zod 4.6.7 en TypeScript 5.9.3. Geen nieuwe dependency voor MP11. Lees [AGENTS.md](AGENTS.md), [PROGRESS.md](PROGRESS.md), [QA](docs/QA.md), [gegevenscontract](docs/DATA-CONTRACTS.md) en de [masterprompts](master-prompts/README.md) vóór wijzigingen.
 

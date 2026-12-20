@@ -106,3 +106,7 @@ Capstoneversies volgen de oorspronkelijke eventvolgorde; de volgorde van notitie
 Kennis en praktijk tellen als afzonderlijke examenhistorieken. Een nieuwe kennispoging wist een eerder bewaarde praktijkzelfreview niet. Quizantwoord-ID’s, correcte opties, XP en inhoudsversies blijven stabiel; uitsluitend de uitleg bij de 99 MP11-vragen is concreter gemaakt.
 
 Openwerkbescherming gebruikt bevestiging bij links en expliciete fase-/resetacties, plus de browserwaarschuwing bij herladen/sluiten. Dit is geen automatische bewaring. Ook tijdelijk sessiewerk vraagt een export vóór het tabblad verdwijnt.
+
+## Context en afronding — 19 december 2026
+
+De volgende actie draagt een expliciet type en leerpad-ID. Een niet-lesactie gebruikt geen terugval naar Queen of de status van Q01. Herhaling toont het gezamenlijke bereik; missies en examens tonen hun eigen domein. Een afgeronde capstone leidt pas naar portfolio nadat eerdere open leeracties zijn afgehandeld; verschuldigde herhaling behoudt prioriteit. De keuze blijft per actieve venture. Voortgang en Exam Center gebruiken dezelfde afzonderlijke kennis-/praktijkhistoriek. Er wijzigen geen IDs, opslagvorm, scores, drempels of XP.
