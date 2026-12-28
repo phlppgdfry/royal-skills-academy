@@ -1,6 +1,6 @@
 # Royal Skills Academy
 
-**MP01–MP11 lokaal gebouwd. Versie 0.11.4.** Een Nederlandstalige persoonlijke ondernemersopleiding met zeven academies, geïntegreerde bedrijfscases en een capstone. Beschikbaar: **156 lessen, 468 lesvragen, 52 weekmissies, zeven academy-examens en veertien scenario-oefeningen**. Dit is gepubliceerde inhoud, geen afgeronde opleiding of onafhankelijke beoordeling van jouw vaardigheden.
+**MP01–MP11 lokaal gebouwd. Versie 0.11.5.** Een Nederlandstalige persoonlijke ondernemersopleiding met zeven academies, geïntegreerde bedrijfscases en een capstone. Beschikbaar: **156 lessen, 468 lesvragen, 52 weekmissies, zeven academy-examens en veertien scenario-oefeningen**. Dit is gepubliceerde inhoud, geen afgeronde opleiding of onafhankelijke beoordeling van jouw vaardigheden.
 
 ## Starten
 
@@ -18,7 +18,7 @@ Nieuwe gebruiker: begin met **Eerst begrijpen, dan voorstellen**. Markeer bewust
 
 ## GitHub Pages
 
-[Online app](https://phlppgdfry.github.io/royal-skills-academy/) (versie 0.11.4). Resultaten worden ook daar in je browser bijgehouden, zonder synchronisatie tussen apparaten. Download lokaal eerst een JSON-backup en zet die op het nieuwe adres terug via Instellingen. [Uitleg en publicatiecontrole](docs/GITHUB-PAGES.md).
+[Online app](https://phlppgdfry.github.io/royal-skills-academy/) (versie 0.11.5). Resultaten worden ook daar in je browser bijgehouden, zonder synchronisatie tussen apparaten. Download lokaal eerst een JSON-backup en zet die op het nieuwe adres terug via Instellingen. [Uitleg en publicatiecontrole](docs/GITHUB-PAGES.md).
 
 ## Wat beschikbaar is
 

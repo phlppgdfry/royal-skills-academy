@@ -54,3 +54,7 @@ GitHub Pages-publicatie is expliciet opgedragen onder het aangemelde account `ph
 ## Concepten en eindredactie — 0.11.4, 28 december 2026
 
 Automatische conceptopslag toegevoegd aan de bestaande v1-backup zonder leerhandelingen, scores of XP te genereren. Herstel per context, behoud van onafgewerkte praktijktekst na kennisretry en conceptbeheer in Instellingen. Alle 156 lessen en 468 lesvragen vallen onder de herhaalbare corpuscontrole. 257 verklaringen en 66 lesgebonden valkuilen verbeterd; stabiele antwoord-ID’s behouden. 134 tests geslaagd; de scope en beperkingen staan in de [releasecontrole](docs/RELEASE-0.11.4.md). Geen persoonlijke voortgang aangemaakt; browserproeven gebruiken uitsluitend synthetische gegevens op een aparte testorigin.
+
+## Leesbaarheid en browsercontrole — 0.11.5, 28 december 2026
+
+Contrasten van kleine gedempte tekst, statuslabels en footer verbeterd; woordgrens in de toegankelijke merknaam hersteld. Chromium en WebKit controleren vier kernroutes op 360/768/1440px, acht toegankelijkheidsscans per engine, toetsenbordbediening, conceptherstel en JSON-identiek backupherstel. Geen persoonlijke leerinvoer aangemaakt. Firefox-testbrowser start niet en geldt niet als geslaagd; WebKit is geen volledige Safari- of WCAG-audit. Zie [releasecontrole](docs/RELEASE-0.11.5.md).

@@ -53,6 +53,7 @@ order.extend([
     "docs/GITHUB-PAGES.md", "docs/handoffs/MP11-0.11.3.md",
     "docs/DRAFTS-0.11.4.md", "docs/CONTENT-REVIEW-0.11.4.md",
     "docs/RELEASE-0.11.4.md", "docs/handoffs/MP11-0.11.4.md",
+    "docs/RELEASE-0.11.5.md", "docs/handoffs/MP11-0.11.5.md",
 ])
 sections = {name: f"doc-{i}" for i, name in enumerate(order)}
 

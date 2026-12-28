@@ -49,7 +49,7 @@ export function Shell({ children }: { children: ReactNode }) {
         >
           <Icon name="crown" size={34} />
           <span>
-            Royal Skills<small>Academy</small>
+            Royal Skills{" "}<small>Academy</small>
           </span>
         </Link>
         <button

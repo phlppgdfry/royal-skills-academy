@@ -117,3 +117,7 @@ Dit zijn synthetische browserproeven, geen eigen leerresultaten. De echte gebrui
 ## Automatische concepten en eindredactie — 0.11.4, 28 december 2026
 
 De twee gekozen verbeteringen zijn gerealiseerd. Alle 156 lessen en 468 vragen vallen onder de [corpuscontrole](CONTENT-REVIEW-0.11.4.md); 257 verklaringen en 66 lesgebonden valkuilen zijn aangescherpt. Automatische concepten blijven apart van resultaten en XP, inclusief herstelbare JSON-backup. 134 tests slagen. De statische projectbuild heeft 221 Next-pagina’s en 8.893 geldige lokale links/assets. Werkelijke browserflows, screenshots en beperkingen staan in [de releasecontrole](RELEASE-0.11.4.md) en [het opslagcontract](DRAFTS-0.11.4.md).
+
+## Leesbaarheid en browsercontrole — 0.11.5, 28 december 2026
+
+Kleine teksten en statuslabels zijn beter leesbaar; de merknaam heeft correcte woordgrenzen. Chromium en WebKit controleren responsieve kernroutes, toetsenbordbediening, automatische concepten en echte backup/import zonder XP. Acht pagina’s per engine hebben geen gevonden axe-overtredingen binnen de gebruikte regels. Firefox kon niet worden gestart; geen volledige Safari-, screenreader- of WCAG-audit geclaimd. Exacte controles en grenzen staan in [de releasecontrole 0.11.5](RELEASE-0.11.5.md).

@@ -1,6 +1,6 @@
 # Bekende grenzen en open keuzes
 
-28 december 2026, MP11 / 0.11.4. Geen gevonden blokker in de geteste lokale kernroutes.
+28 december 2026, MP11 / 0.11.5. Geen gevonden blokker in de geteste lokale kernroutes.
 
 - Voortgang leeft in één browserorigin, zonder versleuteling, account of sync. JSON-backup maximaal 1 MB; nieuwe opslagacties worden begrensd vóór onherstelbare overschrijding. Exporteer regelmatig.
 - Open invoer wordt automatisch als concept bewaard zonder XP of beoordeling. De dekking, contextscheiding, backup en 1 MB-grens staan in [het conceptcontract](DRAFTS-0.11.4.md). Bestanden en privacy-/importbevestigingen worden niet automatisch hersteld. Bij onvoldoende opslag blijft een verlaatwaarschuwing nodig.
@@ -8,7 +8,7 @@
 - Capstone, praktijkexamens en vrije tekst gebruiken zelfreview. Geen docent, modelscore, onafhankelijke waarheidstoets of accreditatie. Een gewijzigde eerdere fase markeert de verdediging als opnieuw te bevestigen; de app beoordeelt de inhoudelijke samenhang niet zelfstandig.
 - Portfolio bevat standaard alleen aantallen en openbare lesbronnen. Opt-in neemt private tekst uit alle opgeslagen ventures op. Preview controleren blijft nodig; er is geen automatische anonimisatie. Markdown is geen herstelbestand.
 - Arena-gevolgen zijn geschreven fictieve regels, geen marktmodel. Cases, buffers en financiële aannames zijn onderwijskeuzes; geen professionele investerings- of fiscale goedkeuring.
-- Alleen Chromium via gedeelde Playwright is daadwerkelijk browsergetest. Geen volledige WCAG-audit, screenreaderonderzoek, Safari/Firefox-matrix of onafhankelijke review van iedere les uitgevoerd.
+- Chromium 159 en Playwright-WebKit 27.2 zijn getest op kernroutes, toetsenbordbediening, concepten en backup. Acht pagina’s per engine hebben geen gevonden overtredingen in de gebruikte axe-regels; dit is geen volledige WCAG-audit of screenreaderonderzoek. WebKit is geen branded Safari. Firefox startte niet door `Could not find profile folder`; daarom geen geslaagde Firefoxcontrole geclaimd. Bij snelle automatische paginawissels meldde WebKit afgebroken vooruitlaadverzoeken; de afzonderlijke echte menuroute had geen console-/pageerrors of mislukte requests. Details in [releasecontrole 0.11.5](RELEASE-0.11.5.md).
 - Bronbereikbaarheid gecontroleerd op 28 december 2026: 21 van 23 URL’s direct HTTP 200; SEC gaf HEAD 403 maar opende via de webcontrole. HBS gaf 503 en bleef tijdens deze controle onbevestigd. Dit is geen bewijs dat de pagina definitief verdwenen is. Bereikbaarheid is geen onafhankelijke validatie van alle lesclaims.
 - AI is optioneel en niet aangesloten. Geen betaalde integratie, database, analytics, login, echte acquisitie of transacties. GitHub Pages is gepubliceerd en live gecontroleerd; bewijs staat in het MP11-verificatieverslag. Je leerinvoer blijft browsergebonden.
 - Er is geen nieuwe open-sourcelicentie toegekend; eigen en externe rechten blijven behouden. GitHub Pages is gekozen onder phlppgdfry. De publicatieopdracht omvat geen commerciële uitbreiding. Andere projecten op dezelfde github.io-origin delen browseropslag; gebruik daar alleen vertrouwde code. Zie [hosting en bewaren](GITHUB-PAGES.md).

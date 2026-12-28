@@ -13,7 +13,7 @@
   --navy: #102033;
   --paper: #f7f5ef;
   --ink: #172334;
-  --muted: #64707b;
+  --muted: #56636d;
   --line: #dedfd9;
   --gold: #b28a39;
   --gold-light: #e4ca8e;
@@ -602,7 +602,7 @@ select {
 .status {
   display: inline-flex;
   background: #ebece6;
-  color: #687164;
+  color: #53604f;
   padding: 4px 9px;
   font-size: 0.75rem;
   border-radius: 4px;
@@ -623,7 +623,7 @@ select {
   padding: 22px 0;
   border-top: 1px solid var(--line);
   font-size: 0.75rem;
-  color: #7a8387;
+  color: var(--muted);
 }
 .app-footer > span:first-child {
   color: #4d5b62;

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.5 — 2026-12-28 · Leesbaarheid en browsercontrole
+
+- Kleine gedempte tekst, statuslabels en footertekst krijgen meer contrast op hun lichte achtergrond.
+- De zichtbare merknaam bevat dezelfde woordgrenzen als de toegankelijke naam.
+- Browsercontrole uitgebreid met WebKit, toetsenbordnavigatie en automatische toegankelijkheidsscans. Geen wijziging aan opslag, beoordeling, leerinhoud of dependencies.
+
 ## 0.11.4 — 2026-12-28 · Concepten en eindredactie
 
 - Automatische concepten voor leerinvoer, scenario’s, arena, capstone, de zes labs en ventureformulieren; per context en inclusief JSON-backup, zonder events of XP.
