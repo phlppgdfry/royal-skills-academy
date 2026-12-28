@@ -1,5 +1,6 @@
 "use client";
 import { useDraftState } from "@/lib/progress/use-draft-state";
+import { restorableWorksheet } from "@/lib/progress/drafts";
 import Link from "next/link";
 import { useState } from "react";
 import { useProgress } from "./progress-provider";
@@ -29,7 +30,7 @@ function Editor({ ventureId, sheet }: { ventureId: string; sheet: Sheet }) {
     .find((d) => d.worksheet === sheet);
   const [draft, setDraft] = useDraftState<Workshop>(`systems:${ventureId}:${sheet}`, "draft",
     () => saved ?? blankWorkshop(sheet, ventureId),
-    value => workshopSchema.safeParse(value).success,
+    value => restorableWorksheet(blankWorkshop(sheet, ventureId), value),
   );
   const [roiFields, setROI] = useDraftState<Record<string, string>>(`systems:${ventureId}:${sheet}`, "roiFields", () =>
     Object.fromEntries(

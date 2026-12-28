@@ -67,7 +67,7 @@ python3 scripts/verify_packet.py
 python3 scripts/build_packet.py
 ```
 
-`check` valideert content, TypeScript, lint en 133 tests plus de eindredactiecontrole van alle 156 lessen en 468 vragen. De gecontroleerde productiebuild bevat 221 statische HTML-pagina’s. De lokale downloadlinks staan onderaan `/mastery/` en worden bij elke productiebuild vernieuwd. De pakketbouwer genereert `DOSSIER.html`, `MASTERPROMPTS-01-11.md` en `../royal-skills-academy-mp11.zip`; Git-historiek, dependencies, buildoutput, privémap en omgevingsbestanden blijven buiten het archief. [MP11-verificatie](docs/MP11-VERIFICATION.md) beschrijft de werkelijke browserflows en beperkingen; eerdere MP-verslagen blijven historische evidence.
+`check` valideert content, TypeScript, lint en 134 tests plus de eindredactiecontrole van alle 156 lessen en 468 vragen. De gecontroleerde productiebuild bevat 221 statische HTML-pagina’s. De lokale downloadlinks staan onderaan `/mastery/` en worden bij elke productiebuild vernieuwd. De pakketbouwer genereert `DOSSIER.html`, `MASTERPROMPTS-01-11.md` en `../royal-skills-academy-mp11.zip`; Git-historiek, dependencies, buildoutput, privémap en omgevingsbestanden blijven buiten het archief. [MP11-verificatie](docs/MP11-VERIFICATION.md) beschrijft de werkelijke browserflows en beperkingen; eerdere MP-verslagen blijven historische evidence.
 
 Zie ook [conceptopslag](docs/DRAFTS-0.11.4.md), [eindredactie en dekking](docs/CONTENT-REVIEW-0.11.4.md) en [releasecontrole 0.11.4](docs/RELEASE-0.11.4.md).
 

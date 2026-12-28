@@ -6,7 +6,7 @@
 
 | Controle | Uitkomst |
 |---|---|
-| `npm run check` | Contentvalidatie, corpuscontrole, TypeScript, lint en 133 tests geslaagd |
+| `npm run check` | Contentvalidatie, corpuscontrole, TypeScript, lint en 134 tests geslaagd |
 | `npm run review:content -- --write` | 156 lessen en 468 vragen afgedekt; per les vastgelegd in CONTENT-REVIEW-0.11.4.json |
 | Antwoordcompatibiliteit tegen 0.11.3 | Alle 465 vraag-ID’s uit datafiles, optie-ID’s en correcte antwoord-ID’s gelijk; drie Q01-vragen in catalogus ongewijzigd |
 | Productieaudit | `npm audit --omit=dev --audit-level=high`: 0 bekende kwetsbaarheden op controledatum |
@@ -37,3 +37,7 @@ De productiebuild genereerde 221 Next-pagina’s. De projectexport bevat 222 HTM
 ## Grenzen
 
 Geen Safari-/Firefox-matrix, volledige WCAG-audit of onafhankelijke vakexpertaudit uitgevoerd. Browseropslag blijft per browserorigin, zonder versleuteling of automatische synchronisatie. De maximale herstelbackup is 1 MB inclusief concepten; bij onvoldoende ruimte blijft de verlaatwaarschuwing en moet niet-bewaarde invoer afzonderlijk gekopieerd worden. Oude backups zijn bruikbaar; backups met concepten vragen appversie 0.11.4 of nieuwer.
+
+### Aanvullende herstelcontrole
+
+Het hervatten van een tweede Leadership-werkblad bracht een herstelrandgeval aan het licht: inhoud die nog niet aan indieningscriteria voldoet werd te streng geweigerd bij herstel. De invoer bleef in de backup intact. Herstel gebruikt nu de veilige waarde-vorm plus versie-, venture- en werkbladidentiteit; onvolledige velden zijn toegestaan als concept. De bestaande strenge indieningsschema’s blijven onveranderd. Een extra regressietest bewaakt dit onderscheid.

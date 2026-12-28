@@ -1,5 +1,6 @@
 "use client";
 import { useDraftState } from "@/lib/progress/use-draft-state";
+import { restorableWorksheet } from "@/lib/progress/drafts";
 import { financeSummary, parseFinanceNote } from "@/lib/finance/draft";
 import { marketingSummary, parseMarketingNote } from "@/lib/marketing/drafts";
 import { productSummary, parseProductNote } from "@/lib/product/drafts";
@@ -166,7 +167,7 @@ function Journal({ ventureId }: { ventureId: string }) {
       (h) => h.draft.worksheet === "decision" && h.draft.status === "ready",
     );
   const [sheet, setSheet] = useDraftState<LeadershipSheet>(`leadership:${ventureId}`, "sheet", "decision", value => leadershipSheets.some(s => s.id === value)),
-    [draft, setDraft] = useDraftState(`leadership:${ventureId}:${sheet}`, "draft", blankLeadership(sheet, ventureId), value => leadershipSchema.safeParse(value).success),
+    [draft, setDraft] = useDraftState(`leadership:${ventureId}:${sheet}`, "draft", blankLeadership(sheet, ventureId), value => restorableWorksheet(blankLeadership(sheet, ventureId), value)),
     [locked, setLocked] = useState(false),
     [message, setMessage] = useState(""),
     [error, setError] = useState("");

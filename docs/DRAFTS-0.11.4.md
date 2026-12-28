@@ -24,4 +24,4 @@ Bij quota-, toegangs- of tabconflicten houdt de bestaande store het werk in het 
 
 ## Controle
 
-Negen aanvullende regressietests controleren herstel zonder XP, contextscheriding, oude/nieuwe backups, wissen zonder verlies van resultaten, behoud van praktijktekst bij kennisretry, quota, tabconflict, ongeldige concepten en veilige gedeeltelijke scenariopaden. De bestaande 124 tests blijven gelden. Werkelijke browserflows en reikwijdte staan in [de releasecontrole](RELEASE-0.11.4.md).
+Tien aanvullende regressietests controleren herstel zonder XP, contextscheriding, oude/nieuwe backups, wissen zonder verlies van resultaten, behoud van praktijktekst bij kennisretry, quota, tabconflict, ongeldige concepten en veilige gedeeltelijke scenariopaden. De bestaande 124 tests blijven gelden. Werkelijke browserflows en reikwijdte staan in [de releasecontrole](RELEASE-0.11.4.md).

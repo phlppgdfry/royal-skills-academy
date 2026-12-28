@@ -40,3 +40,10 @@ export function compatibleDraft(template: unknown, value: unknown): boolean {
   }
   return typeof template === typeof value;
 }
+
+/** An unfinished worksheet may deliberately fail submission criteria (e.g. no reference yet). */
+export function restorableWorksheet(template: { version: number; ventureId: string; worksheet: string }, value: unknown): boolean {
+  if (!compatibleDraft(template, value) || typeof value !== "object" || !value || Array.isArray(value)) return false;
+  const record = value as Record<string, unknown>;
+  return record.version === template.version && record.ventureId === template.ventureId && record.worksheet === template.worksheet;
+}

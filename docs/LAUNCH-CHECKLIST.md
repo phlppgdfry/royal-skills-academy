@@ -7,7 +7,7 @@
 - [x] Alle elf MP’s uitgevoerd binnen dezelfde app; verplichte inhoud bereikbaar.
 - [x] Runtime-dekking: 156 lessen, 468 lesvragen, 52 missies, zeven examens en veertien scenario’s.
 - [x] Zeven geïntegreerde cases, drie arena-ronden, 35 naslagbegrippen en vier capstonefasen.
-- [x] `npm run check`: content, TypeScript, lint en 133 tests plus corpuscontrole.
+- [x] `npm run check`: content, TypeScript, lint en 134 tests plus corpuscontrole.
 - [x] `npm run build`: 221 statische pagina’s.
 - [x] Nieuwe en terugkerende gebruiker, MP10-backup, export/import en privacyarme portfolio-preview gecontroleerd.
 - [x] Desktop/mobiel/toetsenbord, bekende 404 en reeds geladen oefening zonder netwerk gecontroleerd.

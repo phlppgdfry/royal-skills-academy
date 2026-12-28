@@ -2,7 +2,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { ProgressStore } from "../lib/progress/store";
 import { createExport, emptyProgress, parseImport, progressSchema } from "../lib/progress/schema";
-import { compatibleDraft } from "../lib/progress/drafts";
+import { compatibleDraft, restorableWorksheet } from "../lib/progress/drafts";
+import { blankLeadership, leadershipSchema } from "../lib/leadership/journal";
 import { eventBase, quizPayload, totalXP } from "../lib/progress/model";
 import { QUIZ_ID } from "../lib/content/catalog";
 import { validPartialScenarioPath, getScenario } from "../lib/content/scenario";
@@ -92,4 +93,12 @@ test("Partial scenario recovery follows real edges and rejects jumps, foreign ch
   assert.ok(validPartialScenarioPath(path, scenario.id));
   assert.equal(validPartialScenarioPath([{ nodeId: "foreign", choiceId: "x" }], scenario.id), false);
   assert.equal(validPartialScenarioPath([...path, ...path], scenario.id), false);
+});
+test("An unfinished Leadership review is recoverable before a decision reference exists, yet cannot be submitted", () => {
+  const draft = blankLeadership("review", "reviewell");
+  draft.values = { ...draft.values, ...Object.fromEntries(Object.keys(draft.values).map(key => [key, "Unfinished review"])) };
+  assert.equal(leadershipSchema.safeParse(draft).success, false);
+  assert.ok(restorableWorksheet(blankLeadership("review", "reviewell"), draft));
+  assert.equal(restorableWorksheet(blankLeadership("review", "another"), draft), false);
+  assert.equal(restorableWorksheet(blankLeadership("decision", "reviewell"), draft), false);
 });
