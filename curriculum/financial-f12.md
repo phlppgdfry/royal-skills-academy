@@ -38,21 +38,21 @@ Waarom is omzetpayback hier te kort? Welke aannames liggen onder 8 × 50 = 400?
 - B: Vier euro omzet.
 - C: Vier modelmaanden payback onder de gekozen aannames.
 
-Antwoord C: C gebruikt de bijdrage en tijdseenheid. A is een andere, ongeschikte noemer; B een verkeerde eenheid.
+Antwoord C: 200 EUR CAC gedeeld door 50 EUR positieve maandbijdrage geeft vier modelmaanden. Omzet als noemer laat variabele kosten weg. Vier euro omzet heeft de verkeerde eenheid voor een terugverdientijd.
 
 2. Wat bij nul of negatieve bijdrage?
 - A: Geen eindige payback volgens deze formule.
 - B: Een gegarandeerde onmiddellijke terugbetaling.
 - C: Automatisch één maand.
 
-Antwoord A: A begrenst het model. B en C verzinnen een uitkomst.
+Antwoord A: Met nul bijdrage wordt de initiële acquisitie-inzet niet terugverdiend; een negatieve bijdrage vergroot de achterstand binnen dit model. Deze formule geeft dus geen eindige payback, geen onmiddellijke terugbetaling of automatische maandtermijn.
 
 3. Welke LTV-beschrijving is eerlijk?
 - A: Gegarandeerde waarde van ieder toekomstig cohort.
 - B: Een vereenvoudigd scenario met expliciete duur-, retentie-, bijdrage- en betaalveronderstellingen.
 - C: Zekere nettowinst zonder kostenafbakening.
 
-Antwoord B: B houdt het scenario voorwaardelijk. A en C zijn te sterk.
+Antwoord B: LTV is hier een vereenvoudigd scenario met expliciete duur-, retentie-, bijdrage- en betaalveronderstellingen. Het is geen gegarandeerde waarde van toekomstige klanten. Zonder kostenafbakening mag het bedrag ook geen zekere nettowinst heten.
 
 ## Oefening
 

@@ -38,21 +38,21 @@ Waarom zijn 70% bruto en 60% contributie niet direct strijdig? Welke notatie is 
 - B: 1,234.56.
 - C: 1234,56 of 1234.56.
 
-Antwoord C: C gebruikt geen duizendtalseparator. A en B combineren separatorrollen.
+Antwoord C: De toegestane invoer gebruikt één decimaalteken en geen duizendtalseparator: 1234,56 of 1234.56. Notaties met zowel punt als komma zijn in deze parser dubbelzinnig en worden afgewezen. Dit is een invoerregel, geen algemeen notatieverbod.
 
 2. Welke vergelijking vraagt herdefinitie?
 - A: Weekkosten naast maandontvangsten alsof het één periode is.
 - B: Twee expliciete gelijke maanden.
 - C: Een ratio met getoonde teller en noemer.
 
-Antwoord A: A mengt tijdseenheden. B en C kunnen juist bruikbaar zijn.
+Antwoord A: Weekkosten en maandontvangsten beschrijven verschillende tijdseenheden en vragen eerst een passende afbakening of omzetting. Gelijke expliciete maanden en een zichtbare teller/noemer kunnen wel bruikbaar zijn; beoordeel hun definities.
 
 3. Een lege cel wordt automatisch nul. Wat gaat mis?
 - A: Niets, alle ontbrekende gegevens zijn nul.
 - B: Onbekende informatie verandert in een ongefundeerde waarneming.
 - C: Alleen het lettertype.
 
-Antwoord B: B benoemt het betekenisverlies. A en C negeren dat.
+Antwoord B: Een lege cel geeft ontbrekende kennis aan. Er automatisch nul van maken verandert onzekerheid in een verzonnen waarneming en kan ratio’s vertekenen. Het probleem is inhoudelijk en wordt niet opgelost met een ander lettertype.
 
 ## Oefening
 

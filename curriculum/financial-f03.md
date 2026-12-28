@@ -38,21 +38,21 @@ Bereken 70% en 60% en noem de noemer. Waarom gebruiken we voor break-even de tot
 - B: 60 bruto en 70 bijdrage.
 - C: 100 winst en geen kosten.
 
-Antwoord A: A volgt uit beide aftreksommen. B draait ze om; C laat kosten weg.
+Antwoord A: Brutowinst per eenheid volgens de gekozen COGS-afbakening is 100−30 = 70; na 10 andere variabele kosten resteert 60 contributie. De bedragen omdraaien verwart definities. De prijs van 100 is geen winst zonder kosten.
 
 2. Wat ontbreekt bij een nulomzetnoemer?
 - A: Alle kennis van kosten.
 - B: Een berekenbaar margepercentage op omzet.
 - C: De mogelijkheid om nul te registreren.
 
-Antwoord B: B benoemt de ongeldige deling. A en C volgen daar niet uit.
+Antwoord B: Een margepercentage op omzet deelt door omzet. Bij een nulnoemer bestaat die verhouding niet, ook als kostengegevens bekend zijn. Je kunt nul wel registreren; de app moet de ratio als niet berekenbaar tonen.
 
 3. Waarom is brutowinst niet altijd de juiste break-evenbijdrage?
 - A: Omdat rekenen met marges verboden is.
 - B: Omdat vaste kosten nooit bestaan.
 - C: Omdat andere variabele kosten nog afgetrokken moeten worden.
 
-Antwoord C: C raakt de kostendefinitie. A en B zijn onjuist.
+Antwoord C: Break-even gebruikt de bijdrage na alle relevante variabele kosten. Brutowinst na alleen COGS kan andere variabele posten missen en de benodigde afzet onderschatten. Het probleem is dus de kostendefinitie, niet rekenen met marges.
 
 ## Oefening
 

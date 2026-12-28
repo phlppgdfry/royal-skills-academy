@@ -23,7 +23,7 @@ Een statuslabel alleen garandeert geen betrouwbare opslag. In echte software moe
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+Een herhaalde trigger meteen opnieuw uitvoeren kan duplicaten maken; iedere herhaling blind negeren kan geldig werk laten liggen. Controleer daarom zowel verzoekidentiteit als bestaande toestand en inhoud.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: Altijd negeren zonder kijken.
 - C: Eerst verzoek en bestaande toestand controleren.
 
-Antwoord C: C past: Eerst verzoek en bestaande toestand controleren. De andere keuzes (Altijd opnieuw beginnen.; Altijd negeren zonder kijken.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Een herhaalde trigger kan hetzelfde bedoelde verzoek betreffen. Controleer identiteit en bestaande toestand vóór een volgende stap. Altijd opnieuw starten kan dupliceren; blind negeren kan nog onafgewerkt werk laten liggen.
 
 2. Waarom is tekstgelijkheid alleen onvoldoende?
 - A: Gelijke tekst kan verschillende bedoelde verzoeken zijn.
 - B: Iedere tekst is wereldwijd uniek.
 - C: ID’s voorkomen iedere fout.
 
-Antwoord A: A past: Gelijke tekst kan verschillende bedoelde verzoeken zijn. De andere keuzes (Iedere tekst is wereldwijd uniek.; ID’s voorkomen iedere fout.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: Twee personen kunnen dezelfde tekst voor afzonderlijke geldige verzoeken gebruiken. Tekstgelijkheid identificeert de bedoeling dus niet voldoende. Gebruik passende verzoekidentiteit en controleer ook inhoud en toestand; een ID voorkomt niet iedere fout.
 
 3. Wat voert de werkplaats uit?
 - A: Echte klantenberichten.
 - B: Alleen vaste lokale oefenpaden.
 - C: Een live workflow uit vrije tekst.
 
-Antwoord B: B past: Alleen vaste lokale oefenpaden. De andere keuzes (Echte klantenberichten.; Een live workflow uit vrije tekst.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: De werkplaats toont vaste lokale oefenpaden. Er worden geen klantberichten verzonden en vrije tekst start geen echte workflow. Gebruik de oefening om controles te ontwerpen, niet als bewijs dat een live koppeling getest is.
 
 ## Oefening
 

@@ -23,7 +23,7 @@ Meet openstaande vragen, ouderdom, herstel en kwaliteit samen. Alleen meer afgew
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+Meer concepten produceren terwijl review achterblijft kan de wachtrij vergroten. Kijk naast dagvolume naar ouderdom en herstel, zodat moeilijke of wachtende gevallen niet achter een productiviteitscijfer verdwijnen.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: De kwaliteit gegarandeerd.
 - C: De capaciteit vanzelf met dertig.
 
-Antwoord A: A past: De open voorraad met tien per dag. De andere keuzes (De kwaliteit gegarandeerd.; De capaciteit vanzelf met dertig.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: Bij dertig nieuwe gevallen en twintig afgeronde reviews blijven netto tien gevallen per dag extra open, zolang die aantallen gelijk blijven. Een grotere wachtrij bewijst geen kwaliteitsverbetering en verhoogt de capaciteit niet vanzelf.
 
 2. Sneller conceptschrijven kan?
 - A: Nooit iets verslechteren.
 - B: De reviewwachtrij vergroten.
 - C: Elke capaciteitsgrens verwijderen.
 
-Antwoord B: B past: De reviewwachtrij vergroten. De andere keuzes (Nooit iets verslechteren.; Elke capaciteitsgrens verwijderen.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: Als review de grens vormt, kan sneller schrijven meer concepten laten wachten. De totale doorlooptijd hoeft dan niet te dalen. Een extra snelle deelstap verwijdert andere capaciteitsgrenzen niet automatisch.
 
 3. Wat meet je naast afhandelaantal?
 - A: Alleen woordlengte.
 - B: Alleen het mooiste resultaat.
 - C: Ouderdom, herstel en kwaliteit.
 
-Antwoord C: C past: Ouderdom, herstel en kwaliteit. De andere keuzes (Alleen woordlengte.; Alleen het mooiste resultaat.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Het afhandelaantal laat niet zien hoe lang moeilijke gevallen wachten of hoeveel herstel nodig is. Ouderdom, herstel en kwaliteit geven aanvullende informatie. Alleen lengte of het mooiste resultaat selecteren mist die verschillen.
 
 ## Oefening
 

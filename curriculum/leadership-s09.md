@@ -19,11 +19,10 @@ Controleer of belofte, doelgroep, acquisitie en levering elkaar ondersteunen. Ee
 
 De HBS-bron benadrukt dat strategie keuzes tussen onverenigbare activiteiten bevat. De Academy past alleen die beperkte gedachte toe, zonder bekende bedrijfscases of een volledige methode over te nemen. Een gekozen richting moet passen bij levering, bereik en tijd. Een expliciete trade-off maakt zichtbaar welke aantrekkelijke mogelijkheid voorlopig buiten scope blijft. De keuze blijft toetsbaar aan nieuwe informatie.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Een aantrekkelijke belofte los van bereik en levering ontwerpen maakt het plan intern tegenstrijdig. Controleer of dezelfde middelen ook onboarding, uitzonderingen en nazorg kunnen dragen.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Alleen huisstijl.
 - C: Alleen een missie op papier.
 
-Antwoord A: A: Belofte, bereik, levering en middelen. De andere opties (Alleen huisstijl. / Alleen een missie op papier.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Samenhang vraagt dat de belofte bereikbaar, leverbaar en betaalbaar is met de gekozen middelen. Huisstijl of een missie kan die keten beschrijven, maar bewijst niet dat de onderdelen op elkaar aansluiten.
 
 2. Onbeperkt maatwerk bij weinig tijd vraagt?
 - A: Stil controles overslaan.
 - B: Een expliciete grens of andere inrichting.
 - C: Dubbel tellen van uren.
 
-Antwoord B: B: Een expliciete grens of andere inrichting. De andere opties (Dubbel tellen van uren. / Stil controles overslaan.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Onbeperkt maatwerk past niet vanzelf in weinig beschikbare uren. Begrens de levering of wijzig de inrichting expliciet. Controles overslaan of uren dubbel tellen maakt de feitelijke capaciteit niet groter.
 
 3. Een samenhangend plan is?
 - A: Automatisch winstgevend.
 - B: Vrijgesteld van onderzoek.
 - C: Nog geen bewezen klantvraag.
 
-Antwoord C: C: Nog geen bewezen klantvraag. De andere opties (Automatisch winstgevend. / Vrijgesteld van onderzoek.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Een intern samenhangend plan kan nog steeds een ongewenst aanbod zijn. Onderzoek daarom klantvraag en uitvoering afzonderlijk. Logische samenhang alleen bewijst geen winstgevendheid en vervangt geen observatie.
 
 ## Oefening
 

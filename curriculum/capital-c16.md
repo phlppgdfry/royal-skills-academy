@@ -19,7 +19,6 @@ Eigen middelen hebben een opportuniteitskost; vreemd vermogen kan betaalverplich
 
 Financiering verandert wie welke aanspraak heeft en welke kasdruk ontstaat. Het risico van een project verdwijnt niet omdat een ander geld verstrekt. Vergelijk looptijd, betaalmomenten en ruimte voor een tegenvaller. Een gemiddeld positief scenario kan tussentijdse tekorten verbergen. De beperkte periode-eindencontrole in het lab is daarom geen volledig liquiditeitsplan.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Vergelijk financieringsvormen met een aparte lijst van verwachte betalingen, zeg
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Geleend geld behandelen alsof het een onzekere investering veilig maakt verplaatst aandacht van projectrisico naar beschikbare kas. De lening voegt eigen voorwaarden en betaalmomenten toe die afzonderlijk draagbaar moeten zijn.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Nee, aanspraken en kasdruk veranderen.
 - C: Ja, volledig.
 
-Antwoord B: B: Nee, aanspraken en kasdruk veranderen. De andere opties (Ja, volledig. / Alleen bij een mooi plan.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Een lening voegt aanspraken, betaalmomenten en mogelijke kasdruk toe; het project kan nog steeds tegenvallen. Geld lenen verwijdert het projectrisico dus niet. Een mooi plan bewijst evenmin dat verplichtingen draagbaar zijn.
 
 2. Eigen middelen zijn altijd gratis?
 - A: Ja, zonder enige afweging.
 - B: Alleen binnen je eigen bedrijf.
 - C: Nee, ze hebben alternatieve inzet.
 
-Antwoord C: C: Nee, ze hebben alternatieve inzet. De andere opties (Ja, zonder enige afweging. / Alleen binnen je eigen bedrijf.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Eigen middelen hadden ook elders ingezet of gereserveerd kunnen worden. Hun alternatieve waarde blijft relevant, ook binnen je eigen bedrijf. Geen rentefactuur ontvangen betekent daarom niet dat de keuze zonder economische afweging is.
 
 3. Een echte financieringskeuze vraagt?
 - A: Voorwaarden, timing en passende beoordeling.
 - B: Alleen een fictief rentegetal.
 - C: Een automatische aanvraag.
 
-Antwoord A: A: Voorwaarden, timing en passende beoordeling. De andere opties (Alleen een fictief rentegetal. / Een automatische aanvraag.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Beoordeel bedragen samen met looptijd, betaalmomenten, voorwaarden en draagbaarheid. Een fictieve rente dekt die afweging niet. De app start geen aanvraag en geeft geen persoonlijk financieringsadvies.
 
 ## Oefening
 

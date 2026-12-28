@@ -19,7 +19,6 @@ Beoordeel uren en geld eerst in hun eigen eenheid. Een klein geldbedrag kan veel
 
 Middelen zijn schaars, dus een keuze sluit andere inzet voorlopig uit. Vergelijk niet alleen één aantrekkelijk project met een lege pagina, maar ook wat je opgeeft. Dezelfde euro en hetzelfde uur zijn niet gelijktijdig voor alle opties beschikbaar. Een buffer kan ruimte voor onzekerheid behouden zonder in dit model een rendement op te leveren. Een keuze die op papier waarde toevoegt kan toch niet uitvoerbaar zijn binnen kas of tijd.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ De proef gebruikt twintig opzeturen en daarna tien per jaar: veertig uur binnen 
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Interne uren gratis noemen verbergt dat ze elders niet meer beschikbaar zijn. Een uurwaarde kan helpen vergelijken, maar is geen kasontvangst en mag dezelfde inzet niet tweemaal belasten.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Altijd twintig euro.
 - C: Gratis omdat ze intern zijn.
 
-Antwoord A: A: Een afzonderlijke inzet, geen automatische kasuitgave. De andere opties (Altijd twintig euro. / Gratis omdat ze intern zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Twintig uur beschrijft tijdsinzet, geen geldbedrag. Interne tijd kan andere taken verdringen zonder direct een kasuitgave te zijn. Twintig euro aannemen of de inzet gratis noemen verbergt die verschillende betekenissen.
 
 2. Wat voorkom je bij uurwaardering?
 - A: Een capaciteitsgrens.
 - B: Dubbel tellen en schijnkasopbrengst.
 - C: Alle onzekerheid.
 
-Antwoord B: B: Dubbel tellen en schijnkasopbrengst. De andere opties (Alle onzekerheid. / Een capaciteitsgrens.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Uurwaardering kan de afweging over schaarse tijd ondersteunen. Tel dezelfde inzet niet tweemaal en presenteer een berekende tijdswaarde niet als ontvangen geld. Een waarderingsaanname verwijdert onzekerheid of capaciteitstekort niet.
 
 3. De hoogste NPV betekent?
 - A: Verplicht investeren.
 - B: Dat eigen tijd niet telt.
 - C: Niet automatisch de uitvoerbaarste keuze.
 
-Antwoord C: C: Niet automatisch de uitvoerbaarste keuze. De andere opties (Verplicht investeren. / Dat eigen tijd niet telt.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Een hoge NPV kan samengaan met onhaalbare tijdsinzet of onacceptabele uitvoeringsrisico’s. De berekening kiest daarom niet automatisch voor je en maakt eigen tijd niet irrelevant. Beoordeel middelen en voorwaarden afzonderlijk.
 
 ## Oefening
 

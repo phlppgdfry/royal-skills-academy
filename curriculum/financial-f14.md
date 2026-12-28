@@ -38,21 +38,21 @@ Bereken −500 en −250 met één wijziging. Waarom is prijsgevoeligheid geen g
 - B: +500.
 - C: 4500 winst.
 
-Antwoord A: A rekent 50×50−3000. B keert het teken om; C is omzet zonder kosten.
+Antwoord A: Bij 90 EUR prijs en 40 EUR variabele kosten resteert 50 per eenheid. Vijftig eenheden geven 2500 bijdrage; min 3000 vaste kosten is −500. De 4500 is omzet en mist de kostenaftrek.
 
 2. Alleen variabele kosten 45 bij verder base: resultaat?
 - A: +250.
 - B: −250.
 - C: 0 zonder verandering.
 
-Antwoord B: B rekent 50×55−3000. A draait het teken om; C negeert de wijziging.
+Antwoord B: Bij 100 EUR prijs en 45 EUR variabele kosten is de bijdrage 55. Vijftig maal 55 minus 3000 is −250. Het positieve antwoord draait het teken om; nul negeert de gewijzigde kosten.
 
 3. Welke aanname verdient onderzoek?
 - A: Alleen het lettertype.
 - B: De meest gunstige naam.
 - C: Een invoer waarvan een kleine plausibele wijziging het besluit kantelt.
 
-Antwoord C: C maakt gevoeligheid bruikbaar. A en B veranderen geen financieel mechanisme.
+Antwoord C: Onderzoek een plausibele invoerwijziging die de voorkeur of uitvoerbaarheid doet kantelen. Dat verbindt gevoeligheid aan een besluit. Een ander lettertype of gunstiger scenarionaam verandert geen financieel mechanisme.
 
 ## Oefening
 

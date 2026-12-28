@@ -25,7 +25,7 @@
       {
         "id": "financial-f01-1",
         "conceptId": "finance-income",
-        "prompt": "Wat is het resultaat in het getoonde model?",
+        "prompt": "Atelier Kader: omzet 5000 EUR, COGS 1500, overige variabele kosten 500 en vast 2000. Wat is het resultaat vóór weggelaten posten?",
         "options": [
           {
             "id": "a",
@@ -41,7 +41,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B rekent alle genoemde kosten af. A is ontvangst; C laat kosten weg.",
+        "rationale": "Het resultaat is 5000−1500−500−2000 = 1000 EUR, vóór de weggelaten posten. De 3000 betreft ontvangen geld; de 5000 is omzet zonder kostenaftrek. Winst en kas zijn verschillende grootheden.",
         "difficulty": 2
       },
       {
@@ -63,7 +63,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A maakt de vergelijking betekenisvol. B en C lossen definitieverschillen niet op.",
+        "rationale": "Vergelijk maanden met dezelfde periode- en omzet-/kostendefinities. Anders kan een verschil door de afbakening ontstaan. Alleen het hoogste bedrag of een andere grafiekkleur controleert die vergelijkbaarheid niet.",
         "difficulty": 2
       },
       {
@@ -85,7 +85,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C presenteert onderwijsoutput als goedkeuring. A en B zijn gegeven modelinformatie.",
+        "rationale": "Het model laat onder meer belastingen buiten beschouwing en is niet onafhankelijk goedgekeurd. De 1000 mag daarom geen goedgekeurde nettowinst heten. De uitgesloten belastingen en open facturen zijn wel expliciet in de case gegeven.",
         "difficulty": 2
       }
     ],
@@ -137,7 +137,7 @@
       {
         "id": "financial-f02-1",
         "conceptId": "finance-costs",
-        "prompt": "Hoeveel totale variabele kosten telt de case?",
+        "prompt": "De case noemt 1500 EUR variabele productkosten en 500 EUR overige variabele kosten. Wat is het totaal zonder dubbeltelling?",
         "options": [
           {
             "id": "a",
@@ -153,7 +153,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C telt beide componenten. A laat een component weg; B dubbelt.",
+        "rationale": "De totale variabele kosten zijn 1500 productkosten plus 500 overige variabele kosten: 2000 EUR. De 1500 alleen mist een component; 3500 rekent de productkosten nogmaals mee bovenop het totaal.",
         "difficulty": 2
       },
       {
@@ -175,7 +175,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A begrenst de aanname. B verwart kas; C is te absoluut.",
+        "rationale": "Vast geldt binnen een gekozen periode en capaciteitsbereik. Een betaalde post zegt iets over kas, niet over kostengedrag. Extra capaciteit kan een vaste kost laten stijgen; nooit stijgen is daarom te absoluut.",
         "difficulty": 2
       },
       {
@@ -197,7 +197,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B helpt modelleren. A en C verbergen onzekerheid.",
+        "rationale": "Splits bij een gemengde kost de vaste en variabele component en vermeld de gebruikte aanname. Alles vast noemen of de post weglaten kan de bijdrage te gunstig voorstellen en verbergt welke inzet extra volume vraagt.",
         "difficulty": 2
       }
     ],
@@ -265,7 +265,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A volgt uit beide aftreksommen. B draait ze om; C laat kosten weg.",
+        "rationale": "Brutowinst per eenheid volgens de gekozen COGS-afbakening is 100−30 = 70; na 10 andere variabele kosten resteert 60 contributie. De bedragen omdraaien verwart definities. De prijs van 100 is geen winst zonder kosten.",
         "difficulty": 2
       },
       {
@@ -287,7 +287,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B benoemt de ongeldige deling. A en C volgen daar niet uit.",
+        "rationale": "Een margepercentage op omzet deelt door omzet. Bij een nulnoemer bestaat die verhouding niet, ook als kostengegevens bekend zijn. Je kunt nul wel registreren; de app moet de ratio als niet berekenbaar tonen.",
         "difficulty": 2
       },
       {
@@ -309,7 +309,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C raakt de kostendefinitie. A en B zijn onjuist.",
+        "rationale": "Break-even gebruikt de bijdrage na alle relevante variabele kosten. Brutowinst na alleen COGS kan andere variabele posten missen en de benodigde afzet onderschatten. Het probleem is dus de kostendefinitie, niet rekenen met marges.",
         "difficulty": 2
       }
     ],
@@ -377,7 +377,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B is de balansidentiteit. A mist verplichtingen; C verwart geld en opbrengst.",
+        "rationale": "De balansidentiteit luidt bezittingen = verplichtingen + eigen vermogen. Alleen eigen vermogen meenemen laat de financiering door schuldeisers weg. Kas en omzet zijn verschillende posten en hoeven niet gelijk te zijn.",
         "difficulty": 2
       },
       {
@@ -399,7 +399,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A sluit de gegeven mutaties aan. B en C verzinnen bewegingen.",
+        "rationale": "De vordering stijgt 2000 en de kas daalt 1000: netto nemen bezittingen 1000 toe. Daartegenover staat in dit vereenvoudigde model de winst in eigen vermogen. Omzet of apparatuur wordt niet automatisch kas of winst.",
         "difficulty": 2
       },
       {
@@ -421,7 +421,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C onderscheidt vermogen en liquiditeit. A en B doen dat niet.",
+        "rationale": "Eigen vermogen kan in vorderingen, voorraad of andere bezittingen zitten. Die zijn niet noodzakelijk beschikbaar wanneer een rekening vervalt. Positief vermogen geeft daarom geen onbeperkte kas en vervangt geen betaalplanning.",
         "difficulty": 2
       }
     ],
@@ -489,7 +489,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C houdt de betaalstatus correct. A en B gaan verder dan de gegevens.",
+        "rationale": "De eindvordering van 2000 betreft nog niet geïnde verkoopfacturen. Ze is geen geld dat al bovenop de kas staat en garandeert geen ontvangst. Houd omzetverantwoording, betaalstatus en inningsonzekerheid uit elkaar.",
         "difficulty": 2
       },
       {
@@ -511,7 +511,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A beschrijft de logische scheiding. B en C zijn onjuist.",
+        "rationale": "Inkoop kan eerst voorraad vormen. Pas bij verkoop of verbruik komt de relevante kost in de gekozen COGS-afbakening terecht. Dat maakt inkoop niet gratis en betekent niet dat COGS nul moet zijn.",
         "difficulty": 2
       },
       {
@@ -533,7 +533,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B maakt timingrisico zichtbaar. A is te optimistisch; C verliest informatie.",
+        "rationale": "Een onzekere ontvangst krijgt een expliciete timingaanname en tegenvallerscenario. Al kas tellen is te optimistisch; volledig wissen verliest de informatie dat er nog een vordering bestaat. Maak bedrag en ontvangstmoment afzonderlijk zichtbaar.",
         "difficulty": 2
       }
     ],
@@ -601,7 +601,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B trekt de genoemde posten af. A telt op; C gebruikt een andere betekenis.",
+        "rationale": "Volgens de genoemde definitie is het werkkapitaal 7000−2000 = 5000 EUR. Optellen tot 9000 gebruikt de verkeerde bewerking. Het resultaat is niet dezelfde grootheid als het direct beschikbare kassaldo.",
         "difficulty": 2
       },
       {
@@ -623,7 +623,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A wijst op timing. B en C zijn te absoluut.",
+        "rationale": "Vorderingen of voorraad worden niet noodzakelijk vóór een concrete vervaldag geld. Daarom blijft betaalplanning nodig. Dat bewijst niet dat alle vorderingen oninbaar zijn of dat een balans geen financiële informatie bevat.",
         "difficulty": 2
       },
       {
@@ -645,7 +645,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C verbindt voorraad-/financieringsposities met liquiditeit. A en B zijn onvoldoende.",
+        "rationale": "Beoordeel naast de definitie ook inning, betaalmomenten en onzekerheden. Een vaste ratio kan dezelfde eindstand tonen bij verschillende tijdelijke tekorten. Hoge omzet alleen beantwoordt evenmin of verplichtingen op tijd betaald kunnen worden.",
         "difficulty": 2
       }
     ],
@@ -713,7 +713,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B rekent geld in min geld uit. A draait het teken om; C is omzet.",
+        "rationale": "De kasmutatie is 3000 ontvangst minus 4000 betaling = −1000 EUR. Het positieve antwoord keert het teken om. De omzet van 5000 hoort bij de resultatenrekening en is niet het hier ontvangen geld.",
         "difficulty": 2
       },
       {
@@ -735,7 +735,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A volgt uit de case. B en C zijn niet gegeven.",
+        "rationale": "Het resultaat is 1000, maar 2000 van de omzet is nog niet geïnd. Daardoor is de kasmutatie in deze case 2000 lager: −1000. Een belastingvrijstelling of valutawissel is niet gegeven als verklaring.",
         "difficulty": 2
       },
       {
@@ -757,7 +757,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C houdt het model volledig genoeg voor zijn doel. A en B mengen begrippen.",
+        "rationale": "Een groter model moet relevante investeringen, financiering, werkkapitaal en betaalmomenten zichtbaar meenemen. Resultaat kopiëren mist kasmutaties; financiering als verkoop tellen verwart een geldbron met omzet uit levering.",
         "difficulty": 2
       }
     ],
@@ -825,7 +825,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A is de verhouding met begrenzing. B heeft verkeerde eenheid; C voorspelt te sterk.",
+        "rationale": "5000 EUR gedeeld door 1000 EUR maandburn geeft vijf modelmaanden bij gelijkblijvende aannames. De eenheid is tijd, geen winstbedrag. Wisselende ontvangst, betalingen en verplichtingen maken dit geen zekere einddatum.",
         "difficulty": 2
       },
       {
@@ -847,7 +847,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B trekt ontvangsten af van uitgaven. A telt stromen op; C mengt termen.",
+        "rationale": "Netto burn is hier 4000 uitgaand minus 3000 inkomend = 1000 EUR per gelijke periode. Optellen tot 7000 meet niet het netto verbruik. Een negatief omzetlabel beschrijft deze kasberekening evenmin.",
         "difficulty": 2
       },
       {
@@ -869,7 +869,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C bewaart onzekerheid. A en B verzinnen invoer.",
+        "rationale": "Ontbrekende ontvangsten zijn onbekend, geen gemeten nul. Laat een afhankelijke uitkomst daarom open tot een aanname bewust is gekozen. Een gunstig getal als feit invullen kan de runway ten onrechte verlengen.",
         "difficulty": 2
       }
     ],
@@ -937,7 +937,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B gebruikt start plus ontvangst min betaling. A telt uitgaven op; C vergeet startgeld.",
+        "rationale": "Het eindsaldo is 5000+1000−1500 = 4500 EUR. Uitgaven optellen geeft 7500 en keert hun effect om. Alleen ontvangst en betaling aftrekken vergeet het geld dat aan het begin al beschikbaar was.",
         "difficulty": 2
       },
       {
@@ -959,7 +959,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A bewaart de invoerbetekenis. B en C voegen zekerheid toe.",
+        "rationale": "Een lege betalingscel betekent dat de betaling nog onbekend is. Dat is iets anders dan een bevestigde nul. Ze bewijst ook geen uitgevoerde bankcontrole; bereken niet alsof ontbrekende invoer al gemeten is.",
         "difficulty": 2
       },
       {
@@ -981,7 +981,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C beschrijft timing. A en B volgen niet uit het verschuiven van inning.",
+        "rationale": "Een latere ontvangst kan een tijdelijk tekort veroorzaken terwijl het totaal over de horizon gelijk blijft. Die timingverschuiving verandert niet vanzelf omzet of kosten. Controleer daarom ieder relevant betaalmoment, niet alleen het eindsaldo.",
         "difficulty": 2
       }
     ],
@@ -1049,7 +1049,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A houdt eenheid en grens correct. B en C veranderen betekenis.",
+        "rationale": "100 minus 50 is 50 EUR bijdrage per klantmaand vóór niet-opgenomen kosten. Het is geen gegarandeerde nettowinst per nieuwe klant. Optellen tot 150 heeft geen betekenis als bijdrage of kasontvangst in deze berekening.",
         "difficulty": 2
       },
       {
@@ -1071,7 +1071,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B volgt uit de negatieve bijdrage. A en C zijn ongegrond.",
+        "rationale": "Bij blijvend negatieve eenheidsbijdrage voegt iedere extra eenheid binnen hetzelfde model een verliesbijdrage toe. Meer klanten garanderen dan geen winst. Vaste kosten verdwijnen niet doordat volume groeit.",
         "difficulty": 2
       },
       {
@@ -1093,7 +1093,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C verbetert een ratio zonder bewijs. A en B helpen juist de interpretatie.",
+        "rationale": "Onbekende servicekosten nul maken verhoogt de berekende bijdrage zonder waarneming. Een duidelijke klantmaanddefinitie en expliciet ontbrekende post helpen juist zien wat de ratio wel en niet omvat.",
         "difficulty": 2
       }
     ],
@@ -1161,7 +1161,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B deelt het gekozen kostenpakket door nieuwe klanten. A vermenigvuldigt; C heeft een verkeerde eenheid.",
+        "rationale": "1200 EUR acquisitiekosten gedeeld door zes nieuwe klanten is 200 EUR per klant. Vermenigvuldigen geeft 7200 en gebruikt de verkeerde bewerking. Een percentage heeft voor deze kost-per-klantverhouding de verkeerde eenheid.",
         "difficulty": 2
       },
       {
@@ -1183,7 +1183,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A bewaart de basis. B en C lossen definitieverschillen niet op.",
+        "rationale": "Gebruik voor vergelijking dezelfde kostenafbakening, klantdefinitie en periode of cohortbasis. Anders kunnen twee CAC-getallen verschillende activiteiten meten. De laagste uitkomst of dezelfde dashboardkleur herstelt dat verschil niet.",
         "difficulty": 2
       },
       {
@@ -1205,7 +1205,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C vereist meer onderbouwing. A en B kunnen wel worden beschreven.",
+        "rationale": "Periode-CAC deelt gekozen kosten door nieuwe klanten, maar bewijst niet dat een kanaal die klanten veroorzaakte. De verhouding en opgenomen posten kun je beschrijven; causale toerekening vraagt aanvullende onderbouwing.",
         "difficulty": 2
       }
     ],
@@ -1273,7 +1273,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C gebruikt de bijdrage en tijdseenheid. A is een andere, ongeschikte noemer; B een verkeerde eenheid.",
+        "rationale": "200 EUR CAC gedeeld door 50 EUR positieve maandbijdrage geeft vier modelmaanden. Omzet als noemer laat variabele kosten weg. Vier euro omzet heeft de verkeerde eenheid voor een terugverdientijd.",
         "difficulty": 2
       },
       {
@@ -1295,7 +1295,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A begrenst het model. B en C verzinnen een uitkomst.",
+        "rationale": "Met nul bijdrage wordt de initiële acquisitie-inzet niet terugverdiend; een negatieve bijdrage vergroot de achterstand binnen dit model. Deze formule geeft dus geen eindige payback, geen onmiddellijke terugbetaling of automatische maandtermijn.",
         "difficulty": 2
       },
       {
@@ -1317,7 +1317,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B houdt het scenario voorwaardelijk. A en C zijn te sterk.",
+        "rationale": "LTV is hier een vereenvoudigd scenario met expliciete duur-, retentie-, bijdrage- en betaalveronderstellingen. Het is geen gegarandeerde waarde van toekomstige klanten. Zonder kostenafbakening mag het bedrag ook geen zekere nettowinst heten.",
         "difficulty": 2
       }
     ],
@@ -1369,7 +1369,7 @@
       {
         "id": "financial-f13-1",
         "conceptId": "finance-break-even",
-        "prompt": "Wat is de bijdrage in base?",
+        "prompt": "In het basisscenario zijn de prijs 100 EUR en de variabele kosten 40 EUR per eenheid. Wat is de bijdrage per eenheid?",
         "options": [
           {
             "id": "a",
@@ -1385,7 +1385,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B trekt variabele kosten van prijs af. A telt op; C is vaste periodekost.",
+        "rationale": "Bij 100 EUR prijs en 40 EUR variabele kosten is de bijdrage 60 EUR per eenheid. Optellen tot 140 is geen bijdrage. De 3000 betreft vaste kosten per periode en mag niet als eenheidsbijdrage worden gebruikt.",
         "difficulty": 2
       },
       {
@@ -1407,7 +1407,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A controleert de grens direct. B en C zijn onjuist.",
+        "rationale": "Vijftig maal 60 levert slechts 3000 EUR bijdrage en dekt 3001 EUR vaste kosten niet volledig. Bij ondeelbare producten rond je daarom op naar 51. Dat volgt uit deze grens, niet uit een universeel aantal.",
         "difficulty": 2
       },
       {
@@ -1429,7 +1429,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C vraagt aanvullende gegevens. A en B kunnen wel worden getoond.",
+        "rationale": "Break-even geeft de afzet waarbij het model de gekozen vaste kosten dekt. Het toont geen werkelijk bereikbare vraag of capaciteit. De formule en modelgrens zijn wel controleerbaar; haalbare verkoop vraagt ander bewijs.",
         "difficulty": 2
       }
     ],
@@ -1497,7 +1497,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A rekent 50×50−3000. B keert het teken om; C is omzet zonder kosten.",
+        "rationale": "Bij 90 EUR prijs en 40 EUR variabele kosten resteert 50 per eenheid. Vijftig eenheden geven 2500 bijdrage; min 3000 vaste kosten is −500. De 4500 is omzet en mist de kostenaftrek.",
         "difficulty": 2
       },
       {
@@ -1519,7 +1519,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B rekent 50×55−3000. A draait het teken om; C negeert de wijziging.",
+        "rationale": "Bij 100 EUR prijs en 45 EUR variabele kosten is de bijdrage 55. Vijftig maal 55 minus 3000 is −250. Het positieve antwoord draait het teken om; nul negeert de gewijzigde kosten.",
         "difficulty": 2
       },
       {
@@ -1541,7 +1541,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C maakt gevoeligheid bruikbaar. A en B veranderen geen financieel mechanisme.",
+        "rationale": "Onderzoek een plausibele invoerwijziging die de voorkeur of uitvoerbaarheid doet kantelen. Dat verbindt gevoeligheid aan een besluit. Een ander lettertype of gunstiger scenarionaam verandert geen financieel mechanisme.",
         "difficulty": 2
       }
     ],
@@ -1593,7 +1593,7 @@
       {
         "id": "financial-f15-1",
         "conceptId": "finance-downside",
-        "prompt": "Welke downside-uitkomst klopt?",
+        "prompt": "Downside: 40 eenheden à 90 EUR, 50 EUR variabele kosten per eenheid en 3300 EUR vast. Welk resultaat klopt?",
         "options": [
           {
             "id": "a",
@@ -1609,13 +1609,13 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B trekt 3300 af van 1600 bijdrage. A vergeet vaste kosten; C is omzet.",
+        "rationale": "Downside heeft 3600 omzet minus 2000 variabele kosten = 1600 bijdrage; min 3300 vast is −1700 EUR resultaat. De bijdrage als winst tonen vergeet vaste kosten. Omzet is bovendien geen vrije kas.",
         "difficulty": 2
       },
       {
         "id": "financial-f15-2",
         "conceptId": "finance-downside",
-        "prompt": "Wat geeft upside in dit model?",
+        "prompt": "Upside: 60 eenheden à 110 EUR, 35 EUR variabele kosten per eenheid en 3000 EUR vast. Welk resultaat klopt?",
         "options": [
           {
             "id": "a",
@@ -1631,7 +1631,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A rekent de genoemde kosten mee. B en C gaan te ver.",
+        "rationale": "Upside geeft 6600 omzet minus 2100 variabele kosten en 3000 vast = 1500 EUR vóór weggelaten posten. De volledige omzet als nettowinst noemen vergeet kosten. Een scenario voorspelt niet dat de markt dit zal leveren.",
         "difficulty": 2
       },
       {
@@ -1653,7 +1653,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C bepaalt timing. A en B vervangen geen gegevens.",
+        "rationale": "Een kasscenario vraagt wanneer geld wordt ontvangen en betaald. Een gunstige naam of veel likes verandert die timing niet en vervangt geen gegevens. Onderscheid aannames over betaalmomenten van werkelijk geregistreerde mutaties.",
         "difficulty": 2
       }
     ],
@@ -1721,7 +1721,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B toont samenhangende invalshoeken. A en C verbergen het onderscheid.",
+        "rationale": "Resultaat, kas, vorderingen en betaalplanning belichten verschillende delen van dezelfde financiële situatie. Alleen omzetgroei kan een tekort verbergen. Eén onverklaarde gezondheidsscore maakt de verschillen tussen winst en liquiditeit niet controleerbaar.",
         "difficulty": 2
       },
       {
@@ -1743,7 +1743,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A is een doelgerichte keuze. B en C zijn geen geldige reden.",
+        "rationale": "Een beperkt aantal beslisrelevante maten houdt aandacht en onderhoud beheersbaar. Dat is geen reden ongunstige feiten weg te laten. Ook kosten blijven relevant wanneer je minder indicatoren toont.",
         "difficulty": 2
       },
       {
@@ -1765,7 +1765,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C vraagt een integratie of onafhankelijke controle die hier ontbreekt.",
+        "rationale": "De app kan fictieve velden tonen en lokale invoer bewaren, maar heeft geen bankkoppeling of onafhankelijke boekhoudcontrole. Werkelijke saldi en de juistheid van volledige administraties moeten daarom afzonderlijk worden gecontroleerd.",
         "difficulty": 2
       }
     ],
@@ -1833,7 +1833,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C gebruikt geen duizendtalseparator. A en B combineren separatorrollen.",
+        "rationale": "De toegestane invoer gebruikt één decimaalteken en geen duizendtalseparator: 1234,56 of 1234.56. Notaties met zowel punt als komma zijn in deze parser dubbelzinnig en worden afgewezen. Dit is een invoerregel, geen algemeen notatieverbod.",
         "difficulty": 2
       },
       {
@@ -1855,7 +1855,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A mengt tijdseenheden. B en C kunnen juist bruikbaar zijn.",
+        "rationale": "Weekkosten en maandontvangsten beschrijven verschillende tijdseenheden en vragen eerst een passende afbakening of omzetting. Gelijke expliciete maanden en een zichtbare teller/noemer kunnen wel bruikbaar zijn; beoordeel hun definities.",
         "difficulty": 2
       },
       {
@@ -1877,7 +1877,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B benoemt het betekenisverlies. A en C negeren dat.",
+        "rationale": "Een lege cel geeft ontbrekende kennis aan. Er automatisch nul van maken verandert onzekerheid in een verzonnen waarneming en kan ratio’s vertekenen. Het probleem is inhoudelijk en wordt niet opgelost met een ander lettertype.",
         "difficulty": 2
       }
     ],
@@ -1945,7 +1945,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B gebruikt de relevante gegevens. A en C verbergen liquiditeitsrisico.",
+        "rationale": "Een positief resultaat kan samengaan met te weinig kas door open vorderingen of ongunstige betaalmomenten. Weeg daarom winst, kas, inning en downside samen. Een onzekere ontvangst als binnengekomen tellen verbergt juist het risico.",
         "difficulty": 2
       },
       {
@@ -1967,7 +1967,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past bij het open gegeven. B en C zijn niet onderbouwd of geautoriseerd.",
+        "rationale": "De open vraag betreft inning en betaalmomenten; die eerst verhelderen maakt het kasplan bruikbaarder. Een lening starten is een afzonderlijk besluit. Scenario’s als voorspelling publiceren neemt de onzekerheid niet weg.",
         "difficulty": 2
       },
       {
@@ -1989,7 +1989,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C benoemt de grens van deze opleiding. A en B lossen die niet op.",
+        "rationale": "Bij echte toepassingen kunnen belastingen, waardering, voorwaarden en ontbrekende gegevens specialistische beoordeling vragen. Meer decimalen controleert die inhoud niet. Een volledig oefenblad maakt verdere review niet voor altijd overbodig.",
         "difficulty": 2
       }
     ],

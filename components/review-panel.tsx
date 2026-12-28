@@ -1,4 +1,5 @@
 "use client";
+import { useDraftState } from "@/lib/progress/use-draft-state";
 
 import Link from "next/link";
 import { useState } from "react";
@@ -9,11 +10,15 @@ import { useProgress } from "./progress-provider";
 
 export function ReviewPanel() {
   const { progress, status, store } = useProgress();
-  const [selected, setSelected] = useState<{
+  const [selected, setSelected] = useDraftState<{
     conceptId: string;
     questionId: string;
-  } | null>(null);
-  const [answer, setAnswer] = useState("");
+  } | null>("review:selection", "selected", null, value => {
+    if (value === null) return true;
+    if (typeof value !== "object" || !value || !("questionId" in value) || !("conceptId" in value) || typeof value.questionId !== "string") return false;
+    return getQuestion(value.questionId)?.conceptId === value.conceptId;
+  });
+  const [answer, setAnswer] = useDraftState(`review:${selected?.questionId ?? "none"}`, "answer", "");
   const [result, setResult] = useState<boolean | null>(null);
   const [error, setError] = useState("");
   if (status === "loading") return <p>Herhalingen laden…</p>;
@@ -22,7 +27,6 @@ export function ReviewPanel() {
   const question = selected ? getQuestion(selected.questionId) : null;
   const start = (conceptId: string, questionId: string) => {
     setSelected({ conceptId, questionId });
-    setAnswer("");
     setResult(null);
     setError("");
   };
@@ -53,6 +57,8 @@ export function ReviewPanel() {
               });
               if (!saved)
                 throw new Error("Herstel eerst je opslag via Instellingen.");
+              store.clearDraft(`review:${question.id}`);
+              store.clearDraft("review:selection");
               setResult(correct);
             } catch (issue) {
               setError(

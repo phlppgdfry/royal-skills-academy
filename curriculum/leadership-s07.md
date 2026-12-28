@@ -19,11 +19,10 @@ Fictief Havenlicht kan kiezen voor een smalle dienst voor één bereikbaar klant
 
 De HBS-bron benadrukt dat strategie keuzes tussen onverenigbare activiteiten bevat. De Academy past alleen die beperkte gedachte toe, zonder bekende bedrijfscases of een volledige methode over te nemen. Een gekozen richting moet passen bij levering, bereik en tijd. Een expliciete trade-off maakt zichtbaar welke aantrekkelijke mogelijkheid voorlopig buiten scope blijft. De keuze blijft toetsbaar aan nieuwe informatie.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Een richting kiezen zonder te benoemen wat niet meer past verbergt de trade-off. Zet de afgewezen activiteit naast de gekozen levering en toets of de vrijgemaakte capaciteit werkelijk beschikbaar is.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Smalle levering kiezen en brede lancering uitstellen.
 - C: Alles voor iedereen tegelijk.
 
-Antwoord B: B: Smalle levering kiezen en brede lancering uitstellen. De andere opties (Alles voor iedereen tegelijk. / Alleen meer kwaliteit beloven.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Smalle levering kiezen en brede lancering uitstellen benoemt zowel de winst als wat je opgeeft. Alleen kwaliteit beloven of alles tegelijk aanbieden laat die spanning tussen doelen en middelen onbesproken.
 
 2. Wat blijft nodig na een keuze?
 - A: Geen review meer.
 - B: Een gegarandeerde marktpositie.
 - C: Passende uitvoering en toetsbare aannames.
 
-Antwoord C: C: Passende uitvoering en toetsbare aannames. De andere opties (Geen review meer. / Een gegarandeerde marktpositie.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Een gekozen richting moet nog uitgevoerd en getoetst worden. Ze geeft geen gegarandeerde positie en maakt review niet overbodig. Controleer of aannames over toegang, levering en middelen werkelijk standhouden.
 
 3. Niet groeien kan?
 - A: Een passende keuze bij capaciteit of onzekerheid zijn.
 - B: Nooit strategisch zijn.
 - C: Alleen uit luiheid volgen.
 
-Antwoord A: A: Een passende keuze bij capaciteit of onzekerheid zijn. De andere opties (Nooit strategisch zijn. / Alleen uit luiheid volgen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Bij beperkte capaciteit of zwak bewijs kan stabiliseren beter passen dan uitbreiden. Niet groeien is daarmee een mogelijke strategische keuze; het is geen betrouwbare diagnose van inzet of motivatie.
 
 ## Oefening
 

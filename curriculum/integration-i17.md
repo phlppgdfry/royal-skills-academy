@@ -25,7 +25,7 @@ Schrijf de grootheden en bewijsstukken eerst los op. Onderscheid wat in deze fic
 
 ## Alternatief en beperking
 
-Alleen concepten laten maken met volledige controle en blokkade op toezeggingen.. Dit is een optie om te onderzoeken, geen universeel recept. Een ernstige fout mag niet worden weggemiddeld met correcte voorbeelden. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
+Alleen concepten laten maken met volledige controle en blokkade op toezeggingen. Dit is een optie om te onderzoeken, geen universeel recept. Een ernstige fout mag niet worden weggemiddeld met correcte voorbeelden. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
 
 ## Veelgemaakte fout
 
@@ -60,7 +60,7 @@ Antwoord A: Een fallback noemt wie welke vervolghandeling uitvoert. Een foutlabe
 
 ## Oefening
 
-Maak voor Kompas een memo van maximaal één pagina over “Evaluatie en fallback ontwerpen”. Beantwoord: Wat moet een fallback en evaluatie bevatten? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Ernst en frequentie apart bespreken.; Acceptatie, controle-eigenaar en terugval vastleggen.; Totale tijd vergelijken en onzekere extrapolatie labelen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
+Maak voor Kompas een memo van maximaal één pagina over “Evaluatie en fallback ontwerpen”. Beantwoord: Wat moet een fallback en evaluatie bevatten? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Ernst en frequentie apart bespreken; Acceptatie, controle-eigenaar en terugval vastleggen; Totale tijd vergelijken en onzekere extrapolatie labelen. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
 
 ## Praktijkmissie
 

@@ -19,11 +19,10 @@ Fictief Havenlicht wordt alleen bestuurd, maar bevat onderzoeks-, leverings- en 
 
 Rollen zijn afspraken over resultaat en beslissingen, geen ranglijst van personen. Eenzelfde eigenaar kan meerdere rollen dragen, maar moet conflicterende doelen herkennen. Een overdracht die alleen werk verschuift zonder benodigde informatie maakt een nieuw knelpunt. De werkbladen zijn eigen praktische onderwijskeuzes, niet een gevalideerd organisatiemodel of advies over arbeidsrecht.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Een functietitel gebruiken als vervanging voor een resultaat laat de overdracht onduidelijk. Beschrijf de beoogde uitvoer, de acceptatie en de beslissingen die juist buiten deze rol blijven.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Lever een probleemoverzicht met bronnen en onbekenden.
 - C: Regel groei.
 
-Antwoord B: B: Lever een probleemoverzicht met bronnen en onbekenden. De andere opties (Regel groei. / Doe alles wat nodig is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Een probleemoverzicht met bronnen en onbekenden is herkenbare uitvoer die gereviewd kan worden. Doe alles en regel groei laten open wat af moet zijn, op welke basis en binnen welke grens.
 
 2. Kan één persoon meerdere rollen dragen?
 - A: Nee, altijd een team nodig.
 - B: Alleen zonder controle.
 - C: Ja, met expliciete grenzen en review.
 
-Antwoord C: C: Ja, met expliciete grenzen en review. De andere opties (Nee, altijd een team nodig. / Alleen zonder controle.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Eén persoon kan meerdere rollen uitvoeren door de beslisruimte en reviewmomenten expliciet te maken. Een team is niet altijd nodig; het weglaten van controle maakt tegengestelde rollen echter niet vanzelf verenigbaar.
 
 3. Wat hoort naast resultaat?
 - A: Bevoegdheid en uitgesloten acties.
 - B: Alleen functietitel.
 - C: Alleen status in een organigram.
 
-Antwoord A: A: Bevoegdheid en uitgesloten acties. De andere opties (Alleen functietitel. / Alleen status in een organigram.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Bevoegdheid en uitgesloten acties begrenzen wat een rol mag beslissen of uitvoeren. Een functietitel of plek in een schema maakt bijvoorbeeld nog niet duidelijk wie een externe toezegging mag doen.
 
 ## Oefening
 

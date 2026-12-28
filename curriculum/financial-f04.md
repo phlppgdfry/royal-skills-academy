@@ -38,21 +38,21 @@ Controleer de totalen 9000 en 10000. Waarom is eigen vermogen geen banksaldo?
 - B: Bezittingen = verplichtingen plus eigen vermogen.
 - C: Kas = omzet.
 
-Antwoord B: B is de balansidentiteit. A mist verplichtingen; C verwart geld en opbrengst.
+Antwoord B: De balansidentiteit luidt bezittingen = verplichtingen + eigen vermogen. Alleen eigen vermogen meenemen laat de financiering door schuldeisers weg. Kas en omzet zijn verschillende posten en hoeven niet gelijk te zijn.
 
 2. Waarom stijgt het eindtotaal met 1000?
 - A: Vorderingen +2000 en kas −1000 geven netto +1000, tegenover de winstmutatie in eigen vermogen.
 - B: De kas stijgt met de volledige omzet.
 - C: Alle apparatuur wordt winst.
 
-Antwoord A: A sluit de gegeven mutaties aan. B en C verzinnen bewegingen.
+Antwoord A: De vordering stijgt 2000 en de kas daalt 1000: netto nemen bezittingen 1000 toe. Daartegenover staat in dit vereenvoudigde model de winst in eigen vermogen. Omzet of apparatuur wordt niet automatisch kas of winst.
 
 3. Wat kan ondanks positief eigen vermogen voorkomen?
 - A: Geen enkele betalingsvraag.
 - B: Automatisch onbeperkte kas.
 - C: Te weinig direct beschikbaar geld voor een vervaldag.
 
-Antwoord C: C onderscheidt vermogen en liquiditeit. A en B doen dat niet.
+Antwoord C: Eigen vermogen kan in vorderingen, voorraad of andere bezittingen zitten. Die zijn niet noodzakelijk beschikbaar wanneer een rekening vervalt. Positief vermogen geeft daarom geen onbeperkte kas en vervangt geen betaalplanning.
 
 ## Oefening
 

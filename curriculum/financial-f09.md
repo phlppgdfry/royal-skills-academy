@@ -42,21 +42,21 @@ Reken 4500 en 3000 opnieuw uit. Waarom kan een positief eindsaldo een tussentijd
 - B: 4500.
 - C: 500.
 
-Antwoord B: B gebruikt start plus ontvangst min betaling. A telt uitgaven op; C vergeet startgeld.
+Antwoord B: Het eindsaldo is 5000+1000−1500 = 4500 EUR. Uitgaven optellen geeft 7500 en keert hun effect om. Alleen ontvangst en betaling aftrekken vergeet het geld dat aan het begin al beschikbaar was.
 
 2. Een lege betalingscel betekent wat in dit lab?
 - A: Onbekend, niet automatisch nul.
 - B: Zeker geen betaling.
 - C: Een voltooide bankcontrole.
 
-Antwoord A: A bewaart de invoerbetekenis. B en C voegen zekerheid toe.
+Antwoord A: Een lege betalingscel betekent dat de betaling nog onbekend is. Dat is iets anders dan een bevestigde nul. Ze bewijst ook geen uitgevoerde bankcontrole; bereken niet alsof ontbrekende invoer al gemeten is.
 
 3. Wat laat ontvangst later in de reeks zien?
 - A: Dat omzet altijd verandert.
 - B: Dat alle kosten verdwijnen.
 - C: Dat gelijke totaalbedragen toch een ander tijdelijk saldo kunnen geven.
 
-Antwoord C: C beschrijft timing. A en B volgen niet uit het verschuiven van inning.
+Antwoord C: Een latere ontvangst kan een tijdelijk tekort veroorzaken terwijl het totaal over de horizon gelijk blijft. Die timingverschuiving verandert niet vanzelf omzet of kosten. Controleer daarom ieder relevant betaalmoment, niet alleen het eindsaldo.
 
 ## Oefening
 

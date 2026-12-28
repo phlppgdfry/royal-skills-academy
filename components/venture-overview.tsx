@@ -1,4 +1,5 @@
 "use client";
+import { useFormDraft } from "@/lib/progress/use-form-draft";
 import Link from "next/link";
 import { useState } from "react";
 import { useProgress } from "./progress-provider";
@@ -47,8 +48,9 @@ function WeekBrief({ ventureId }: { ventureId: string }) {
   const { store, status } = useProgress();
   const [message, setMessage] = useState(""),
     [error, setError] = useState("");
+  const formDraft = useFormDraft(`weekbrief:${ventureId}:${isoWeek(localDate())}`);
   return (
-    <form
+    <form {...formDraft}
       className="module-panel workspace-form"
       onSubmit={(e) => {
         e.preventDefault();
@@ -76,6 +78,7 @@ function WeekBrief({ ventureId }: { ventureId: string }) {
             })
           )
             throw Error("Opslag niet beschikbaar.");
+          store.clearDraft(`weekbrief:${ventureId}:${isoWeek(localDate())}`);
           setError("");
           setMessage(
             status === "session"

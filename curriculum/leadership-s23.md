@@ -19,11 +19,10 @@ Een overlegmoment is nuttig als duidelijk is welke vraag of beslissing het onder
 
 Uitvoering vraagt terugkerend gedrag en concrete afspraken, ook zonder team. Een reviewritme moet een beslissing helpen en niet alleen meer overleg creëren. Wat mensen of rollen merken van fouten melden, uitstellen en grenzen stellen beïnvloedt wat zij zichtbaar maken. De Academy gebruikt eigen scenario’s; echte samenwerking, vertrouwen en effecten van macht zijn hier niet onafhankelijk gemeten.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Een dagelijks overleg aanhouden omdat het altijd zo ging kan aandacht opslokken zonder besluitwaarde. Toets welk informatieverschil het moment moet oplossen en of een korter eigen reviewmoment volstaat.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Een drukke agenda als doel.
 - C: Een concrete informatie- of beslisbehoefte.
 
-Antwoord C: C: Een concrete informatie- of beslisbehoefte. De andere opties (Alleen gewoonte. / Een drukke agenda als doel.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Een overlegmoment is bruikbaar wanneer het een concrete informatie- of beslisbehoefte ondersteunt. Gewoonte of een volle agenda is geen inhoudelijke rechtvaardiging. Maak duidelijk welk vervolg zonder dat moment zou vastlopen.
 
 2. Een solo-alternatief kan zijn?
 - A: Een korte eigen reviewnotitie.
 - B: Een verzonnen team verplichten.
 - C: Geen besluiten ooit bekijken.
 
-Antwoord A: A: Een korte eigen reviewnotitie. De andere opties (Een verzonnen team verplichten. / Geen besluiten ooit bekijken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Een korte eigen reviewnotitie kan bij solo-werk dezelfde beslisfunctie vervullen als een overleg. Daarvoor is geen fictief team nodig. Nooit terugkijken laat gewijzigde aannames en open afspraken onopgemerkt.
 
 3. Wat bepaalt het ritme mee?
 - A: Alleen de titel van de eigenaar.
 - B: Veranderingssnelheid en benodigde reactie.
 - C: Altijd dagelijks contact.
 
-Antwoord B: B: Veranderingssnelheid en benodigde reactie. De andere opties (Altijd dagelijks contact. / Alleen de titel van de eigenaar.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Stem het ritme af op hoe snel relevante informatie verandert en hoe snel een reactie nodig is. Dagelijks contact is geen universele norm; de titel van de eigenaar bepaalt die informatiebehoefte niet.
 
 ## Oefening
 

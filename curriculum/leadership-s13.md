@@ -19,11 +19,10 @@ Beschrijf de specifieke levering en het ontbrekende bronveld. Zeg welke hercontr
 
 CCL beschrijft situatie, observeerbaar gedrag en impact, met ruimte om intentie te onderzoeken. De Academy gebruikt eigen voorbeelden en neemt geen effectpercentages over. Dit is een gespreksstructuur, geen garantie op vertrouwen of oplossing. Macht, timing, veiligheid en de context van de ander blijven van belang. Vrije tekst wordt uitsluitend met zelfreview behandeld.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Van een ontbrekende bron direct naar luiheid redeneren voegt een onbewezen motief toe. Begin met de concrete gebeurtenis en vraag welke omstandigheden de uitvoering hebben beïnvloed.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Bij het concept van maandag ontbrak de bron; ik moest opnieuw zoeken.
 - C: Je bent lui.
 
-Antwoord B: B: Bij het concept van maandag ontbrak de bron; ik moest opnieuw zoeken. De andere opties (Je bent lui. / Je doet altijd alles fout.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: De ontbrekende bron in het concept van maandag is een afgebakende observatie met een beschreven gevolg. Altijd fout en lui zijn brede oordelen die niet laten zien welk gedrag je wilt onderzoeken of veranderen.
 
 2. Wat is nog onbekend?
 - A: Dat de bron ontbrak in de fictieve case.
 - B: Dat herstelwerk werd beschreven.
 - C: Sams bedoeling en omstandigheden.
 
-Antwoord C: C: Sams bedoeling en omstandigheden. De andere opties (Dat de bron ontbrak in de fictieve case. / Dat herstelwerk werd beschreven.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: De case beschrijft de ontbrekende bron en het herstelwerk, maar niet Sams bedoeling of omstandigheden. Die moet je navragen. Een fout observeren geeft geen toegang tot iemands motivatie.
 
 3. Wat houdt gesprek open?
 - A: Naar context vragen en luisteren.
 - B: Intentie als feit invullen.
 - C: Een algemene karakterdiagnose.
 
-Antwoord A: A: Naar context vragen en luisteren. De andere opties (Intentie als feit invullen. / Een algemene karakterdiagnose.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Een open vraag kan jouw interpretatie laten corrigeren en onbekende omstandigheden zichtbaar maken. Intenties invullen of een karakterdiagnose stellen maakt de beschuldiging groter zonder extra feitelijke onderbouwing.
 
 ## Oefening
 

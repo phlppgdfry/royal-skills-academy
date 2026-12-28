@@ -19,7 +19,6 @@ Beschrijf welk probleem een overname zou oplossen en waarom die beter kan zijn d
 
 Diligence is gericht onderzoek naar beweringen, ontbrekende informatie en mogelijke redenen om niet door te gaan. Een complete checklist is geen afgeronde controle. Benoem per vraag gewenst bewijs, ontbrekend gegeven, rode vlag, stopcriterium en eigenaar. Bij juridische, fiscale of contractuele consequenties blijft passende deskundigheid nodig. Het lab voert geen aankoop, aanvraag of contactactie uit.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Formuleer een overnamethese als toetsbare stelling: welke overdraagbare waarde v
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Synergie als reeds beschikbare opbrengst boeken kan de overnamethese kunstmatig gunstig maken. Beschrijf welk mechanisme haar moet opleveren en welke voorwaarden, inzet en alternatieven nog onderzocht moeten worden.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Reden, alternatieven en toetsbare aannames.
 - C: Alleen enthousiasme over groei.
 
-Antwoord B: B: Reden, alternatieven en toetsbare aannames. De andere opties (Alleen enthousiasme over groei. / Een echte koopopdracht in de app.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Een overnamethese beschrijft waarom deze route kan passen, welke alternatieven bestaan en welke aannames moeten worden getoetst. Enthousiasme alleen doet dat niet. Het werkblad voert geen werkelijke koopopdracht uit.
 
 2. Synergie zonder bewijs is?
 - A: Een gegarandeerde opbrengst.
 - B: Reeds ontvangen geld.
 - C: Een te onderzoeken aanname.
 
-Antwoord C: C: Een te onderzoeken aanname. De andere opties (Een gegarandeerde opbrengst. / Reeds ontvangen geld.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Synergie kan bijvoorbeeld van gedeelde processen afhangen, maar zonder bewijs blijft het een hypothese. Zij is geen ontvangen geld of gegarandeerde opbrengst. Onderzoek ook de inzet en voorwaarden die het effect mogelijk moeten maken.
 
 3. Wat blijft een alternatief?
 - A: Zelf bouwen, samenwerken of afzien.
 - B: Alleen kopen.
 - C: Altijd maximaal lenen.
 
-Antwoord A: A: Zelf bouwen, samenwerken of afzien. De andere opties (Alleen kopen. / Altijd maximaal lenen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Zelf bouwen, samenwerken en afzien kunnen dezelfde behoefte anders behandelen. Alleen kopen als optie opnemen maakt de afweging kunstmatig smal. Maximaal lenen is geen noodzakelijk gevolg van een interessante overnamethese.
 
 ## Oefening
 

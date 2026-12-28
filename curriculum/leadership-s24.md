@@ -19,11 +19,10 @@ Lees eerst het oorspronkelijke besluit zonder het te wijzigen. Welke bronnen, al
 
 Uitvoering vraagt terugkerend gedrag en concrete afspraken, ook zonder team. Een reviewritme moet een beslissing helpen en niet alleen meer overleg creëren. Wat mensen of rollen merken van fouten melden, uitstellen en grenzen stellen beïnvloedt wat zij zichtbaar maken. De Academy gebruikt eigen scenario’s; echte samenwerking, vertrouwen en effecten van macht zijn hier niet onafhankelijk gemeten.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Een slechte uitkomst automatisch gelijkstellen aan een slecht besluit gebruikt kennis die vooraf ontbrak. Beoordeel eerst de toenmalige informatie en alternatieven; schrijf nieuwe inzichten naast het oorspronkelijke log.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Een achteraf gunstig gemaakt verhaal.
 - C: Alleen de uitkomstscore.
 
-Antwoord A: A: De oorspronkelijke afweging. De andere opties (Een achteraf gunstig gemaakt verhaal. / Alleen de uitkomstscore.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Lees de oorspronkelijke informatie, aannames en afweging vóór je de uitkomst beoordeelt. Alleen de eindscore of een mooier gemaakt verhaal maakt het moeilijk onderscheid te houden tussen toenmalige kennis en wijsheid achteraf.
 
 2. Een slechte uitkomst bewijst?
 - A: Dat alle opties verkeerd waren.
 - B: Niet op zichzelf een slecht besluitproces.
 - C: Altijd onbekwaamheid.
 
-Antwoord B: B: Niet op zichzelf een slecht besluitproces. De andere opties (Altijd onbekwaamheid. / Dat alle opties verkeerd waren.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Een zorgvuldig besluit onder onzekerheid kan slecht aflopen. De uitkomst alleen bewijst daarom geen slecht proces of onbekwaamheid. Beoordeel ook welke informatie beschikbaar was en welke alternatieven toen uitvoerbaar waren.
 
 3. Wat doe je met nieuwe kennis?
 - A: Origineel stil herschrijven.
 - B: Alle tegenbewijs vergeten.
 - C: Aparte review en volgende keuze vastleggen.
 
-Antwoord C: C: Aparte review en volgende keuze vastleggen. De andere opties (Origineel stil herschrijven. / Alle tegenbewijs vergeten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Leg nieuwe kennis en de volgende keuze zichtbaar vast in een aparte review. Zo kun je leren zonder de oorspronkelijke redenering te vervormen. Stil herschrijven of tegenbewijs vergeten vernietigt die vergelijkingsbasis.
 
 ## Oefening
 

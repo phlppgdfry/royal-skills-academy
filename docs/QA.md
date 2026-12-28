@@ -41,3 +41,7 @@ Geen snapshots van elke alinea en geen nieuwe tests voor elke tekstcorrectie. Ge
 ## Releasepoort
 
 Geen dataverliesblokker, geen lege 'beschikbare' lessen, geen blootgestelde keys, geen misleidende AI-claims. Kernflow en export/import moeten werken. Publiceer pas na expliciete opdracht met gekozen host, privacykeuze en projectaccount. Een lokale preview opleveren mag binnen de bouwopdracht. AA-conformiteit of externe certificering alleen claimen met passend onderzoek.
+
+## Automatische concepten — 0.11.4
+
+Controleer vóór een volgende release: gedeeltelijke quizkeuze op een late vraag, lesreflectie, ventureformulier, twee verschillende missies, de zes labs, capstonefases, halve arena en gedeeltelijk scenariopad na herladen. Geen events of XP vóór expliciet indienen. Een onafgewerkte examenhervatting blijft bewerkbaar en behoudt praktijktekst na kennisretry. Nieuwe backup met concepten moet via de echte download, preview en bevestigde import JSON-identiek herstellen. Quota, tabconflict en begrenzing mogen oorspronkelijke opslag niet stil overschrijven. Controleer ook een volledig lege browsercontext.

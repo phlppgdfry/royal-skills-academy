@@ -23,7 +23,7 @@ Laat iemand de instructie droog volgen zonder mondelinge aanwijzingen. Noteer wa
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+De schrijver weet vaak welke ontbrekende informatie hij zelf zou aanvullen. Een andere uitvoerder weet dat niet. Test daarom of de instructie ook zonder mondelinge reparatie een duidelijk stop- of escalatiepunt geeft.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: Voorbeeldinvoer, stappen, acceptatie en stopregel.
 - C: Zo veel mogelijk pagina’s.
 
-Antwoord B: B past: Voorbeeldinvoer, stappen, acceptatie en stopregel. De andere keuzes (Alleen een ambitieuze titel.; Zo veel mogelijk pagina’s.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: Voorbeeldinvoer maakt de startsituatie herkenbaar; stappen, acceptatie en stopregel bepalen wat een uitvoerder moet doen en wanneer. Een ambitieuze titel of veel pagina’s geven die beslisinformatie op zichzelf niet.
 
 2. Bron ontbreekt tijdens de proef. Wat past?
 - A: Een bron verzinnen.
 - B: Stil doorgaan.
 - C: Het beschreven escalatiepunt gebruiken.
 
-Antwoord C: C past: Het beschreven escalatiepunt gebruiken. De andere keuzes (Een bron verzinnen.; Stil doorgaan.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Zonder vereiste bron ontbreekt de basis voor een verantwoord concept. Gebruik het afgesproken escalatiepunt en houd de taak open. Een verzonnen bron of stil doorgaan zou onzekerheid onzichtbaar omzetten in schijnzekerheid.
 
 3. Hoe toets je de instructie?
 - A: Een ander droog laten volgen en onduidelijkheden noteren.
 - B: Alleen zelf verklaren dat ze duidelijk is.
 - C: Een AI-score als bewijs nemen.
 
-Antwoord A: A past: Een ander droog laten volgen en onduidelijkheden noteren. De andere keuzes (Alleen zelf verklaren dat ze duidelijk is.; Een AI-score als bewijs nemen.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: Een ander kan door de instructie droog te volgen verborgen aannames van de schrijver ontdekken. Je eigen zekerheid en een losse AI-score tonen niet of iemand met dezelfde invoer daadwerkelijk dezelfde stappen kan volgen.
 
 ## Oefening
 

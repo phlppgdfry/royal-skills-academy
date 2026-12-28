@@ -19,7 +19,6 @@ Een verplichting kan vervallen voordat de veronderstelde opbrengst beschikbaar i
 
 Financiering verandert wie welke aanspraak heeft en welke kasdruk ontstaat. Het risico van een project verdwijnt niet omdat een ander geld verstrekt. Vergelijk looptijd, betaalmomenten en ruimte voor een tegenvaller. Een gemiddeld positief scenario kan tussentijdse tekorten verbergen. De beperkte periode-eindencontrole in het lab is daarom geen volledig liquiditeitsplan.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Een betaling vandaag en een ontvangst aan het einde van jaar twee kunnen een tus
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Een positieve waarde over de hele horizon gebruiken om alle betaalmomenten goed te keuren kan een vroeg tekort missen. Bekijk kasdruk op de relevante momenten, ook binnen een periode als betalingen pieken.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Alleen bij drie scenario’s.
 - C: Nee, timing kan toch knellen.
 
-Antwoord C: C: Nee, timing kan toch knellen. De andere opties (Ja, altijd. / Alleen bij drie scenario’s.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: NPV vergelijkt gedisconteerde stromen over een horizon; een tekort kan al eerder optreden. Positieve NPV of meerdere scenario’s garandeert daarom geen betaalbaarheid op ieder moment. Controleer kasdruk afzonderlijk.
 
 2. Een periode-eindencontrole mist mogelijk?
 - A: Tussentijdse betaalpieken.
 - B: Alle bekende eindstanden.
 - C: De ingevoerde startkas.
 
-Antwoord A: A: Tussentijdse betaalpieken. De andere opties (Alle bekende eindstanden. / De ingevoerde startkas.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Een voldoende saldo op het periode-einde kan een tekort eerder in dezelfde periode verbergen. De startkas en eindstanden kunnen correct zijn terwijl een betaalpiek tussendoor ontbreekt. Onderzoek zo nodig fijnere timing.
 
 3. Wat moet je expliciet maken?
 - A: Alleen de gewenste lening.
 - B: Looptijd, momenten en eenmalige posten.
 - C: Alleen het gemiddelde resultaat.
 
-Antwoord B: B: Looptijd, momenten en eenmalige posten. De andere opties (Alleen het gemiddelde resultaat. / Alleen de gewenste lening.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Looptijd, betaalmomenten en eenmalige posten maken zichtbaar wanneer verplichtingen de kas raken. Alleen een gewenst leenbedrag of gemiddeld resultaat kan een tussentijds tekort verhullen en beschrijft de betaalplanning niet.
 
 ## Oefening
 

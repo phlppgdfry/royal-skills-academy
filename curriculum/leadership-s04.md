@@ -19,11 +19,10 @@ Fictief Havenlicht kan zes uur gebruiken voor gesprekken voorbereiden, een klein
 
 Een keuze onder onzekerheid hoeft niet zeker te eindigen om zorgvuldig te zijn. Beoordeel eerst welke informatie toen beschikbaar was, welke alternatieven serieus zijn bekeken en wat niet bekend was. Beoordeel daarna de uitkomst met haar bron en beperking. Geluk of pech is niet automatisch bewijs voor goede of slechte proceskwaliteit. Een toekomstig besluit kan wel veranderen door nieuw bewijs.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Een aannemelijke verklaring als feit opschrijven maakt het besluit zekerder dan de case toelaat. Geef iedere belangrijke aanname een bronstatus en noem een waarneming die haar zou weerleggen.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Twee fictieve notities bestaan.
 - C: Alle klanten gaan betalen.
 
-Antwoord B: B: Twee fictieve notities bestaan. De andere opties (Alle klanten gaan betalen. / De markt is bewezen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: De twee notities zijn binnen de fictieve case gegeven. Ze bewijzen niet dat de markt gevalideerd is of dat alle klanten betalen. Houd het bestaan van documenten apart van hun bewijskracht.
 
 2. Wat is een aanname?
 - A: De genoemde tijdsgrens van zes uur.
 - B: Dat er drie besproken opties zijn.
 - C: Bereikbaarheid van passende deelnemers.
 
-Antwoord C: C: Bereikbaarheid van passende deelnemers. De andere opties (De genoemde tijdsgrens van zes uur. / Dat er drie besproken opties zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: De case noemt tijd en opties expliciet, maar bevestigt nog geen toegang tot passende deelnemers. Die bereikbaarheid is dus een te onderzoeken aanname en kan de uitvoerbaarheid van de proef beperken.
 
 3. Wat maakt onzekerheid bruikbaar?
 - A: Benoemen wat de interpretatie zou weerleggen.
 - B: Een willekeurig percentage kiezen.
 - C: Tegenbewijs verwijderen.
 
-Antwoord A: A: Benoemen wat de interpretatie zou weerleggen. De andere opties (Een willekeurig percentage kiezen. / Tegenbewijs verwijderen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Een mogelijke weerlegging maakt duidelijk welk nieuw bewijs jouw interpretatie zou veranderen. Een willekeurig percentage geeft schijnprecisie; tegenbewijs verwijderen maakt de keuze juist minder controleerbaar.
 
 ## Oefening
 

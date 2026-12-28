@@ -38,21 +38,21 @@ Waarom is één klantmaand een andere eenheid dan één nieuwe klant? Wat blijft
 - B: 50 gegarandeerde nettowinst per nieuwe klant.
 - C: 150 kasontvangst.
 
-Antwoord A: A houdt eenheid en grens correct. B en C veranderen betekenis.
+Antwoord A: 100 minus 50 is 50 EUR bijdrage per klantmaand vóór niet-opgenomen kosten. Het is geen gegarandeerde nettowinst per nieuwe klant. Optellen tot 150 heeft geen betekenis als bijdrage of kasontvangst in deze berekening.
 
 2. Wat gebeurt bij groei met blijvend negatieve eenheidsbijdrage?
 - A: Automatisch winst door meer klanten.
 - B: Meer volume kan het verlies vergroten binnen hetzelfde model.
 - C: Vaste kosten verdwijnen volledig.
 
-Antwoord B: B volgt uit de negatieve bijdrage. A en C zijn ongegrond.
+Antwoord B: Bij blijvend negatieve eenheidsbijdrage voegt iedere extra eenheid binnen hetzelfde model een verliesbijdrage toe. Meer klanten garanderen dan geen winst. Vaste kosten verdwijnen niet doordat volume groeit.
 
 3. Welke invoer is verdacht?
 - A: Een duidelijke klantmaanddefinitie.
 - B: Een expliciet ontbrekende post.
 - C: Onbekende servicekosten stil op nul zetten.
 
-Antwoord C: C verbetert een ratio zonder bewijs. A en B helpen juist de interpretatie.
+Antwoord C: Onbekende servicekosten nul maken verhoogt de berekende bijdrage zonder waarneming. Een duidelijke klantmaanddefinitie en expliciet ontbrekende post helpen juist zien wat de ratio wel en niet omvat.
 
 ## Oefening
 

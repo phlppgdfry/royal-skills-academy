@@ -42,7 +42,7 @@ Welke sterke kant heeft de chatgroep? Wanneer is een productverschil ook beteken
 
 Antwoord C: C weerspiegelt hoe een taak zonder aankoop kan worden opgelost. A en B beperken de vergelijking kunstmatig.
 
-2. Welke vergelijking is het eerlijkst?
+2. Hoe vergelijkt Papierpad zijn aanbod het eerlijkst met bestaande alternatieven?
 - A: Jouw product op alle criteria automatisch maximaal scoren.
 - B: Alle opties op dezelfde relevante criteria beoordelen en onbekenden laten staan.
 - C: Bij de concurrent alleen prijs en bij jezelf alleen voordelen noemen.

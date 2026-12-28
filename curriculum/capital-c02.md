@@ -19,7 +19,6 @@ De opportuniteitskost is wat de beste beschikbare niet-gekozen optie had kunnen 
 
 Middelen zijn schaars, dus een keuze sluit andere inzet voorlopig uit. Vergelijk niet alleen één aantrekkelijk project met een lege pagina, maar ook wat je opgeeft. Dezelfde euro en hetzelfde uur zijn niet gelijktijdig voor alle opties beschikbaar. Een buffer kan ruimte voor onzekerheid behouden zonder in dit model een rendement op te leveren. Een keuze die op papier waarde toevoegt kan toch niet uitvoerbaar zijn binnen kas of tijd.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Vergelijk de proef met verbetering van de bestaande levering, niet uitsluitend m
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Alleen de factuurprijs bekijken laat zien wat je betaalt, maar niet welk haalbaar alternatief je opgeeft. Benoem dat alternatief expliciet en presenteer een onzekere opbrengst ervan niet als vaststaand feit.
 
 ## Haal op zonder terug te lezen
 
@@ -38,23 +37,23 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 1. Wat hoort bij opportuniteitskosten?
 - A: Alleen de factuurprijs.
 - B: Een gegarandeerd marktrendement.
-- C: De opgegeven beschikbare alternatiefwaarde.
+- C: De waarde van het beste haalbare alternatief dat je door deze keuze opgeeft.
 
-Antwoord C: C: De opgegeven beschikbare alternatiefwaarde. De andere opties (Alleen de factuurprijs. / Een gegarandeerd marktrendement.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Opportuniteitskosten betreffen de waarde van het beste haalbare alternatief dat je opgeeft. Dat gaat verder dan de factuurprijs. Het alternatief moet onderbouwd en beschikbaar zijn; een gegarandeerd marktrendement is hier niet gegeven.
 
 2. Wat is een geldig alternatief?
 - A: Geld reserveren of uitstellen.
 - B: Alleen meer technologie bouwen.
 - C: Een verzonnen opbrengst als feit.
 
-Antwoord A: A: Geld reserveren of uitstellen. De andere opties (Alleen meer technologie bouwen. / Een verzonnen opbrengst als feit.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Reserveren of uitstellen houdt middelen beschikbaar en kan dus een echt alternatief zijn. Alleen verder bouwen opnemen vernauwt de keuze. Een verzonnen opbrengst mag niet als waargenomen alternatief worden meegeteld.
 
 3. Technische interesse bewijst?
 - A: Dat tijd onbeperkt is.
 - B: Geen zakelijke prioriteit op zichzelf.
 - C: Zeker positieve waarde.
 
-Antwoord B: B: Geen zakelijke prioriteit op zichzelf. De andere opties (Zeker positieve waarde. / Dat tijd onbeperkt is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Technische interesse verklaart waarom je iets wilt maken, maar bewijst geen zakelijke prioriteit of positieve waarde. Tijd en middelen blijven beperkt. Vergelijk daarom ook het nut en de uitvoerbaarheid van andere inzet.
 
 ## Oefening
 

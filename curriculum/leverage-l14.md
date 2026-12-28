@@ -23,7 +23,7 @@ Test de taakbrief met twee vragen: wat doe je wanneer de bron ontbreekt en wie b
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+Een deadline overschrijden geeft geen extra beslisrechten. Leg vóór de uitvoering vast wie beslist bij ontbrekende bronnen, onduidelijke verwachtingen of een overschreden tijdsgrens.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: Automatisch het model.
 - C: Iedereen en dus niemand.
 
-Antwoord A: A past: De aangewezen bevoegde eigenaar. De andere keuzes (Automatisch het model.; Iedereen en dus niemand.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: Bij onduidelijke contractinhoud beslist de daarvoor bevoegde eigenaar. Een model of onbepaalde groep krijgt die bevoegdheid niet doordat er een concept is. Laat daarom het escalatiepunt en de beslisruimte expliciet staan.
 
 2. Waarom een vroeg controlepunt?
 - A: Om elk detail altijd te blokkeren.
 - B: Om verkeerd begrip vóór veel vervolgwerk te ontdekken.
 - C: Om acceptatiecriteria te vermijden.
 
-Antwoord B: B past: Om verkeerd begrip vóór veel vervolgwerk te ontdekken. De andere keuzes (Om elk detail altijd te blokkeren.; Om acceptatiecriteria te vermijden.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: Vroeg een klein tussenresultaat bekijken kan verkeerd taakbegrip zichtbaar maken vóór veel vervolgwerk. Dat vraagt relevante criteria en hoeft niet ieder detail te blokkeren. Criteria weglaten maakt de controle juist minder bruikbaar.
 
 3. Tijdsgrens overschreden betekent?
 - A: Extra bevoegdheden krijgen.
 - B: Zonder bron extern doorgaan.
 - C: De afgesproken escalatie gebruiken.
 
-Antwoord C: C past: De afgesproken escalatie gebruiken. De andere keuzes (Extra bevoegdheden krijgen.; Zonder bron extern doorgaan.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Een overschreden tijdsgrens activeert de afgesproken escalatie. Ze verleent geen extra rechten en maakt ontbrekende bronnen niet geldig. De eigenaar moet de scope, middelen of vervolgstap opnieuw afwegen.
 
 ## Oefening
 

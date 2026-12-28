@@ -1,10 +1,10 @@
-# Eenheidskosten en cash modeleren
+# Eenheidskosten en cash modelleren
 
 ID: `graduation-i28` · Week 51 · Originele integratieles · Fictieve case
 
 ## Wat je hierna kunt
 
-- Eenheidskosten en cash modeleren met een controleerbare redenering.
+- Eenheidskosten en cash modelleren met een controleerbare redenering.
 - Bewijs, aannames, middelen en een mogelijk tegenargument bij elkaar brengen.
 
 ## De concrete situatie
@@ -60,7 +60,7 @@ Antwoord C: 140 EUR bijdrage gedeeld door tien eigen uren is 14 per uur in deze 
 
 ## Oefening
 
-Maak voor Oever een memo van maximaal één pagina over “Eenheidskosten en cash modeleren”. Beantwoord: Wat is bijdrage vóór eigen tijd? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Kostenafbakening; Uitvoerbaar proces; Kasgrens en alternatief. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
+Maak voor Oever een memo van maximaal één pagina over “Eenheidskosten en cash modelleren”. Beantwoord: Wat is bijdrage vóór eigen tijd? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Kostenafbakening; Uitvoerbaar proces; Kasgrens en alternatief. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
 
 ## Praktijkmissie
 

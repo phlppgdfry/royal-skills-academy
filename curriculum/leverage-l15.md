@@ -23,7 +23,7 @@ Een passende keuze voor vier eenvoudige maandvragen kan zijn dat Noor het handma
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+Een laag uurtarief vergelijken met alleen je eigen uitvoeringstijd is geen eerlijke ruil. Neem briefing, controle, herstel en dezelfde kwaliteitsgrens mee, ook wanneer leren delegeren een afzonderlijk doel is.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: 85 totale minuten.
 - C: Automatisch 60 minuten besparing.
 
-Antwoord B: B past: 85 totale minuten. De andere keuzes (30 totale minuten.; Automatisch 60 minuten besparing.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: De totale inzet is 30+20+20+15 = 85 minuten. Alleen de uitvoering van 30 minuten noemen laat briefing, review en herstel weg. Een besparing kun je pas berekenen tegenover een vergelijkbare uitgangssituatie.
 
 2. Een leerdoel voor delegatie is?
 - A: Al gerealiseerde kasbesparing.
 - B: Een garantie op schaal.
 - C: Een apart doel dat je expliciet kunt onderzoeken.
 
-Antwoord C: C past: Een apart doel dat je expliciet kunt onderzoeken. De andere keuzes (Al gerealiseerde kasbesparing.; Een garantie op schaal.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Leren delegeren kan een eigen doel zijn, ook als de eerste cyclus geen tijd bespaart. Benoem wat je wilt leren en hoe je dat toetst. Het leerdoel bewijst nog geen ontvangen geld of schaalbaarheid.
 
 3. Welke vergelijking is bruikbaar?
 - A: Dezelfde taak, kwaliteit, periode en totale kosten.
 - B: Alleen het laagste uurtarief.
 - C: Alleen de snelheid van één deelstap.
 
-Antwoord A: A past: Dezelfde taak, kwaliteit, periode en totale kosten. De andere keuzes (Alleen het laagste uurtarief.; Alleen de snelheid van één deelstap.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: Vergelijk dezelfde taak en kwaliteitsgrens over dezelfde periode, met alle relevante inzet. Een lager uurtarief of snellere deelstap kan samengaan met meer briefing en herstel. Dat verschil verdwijnt niet door het weg te laten.
 
 ## Oefening
 

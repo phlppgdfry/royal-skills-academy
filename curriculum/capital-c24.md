@@ -19,7 +19,6 @@ Schrijf gekozen optie, afgewezen alternatieven, onzekerheid, signalen en reviewd
 
 Een allocatiememo verbindt cijfers, bewijs, capaciteit en een keuze. Benoem afgewezen opties en opportuniteitskosten. Bewaar aannames en een signaal dat herziening vraagt. De werkplaats koppelt een eerder Leadership-besluit van dezelfde venture, zonder het te herschrijven. Er is geen automatische opdracht, transactie of financieringsaanvraag. De export bevat jouw redenering, geen professionele goedkeuring.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Een opvolgbaar memo noemt de gekozen optie en de beste afgewezen optie, niet all
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Alleen de winnaar bewaren maakt later onduidelijk waarom andere routes zijn afgevallen. Houd ook het beste afgewezen alternatief en een concrete heroverwegingsregel in het memo, zodat nieuwe kennis traceerbaar kan leiden tot een ander besluit.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Alleen het hoogste getal.
 - C: Een zekere opbrengstclaim.
 
-Antwoord A: A: Keuze, afwijzingen, onzekerheid, signalen en review. De andere opties (Alleen het hoogste getal. / Een zekere opbrengstclaim.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Keuze, afgevallen alternatieven, onzekerheid, signalen en review maken het besluit later navolgbaar. Alleen het hoogste getal verbergt de afweging; een zekere opbrengstclaim gaat verder dan een voorwaardelijk model.
 
 2. Nieuwe informatie vraagt?
 - A: Het wissen van tegenbewijs.
 - B: Een zichtbare herafweging.
 - C: Een stil mooier gemaakt verleden.
 
-Antwoord B: B: Een zichtbare herafweging. De andere opties (Een stil mooier gemaakt verleden. / Het wissen van tegenbewijs.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Nieuwe informatie hoort zichtbaar bij een herafweging of volgende versie. Laat de oorspronkelijke aannames leesbaar. Tegenbewijs wissen of het verleden mooier maken verhindert dat je kunt beoordelen wat je werkelijk hebt geleerd.
 
 3. Het allocatielab voert uit?
 - A: Iedere gekozen optie automatisch.
 - B: Alleen transacties met positieve NPV.
 - C: Geen aankoop, betaling of aanvraag.
 
-Antwoord C: C: Geen aankoop, betaling of aanvraag. De andere opties (Iedere gekozen optie automatisch. / Alleen transacties met positieve NPV.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Het lab bewaart jouw analyse en keuze lokaal. Het koopt niets, betaalt niets en start geen financieringsaanvraag. Ook een positieve NPV verandert die scheiding tussen voorbereiden en werkelijke uitvoering niet.
 
 ## Oefening
 

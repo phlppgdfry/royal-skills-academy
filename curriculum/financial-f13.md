@@ -33,26 +33,26 @@ Reken 50 en 51 opnieuw uit. Welke aannames maken de uitkomst nog geen verkooppro
 
 ## Quiz
 
-1. Wat is de bijdrage in base?
+1. In het basisscenario zijn de prijs 100 EUR en de variabele kosten 40 EUR per eenheid. Wat is de bijdrage per eenheid?
 - A: 140.
 - B: 60 per eenheid.
 - C: 3000 per eenheid.
 
-Antwoord B: B trekt variabele kosten van prijs af. A telt op; C is vaste periodekost.
+Antwoord B: Bij 100 EUR prijs en 40 EUR variabele kosten is de bijdrage 60 EUR per eenheid. Optellen tot 140 is geen bijdrage. De 3000 betreft vaste kosten per periode en mag niet als eenheidsbijdrage worden gebruikt.
 
 2. Waarom is bij 3001 vaste kosten 51 nodig?
 - A: Vijftig bijdragen leveren slechts 3000 en de producten zijn ondeelbaar.
 - B: Omdat ieder model 51 voorschrijft.
 - C: Omdat omzet altijd winst is.
 
-Antwoord A: A controleert de grens direct. B en C zijn onjuist.
+Antwoord A: Vijftig maal 60 levert slechts 3000 EUR bijdrage en dekt 3001 EUR vaste kosten niet volledig. Bij ondeelbare producten rond je daarom op naar 51. Dat volgt uit deze grens, niet uit een universeel aantal.
 
 3. Wat bewijst een break-evenberekening niet?
 - A: Welke formule is gebruikt.
 - B: Een rekenkundige modelgrens.
 - C: Dat de markt en capaciteit de benodigde afzet werkelijk leveren.
 
-Antwoord C: C vraagt aanvullende gegevens. A en B kunnen wel worden getoond.
+Antwoord C: Break-even geeft de afzet waarbij het model de gekozen vaste kosten dekt. Het toont geen werkelijk bereikbare vraag of capaciteit. De formule en modelgrens zijn wel controleerbaar; haalbare verkoop vraagt ander bewijs.
 
 ## Oefening
 

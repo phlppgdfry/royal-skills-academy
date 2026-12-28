@@ -116,3 +116,9 @@ De volgende actie draagt een expliciet type en leerpad-ID. Een niet-lesactie geb
 De gebruiker heeft publicatie onder het bestaande GitHub-account opgedragen. Het aangemelde account is `phlppgdfry`; een publieke projectrepository host dezelfde statische app. De build neemt `NEXT_PUBLIC_BASE_PATH` op; Next Link prefixeert routes, gewone downloadankers krijgen dezelfde prefix expliciet. De workflow publiceert uitsluitend na handmatige start en geslaagde checks. Geen account, database, analytics of nieuwe dependency.
 
 De v1-opslagsleutel blijft stabiel. Voortgang leeft per browserorigin, zonder padscheiding; dit is nu expliciet uitgelegd voor github.io-projecten. Verhuizen naar een andere origin verloopt via bestaande preview/bevestiging van JSON-import. Publieke hosting verandert de vertrouwelijkheid van browserinvoer niet in een cloudbackup. GitHub ontvangt normale hostingverzoeken. Geen nieuwe licentie toegekend.
+
+## 0.11.4 — concepten en eindredactie, 28 december 2026
+
+De gebruiker koos automatische conceptopslag en de volledige redactionele controleronde. Concepten zijn een optioneel veld in de bestaande voortgangstransactie, zodat import/export geen twee opslagbestanden gedeeltelijk kan vervangen. Direct bewaren per wijziging; geen automatische voltooiing, beoordeling of XP. Geen expiratie of stille verwijdering. Bestanden en bevestigingen blijven bewust. Het strikte oude schema kan een nieuwe backup met concepten weigeren; de nieuwe app blijft oude backups lezen.
+
+De 156 lessen en 468 vragen zijn systematisch gecontroleerd, met gerichte herformulering van verklaringen, specifieke valkuilen en onduidelijke vragen. Bestaande antwoord-ID’s en beoordelingsregels zijn behouden. Het dekkingsoverzicht is controleerbaar en wordt niet voorgesteld als onafhankelijke vakexpertaudit. Geen nieuwe dependency of dienst. GitHub Pages blijft de reeds geautoriseerde publicatiehost.

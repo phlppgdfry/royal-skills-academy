@@ -23,7 +23,7 @@ Een delegatiebrief is nog geen gegeven opdracht. Bewaren levert geen echte medew
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+Een opdracht zoals maak het perfect geeft geen herkenbaar eindresultaat. Maak de verwachte uitvoer klein genoeg om te reviewen en benoem waar de bevoegdheid van de uitvoerder ophoudt.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: Maak het perfect.
 - C: Lever één brononderbouwd concept en lijst onbekenden.
 
-Antwoord C: C past: Lever één brononderbouwd concept en lijst onbekenden. De andere keuzes (Doe onderzoek.; Maak het perfect.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Eén brononderbouwd concept met een lijst onbekenden is herkenbare uitvoer die gereviewd kan worden. Doe onderzoek en maak het perfect laten open wat af moet zijn, op welke basis en binnen welke grens.
 
 2. Bewaren van een delegatiebrief doet wat?
 - A: Alleen je lokale plan bewaren.
 - B: Automatisch iemand inhuren.
 - C: Een extern bericht verzenden.
 
-Antwoord A: A past: Alleen je lokale plan bewaren. De andere keuzes (Automatisch iemand inhuren.; Een extern bericht verzenden.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: Een delegatiebrief opslaan bewaart in deze app alleen een lokaal plan. Er is geen uitvoerder ingehuurd en geen bericht verstuurd. Onderzoek en toestemming voor echte uitvoering blijven afzonderlijke handelingen.
 
 3. Wat hoort bij de brief?
 - A: Alleen een deadline.
 - B: Acceptatie, context, bevoegdheid en reviewmoment.
 - C: Onbeperkte rechten als standaard.
 
-Antwoord B: B past: Acceptatie, context, bevoegdheid en reviewmoment. De andere keuzes (Alleen een deadline.; Onbeperkte rechten als standaard.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: Acceptatie, context, bevoegdheid en review bepalen wat iemand mag opleveren en wanneer overleg nodig is. Alleen een deadline beschrijft dat niet; onbeperkte rechten zijn geen noodzakelijke voorwaarde voor een begrensde taak.
 
 ## Oefening
 

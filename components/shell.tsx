@@ -119,6 +119,16 @@ export function Shell({ children }: { children: ReactNode }) {
             </p>
           </div>
         )}
+        {Boolean(progress.drafts?.length) && (
+          <div className="storage-banner" role="status">
+            <Icon name="shield" />
+            <p>
+              {progress.drafts!.length} automatisch bewaarde concepten{status === "session" ? " alleen in dit tabblad" : " in deze browser"}.
+              {" "}Concepten tellen pas mee na bewust indienen en zitten in je JSON-backup.
+              {" "}<Link href="/settings/">Backup en conceptbeheer</Link>
+            </p>
+          </div>
+        )}
         <main id="main" tabIndex={-1}>
           {children}
         </main>

@@ -25,7 +25,7 @@ Schrijf de grootheden en bewijsstukken eerst los op. Onderscheid wat in deze fic
 
 ## Alternatief en beperking
 
-Drie recente overdrachten observeren en pas daarna een handmatig proefaanbod maken.. Dit is een optie om te onderzoeken, geen universeel recept. Alle aantallen horen bij dezelfde vier weken; aanvragen zijn geen unieke kopers met budget. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
+Drie recente overdrachten observeren en pas daarna een handmatig proefaanbod maken. Dit is een optie om te onderzoeken, geen universeel recept. Alle aantallen horen bij dezelfde vier weken; aanvragen zijn geen unieke kopers met budget. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
 
 ## Veelgemaakte fout
 
@@ -60,7 +60,7 @@ Antwoord C: Controleer het concrete verlies en de herkomst van de schatting. Pag
 
 ## Oefening
 
-Maak voor Baken een memo van maximaal één pagina over “Koperbewijs beoordelen”. Beantwoord: Welk bewijs onderscheidt belangstelling van werkelijk probleemgedrag? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Koperbewijs met noemer en periode onderscheiden van interesse.; Aanbod, doelgroep en kanaal in één toetsbare keuze verbinden.; Uren, budget, tegenbewijs en stopcriterium vastleggen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
+Maak voor Baken een memo van maximaal één pagina over “Koperbewijs beoordelen”. Beantwoord: Welk bewijs onderscheidt belangstelling van werkelijk probleemgedrag? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Koperbewijs met noemer en periode onderscheiden van interesse; Aanbod, doelgroep en kanaal in één toetsbare keuze verbinden; Uren, budget, tegenbewijs en stopcriterium vastleggen. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
 
 ## Praktijkmissie
 

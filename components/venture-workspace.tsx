@@ -1,4 +1,6 @@
 "use client";
+import { useFormDraft } from "@/lib/progress/use-form-draft";
+import { useDraftState } from "@/lib/progress/use-draft-state";
 import {
   capitalNotes,
   parseCapital,
@@ -56,6 +58,7 @@ function VentureForm({
   const { store, status } = useProgress();
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
+  const formDraft = useFormDraft(`venture:${venture?.id ?? "new"}`);
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const data = new FormData(event.currentTarget);
@@ -84,13 +87,14 @@ function VentureForm({
       if (!saved) throw new Error("Herstel eerst je opslag via Instellingen.");
       setError("");
       setMessage("Venture bewaard. Lege baselinevelden blijven onbekend.");
+      store.clearDraft(`venture:${venture?.id ?? "new"}`);
       onSaved();
     } catch (issue) {
       setError(errorText(issue));
     }
   }
   return (
-    <form className="workspace-form settings-section" onSubmit={submit}>
+    <form {...formDraft} className="workspace-form settings-section" onSubmit={submit}>
       <h2>{venture ? "Je focusventure" : "Een venture toevoegen"}</h2>
       <p className="small muted">
         Schrijf aannames als aannames. Er worden geen gegevens uit je echte
@@ -186,13 +190,14 @@ function EvidenceForm({ venture }: { venture: Venture }) {
   const productPlans = productHistory(progress.events, venture.id).filter(
     (h) => h.draft.worksheet === "experiment",
   );
-  const [missionId, setMissionId] = useState(publishedMissions()[0].id);
+  const [missionId, setMissionId] = useDraftState(`evidence:${venture.id}`, "missionId", publishedMissions()[0].id, value => publishedMissions().some(m => m.id === value));
   const mission = publishedMissions().find((m) => m.id === missionId)!;
   const { store, status } = useProgress();
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
+  const formDraft = useFormDraft(`evidence:${venture.id}:${missionId}`, ["mission"]);
   return (
-    <form
+    <form {...formDraft}
       className="settings-section workspace-form"
       onSubmit={(event) => {
         event.preventDefault();
@@ -218,6 +223,7 @@ function EvidenceForm({ venture }: { venture: Venture }) {
           setMessage(
             "Praktijkbewijs toegevoegd. De eerste volledige missie telt eenmaal voor 50 XP.",
           );
+          store.clearDraft(`evidence:${venture.id}:${missionId}`);
           event.currentTarget.reset();
         } catch (issue) {
           setError(errorText(issue));
@@ -497,8 +503,9 @@ function WeekForm({ venture }: { venture: Venture }) {
   const { store, status } = useProgress();
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
+  const formDraft = useFormDraft(`weekreview:${venture.id}:${isoWeek(localDate())}`);
   return (
-    <form
+    <form {...formDraft}
       className="settings-section workspace-form"
       onSubmit={(event) => {
         event.preventDefault();
@@ -515,6 +522,7 @@ function WeekForm({ venture }: { venture: Venture }) {
           setMessage(
             "Weekreview bewaard. Elke kalenderweek levert maximaal één beloning van 10 XP op.",
           );
+          store.clearDraft(`weekreview:${venture.id}:${isoWeek(localDate())}`);
           event.currentTarget.reset();
         } catch (issue) {
           setError(errorText(issue));
@@ -560,7 +568,7 @@ function WeekForm({ venture }: { venture: Venture }) {
 
 export function VentureWorkspace() {
   const { progress, status, store } = useProgress();
-  const [newVenture, setNewVenture] = useState(false);
+  const [newVenture, setNewVenture] = useDraftState("ventures:selection", "newVenture", false);
   const [notice, setNotice] = useState("");
   if (status === "loading") return <p>Je venturelogboek laden…</p>;
   const active = progress.ventures.find(

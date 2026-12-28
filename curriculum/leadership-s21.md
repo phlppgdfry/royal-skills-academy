@@ -19,11 +19,10 @@ Koppel een beperkte reactie aan het signaal en benoem wie beslist. Bij te veel o
 
 Een risicoverkenning is een manier om kwetsbaarheden zichtbaar te maken, geen voorspelling van het precieze verloop. Onderscheid de ongewenste gebeurtenis, mogelijke gevolgen en wat je vroeg zou kunnen zien. Kans blijft een kwalitatieve inschatting of onbekend. Een willekeurige schaal vermenigvuldigen met een andere schaal maakt de kennis niet nauwkeuriger. De vijf eigen oefenrisico’s krijgen daarom geen totaalscore.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Een naam naast een maatregel zetten bewijst geen aanvaarde verantwoordelijkheid. Controleer of de eigenaar de taak, grens, middelen en het reviewmoment kent en daadwerkelijk kan dragen.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Alleen “opletten”.
 - C: Een automatische externe opdracht.
 
-Antwoord A: A: Eigenaar, grens en heroverweging. De andere opties (Alleen “opletten”. / Een automatische externe opdracht.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Een maatregel vraagt iemand die binnen een benoemde grens mag reageren en een moment van heroverweging. Opletten laat dat open. Een naam invullen in deze app verstuurt geen werkelijke opdracht.
 
 2. Pauzeren kan?
 - A: Alle risico’s definitief oplossen.
 - B: Een passende reactie op capaciteitsdruk zijn.
 - C: Nooit verstandig zijn.
 
-Antwoord B: B: Een passende reactie op capaciteitsdruk zijn. De andere opties (Nooit verstandig zijn. / Alle risico’s definitief oplossen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Pauzeren kan tijdelijk ruimte maken wanneer capaciteit te krap is. Het lost de onderliggende risico’s niet definitief op; spreek af wat je eerst moet onderzoeken en onder welke voorwaarden hervatten verantwoord is.
 
 3. Een genoemde eigenaar bewijst?
 - A: Een getekend contract.
 - B: Dat monitoring al plaatsvond.
 - C: Geen echte aanvaarding van de rol.
 
-Antwoord C: C: Geen echte aanvaarding van de rol. De andere opties (Een getekend contract. / Dat monitoring al plaatsvond.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Een eigenaar noemen legt jouw voorstel vast. De persoon heeft de rol daarmee niet noodzakelijk aanvaard en er is nog geen monitoring uitgevoerd. Controleer die aanvaarding en uitvoering afzonderlijk.
 
 ## Oefening
 

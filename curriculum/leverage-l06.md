@@ -23,7 +23,7 @@ Probeer de stopregel met een fictieve fout. Als niemand reageert, mag de taak ni
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+Een reviewer noemen is geen uitgevoerde controle. Benoem wat die persoon ontvangt, waarover hij beslist en wat de uitvoerder doet als de review niet tijdig beschikbaar komt.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: Eigenaar, controlepunt, bewijs en bevoegdheid.
 - C: Een automatisch groen vinkje.
 
-Antwoord B: B past: Eigenaar, controlepunt, bewijs en bevoegdheid. De andere keuzes (Een naam zonder taak.; Een automatisch groen vinkje.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: Toezicht vraagt iemand die op een benoemd moment iets controleert en mag ingrijpen, met bewaard bewijs van die controle. Een naam zonder taak of automatisch groen vinkje bewijst niet dat review heeft plaatsgevonden.
 
 2. Reviewer reageert niet. Wat past?
 - A: Toch extern uitvoeren.
 - B: De onzekerheid wissen.
 - C: Stopregel volgen en open status behouden.
 
-Antwoord C: C past: Stopregel volgen en open status behouden. De andere keuzes (Toch extern uitvoeren.; De onzekerheid wissen.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Een ontbrekende reactie is geen toestemming. Volg de afgesproken stopregel en laat zichtbaar dat review openstaat. Toch extern uitvoeren neemt extra bevoegdheid; de onzekerheid wissen verandert de feitelijke status niet.
 
 3. Welke informatie hoort bij review?
 - A: Minimale relevante invoer, bron, concept en onzekerheid.
 - B: Alle klantdata zonder selectie.
 - C: Alleen een succespercentage.
 
-Antwoord A: A past: Minimale relevante invoer, bron, concept en onzekerheid. De andere keuzes (Alle klantdata zonder selectie.; Alleen een succespercentage.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: De reviewer heeft de relevante invoer, bron, het concept en de open onzekerheid nodig om de afweging te controleren. Alle klantdata meesturen is onnodig; een succespercentage alleen verbergt de inhoud en uitzonderingen.
 
 ## Oefening
 

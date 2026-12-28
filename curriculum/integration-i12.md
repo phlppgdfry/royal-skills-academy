@@ -25,7 +25,7 @@ Schrijf de grootheden en bewijsstukken eerst los op. Onderscheid wat in deze fic
 
 ## Alternatief en beperking
 
-Een handmatige export aanbieden om de exporthypothese goedkoop te toetsen.. Dit is een optie om te onderzoeken, geen universeel recept. Terugkeer betekent in dit voorbeeld opnieuw een planning maken, niet alleen inloggen. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
+Een handmatige export aanbieden om de exporthypothese goedkoop te toetsen. Dit is een optie om te onderzoeken, geen universeel recept. Terugkeer betekent in dit voorbeeld opnieuw een planning maken, niet alleen inloggen. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
 
 ## Veelgemaakte fout
 
@@ -60,7 +60,7 @@ Antwoord B: De dertig vrijwilligers kunnen verschillen van overige gebruikers. H
 
 ## Oefening
 
-Maak voor Ritme een memo van maximaal één pagina over “Een verbeterhypothese kiezen”. Beantwoord: Welke proef kan ontbrekende waarde onderscheiden van vergeten gebruik? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Cohort, tijdvenster en betekenisvolle handeling definiëren.; Selectievertekening en alternatieve verklaringen noemen.; Een toetsbare verbetering met uitkomst en stopregel kiezen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
+Maak voor Ritme een memo van maximaal één pagina over “Een verbeterhypothese kiezen”. Beantwoord: Welke proef kan ontbrekende waarde onderscheiden van vergeten gebruik? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Cohort, tijdvenster en betekenisvolle handeling definiëren; Selectievertekening en alternatieve verklaringen noemen; Een toetsbare verbetering met uitkomst en stopregel kiezen. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
 
 ## Praktijkmissie
 

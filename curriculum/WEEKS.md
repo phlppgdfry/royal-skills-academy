@@ -54,5 +54,5 @@
 | 48 | Integratie | **Bedrijf met meerdere investeringsopties** — Onvergelijkbare claims normaliseren; Onzekerheid en kasruimte beoordelen; Een allocatie verdedigen | Een integratiememo met alternatieve verklaring opleveren |
 | 49 | Eindproject | **Baseline en onderzoeksplan** — Een probleem en klantsegment afbakenen; Bestaand bewijs en leemten benoemen; Een realistisch proefplan maken | Capstonevoorstel met baseline en besliscriteria |
 | 50 | Eindproject | **Aanbod en praktijkproef** — Een aanbod koppelen aan bewijs; Een passende acquisitieproef uitvoeren; Werkelijke observaties bijhouden | Experimentlog met uitkomsten en beperkingen |
-| 51 | Eindproject | **Economie en uitvoerbaarheid** — Eenheidskosten en cash modeleren; Proces en risico documenteren; Alternatieven vergelijken | Rekenbijlage, procesblad en besluitmemo |
+| 51 | Eindproject | **Economie en uitvoerbaarheid** — Eenheidskosten en cash modelleren; Proces en risico documenteren; Alternatieven vergelijken | Rekenbijlage, procesblad en besluitmemo |
 | 52 | Eindproject | **Portfolio en verdediging** — Claims met bewijs verbinden; Tegenargumenten eerlijk behandelen; Een vervolgbesluit presenteren | Capstoneportfolio en terugblik op de beginmeting |

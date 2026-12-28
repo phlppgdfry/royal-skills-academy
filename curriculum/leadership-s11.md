@@ -19,11 +19,10 @@ Een uitvoerder die een concept mag schrijven, mag daarmee niet ook prijzen wijzi
 
 Rollen zijn afspraken over resultaat en beslissingen, geen ranglijst van personen. Eenzelfde eigenaar kan meerdere rollen dragen, maar moet conflicterende doelen herkennen. Een overdracht die alleen werk verschuift zonder benodigde informatie maakt een nieuw knelpunt. De werkbladen zijn eigen praktische onderwijskeuzes, niet een gevalideerd organisatiemodel of advies over arbeidsrecht.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Een recht om concepten te maken uitbreiden naar extern toezeggen verandert de bevoegdheid zonder akkoord. Leg per handeling vast wie beslist en wat er bij onbereikbaarheid van die persoon gebeurt.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Onbeperkte accounttoegang.
 - C: Geen automatisch recht op externe beloften.
 
-Antwoord C: C: Geen automatisch recht op externe beloften. De andere opties (Alle betaalbevoegdheid. / Onbeperkte accounttoegang.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Een concept voorbereiden is een andere bevoegdheid dan geld uitgeven, accounts openen of extern beloven. Geef per handeling expliciet aan wie mag beslissen. Een voorbereidingsrol verleent die rechten niet automatisch.
 
 2. Een onbereikbare beslisser vraagt?
 - A: Een expliciete escalatie of stopregel.
 - B: Stil extra bevoegdheid nemen.
 - C: Een status groen maken.
 
-Antwoord A: A: Een expliciete escalatie of stopregel. De andere opties (Stil extra bevoegdheid nemen. / Een status groen maken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Als de beslisser onbereikbaar is, volg je een vooraf afgesproken escalatie of stopregel. De afwezigheid geeft geen extra bevoegdheid. Een groene status zou ten onrechte suggereren dat het besluit al genomen is.
 
 3. De app wijst iemand werkelijk aan?
 - A: Alleen bij een hoge zelfscore.
 - B: Nee, het werkblad is een lokale oefening.
 - C: Ja, na iedere save.
 
-Antwoord B: B: Nee, het werkblad is een lokale oefening. De andere opties (Ja, na iedere save. / Alleen bij een hoge zelfscore.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Het werkblad bewaart alleen jouw lokale beschrijving van rollen. Het benadert niemand en registreert geen echte aanvaarding. Een hoge zelfscore of opslagactie benoemt dus geen uitvoerder in de werkelijkheid.
 
 ## Oefening
 

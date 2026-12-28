@@ -49,6 +49,11 @@ order.extend(["docs/MP11-CONTENT-REVIEW.md", "docs/MP11-STORAGE.md", "docs/MP11-
 order.append("master-prompts/README.md")
 order.extend(str(p.relative_to(ROOT)) for p in prompts)
 order.extend(["AGENTS.md", "PROGRESS.md", "CHANGELOG.md"])
+order.extend([
+    "docs/GITHUB-PAGES.md", "docs/handoffs/MP11-0.11.3.md",
+    "docs/DRAFTS-0.11.4.md", "docs/CONTENT-REVIEW-0.11.4.md",
+    "docs/RELEASE-0.11.4.md", "docs/handoffs/MP11-0.11.4.md",
+])
 sections = {name: f"doc-{i}" for i, name in enumerate(order)}
 
 

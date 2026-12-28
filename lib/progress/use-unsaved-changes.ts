@@ -1,12 +1,14 @@
 "use client";
 import { useEffect } from "react";
+import { useProgress } from "@/components/progress-provider";
 
 export const UNSAVED_MESSAGE = "Je hebt onbewaarde invoer. Wil je die verlaten? Kies Annuleren om eerst te bewaren.";
 
 /** Protect explicitly unsaved input; saved session-only work is covered by the storage banner. */
-export function useUnsavedChanges(dirty: boolean) {
+export function useUnsavedChanges(dirty: boolean, automaticallySaved = false) {
+  const { status } = useProgress();
   useEffect(() => {
-    if (!dirty) return;
+    if (!dirty || (automaticallySaved && status === "ready")) return;
     const beforeUnload = (event: BeforeUnloadEvent) => {
       event.preventDefault();
       event.returnValue = "";
@@ -28,5 +30,5 @@ export function useUnsavedChanges(dirty: boolean) {
       window.removeEventListener("beforeunload", beforeUnload);
       document.removeEventListener("click", beforeLink, true);
     };
-  }, [dirty]);
+  }, [dirty, automaticallySaved, status]);
 }

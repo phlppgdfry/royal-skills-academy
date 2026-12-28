@@ -23,7 +23,7 @@ Test beide situaties apart: hetzelfde verzoek tweemaal en een onzekere uitkomst 
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+Een timeout betekent niet dat de actie aan de andere kant is uitgebleven. Controleer beschikbare statusinformatie vóór opnieuw proberen en houd een onzekere uitkomst zichtbaar als de controle nog geen uitsluitsel geeft.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: Een tweede concept maken.
 - C: Blind een betaling starten.
 
-Antwoord A: A past: Bestaand concept respecteren. De andere keuzes (Een tweede concept maken.; Blind een betaling starten.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: Bij een herhaalde aanvraag met dezelfde identiteit onderzoek je eerst de eerder vastgelegde status. Anders kan één bedoeling tot meerdere handelingen leiden. Een nieuw label maken of altijd opnieuw starten lost dat duplicatierisico niet op.
 
 2. Een timeout bewijst?
 - A: Dat er niets is gebeurd.
 - B: Alleen dat tijdig antwoord ontbrak; uitkomst kan onzeker zijn.
 - C: Dat onbeperkt herhalen veilig is.
 
-Antwoord B: B past: Alleen dat tijdig antwoord ontbrak; uitkomst kan onzeker zijn. De andere keuzes (Dat er niets is gebeurd.; Dat onbeperkt herhalen veilig is.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: Een timeout betekent dat er niet tijdig antwoord kwam; de andere kant kan de actie al hebben uitgevoerd. Controleer de status vóór herhalen. Niets gebeurd aannemen of onbeperkt opnieuw proberen kan dubbele effecten veroorzaken.
 
 3. Zelfde ID met gewijzigde productnaam vraagt?
 - A: Stil oude uitvoer gebruiken.
 - B: Een willekeurige tweede actie.
 - C: Conflictbehandeling volgens het plan.
 
-Antwoord C: C past: Conflictbehandeling volgens het plan. De andere keuzes (Stil oude uitvoer gebruiken.; Een willekeurige tweede actie.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Dezelfde identiteit met gewijzigde inhoud is een conflict, geen gewone herhaling. Controleer welke aanvraag bedoeld is en volg de herstelafspraak. Oude uitvoer blind hergebruiken of willekeurig een tweede actie starten verbergt het verschil.
 
 ## Oefening
 

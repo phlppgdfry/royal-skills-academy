@@ -12,6 +12,7 @@ import { parseFinanceNote, validFinanceNote } from "../finance/draft";
 import { parseProductNote, validProductNote } from "../product/drafts";
 import { productHistoryErrors } from "../product/history";
 import { z } from "zod";
+import { draftSchema } from "./drafts";
 import { validateMarketingNote, parseMarketingNote } from "../marketing/drafts";
 import { validScenarioPath } from "../content/scenario";
 import {
@@ -445,9 +446,12 @@ export const progressSchema = z
     notes: z.array(noteSchema).max(500),
     ventures: z.array(ventureSchema).max(50),
     evidence: z.array(evidenceSchema).max(1000),
+    drafts: z.array(draftSchema).max(512).optional(),
   })
   .strict()
   .superRefine((data, ctx) => {
+    if (new Set(data.drafts?.map(d => d.scope)).size !== (data.drafts?.length ?? 0))
+      ctx.addIssue({ code: "custom", message: "Dubbele conceptcontexten." });
     for (const key of ["events", "notes", "ventures", "evidence"] as const) {
       if (new Set(data[key].map((item) => item.id)).size !== data[key].length)
         ctx.addIssue({ code: "custom", message: `Dubbele IDs in ${key}.` });

@@ -54,7 +54,7 @@ Antwoord B: B overschrijdt de noemer. A en C kunnen geldig zijn.
 - B: Omdat de app elke maand moet wachten.
 - C: Omdat niet iedereen de volledige gekozen observatiegelegenheid heeft gehad.
 
-Antwoord C: C betreft meetbaarheid. A en B geven geen inhoudelijke reden.
+Antwoord C: Een onvoltooid observatievenster heeft nog niet alle bedoelde terugkeermomenten kunnen bevatten. Het percentage zou daardoor anders gemeten zijn dan in een voltooid venster. Een gunstigere uitslag of nettere grafiek is geen geldige reden om de meetduur te veranderen.
 
 ## Oefening
 

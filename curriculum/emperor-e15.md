@@ -47,7 +47,7 @@ Antwoord A: A maakt het oordeel controleerbaar. B selecteert; C mist een verantw
 - B: Plan, nog geen waargenomen resultaat.
 - C: Drie klanten omdat dat de doelstelling was.
 
-Antwoord B: B bewaart onzekerheid. A en C verzinnen een uitkomst.
+Antwoord B: Zonder uitgevoerde proef zijn er nog geen waargenomen reacties of resultaten. Bewaar het werk daarom als plan. Een gewenst aantal klanten of bewezen vraag invullen zou een doel veranderen in verzonnen uitvoering.
 
 3. Wat maakt doorgaan passend begrensd?
 - A: Meteen alle functies en kanalen uitrollen.

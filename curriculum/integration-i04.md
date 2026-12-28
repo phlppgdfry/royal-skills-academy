@@ -25,7 +25,7 @@ Schrijf de grootheden en bewijsstukken eerst los op. Onderscheid wat in deze fic
 
 ## Alternatief en beperking
 
-Kleinere bestelling met zichtbare beschikbaarheidsbelofte en beperkte campagne.. Dit is een optie om te onderzoeken, geen universeel recept. Alle honderd orders zijn betaald; het retourbedrag is een oefenvoorziening, geen gemeten toekomstige retourlast. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
+Kleinere bestelling met zichtbare beschikbaarheidsbelofte en beperkte campagne. Dit is een optie om te onderzoeken, geen universeel recept. Alle honderd orders zijn betaald; het retourbedrag is een oefenvoorziening, geen gemeten toekomstige retourlast. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
 
 ## Veelgemaakte fout
 
@@ -60,7 +60,7 @@ Antwoord C: Conversie beschrijft het aandeel dat een gedefinieerde stap zet. Win
 
 ## Oefening
 
-Maak voor Linde een memo van maximaal één pagina over “Conversie van marge onderscheiden”. Beantwoord: Hoeveel bijdrage blijft vóór en na acquisitie over? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Omzet, bijdrage, acquisitie en vaste kosten correct scheiden.; Voorraadmoment en buffer expliciet doorrekenen.; Een uitvoerbare optie plus gevoeligheid voor retouren beschrijven.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
+Maak voor Linde een memo van maximaal één pagina over “Conversie van marge onderscheiden”. Beantwoord: Hoeveel bijdrage blijft vóór en na acquisitie over? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Omzet, bijdrage, acquisitie en vaste kosten correct scheiden; Voorraadmoment en buffer expliciet doorrekenen; Een uitvoerbare optie plus gevoeligheid voor retouren beschrijven. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
 
 ## Praktijkmissie
 

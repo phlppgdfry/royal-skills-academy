@@ -25,7 +25,7 @@ Schrijf de grootheden en bewijsstukken eerst los op. Onderscheid wat in deze fic
 
 ## Alternatief en beperking
 
-A begrensd uitvoeren wanneer bewijs en kasplanning voldoende zijn.. Dit is een optie om te onderzoeken, geen universeel recept. Kasstromen zijn hypotheses, geen toezeggingen; de rekenvoet is geen actuele rendementseis. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
+A begrensd uitvoeren wanneer bewijs en kasplanning voldoende zijn. Dit is een optie om te onderzoeken, geen universeel recept. Kasstromen zijn hypotheses, geen toezeggingen; de rekenvoet is geen actuele rendementseis. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
 
 ## Veelgemaakte fout
 
@@ -60,7 +60,7 @@ Antwoord C: De stromen komen op jaareinden en de voet is per jaar. Maanden zonde
 
 ## Oefening
 
-Maak voor Duin een memo van maximaal één pagina over “Onvergelijkbare claims normaliseren”. Beantwoord: Welke NPV volgt op dezelfde horizon en rente? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Inzet, rente en twee jaarperioden correct modelleren.; Kasgrens en tijd afzonderlijk toetsen.; Beste afgewezen optie, tegenbewijs en herzieningssignaal vastleggen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
+Maak voor Duin een memo van maximaal één pagina over “Onvergelijkbare claims normaliseren”. Beantwoord: Welke NPV volgt op dezelfde horizon en rente? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Inzet, rente en twee jaarperioden correct modelleren; Kasgrens en tijd afzonderlijk toetsen; Beste afgewezen optie, tegenbewijs en herzieningssignaal vastleggen. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
 
 ## Praktijkmissie
 

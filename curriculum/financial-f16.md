@@ -38,21 +38,21 @@ Welke vier vragen passen bij deze administratie? Waarom is een balansdatum iets 
 - B: Resultaat, kas, vorderingen en betaalplanning met definities.
 - C: Eén onverklaarde gezondheidsscore.
 
-Antwoord B: B toont samenhangende invalshoeken. A en C verbergen het onderscheid.
+Antwoord B: Resultaat, kas, vorderingen en betaalplanning belichten verschillende delen van dezelfde financiële situatie. Alleen omzetgroei kan een tekort verbergen. Eén onverklaarde gezondheidsscore maakt de verschillen tussen winst en liquiditeit niet controleerbaar.
 
 2. Waarom beperk je het aantal maten?
 - A: Om beslisrelevantie en onderhoud beheersbaar te houden.
 - B: Om ongunstige feiten te verbergen.
 - C: Omdat kosten nooit relevant zijn.
 
-Antwoord A: A is een doelgerichte keuze. B en C zijn geen geldige reden.
+Antwoord A: Een beperkt aantal beslisrelevante maten houdt aandacht en onderhoud beheersbaar. Dat is geen reden ongunstige feiten weg te laten. Ook kosten blijven relevant wanneer je minder indicatoren toont.
 
 3. Wat doet de app niet automatisch?
 - A: Fictieve velden tonen.
 - B: Lokale invoer bewaren.
 - C: Werkelijke banksaldi of boekhoudkundige juistheid verifiëren.
 
-Antwoord C: C vraagt een integratie of onafhankelijke controle die hier ontbreekt.
+Antwoord C: De app kan fictieve velden tonen en lokale invoer bewaren, maar heeft geen bankkoppeling of onafhankelijke boekhoudcontrole. Werkelijke saldi en de juistheid van volledige administraties moeten daarom afzonderlijk worden gecontroleerd.
 
 ## Oefening
 

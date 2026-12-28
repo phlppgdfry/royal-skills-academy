@@ -19,7 +19,6 @@ Reserveren behoudt liquiditeitsruimte maar kan een kans laten liggen. Een verbet
 
 Groei in omzet is geen volledige maat voor waardecreatie. Extra levering, onderhoud, controle en werkkapitaal kunnen meer geld en tijd vragen. Vergelijk de aanvullende inzet met aanvullende kasstromen, zonder bestaande opbrengsten opnieuw aan de verbetering toe te schrijven. Ook reserveren of uitstel kan passen wanneer bewijs of verliesruimte ontbreekt. Geen model voert een herinvestering uit.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ De reserveoptie heeft in dit begrensde model nul nieuwe inzet en nul aanvullende
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Reserve uitsluitend als gemiste groei beschrijven laat de beschikbare reactie op tegenvallers buiten beeld. Reserveren heeft kosten én mogelijke beslisruimte; geen van beide maakt de optie altijd optimaal.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Een gegarandeerd rendement.
 - C: Geen opportuniteitskosten.
 
-Antwoord A: A: Beschikbare ruimte voor onzekerheid. De andere opties (Een gegarandeerd rendement. / Geen opportuniteitskosten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Een reserve houdt middelen beschikbaar wanneer later tegenvallers of betere kansen ontstaan. Dat kan beslisruimte geven, maar levert geen gegarandeerd rendement op. Ook reserveren heeft een alternatief dat je voorlopig opgeeft.
 
 2. Een bufferkeuze is?
 - A: Altijd waardeloos.
 - B: Een afweging met gemiste kansen en risico.
 - C: Altijd de beste keuze.
 
-Antwoord B: B: Een afweging met gemiste kansen en risico. De andere opties (Altijd de beste keuze. / Altijd waardeloos.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Een buffer beschermt ruimte voor onzekerheid, maar houdt ook middelen weg bij andere kansen. De keuze vraagt dus context. Altijd waardeloos en altijd het beste zijn beide te stellig zonder die afweging.
 
 3. Een beperkte herinvestering kan passen als?
 - A: Alleen techniek interessant is.
 - B: Een calculator groen is.
 - C: Bewijs, uitvoering en verliesruimte dat ondersteunen.
 
-Antwoord C: C: Bewijs, uitvoering en verliesruimte dat ondersteunen. De andere opties (Alleen techniek interessant is. / Een calculator groen is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Begrensde herinvestering kan passen als bewijs, uitvoerbaarheid en draagbare verliesruimte haar ondersteunen. Technische interesse of een positieve calculatoruitkomst beoordeelt niet alle voorwaarden die je voor werkelijke inzet nodig hebt.
 
 ## Oefening
 

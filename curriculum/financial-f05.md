@@ -38,21 +38,21 @@ Welke beweging ontstaat bij inning van de open factuur? Waarom bleef voorraad in
 - B: Winst zonder onzekerheid.
 - C: Nog niet geïnde verkoopfacturen in dit model.
 
-Antwoord C: C houdt de betaalstatus correct. A en B gaan verder dan de gegevens.
+Antwoord C: De eindvordering van 2000 betreft nog niet geïnde verkoopfacturen. Ze is geen geld dat al bovenop de kas staat en garandeert geen ontvangst. Houd omzetverantwoording, betaalstatus en inningsonzekerheid uit elkaar.
 
 2. Waarom zijn inkoop en COGS afzonderlijke begrippen?
 - A: Inkoop kan eerst voorraad vormen en pas bij verkoop/verbruik in de kosten van verkochte goederen terugkomen.
 - B: Omdat inkoop nooit geld kost.
 - C: Omdat COGS altijd nul is.
 
-Antwoord A: A beschrijft de logische scheiding. B en C zijn onjuist.
+Antwoord A: Inkoop kan eerst voorraad vormen. Pas bij verkoop of verbruik komt de relevante kost in de gekozen COGS-afbakening terecht. Dat maakt inkoop niet gratis en betekent niet dat COGS nul moet zijn.
 
 3. Wat vraagt een onzeker ontvangstmoment?
 - A: Het geld toch als kas tellen.
 - B: Een expliciete aanname en tegenvallerscenario in het kasplan.
 - C: De vordering uit ieder verslag wissen.
 
-Antwoord B: B maakt timingrisico zichtbaar. A is te optimistisch; C verliest informatie.
+Antwoord B: Een onzekere ontvangst krijgt een expliciete timingaanname en tegenvallerscenario. Al kas tellen is te optimistisch; volledig wissen verliest de informatie dat er nog een vordering bestaat. Maak bedrag en ontvangstmoment afzonderlijk zichtbaar.
 
 ## Oefening
 

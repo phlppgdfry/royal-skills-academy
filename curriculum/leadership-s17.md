@@ -19,11 +19,10 @@ Onderzoek wat je doet als er geen akkoord komt. Misschien houd je de bestaande a
 
 Een standpunt benoemt wat iemand vraagt; een belang gaat over wat die vraag voor die persoon moet beschermen. Vraag dit na in plaats van de zorg te verzinnen. Een alternatief zonder akkoord helpt een grens beoordelen, maar is geen dreigement dat je moet fabriceren. De BATNA-bron ondersteunt alleen dat beperkte alternatiefbegrip. De concrete gespreksvormen hieronder zijn eigen oefeningen.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Een niet-bestaand bod gebruiken als alternatief maakt de grens afhankelijk van misleiding. Onderzoek wat je echt zonder akkoord kunt doen en welke bestaande verplichtingen daarbij blijven gelden.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Een zekere overwinning.
 - C: Een werkelijk beschikbare andere route.
 
-Antwoord C: C: Een werkelijk beschikbare andere route. De andere opties (Een verzonnen bod. / Een zekere overwinning.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Een alternatief zonder akkoord is een route die je werkelijk kunt uitvoeren. Een verzonnen bod is bluf en een zekere overwinning is geen route. Controleer beschikbaarheid en gevolgen vóór je het alternatief meeweegt.
 
 2. Wat helpt een grens onderbouwen?
 - A: Kosten, haalbaarheid en bestaande afspraken.
 - B: Alleen bluf.
 - C: De ander geen keuze laten.
 
-Antwoord A: A: Kosten, haalbaarheid en bestaande afspraken. De andere opties (Alleen bluf. / De ander geen keuze laten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Kosten, uitvoerbaarheid en bestaande afspraken laten zien welke grens je kunt dragen. Bluf verandert die randvoorwaarden niet. De ander geen keuze laten is geen onderbouwing van jouw eigen grens.
 
 3. Een afwijzing betekent?
 - A: Dat een akkoord al bestaat.
 - B: Niet automatisch dat manipulatie nodig is.
 - C: Altijd verder druk zetten.
 
-Antwoord B: B: Niet automatisch dat manipulatie nodig is. De andere opties (Altijd verder druk zetten. / Dat een akkoord al bestaat.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Een afwijzing kan tonen dat de voorgestelde ruil niet past. Ze is geen akkoord en verplicht niet tot verdere druk. Onderzoek een passende aanpassing of beëindig het overleg binnen de bestaande grenzen.
 
 ## Oefening
 

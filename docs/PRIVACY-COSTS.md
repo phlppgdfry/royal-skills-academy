@@ -41,3 +41,7 @@ Zoeken doorzoekt alleen gepubliceerde inhoud. Portfolio-download begint zonder v
 ## Hostingafwerking 0.11.3
 
 GitHub Pages serveert de publieke website en ontvangt gewone HTTP-verzoeken; onder meer IP-adressen worden voor beveiliging gelogd. De app verstuurt geen leerinvoer of voortgang naar GitHub. Browseropslag blijft per origin; github.io-projecten onder dezelfde accountnaam delen die origin. Geen padscheiding, automatische sync of serverbackup. Voor de verhuizing is expliciete JSON-export/import nodig. Zie [hosting en bewaren](GITHUB-PAGES.md) en de [hostdocumentatie](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection).
+
+## Automatische concepten — 0.11.4
+
+Ook onafgewerkte tekst staat nu in lokale browseropslag en de JSON-backup. Verwerk daarom dezelfde privacyzorg als bij ingediende notities. Concepten zijn niet versleuteld, worden niet extern verstuurd en kunnen in Instellingen afzonderlijk worden gewist. De bestaande 1 MB-herstelgrens geldt inclusief concepten; zie [conceptopslag](DRAFTS-0.11.4.md).

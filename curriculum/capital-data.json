@@ -41,7 +41,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: 1500 EUR. De andere opties (3500 EUR. / Een gegarandeerde winst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Na de genoemde uitgave resteert 2500−1000 = 1500 EUR. Dit is een kasstand binnen het voorbeeld, geen winstberekening. Optellen tot 3500 keert het effect van de uitgave om.",
         "difficulty": 2
       },
       {
@@ -63,13 +63,13 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Niet automatisch volledig vrij besteedbaar. De andere opties (Altijd vrij van verplichtingen. / Gelijk aan omzet.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Startkas kan al nodig zijn voor belastingen, leveranciers of andere bestaande verplichtingen. Het banksaldo is daarom niet automatisch vrij besteedbaar en evenmin gelijk aan de omzet van een periode.",
         "difficulty": 2
       },
       {
         "id": "capital-c01-3",
         "conceptId": "capital-concept-01",
-        "prompt": "De grens van 2000 is?",
+        "prompt": "De case gebruikt een zelfgekozen kasgrens van 2000 EUR. Hoe behandel je die grens?",
         "options": [
           {
             "id": "a",
@@ -85,7 +85,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Een fictieve eigen keuze, geen universele norm. De andere opties (Een wettelijke norm in deze les. / Een gegarandeerde veilige buffer.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "De grens van 2000 EUR is in deze fictieve case door de beslisser gekozen. Ze is geen wettelijke norm en garandeert geen veiligheid. Voor een echte buffer moet je verplichtingen en onzekerheden beoordelen.",
         "difficulty": 2
       }
     ],
@@ -151,11 +151,11 @@
           },
           {
             "id": "c",
-            "text": "De opgegeven beschikbare alternatiefwaarde."
+            "text": "De waarde van het beste haalbare alternatief dat je door deze keuze opgeeft."
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: De opgegeven beschikbare alternatiefwaarde. De andere opties (Alleen de factuurprijs. / Een gegarandeerd marktrendement.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Opportuniteitskosten betreffen de waarde van het beste haalbare alternatief dat je opgeeft. Dat gaat verder dan de factuurprijs. Het alternatief moet onderbouwd en beschikbaar zijn; een gegarandeerd marktrendement is hier niet gegeven.",
         "difficulty": 2
       },
       {
@@ -177,7 +177,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Geld reserveren of uitstellen. De andere opties (Alleen meer technologie bouwen. / Een verzonnen opbrengst als feit.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Reserveren of uitstellen houdt middelen beschikbaar en kan dus een echt alternatief zijn. Alleen verder bouwen opnemen vernauwt de keuze. Een verzonnen opbrengst mag niet als waargenomen alternatief worden meegeteld.",
         "difficulty": 2
       },
       {
@@ -199,7 +199,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Geen zakelijke prioriteit op zichzelf. De andere opties (Zeker positieve waarde. / Dat tijd onbeperkt is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Technische interesse verklaart waarom je iets wilt maken, maar bewijst geen zakelijke prioriteit of positieve waarde. Tijd en middelen blijven beperkt. Vergelijk daarom ook het nut en de uitvoerbaarheid van andere inzet.",
         "difficulty": 2
       }
     ],
@@ -269,7 +269,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Een afzonderlijke inzet, geen automatische kasuitgave. De andere opties (Altijd twintig euro. / Gratis omdat ze intern zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Twintig uur beschrijft tijdsinzet, geen geldbedrag. Interne tijd kan andere taken verdringen zonder direct een kasuitgave te zijn. Twintig euro aannemen of de inzet gratis noemen verbergt die verschillende betekenissen.",
         "difficulty": 2
       },
       {
@@ -291,7 +291,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Dubbel tellen en schijnkasopbrengst. De andere opties (Alle onzekerheid. / Een capaciteitsgrens.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Uurwaardering kan de afweging over schaarse tijd ondersteunen. Tel dezelfde inzet niet tweemaal en presenteer een berekende tijdswaarde niet als ontvangen geld. Een waarderingsaanname verwijdert onzekerheid of capaciteitstekort niet.",
         "difficulty": 2
       },
       {
@@ -313,7 +313,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Niet automatisch de uitvoerbaarste keuze. De andere opties (Verplicht investeren. / Dat eigen tijd niet telt.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een hoge NPV kan samengaan met onhaalbare tijdsinzet of onacceptabele uitvoeringsrisico’s. De berekening kiest daarom niet automatisch voor je en maakt eigen tijd niet irrelevant. Beoordeel middelen en voorwaarden afzonderlijk.",
         "difficulty": 2
       }
     ],
@@ -383,7 +383,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Op t=0. De andere opties (Automatisch op einde jaar twee. / Op een onbekend moment zonder gevolg.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "De initiële inzet hoort in dit model op t=0, vóór de latere periodestromen. De timing beïnvloedt de contante waarde. De uitgave zonder reden naar jaar twee schuiven maakt de vergelijking anders en doorgaans te gunstig.",
         "difficulty": 2
       },
       {
@@ -405,7 +405,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Periode, moment en netto kasstromen. De andere opties (Alleen omzetlabels. / Alleen de gewenste eindwaarde.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Periode, betaalmoment en netto kasstroom bepalen welke bedragen je op welk moment waardeert. Omzetlabels of een gewenste eindwaarde tonen nog niet wanneer geld beschikbaar komt of welke uitgaven erbij horen.",
         "difficulty": 2
       },
       {
@@ -427,7 +427,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Zonder passende omzetting inconsistent. De andere opties (Altijd correct. / Een andere valuta.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een jaarrente past niet zonder onderbouwde omzetting op maandstromen. Dat is een eenheidsprobleem, geen valutaomrekening. In dit lab moet de gekozen renteperiode overeenkomen met de kasstroomperiode.",
         "difficulty": 2
       }
     ],
@@ -497,13 +497,13 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Stromen naar een gemeenschappelijk waarderingsmoment brengen. De andere opties (Zekerheid over betaling creëren. / Een ontbrekende kasstroom meten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Discontering brengt bedragen op verschillende momenten naar één waarderingsmoment met een gekozen voet. Het maakt betalingen niet zeker en meet geen ontbrekende kasstroom. De invoer en aannames blijven dus bepalend.",
         "difficulty": 2
       },
       {
         "id": "capital-c05-2",
         "conceptId": "capital-concept-05",
-        "prompt": "Waar komt 10% vandaan?",
+        "prompt": "Welke status heeft de disconteringsvoet van 10% in deze oefening?",
         "options": [
           {
             "id": "a",
@@ -519,7 +519,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Uit de fictieve oefenaanname. De andere opties (Uit live marktdata. / Uit persoonlijk advies.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "De 10% is een expliciete fictieve oefenaanname. Er is geen actuele marktmeting of persoonlijke beoordeling achter deze voet. Een modelparameter overnemen is daarom geen onderbouwde rente- of rendementskeuze voor jouw situatie.",
         "difficulty": 2
       },
       {
@@ -541,7 +541,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Nee, het teken en moment van stromen doen ertoe. De andere opties (Ja, ongeacht stromen. / Alleen bij nul rente.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Bij gemengde positieve en negatieve toekomstige stromen worden beide tekens gedisconteerd. Een hogere voet kan daardoor een ander netto-effect hebben dan bij uitsluitend ontvangsten. Het woord altijd negeert die teken- en timingverschillen.",
         "difficulty": 2
       }
     ],
@@ -595,7 +595,7 @@
       {
         "id": "capital-c06-1",
         "conceptId": "capital-concept-06",
-        "prompt": "De NPV bij 10% is ongeveer?",
+        "prompt": "Een inzet van 1000 EUR op t=0 geeft twee ontvangsten van 600 EUR op jaareinden. Wat is de NPV bij 10% per jaar?",
         "options": [
           {
             "id": "a",
@@ -611,7 +611,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: 41,32 EUR. De andere opties (2000 EUR. / Een zekere winst van 1200.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "De berekening is −1000 + 600/1,10 + 600/1,10² ≈ 41,32 EUR. De initiële uitgave wordt dus afgetrokken en beide ontvangsten worden verdisconteerd. Dat modelbedrag is geen gegarandeerde winst of betaling.",
         "difficulty": 2
       },
       {
@@ -633,7 +633,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: 200 EUR. De andere opties (0 EUR. / −1000 EUR.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Bij 0% verandert de waarde door discontering niet: −1000+600+600 = 200 EUR. Alleen de initiële uitgave rapporteren mist beide ontvangsten; nul als antwoord laat de positieve netto som weg.",
         "difficulty": 2
       },
       {
@@ -655,7 +655,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Geen geldige formule-uitkomst tonen. De andere opties (Infinity als rendement tonen. / Een onbekende rente stil nul maken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Bij −100% wordt de noemer nul; voor een lagere voet ondersteunt dit lab de financiële interpretatie niet. Toon daarom geen geldige modeluitkomst. Infinity of een stil vervangen rente doet alsof de invoer bruikbaar is.",
         "difficulty": 2
       }
     ],
@@ -725,7 +725,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Niet automatisch rendabele extra inzet. De andere opties (Altijd vrije kasgroei. / Dat financiering overbodig is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Meer omzet zegt nog niet welke extra kosten, investering en betaalvertraging ermee samenhangen. Groei kan dus waarde vernietigen of kasdruk verhogen. Financiering en vrije kas volgen niet automatisch dezelfde richting als omzet.",
         "difficulty": 2
       },
       {
@@ -747,7 +747,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Extra werkkapitaal en capaciteit. De andere opties (Geen middelen. / Alleen een groter logo.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Groei kan voorraad, mensen en voorfinanciering vragen vóór klanten betalen. Dat zijn echte eisen aan werkkapitaal en capaciteit. Geen middelen of alleen een groter logo aannemen laat die uitvoeringslast buiten beeld.",
         "difficulty": 2
       },
       {
@@ -769,7 +769,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Extra inzet tegenover extra kasstromen. De andere opties (Alleen totale omzet. / Alleen de nieuwste techniek.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Voor een uitbreidingskeuze vergelijk je extra inzet met extra kasstromen die door die stap ontstaan. Totale bestaande omzet of technische nieuwigheid kan die marginale afweging niet vervangen en kan het project onterecht gunstig laten lijken.",
         "difficulty": 2
       }
     ],
@@ -839,7 +839,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Aanvullende inzet en uitkomst van een extra stap. De andere opties (Alle historische omzet. / Een gegarandeerde vaste opbrengst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Marginaal verwijst naar de aanvullende inzet en uitkomst van de volgende stap. Historische omzet is niet automatisch door die stap veroorzaakt. Een vaste gegarandeerde opbrengst zou meer bewijs vragen dan hier beschikbaar is.",
         "difficulty": 2
       },
       {
@@ -861,7 +861,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Een te gunstige projecttoerekening. De andere opties (Meer zekerheid. / Een betere steekproef.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Bestaande ontvangsten zouden mogelijk ook zonder het project binnenkomen. Ze volledig opnieuw aan de extra stap toerekenen overschat haar bijdrage. Dat geeft een gunstiger model, geen betere steekproef of grotere zekerheid.",
         "difficulty": 2
       },
       {
@@ -883,7 +883,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Niet hetzelfde rendement voor alle latere stappen. De andere opties (Onbeperkte schaal. / Dat onderhoud vervalt.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een volgende stap kan duurder worden of minder geschikte klanten bereiken. Het eerste rendement hoeft zich dus niet te herhalen. Een geslaagde proef bewijst geen onbeperkte schaal en neemt onderhoud niet weg.",
         "difficulty": 2
       }
     ],
@@ -953,7 +953,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Beschikbare ruimte voor onzekerheid. De andere opties (Een gegarandeerd rendement. / Geen opportuniteitskosten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een reserve houdt middelen beschikbaar wanneer later tegenvallers of betere kansen ontstaan. Dat kan beslisruimte geven, maar levert geen gegarandeerd rendement op. Ook reserveren heeft een alternatief dat je voorlopig opgeeft.",
         "difficulty": 2
       },
       {
@@ -975,7 +975,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Een afweging met gemiste kansen en risico. De andere opties (Altijd de beste keuze. / Altijd waardeloos.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een buffer beschermt ruimte voor onzekerheid, maar houdt ook middelen weg bij andere kansen. De keuze vraagt dus context. Altijd waardeloos en altijd het beste zijn beide te stellig zonder die afweging.",
         "difficulty": 2
       },
       {
@@ -997,7 +997,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Bewijs, uitvoering en verliesruimte dat ondersteunen. De andere opties (Alleen techniek interessant is. / Een calculator groen is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Begrensde herinvestering kan passen als bewijs, uitvoerbaarheid en draagbare verliesruimte haar ondersteunen. Technische interesse of een positieve calculatoruitkomst beoordeelt niet alle voorwaarden die je voor werkelijke inzet nodig hebt.",
         "difficulty": 2
       }
     ],
@@ -1067,7 +1067,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Een gevraagde vergoeding, geen objectieve waarde. De andere opties (Altijd gelijk aan modelwaarde. / Een zekere toekomstige opbrengst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "De vraagprijs is wat een aanbieder vraagt. Ze is niet vanzelf gelijk aan jouw modelwaarde of toekomstige ontvangsten. Vergelijk daarom wat je precies krijgt en onder welke aannames het voor jou waarde kan hebben.",
         "difficulty": 2
       },
       {
@@ -1089,7 +1089,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Geen volledige bedrijfswaardering op zichzelf. De andere opties (Altijd een aankoopprijs. / Een gegarandeerde marktwaarde.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "De contante waarde van twee stromen beschrijft alleen dat beperkte kasstroommodel. Rechten, schulden, overige stromen en de tijd na de horizon kunnen ontbreken. Het is dus geen volledige bedrijfswaardering of gegarandeerde marktprijs.",
         "difficulty": 2
       },
       {
@@ -1111,7 +1111,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Rechten, verplichtingen en kasstroomdefinitie. De andere opties (Alleen het grootste getal. / Alleen een multiple uit geheugen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Vergelijk welke rechten je krijgt, welke verplichtingen meegaan en hoe de kasstromen zijn afgebakend. Alleen het grootste getal of een onthouden multiple kan wezenlijk verschillende transacties ten onrechte gelijk laten lijken.",
         "difficulty": 2
       }
     ],
@@ -1181,7 +1181,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Het bereik van de ingevoerde varianten. De andere opties (Een zekere statistische kansband. / Alle mogelijke toekomsten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "De band laat de laagste en hoogste uitkomst van jouw ingevoerde scenario’s zien. Zonder kansmodel is zij geen statistisch interval. Ze omvat ook niet automatisch alle mogelijke toekomsten buiten die invoer.",
         "difficulty": 2
       },
       {
@@ -1203,7 +1203,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: De band onbekend laten. De andere opties (Stil nul invullen. / Alleen upside rapporteren.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Als downside onbekend is, ontbreekt een grens van de bedoelde scenarioband. Laat die onzekerheid zichtbaar. Nul invullen verzint een uitkomst; alleen upside tonen maakt de band selectief en te gunstig.",
         "difficulty": 2
       },
       {
@@ -1225,7 +1225,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Een mechanisme van de modeluitkomst begrijpen. De andere opties (Toekomstige vraag bewijzen. / Alle risico’s wegwerken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Eén invoer tegelijk wijzigen helpt begrijpen waarom het model reageert. Het controleert niet alle gecombineerde risico’s en bewijst geen toekomstige vraag. Gebruik het als onderzoek naar gevoeligheid, niet als vervanging voor marktbewijs.",
         "difficulty": 2
       }
     ],
@@ -1295,7 +1295,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Een onderbouwingsplichtige aanname over na de horizon. De andere opties (Een gratis gegarandeerd extra bedrag. / Een gemeten ontvangst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Terminalwaarde betreft een aanname over waarde na de expliciete modelhorizon. Die vraagt eigen onderbouwing. Ze is geen gemeten ontvangst en mag niet als gratis extra bedrag worden toegevoegd om een project aantrekkelijker te maken.",
         "difficulty": 2
       },
       {
@@ -1317,7 +1317,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Nee, alleen expliciete stromen. De andere opties (Ja, verborgen in elke uitkomst. / Altijd als sluitpost.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Het allocatielab telt alleen de expliciet ingevoerde stromen mee. Er is geen verborgen terminalwaarde of automatische sluitpost. Daardoor blijft de beperkte horizon zichtbaar in de interpretatie van de berekende waarde.",
         "difficulty": 2
       },
       {
@@ -1339,7 +1339,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Dat het model beperkt is, niet dat de toekomst zeker nul is. De andere opties (Dat het bedrijf ophoudt te bestaan. / Dat de koopprijs exact bekend is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Geen restwaarde opnemen betekent dat het model daarover geen bedrag vastlegt. Het bewijst niet dat alle toekomstige waarde nul is, dat het bedrijf stopt of dat de koopprijs exact bekend is.",
         "difficulty": 2
       }
     ],
@@ -1409,7 +1409,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Reden, alternatieven en toetsbare aannames. De andere opties (Alleen enthousiasme over groei. / Een echte koopopdracht in de app.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een overnamethese beschrijft waarom deze route kan passen, welke alternatieven bestaan en welke aannames moeten worden getoetst. Enthousiasme alleen doet dat niet. Het werkblad voert geen werkelijke koopopdracht uit.",
         "difficulty": 2
       },
       {
@@ -1431,7 +1431,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Een te onderzoeken aanname. De andere opties (Een gegarandeerde opbrengst. / Reeds ontvangen geld.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Synergie kan bijvoorbeeld van gedeelde processen afhangen, maar zonder bewijs blijft het een hypothese. Zij is geen ontvangen geld of gegarandeerde opbrengst. Onderzoek ook de inzet en voorwaarden die het effect mogelijk moeten maken.",
         "difficulty": 2
       },
       {
@@ -1453,7 +1453,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Zelf bouwen, samenwerken of afzien. De andere opties (Alleen kopen. / Altijd maximaal lenen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Zelf bouwen, samenwerken en afzien kunnen dezelfde behoefte anders behandelen. Alleen kopen als optie opnemen maakt de afweging kunstmatig smal. Maximaal lenen is geen noodzakelijk gevolg van een interessante overnamethese.",
         "difficulty": 2
       }
     ],
@@ -1523,7 +1523,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Nee, timing en kosten blijven relevant. De andere opties (Ja, zonder correcties. / Alleen als de verkoper dat zegt.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Omzet kan vóór of na ontvangst worden verantwoord en zegt niets over alle bijbehorende uitgaven. Vrije kas vereist daarom eigen definities en timing. Een verklaring van de verkoper vervangt die controle niet.",
         "difficulty": 2
       },
       {
@@ -1545,7 +1545,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Afhankelijkheid van een vertrekkende eigenaar. De andere opties (Alleen de kleur van het merk. / Een onbevoegd account openen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een vertrekkende eigenaar kan belangrijke relaties, kennis of dagelijkse beslissingen dragen. Die afhankelijkheid is een operationeel risico. De merkkleur onderzoekt dat niet; onbevoegde accounttoegang is geen passende onderzoeksmethode.",
         "difficulty": 2
       },
       {
@@ -1567,7 +1567,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Geen afgeronde diligence. De andere opties (Dat alle stukken zijn geverifieerd. / Een gegarandeerd probleemloze overname.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een canvas structureert vragen en open bewijsstukken. Het controleert niet zelfstandig of documenten juist, volledig en actueel zijn. Een ingevuld blad is daarom geen afgeronde diligence of garantie op een probleemloze overname.",
         "difficulty": 2
       }
     ],
@@ -1637,7 +1637,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Mensen, processen, bevoegdheden en middelen. De andere opties (Alleen een som geld. / Geen planning na de handtekening.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Integratie vraagt dat mensen, processen, bevoegdheden en middelen werkelijk op elkaar aansluiten. Een betaling regelt die overdracht niet vanzelf. Ook na ondertekening kunnen planning, informatieoverdracht en verantwoordelijkheden openstaan.",
         "difficulty": 2
       },
       {
@@ -1659,7 +1659,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Een stop- of uitstelcriterium zijn. De andere opties (Altijd genegeerd worden. / Automatisch verdwijnen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Onbekende verplichtingen kunnen de kosten, bevoegdheid of uitvoerbaarheid wezenlijk veranderen. Stoppen of uitstellen tot ze duidelijk zijn kan daarom passend zijn. Negeer ze niet en neem niet aan dat ze vanzelf vervallen.",
         "difficulty": 2
       },
       {
@@ -1681,7 +1681,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Nee, het blijft een plan en analyse. De andere opties (Ja, na bewaren. / Alleen bij positieve NPV.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een spreadsheet ondersteunt analyse en planning, maar wijzigt geen werkprocessen en instrueert geen mensen. Dat blijft ook zo bij positieve NPV. Werkelijke integratie vraagt afzonderlijke bevoegde uitvoering en controle.",
         "difficulty": 2
       }
     ],
@@ -1751,7 +1751,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Nee, aanspraken en kasdruk veranderen. De andere opties (Ja, volledig. / Alleen bij een mooi plan.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een lening voegt aanspraken, betaalmomenten en mogelijke kasdruk toe; het project kan nog steeds tegenvallen. Geld lenen verwijdert het projectrisico dus niet. Een mooi plan bewijst evenmin dat verplichtingen draagbaar zijn.",
         "difficulty": 2
       },
       {
@@ -1773,7 +1773,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Nee, ze hebben alternatieve inzet. De andere opties (Ja, zonder enige afweging. / Alleen binnen je eigen bedrijf.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Eigen middelen hadden ook elders ingezet of gereserveerd kunnen worden. Hun alternatieve waarde blijft relevant, ook binnen je eigen bedrijf. Geen rentefactuur ontvangen betekent daarom niet dat de keuze zonder economische afweging is.",
         "difficulty": 2
       },
       {
@@ -1795,7 +1795,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Voorwaarden, timing en passende beoordeling. De andere opties (Alleen een fictief rentegetal. / Een automatische aanvraag.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Beoordeel bedragen samen met looptijd, betaalmomenten, voorwaarden en draagbaarheid. Een fictieve rente dekt die afweging niet. De app start geen aanvraag en geeft geen persoonlijk financieringsadvies.",
         "difficulty": 2
       }
     ],
@@ -1865,7 +1865,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Nee, timing kan toch knellen. De andere opties (Ja, altijd. / Alleen bij drie scenario’s.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "NPV vergelijkt gedisconteerde stromen over een horizon; een tekort kan al eerder optreden. Positieve NPV of meerdere scenario’s garandeert daarom geen betaalbaarheid op ieder moment. Controleer kasdruk afzonderlijk.",
         "difficulty": 2
       },
       {
@@ -1887,7 +1887,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Tussentijdse betaalpieken. De andere opties (Alle bekende eindstanden. / De ingevoerde startkas.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een voldoende saldo op het periode-einde kan een tekort eerder in dezelfde periode verbergen. De startkas en eindstanden kunnen correct zijn terwijl een betaalpiek tussendoor ontbreekt. Onderzoek zo nodig fijnere timing.",
         "difficulty": 2
       },
       {
@@ -1909,7 +1909,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Looptijd, momenten en eenmalige posten. De andere opties (Alleen het gemiddelde resultaat. / Alleen de gewenste lening.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Looptijd, betaalmomenten en eenmalige posten maken zichtbaar wanneer verplichtingen de kas raken. Alleen een gewenst leenbedrag of gemiddeld resultaat kan een tussentijds tekort verhullen en beschrijft de betaalplanning niet.",
         "difficulty": 2
       }
     ],
@@ -1979,7 +1979,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Wat feitelijk gedragen kan worden. De andere opties (Alleen zin in risico. / Een gegarandeerd reservepercentage.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Verliescapaciteit betreft wat je feitelijk kunt dragen na rekening te houden met verplichtingen en herstelruimte. Risico willen nemen is iets anders dan verlies kunnen opvangen. Er bestaat hier geen gegarandeerd reservepercentage.",
         "difficulty": 2
       },
       {
@@ -2001,7 +2001,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Een expliciete aanname. De andere opties (Persoonlijk advies voor iedereen. / Een wettelijke zekerheid.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "De buffergrens in de case is een gekozen modelaanname. Ze volgt niet uit een wettelijke norm en is geen persoonlijk advies voor alle situaties. Benoem daarom op welke verplichtingen en onzekerheden jouw eigen grens zou steunen.",
         "difficulty": 2
       },
       {
@@ -2023,7 +2023,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Een verdedigbare zakelijke keuze zijn. De andere opties (Nooit waarde hebben. / Alle risico’s uitsluiten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Reserveren kan verstandig zijn als bewijs of verliesruimte tekortschiet. Het voorkomt niet alle risico’s en is niet automatisch waardeloos. Vergelijk de beschikbare bescherming met de kansen die je ermee uitstelt.",
         "difficulty": 2
       }
     ],
@@ -2093,7 +2093,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Niet noodzakelijk. De andere opties (Ja, automatisch. / Altijd exact dezelfde kansen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Verschillende projectnamen betekenen niet dat hun risico’s onafhankelijk zijn. Ze kunnen dezelfde uitvoerder, klantgroep of leverancier delen. Zowel automatische onafhankelijkheid als automatisch gelijke kansen vereist meer onderbouwing dan de namen alleen.",
         "difficulty": 2
       },
       {
@@ -2115,7 +2115,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Dezelfde klantbron en uitvoerder. De andere opties (Alleen verschillende kleuren. / Alleen het aantal webpagina’s.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Dezelfde klantbron of uitvoerder kan projecten tegelijk raken bij uitval of vraagverandering. Verschillende kleuren of aantallen pagina’s zeggen weinig over die operationele samenhang. Onderzoek gedeelde afhankelijkheden expliciet.",
         "difficulty": 2
       },
       {
@@ -2137,7 +2137,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Onbekend, met kwalitatieve afhankelijkheden. De andere opties (Een verzonnen precies getal. / Altijd nul.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Als correlatie onbekend is, blijft zij onbekend. Beschrijf wel concrete gezamenlijke afhankelijkheden. Een precies getal verzinnen of nul aannemen kan spreiding suggereren die in de werkelijkheid niet is aangetoond.",
         "difficulty": 2
       }
     ],
@@ -2207,7 +2207,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Ja, onder meer coördinatie en aandacht. De andere opties (Nee, nooit. / Alleen geld dat al ontvangen is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Meerdere projecten vragen mogelijk extra coördinatie, kennis en aandacht. Spreiding is daarom niet kosteloos en hoeft niet alleen geld te kosten. Neem die inzet mee wanneer je een portefeuille uitvoerbaar wilt houden.",
         "difficulty": 2
       },
       {
@@ -2229,7 +2229,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Focus en kwetsbaarheid tegelijk vergroten. De andere opties (Alle risico’s verwijderen. / Altijd verboden zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Concentratie kan aandacht bundelen en tegelijk de gevolgen van één tegenvaller vergroten. Beide effecten horen bij de afweging. Ze verwijdert geen risico en is niet zonder context altijd verboden of altijd verstandig.",
         "difficulty": 2
       },
       {
@@ -2251,7 +2251,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Ook een keuze over middelen. De andere opties (Geen keuze. / Automatisch luiheid.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Niet starten houdt middelen beschikbaar voor bestaande verplichtingen, later bewijs of andere kansen. Het is dus ook een allocatiekeuze. Zonder de redenen te onderzoeken kun je daar geen motivatieoordeel uit afleiden.",
         "difficulty": 2
       }
     ],
@@ -2321,7 +2321,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Bewijs- en heroverwegingsgrenzen expliciet te maken. De andere opties (Altijd één winnaar te voorspellen. / Alle toekomstige besluiten te vervangen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een allocatieregel maakt vooraf zichtbaar welk bewijs nodig is en wanneer je opnieuw kijkt. Ze voorspelt geen zekere winnaar en kan niet alle toekomstige omstandigheden of beslissingen vervangen.",
         "difficulty": 2
       },
       {
@@ -2343,7 +2343,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Uitzondering, beslisser en review. De andere opties (Alleen een streng motto. / Verbod op tegenbewijs.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een uitzondering vraagt een bevoegde beslisser, een reden en review. Een streng motto of verbod op tegenbewijs maakt de regel niet betrouwbaarder. Leg vast hoe je met nieuwe informatie omgaat zonder de geschiedenis te verbergen.",
         "difficulty": 2
       },
       {
@@ -2365,7 +2365,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Een eigen keuze met context. De andere opties (Een gegarandeerd financieel optimum. / Een universeel rendement.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "De oefenregel geeft jouw keuze binnen een expliciete context weer. Zonder bewezen doelstelling en volledige gegevens is dat geen universeel rendement of gegarandeerd financieel optimum. Blijf de aannames bij de regel vermelden.",
         "difficulty": 2
       }
     ],
@@ -2435,7 +2435,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Horizon, periode en kasstroomdefinitie. De andere opties (Alleen de tabelkleur. / Alleen de projectnaam.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een gelijke horizon, periode en kasstroomdefinitie maken berekende alternatieven onderling interpreteerbaar. Projectnaam of tabelkleur herstelt verschillen in tijdsduur en kostenafbakening niet. Controleer die basis vóór je uitkomsten rangschikt.",
         "difficulty": 2
       },
       {
@@ -2457,7 +2457,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Verschillen in uitvoering en risico. De andere opties (Alleen overbodige decoratie. / Een dubbele spatie.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Verschillen in uitvoerbaarheid en risico kunnen beslissend zijn, ook als de financiële tabellen vergelijkbaar zijn. Poets ze niet weg voor een nette rangorde. Decoratie aanpassen verandert die inhoudelijke verschillen niet.",
         "difficulty": 2
       },
       {
@@ -2479,7 +2479,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Geen automatische volledige keuze. De andere opties (Een persoonlijk koopadvies. / Verplicht extra lenen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "De hoogste NPV is één modeluitkomst onder aannames. Capaciteit, verliesruimte, timing en bewijs kunnen tot een andere keuze leiden. De uitkomst is geen koopadvies en geeft geen verplichting om extra te lenen.",
         "difficulty": 2
       }
     ],
@@ -2549,7 +2549,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Kwetsbaarheden en signalen onderzoeken. De andere opties (Exacte toekomstige verliezen voorspellen. / Een kans uit willekeurige schalen maken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een premortem onderzoekt hoe een denkbeeldige mislukking zou kunnen ontstaan en waaraan je dat eerder zou merken. Zij meet geen exacte toekomstige verliezen en levert zonder kansgegevens geen betrouwbaar waarschijnlijkheidsgetal op.",
         "difficulty": 2
       },
       {
@@ -2571,7 +2571,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Ook tijd, geld of aandacht. De andere opties (Nooit iets. / Alleen een woord in het memo.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een maatregel kan tijd, geld of aandacht vragen en zo de vergelijking tussen opties veranderen. Alleen de maatregel opschrijven voert haar niet uit. Neem de benodigde middelen en eigenaar expliciet mee in het plan.",
         "difficulty": 2
       },
       {
@@ -2593,7 +2593,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Een herkenbare bron en reactie. De andere opties (Alleen een rood icoon. / Automatisch een aankoop.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een vroeg signaal moet uit een herkenbare bron komen en aan een passende reactie zijn gekoppeld. Een rood icoon zonder die afspraken is geen monitoringplan. Het signaal geeft ook geen automatische koopopdracht.",
         "difficulty": 2
       }
     ],
@@ -2663,7 +2663,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Keuze, afwijzingen, onzekerheid, signalen en review. De andere opties (Alleen het hoogste getal. / Een zekere opbrengstclaim.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Keuze, afgevallen alternatieven, onzekerheid, signalen en review maken het besluit later navolgbaar. Alleen het hoogste getal verbergt de afweging; een zekere opbrengstclaim gaat verder dan een voorwaardelijk model.",
         "difficulty": 2
       },
       {
@@ -2685,7 +2685,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Een zichtbare herafweging. De andere opties (Een stil mooier gemaakt verleden. / Het wissen van tegenbewijs.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Nieuwe informatie hoort zichtbaar bij een herafweging of volgende versie. Laat de oorspronkelijke aannames leesbaar. Tegenbewijs wissen of het verleden mooier maken verhindert dat je kunt beoordelen wat je werkelijk hebt geleerd.",
         "difficulty": 2
       },
       {
@@ -2707,7 +2707,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Geen aankoop, betaling of aanvraag. De andere opties (Iedere gekozen optie automatisch. / Alleen transacties met positieve NPV.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Het lab bewaart jouw analyse en keuze lokaal. Het koopt niets, betaalt niets en start geen financieringsaanvraag. Ook een positieve NPV verandert die scheiding tussen voorbereiden en werkelijke uitvoering niet.",
         "difficulty": 2
       }
     ],

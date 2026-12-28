@@ -19,7 +19,6 @@ Teken eerst een tijdlijn: de inzet op t=0 en ontvangsten of betalingen op de afg
 
 NPV trekt de initiële inzet af van de contante waarde van latere kasstromen. De tijdstippen en rente moeten dezelfde periodebetekenis hebben. Het lab rekent nooit automatisch een maandrente om naar een jaarrente. Ontbrekende stromen blijven onbekend. Een positieve NPV binnen deze aannames bewijst geen vraag, beschikbare kas of professionele goedkeuring. Alle scenario’s zijn ingevoerde mogelijkheden, geen voorspelde uitkomsten.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Teken t=0, t=1 en t=2. Plaats de initiële 1000 alleen op t=0; zet 600 op ieder 
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Kasstromen op een tijdlijn zetten zonder renteperiode te controleren kan een precies maar betekenisloos bedrag geven. Houd initiële inzet, periode-einden en de voet in dezelfde tijdseenheid.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Op t=0.
 - C: Automatisch op einde jaar twee.
 
-Antwoord B: B: Op t=0. De andere opties (Automatisch op einde jaar twee. / Op een onbekend moment zonder gevolg.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: De initiële inzet hoort in dit model op t=0, vóór de latere periodestromen. De timing beïnvloedt de contante waarde. De uitgave zonder reden naar jaar twee schuiven maakt de vergelijking anders en doorgaans te gunstig.
 
 2. Wat moet in de tijdlijn staan?
 - A: Alleen omzetlabels.
 - B: Alleen de gewenste eindwaarde.
 - C: Periode, moment en netto kasstromen.
 
-Antwoord C: C: Periode, moment en netto kasstromen. De andere opties (Alleen omzetlabels. / Alleen de gewenste eindwaarde.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Periode, betaalmoment en netto kasstroom bepalen welke bedragen je op welk moment waardeert. Omzetlabels of een gewenste eindwaarde tonen nog niet wanneer geld beschikbaar komt of welke uitgaven erbij horen.
 
 3. Maandstromen met jaarrente delen is?
 - A: Zonder passende omzetting inconsistent.
 - B: Altijd correct.
 - C: Een andere valuta.
 
-Antwoord A: A: Zonder passende omzetting inconsistent. De andere opties (Altijd correct. / Een andere valuta.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Een jaarrente past niet zonder onderbouwde omzetting op maandstromen. Dat is een eenheidsprobleem, geen valutaomrekening. In dit lab moet de gekozen renteperiode overeenkomen met de kasstroomperiode.
 
 ## Oefening
 

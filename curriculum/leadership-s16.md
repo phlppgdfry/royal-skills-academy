@@ -19,11 +19,10 @@ Dagelijks overleg is een gevraagde vorm. Het kan een manier zijn om onzekerheid 
 
 Een standpunt benoemt wat iemand vraagt; een belang gaat over wat die vraag voor die persoon moet beschermen. Vraag dit na in plaats van de zorg te verzinnen. Een alternatief zonder akkoord helpt een grens beoordelen, maar is geen dreigement dat je moet fabriceren. De BATNA-bron ondersteunt alleen dat beperkte alternatiefbegrip. De concrete gespreksvormen hieronder zijn eigen oefeningen.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Een gevraagd dagelijks overleg gelijkstellen aan een bewezen behoefte mist de onderliggende zorg. Vraag eerst wat het overleg voor de ander moet beschermen, voordat je een andere vorm voorstelt.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Dagelijks overleg willen.
 - C: Een nog onbekende behoefte als bewezen feit.
 
-Antwoord B: B: Dagelijks overleg willen. De andere opties (Een nog onbekende behoefte als bewezen feit. / Iedere verborgen zorg kennen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Dagelijks overleg willen beschrijft de gevraagde vorm: het standpunt. Welke zorg daarmee beschermd wordt, is nog onbekend. Een veronderstelde behoefte als feit presenteren verwart die twee niveaus.
 
 2. Hoe onderzoek je het belang?
 - A: Motieven verzinnen.
 - B: Direct een ultimatum stellen.
 - C: Vragen welk probleem de vorm oplost.
 
-Antwoord C: C: Vragen welk probleem de vorm oplost. De andere opties (Motieven verzinnen. / Direct een ultimatum stellen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Vraag welk probleem dagelijks overleg voor de ander moet oplossen. Dat maakt het belang bespreekbaar zonder het motief te verzinnen. Een ultimatum kan dat ontbrekende begrip niet vervangen.
 
 3. Een mogelijke zorg is?
 - A: Een hypothese totdat die is onderzocht.
 - B: Altijd leverzekerheid.
 - C: Automatisch een zwakte om uit te buiten.
 
-Antwoord A: A: Een hypothese totdat die is onderzocht. De andere opties (Altijd leverzekerheid. / Automatisch een zwakte om uit te buiten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Leverzekerheid kan een mogelijke zorg zijn, maar moet worden nagevraagd. Behandel haar als hypothese. Een onbekende behoefte staat niet vast en is evenmin vanzelf een zwakte die je mag uitbuiten.
 
 ## Oefening
 

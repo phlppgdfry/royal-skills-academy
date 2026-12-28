@@ -8,7 +8,7 @@ Gecontroleerd publicatieadres: <https://phlppgdfry.github.io/royal-skills-academ
 
 - Bewust bewaarde voortgang blijft na navigatie en herladen beschikbaar in hetzelfde browserprofiel op hetzelfde webadres.
 - Een normale website-update behoudt de bestaande opslag zolang origin en opslagsleutel gelijk blijven. Een toekomstige schemawijziging vraagt nog steeds migratiecontrole.
-- Andere apparaten en browsers krijgen geen automatische kopie. Verplaats voortgang met JSON-backup en import; import vervangt de bestaande gegevens na preview en bevestiging.
+- Andere apparaten en browsers krijgen geen automatische kopie. Verplaats voortgang met JSON-backup en import (vanaf 0.11.4 inclusief automatische concepten); import vervangt de bestaande gegevens na preview en bevestiging.
 - Wissen van sitegegevens, privémodus of browserbeleid kan gegevens verwijderen. Browseropslag is niet versleuteld en is geen gegarandeerde backup.
 - Alle projecten onder `https://phlppgdfry.github.io` delen dezelfde origin. Een ander mappad is geen scheiding van opslag of vertrouwen. De sleutel `royal-skills.progress.v1` blijft gelijk om bestaande backups compatibel te houden. Host geen onbetrouwbare scripts op dezelfde origin.
 

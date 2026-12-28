@@ -1,4 +1,5 @@
 "use client";
+import { useDraftState } from "@/lib/progress/use-draft-state";
 import Link from "next/link";
 import { registry } from "@/lib/content/registry";
 import { useState } from "react";
@@ -14,17 +15,17 @@ import { eventBase } from "@/lib/progress/model";
 import { useProgress } from "./progress-provider";
 export function GuidedReflection() {
   const { progress, store, status } = useProgress();
-  const [domain, setDomain] = useState("queen"),
-    [need, setNeed] = useState("understand"),
-    [ventureId, setVentureId] = useState("");
-  const [goal, setGoal] = useState(""),
-    [observation, setObservation] = useState(""),
-    [uncertainty, setUncertainty] = useState(""),
-    [nextStep, setNextStep] = useState("");
+  const [domain, setDomain] = useDraftState("mentor", "domain", "queen"),
+    [need, setNeed] = useDraftState("mentor", "need", "understand"),
+    [ventureId, setVentureId] = useDraftState("mentor", "ventureId", "");
+  const [goal, setGoal] = useDraftState(`mentor:${ventureId || "general"}`, "goal", ""),
+    [observation, setObservation] = useDraftState(`mentor:${ventureId || "general"}`, "observation", ""),
+    [uncertainty, setUncertainty] = useDraftState(`mentor:${ventureId || "general"}`, "uncertainty", ""),
+    [nextStep, setNextStep] = useDraftState(`mentor:${ventureId || "general"}`, "nextStep", "");
   const [shown, setShown] = useState(false),
     [error, setError] = useState(""),
     [message, setMessage] = useState("");
-  const [lessonId, setLessonId] = useState("");
+  const [lessonId, setLessonId] = useDraftState(`mentor:${ventureId || "general"}`, "lessonId", "");
   const suggestion = recommend(domain, need);
   const notes = progress.notes
     .filter((n) => n.entityId.startsWith("guidance:"))
@@ -220,6 +221,8 @@ export function GuidedReflection() {
                         "Bewaren lukte niet. Herstel opslag; invoer blijft staan.",
                       );
                     setError("");
+                    store.clearDraft(`mentor:${ventureId || "general"}`);
+                    store.clearDraft("mentor");
                     setMessage(
                       status === "session"
                         ? "Reflectie in dit tabblad bewaard; exporteer vóór sluiten."

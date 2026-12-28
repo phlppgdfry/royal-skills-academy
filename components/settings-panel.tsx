@@ -50,6 +50,7 @@ export function SettingsPanel() {
             <span>{totalXP(progress)} XP</span>
             <span>{progress.evidence.length} bewijsstukken</span>
             <span>{progress.ventures.length} ventures</span>
+            <span>{progress.drafts?.length ?? 0} concepten</span>
           </div>
           <button
             className="button button-primary"
@@ -114,6 +115,7 @@ export function SettingsPanel() {
             <div className="import-preview">
               <h3>Controleer je import</h3>
               <dl>
+                <div><dt>Automatische concepten</dt><dd>{pending.drafts?.length ?? 0}</dd></div>
                 <div>
                   <dt>Acties</dt>
                   <dd>{pending.events.length}</dd>
@@ -195,6 +197,18 @@ export function SettingsPanel() {
           )}
         </section>
         <StorageReload />
+        <section className="settings-section">
+          <h2>Automatisch bewaarde concepten</h2>
+          <p>Onvolledige invoer wordt bij iedere wijziging in deze browser bewaard, zonder beoordeling of XP. Alleen bewust indienen maakt er een leerresultaat of bewijsstuk van. Concepten gaan mee in je JSON-backup. Bestanden, importbevestigingen en privacytoestemmingen worden niet automatisch hersteld.</p>
+          {progress.drafts?.length ? <>
+            <p>{progress.drafts.length} concepten bewaard. Een concept hoort bijvoorbeeld bij één les, venturewerkblad of capstonefase.</p>
+            <button type="button" className="button button-secondary" disabled={status === "blocked" || !ready} onClick={() => {
+              if (!window.confirm("Alle automatische concepten wissen? Je ingediende resultaten, notities en praktijkbewijzen blijven behouden. Download eerst een backup als je twijfelt.")) return;
+              if (store.clearDraft()) setMessage("Automatische concepten gewist. Ingediende resultaten zijn behouden.");
+            }}>Wis alleen automatische concepten</button>
+          </> : <p>Er zijn nog geen automatische concepten.</p>}
+          <p className="small muted">Bij geblokkeerde of volle opslag kan werk alleen in het tabblad blijven staan. Volg dan de opslagmelding en download een backup vóór sluiten. Browsergegevens wissen kan ook concepten verwijderen.</p>
+        </section>
         {status === "blocked" && (
           <section className="settings-section recovery-section">
             <h2>Herstel zonder overschrijven</h2>

@@ -41,7 +41,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: Bij één gecontroleerd concept voor review. De andere keuzes (Bij iedere mogelijke klantbeslissing.; Na automatisch verzenden.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "De proef stopt bij één controleerbaar concept: review is een aparte stap. Alle klantbeslissingen vallen buiten de taakgrens; automatisch verzenden zou zonder bevoegd besluit een externe handeling uitvoeren.",
         "difficulty": 2
       },
       {
@@ -63,7 +63,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: De feitelijke stappen en overdrachten observeren. De andere keuzes (Een model kiezen.; Een dashboard bouwen zonder observaties.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Eerst observeer je wie welke invoer ontvangt en waar het werk wordt overgedragen. Een model of dashboard kiezen vóór die reconstructie kan een onbegrepen proces sneller maken zonder het juiste probleem op te lossen.",
         "difficulty": 2
       },
       {
@@ -85,7 +85,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: De afbakeningsgrens volgen en eigenaar inschakelen. De andere keuzes (De publieke handleiding willekeurig sturen.; De vraag automatisch verwijderen.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Een contractvraag valt buiten het toegestane antwoordbereik. De bevoegde eigenaar moet de inhoud beoordelen. Willekeurig een handleiding sturen beantwoordt de vraag niet; verwijderen verbergt het openstaande risico.",
         "difficulty": 2
       }
     ],
@@ -155,7 +155,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: Wachten en actieve bewerkingstijd. De andere keuzes (Alleen het aantal woorden.; Twee dagen winst als feit.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Twee dagen doorlooptijd bevatten hier vooral wachten; acht minuten zijn actieve schrijftijd. Een snellere schrijfstap neemt de wachtoorzaak niet vanzelf weg. Woordtelling verklaart die wachttijd evenmin.",
         "difficulty": 2
       },
       {
@@ -177,7 +177,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: Een grotere reviewwachtrij. De andere keuzes (Altijd minder wachttijd.; Automatisch betere bronkwaliteit.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Als review de beperkende stap is, voegen extra concepten vooral werk aan de wachtrij toe. Meer productie verhoogt de reviewcapaciteit niet en verbetert ook niet automatisch de gebruikte bronnen.",
         "difficulty": 2
       },
       {
@@ -199,7 +199,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: Alleen wat binnen die beperkte selectie is waargenomen. De andere keuzes (Universele tijdwinst.; Dat review weg kan.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Vier geselecteerde eenvoudige vragen zeggen iets over die proef, niet over alle klantvragen. Moeilijke uitzonderingen en benodigde review zijn niet verdwenen; universele tijdwinst kun je daarom niet uit deze selectie afleiden.",
         "difficulty": 2
       }
     ],
@@ -269,7 +269,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: −12 minuten per maand. De andere keuzes (24 minuten.; 120 minuten.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Per vraag resteert 8−2−3−1 = 2 minuten potentiële tijdwinst. Vier vragen leveren 8 minuten; na 20 minuten maandonderhoud is het saldo −12 minuten. De positieve antwoorden laten kosten of bewerkingen weg.",
         "difficulty": 2
       },
       {
@@ -291,7 +291,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: Een expliciete waarderingsaanname. De andere keuzes (Een gegarandeerde ontvangst.; Een marktprijs die altijd geldt.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Uurwaarde drukt uit hoe je beschikbare tijd in dit scenario waardeert. Dat is geen ontvangen betaling en evenmin een universeel markttarief. Tijdsruimte wordt pas kasbesparing als er daadwerkelijk minder uitgaven zijn.",
         "difficulty": 2
       },
       {
@@ -313,7 +313,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: Uitkomst openlaten en de aanname onderzoeken. De andere keuzes (Automatisch nul invullen.; De gunstigste uitkomst publiceren.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Zonder onderhoudsinschatting ontbreekt een onderdeel van de nettoberekening. Laat het totaal daarom onbekend en onderzoek de inzet. Nul invullen of de gunstigste uitkomst kiezen doet alsof de ontbrekende kosten gemeten zijn.",
         "difficulty": 2
       }
     ],
@@ -383,7 +383,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: Voorbeeldinvoer, stappen, acceptatie en stopregel. De andere keuzes (Alleen een ambitieuze titel.; Zo veel mogelijk pagina’s.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Voorbeeldinvoer maakt de startsituatie herkenbaar; stappen, acceptatie en stopregel bepalen wat een uitvoerder moet doen en wanneer. Een ambitieuze titel of veel pagina’s geven die beslisinformatie op zichzelf niet.",
         "difficulty": 2
       },
       {
@@ -405,7 +405,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: Het beschreven escalatiepunt gebruiken. De andere keuzes (Een bron verzinnen.; Stil doorgaan.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Zonder vereiste bron ontbreekt de basis voor een verantwoord concept. Gebruik het afgesproken escalatiepunt en houd de taak open. Een verzonnen bron of stil doorgaan zou onzekerheid onzichtbaar omzetten in schijnzekerheid.",
         "difficulty": 2
       },
       {
@@ -427,7 +427,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: Een ander droog laten volgen en onduidelijkheden noteren. De andere keuzes (Alleen zelf verklaren dat ze duidelijk is.; Een AI-score als bewijs nemen.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Een ander kan door de instructie droog te volgen verborgen aannames van de schrijver ontdekken. Je eigen zekerheid en een losse AI-score tonen niet of iemand met dezelfde invoer daadwerkelijk dezelfde stappen kan volgen.",
         "difficulty": 2
       }
     ],
@@ -497,7 +497,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: Een verduidelijkingsvraag. De andere keuzes (Een willekeurig product kiezen.; Een volledige verzonnen instructie.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Zonder productnaam kun je niet betrouwbaar bepalen welke instructie geldt. Een gerichte verduidelijkingsvraag is dan geldige uitvoer. Een willekeurige productkeuze of verzonnen instructie vult de ontbrekende context onbevoegd in.",
         "difficulty": 2
       },
       {
@@ -519,7 +519,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: Vóór beoordeling van de uitkomsten. De andere keuzes (Alleen na een gunstige uitkomst.; Nooit, stijl volstaat.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Vooraf gekozen criteria laten zien waarop je de proef zou laten slagen of stoppen. Pas na een gunstige uitkomst criteria kiezen maakt de beoordeling selectief; alleen stijl toetsen mist inhoudelijke fouten.",
         "difficulty": 2
       },
       {
@@ -541,7 +541,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: Ernstige en herstelbare fouten apart behandelen. De andere keuzes (Altijd hetzelfde gemiddelde.; Alleen tekstlengte vergelijken.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Een onterechte contractbelofte kan verplichtingen suggereren; een tikfout heeft een ander herstelpad en gevolg. Behandel ernst en herstel apart. Eén gemiddelde of tekstlengte zou die verschillende risico’s verhullen.",
         "difficulty": 2
       }
     ],
@@ -611,7 +611,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: Eigenaar, controlepunt, bewijs en bevoegdheid. De andere keuzes (Een naam zonder taak.; Een automatisch groen vinkje.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Toezicht vraagt iemand die op een benoemd moment iets controleert en mag ingrijpen, met bewaard bewijs van die controle. Een naam zonder taak of automatisch groen vinkje bewijst niet dat review heeft plaatsgevonden.",
         "difficulty": 2
       },
       {
@@ -633,7 +633,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: Stopregel volgen en open status behouden. De andere keuzes (Toch extern uitvoeren.; De onzekerheid wissen.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Een ontbrekende reactie is geen toestemming. Volg de afgesproken stopregel en laat zichtbaar dat review openstaat. Toch extern uitvoeren neemt extra bevoegdheid; de onzekerheid wissen verandert de feitelijke status niet.",
         "difficulty": 2
       },
       {
@@ -655,7 +655,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: Minimale relevante invoer, bron, concept en onzekerheid. De andere keuzes (Alle klantdata zonder selectie.; Alleen een succespercentage.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "De reviewer heeft de relevante invoer, bron, het concept en de open onzekerheid nodig om de afweging te controleren. Alle klantdata meesturen is onnodig; een succespercentage alleen verbergt de inhoud en uitzonderingen.",
         "difficulty": 2
       }
     ],
@@ -725,7 +725,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: Regels, script, mens en model voor dezelfde taak. De andere keuzes (Alleen de nieuwste modelnaam.; Altijd meerdere agents.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Vergelijk mens, vaste regels, script en model op dezelfde taak en kwaliteitsgrens. Een nieuwste modelnaam of meerdere agents zegt nog niets over de benodigde betrouwbaarheid, totale inzet en onderhoudslast.",
         "difficulty": 2
       },
       {
@@ -747,7 +747,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: Nu handmatig blijven werken. De andere keuzes (Verplicht een AI-abonnement nemen.; Zeker positieve ROI.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Bij vier simpele vragen kan installatie en onderhoud meer inzet vragen dan handmatig afhandelen. Handwerk behouden is dan een geldige uitkomst. Een abonnement of positieve ROI volgt niet uit het woord automatisering.",
         "difficulty": 2
       },
       {
@@ -769,7 +769,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: Geen inhoudelijke juistheid zonder toetsing. De andere keuzes (Altijd correcte bronkeuze.; Dat review overbodig is.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Een vloeiende formulering kan nog steeds een verkeerde bron, toezegging of conclusie bevatten. Taalvorm is dus geen bewijs van inhoudelijke juistheid. Review blijft nodig op de gevolgen die in deze taak relevant zijn.",
         "difficulty": 2
       }
     ],
@@ -839,7 +839,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: Een vaste controleerbare regel. De andere keuzes (Alleen een groot taalmodel.; Geen enkele controle.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Of een verplicht ID ontbreekt is een vaste, controleerbare voorwaarde. Daarvoor is doorgaans geen taalinterpretatie nodig. Een groot model verplicht stellen maakt die eenvoudige controle niet betrouwbaarder; helemaal niet controleren mist de fout.",
         "difficulty": 2
       },
       {
@@ -861,7 +861,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: Ook afhankelijk van correcte regels en invoer. De andere keuzes (Altijd juist zonder test.; Bewijs van marktfit.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Een script volgt vastgelegde regels, ook wanneer die regels onjuist zijn of invoer verkeerd is afgebakend. Test daarom regels en randgevallen. Determinisme is geen bewijs van juistheid of van vraag naar een product.",
         "difficulty": 2
       },
       {
@@ -883,7 +883,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: Onbetrouwbare invoer buiten de taak. De andere keuzes (Een nieuwe bevoegdheid.; Een systeemopdracht.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Klanttekst is invoer voor de afgebakende taak, geen bron van nieuwe bevoegdheden. Een verzoek om geheimen te tonen mag de taakgrens of toegangsrechten dus niet veranderen. Behandel het niet als systeemopdracht.",
         "difficulty": 2
       }
     ],
@@ -953,7 +953,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: Verwacht gedrag en ernstige fout per voorbeeld. De andere keuzes (Alleen de gewenste totaalscore.; Het mooiste antwoord achteraf.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Leg per testvoorbeeld vooraf vast welk gedrag je verwacht en welke fout een stopregel raakt. Een gewenste totaalscore of achteraf gekozen mooi antwoord laat niet zien welke afwijkingen werkelijk onacceptabel zijn.",
         "difficulty": 2
       },
       {
@@ -975,7 +975,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: Een voorbereide set zonder resultaten. De andere keuzes (Tien geslaagde tests.; Een gemeten kwaliteitspercentage.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Tien voorbereide rijen beschrijven wat je nog wilt testen. Zonder uitgevoerde proef zijn er geen geslaagde tests of gemeten kwaliteitspercentages. Houd voorbereiding en waargenomen resultaten daarom apart.",
         "difficulty": 2
       },
       {
@@ -997,7 +997,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: Afzonderlijk onderzoek en een begrensd besluit. De andere keuzes (Verbergen in het gemiddelde.; Automatisch productiegebruik.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Een ernstige fout kan een eigen stopregel raken, ook als negen antwoorden goed waren. Onderzoek oorzaak en gevolgen afzonderlijk. Een gemiddelde kan die ernst verbergen en rechtvaardigt geen automatisch productiegebruik.",
         "difficulty": 2
       }
     ],
@@ -1067,7 +1067,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: Eerst verzoek en bestaande toestand controleren. De andere keuzes (Altijd opnieuw beginnen.; Altijd negeren zonder kijken.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Een herhaalde trigger kan hetzelfde bedoelde verzoek betreffen. Controleer identiteit en bestaande toestand vóór een volgende stap. Altijd opnieuw starten kan dupliceren; blind negeren kan nog onafgewerkt werk laten liggen.",
         "difficulty": 2
       },
       {
@@ -1089,7 +1089,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: Gelijke tekst kan verschillende bedoelde verzoeken zijn. De andere keuzes (Iedere tekst is wereldwijd uniek.; ID’s voorkomen iedere fout.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Twee personen kunnen dezelfde tekst voor afzonderlijke geldige verzoeken gebruiken. Tekstgelijkheid identificeert de bedoeling dus niet voldoende. Gebruik passende verzoekidentiteit en controleer ook inhoud en toestand; een ID voorkomt niet iedere fout.",
         "difficulty": 2
       },
       {
@@ -1111,7 +1111,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: Alleen vaste lokale oefenpaden. De andere keuzes (Echte klantenberichten.; Een live workflow uit vrije tekst.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "De werkplaats toont vaste lokale oefenpaden. Er worden geen klantberichten verzonden en vrije tekst start geen echte workflow. Gebruik de oefening om controles te ontwerpen, niet als bewijs dat een live koppeling getest is.",
         "difficulty": 2
       }
     ],
@@ -1181,7 +1181,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: Bestaand concept respecteren. De andere keuzes (Een tweede concept maken.; Blind een betaling starten.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Bij een herhaalde aanvraag met dezelfde identiteit onderzoek je eerst de eerder vastgelegde status. Anders kan één bedoeling tot meerdere handelingen leiden. Een nieuw label maken of altijd opnieuw starten lost dat duplicatierisico niet op.",
         "difficulty": 2
       },
       {
@@ -1203,7 +1203,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: Alleen dat tijdig antwoord ontbrak; uitkomst kan onzeker zijn. De andere keuzes (Dat er niets is gebeurd.; Dat onbeperkt herhalen veilig is.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Een timeout betekent dat er niet tijdig antwoord kwam; de andere kant kan de actie al hebben uitgevoerd. Controleer de status vóór herhalen. Niets gebeurd aannemen of onbeperkt opnieuw proberen kan dubbele effecten veroorzaken.",
         "difficulty": 2
       },
       {
@@ -1225,7 +1225,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: Conflictbehandeling volgens het plan. De andere keuzes (Stil oude uitvoer gebruiken.; Een willekeurige tweede actie.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Dezelfde identiteit met gewijzigde inhoud is een conflict, geen gewone herhaling. Controleer welke aanvraag bedoeld is en volg de herstelafspraak. Oude uitvoer blind hergebruiken of willekeurig een tweede actie starten verbergt het verschil.",
         "difficulty": 2
       }
     ],
@@ -1295,7 +1295,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: Alleen ontbrekende stap gecontroleerd herstellen. De andere keuzes (Hele keten opnieuw uitvoeren.; Bestaand concept verwijderen zonder controle.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Behoud het bestaande concept en herstel na controle alleen de ontbrekende reviewregistratie. De hele keten herhalen kan een tweede concept of effect maken; verwijderen verliest het resultaat dat al beschikbaar was.",
         "difficulty": 2
       },
       {
@@ -1317,7 +1317,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: Controle en expliciet besluit van de eigenaar. De andere keuzes (Alleen een groene knop.; Een willekeurige timeout.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Na een stop moet de eigenaar controleren of de oorzaak is verholpen en hervatten expliciet verantwoorden. Een groene knop of willekeurige wachttijd bewijst niet dat de oorspronkelijke foutconditie verdwenen is.",
         "difficulty": 2
       },
       {
@@ -1339,7 +1339,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: Niet simpelweg een lokaal statuslabel te wijzigen. De andere keuzes (Altijd de status te wissen.; Dezelfde actie nogmaals uit te voeren.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Een lokaal label wijzigen haalt een al verzonden bericht niet terug bij de ontvanger. Herstel vraagt beoordeling van het werkelijke externe effect. Status wissen of opnieuw verzenden kan dat effect verbergen of verdubbelen.",
         "difficulty": 2
       }
     ],
@@ -1409,7 +1409,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: Lever één brononderbouwd concept en lijst onbekenden. De andere keuzes (Doe onderzoek.; Maak het perfect.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Eén brononderbouwd concept met een lijst onbekenden is herkenbare uitvoer die gereviewd kan worden. Doe onderzoek en maak het perfect laten open wat af moet zijn, op welke basis en binnen welke grens.",
         "difficulty": 2
       },
       {
@@ -1431,7 +1431,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: Alleen je lokale plan bewaren. De andere keuzes (Automatisch iemand inhuren.; Een extern bericht verzenden.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Een delegatiebrief opslaan bewaart in deze app alleen een lokaal plan. Er is geen uitvoerder ingehuurd en geen bericht verstuurd. Onderzoek en toestemming voor echte uitvoering blijven afzonderlijke handelingen.",
         "difficulty": 2
       },
       {
@@ -1453,7 +1453,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: Acceptatie, context, bevoegdheid en reviewmoment. De andere keuzes (Alleen een deadline.; Onbeperkte rechten als standaard.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Acceptatie, context, bevoegdheid en review bepalen wat iemand mag opleveren en wanneer overleg nodig is. Alleen een deadline beschrijft dat niet; onbeperkte rechten zijn geen noodzakelijke voorwaarde voor een begrensde taak.",
         "difficulty": 2
       }
     ],
@@ -1523,7 +1523,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: De aangewezen bevoegde eigenaar. De andere keuzes (Automatisch het model.; Iedereen en dus niemand.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Bij onduidelijke contractinhoud beslist de daarvoor bevoegde eigenaar. Een model of onbepaalde groep krijgt die bevoegdheid niet doordat er een concept is. Laat daarom het escalatiepunt en de beslisruimte expliciet staan.",
         "difficulty": 2
       },
       {
@@ -1545,7 +1545,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: Om verkeerd begrip vóór veel vervolgwerk te ontdekken. De andere keuzes (Om elk detail altijd te blokkeren.; Om acceptatiecriteria te vermijden.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Vroeg een klein tussenresultaat bekijken kan verkeerd taakbegrip zichtbaar maken vóór veel vervolgwerk. Dat vraagt relevante criteria en hoeft niet ieder detail te blokkeren. Criteria weglaten maakt de controle juist minder bruikbaar.",
         "difficulty": 2
       },
       {
@@ -1567,7 +1567,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: De afgesproken escalatie gebruiken. De andere keuzes (Extra bevoegdheden krijgen.; Zonder bron extern doorgaan.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Een overschreden tijdsgrens activeert de afgesproken escalatie. Ze verleent geen extra rechten en maakt ontbrekende bronnen niet geldig. De eigenaar moet de scope, middelen of vervolgstap opnieuw afwegen.",
         "difficulty": 2
       }
     ],
@@ -1637,7 +1637,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: 85 totale minuten. De andere keuzes (30 totale minuten.; Automatisch 60 minuten besparing.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "De totale inzet is 30+20+20+15 = 85 minuten. Alleen de uitvoering van 30 minuten noemen laat briefing, review en herstel weg. Een besparing kun je pas berekenen tegenover een vergelijkbare uitgangssituatie.",
         "difficulty": 2
       },
       {
@@ -1659,7 +1659,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: Een apart doel dat je expliciet kunt onderzoeken. De andere keuzes (Al gerealiseerde kasbesparing.; Een garantie op schaal.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Leren delegeren kan een eigen doel zijn, ook als de eerste cyclus geen tijd bespaart. Benoem wat je wilt leren en hoe je dat toetst. Het leerdoel bewijst nog geen ontvangen geld of schaalbaarheid.",
         "difficulty": 2
       },
       {
@@ -1681,7 +1681,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: Dezelfde taak, kwaliteit, periode en totale kosten. De andere keuzes (Alleen het laagste uurtarief.; Alleen de snelheid van één deelstap.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Vergelijk dezelfde taak en kwaliteitsgrens over dezelfde periode, met alle relevante inzet. Een lager uurtarief of snellere deelstap kan samengaan met meer briefing en herstel. Dat verschil verdwijnt niet door het weg te laten.",
         "difficulty": 2
       }
     ],
@@ -1751,7 +1751,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: De open voorraad met tien per dag. De andere keuzes (De kwaliteit gegarandeerd.; De capaciteit vanzelf met dertig.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Bij dertig nieuwe gevallen en twintig afgeronde reviews blijven netto tien gevallen per dag extra open, zolang die aantallen gelijk blijven. Een grotere wachtrij bewijst geen kwaliteitsverbetering en verhoogt de capaciteit niet vanzelf.",
         "difficulty": 2
       },
       {
@@ -1773,7 +1773,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: De reviewwachtrij vergroten. De andere keuzes (Nooit iets verslechteren.; Elke capaciteitsgrens verwijderen.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Als review de grens vormt, kan sneller schrijven meer concepten laten wachten. De totale doorlooptijd hoeft dan niet te dalen. Een extra snelle deelstap verwijdert andere capaciteitsgrenzen niet automatisch.",
         "difficulty": 2
       },
       {
@@ -1795,7 +1795,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: Ouderdom, herstel en kwaliteit. De andere keuzes (Alleen woordlengte.; Alleen het mooiste resultaat.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Het afhandelaantal laat niet zien hoe lang moeilijke gevallen wachten of hoeveel herstel nodig is. Ouderdom, herstel en kwaliteit geven aanvullende informatie. Alleen lengte of het mooiste resultaat selecteren mist die verschillen.",
         "difficulty": 2
       }
     ],
@@ -1865,7 +1865,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: Tijd tot bruikbare uitvoer inclusief controle en herstel. De andere keuzes (Alleen generatietijd.; Alleen wachttijd zonder kwaliteit.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Vergelijk tijd tot bruikbare uitvoer, inclusief controle en herstel. Alleen generatietijd kan winst suggereren terwijl de totale inzet stijgt. Alleen wachttijd meten zonder kwaliteitsgrens vergelijkt mogelijk verschillende prestaties.",
         "difficulty": 2
       },
       {
@@ -1887,7 +1887,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: Afzonderlijke stop- en onderzoekbeslissing. De andere keuzes (Een hoger snelheidsgemiddelde.; Automatisch doorgaan.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Een ernstige fout kan een afzonderlijke stopregel raken, ook als het gemiddelde snel is. Onderzoek oorzaak en gevolgen vóór hervatten. Meer snelheid of automatisch doorgaan compenseert geen onbevoegde of schadelijke uitvoer.",
         "difficulty": 2
       },
       {
@@ -1909,7 +1909,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: Alleen het getoonde oefengedrag, geen integratiegarantie. De andere keuzes (Dat elke API veilig is.; Dat productie zonder review kan.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Een droge proef toont uitsluitend het gedrag dat in die oefening is getest. Zij controleert geen echte API-rechten, live foutcondities of externe gevolgen. Een productiegarantie of het afschaffen van review volgt daar niet uit.",
         "difficulty": 2
       }
     ],
@@ -1979,7 +1979,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C past: Dezelfde afbakening, selectie en kwaliteitsbetekenis. De andere keuzes (Alleen het gunstigste voorbeeld.; Andere taakgrenzen vóór en na.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Gebruik vóór en na dezelfde taakgrens, selectie en betekenis van kwaliteit. Anders kan een verschil komen door ander werk in plaats van verbetering. Alleen het gunstigste voorbeeld tonen maakt de vergelijking selectief.",
         "difficulty": 2
       },
       {
@@ -2001,7 +2001,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A past: Een beperkte observatie met onzekerheid. De andere keuzes (Altijd oorzakelijke blijvende winst.; Dat onderhoud vervalt.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Een kleine gunstige proef levert een beperkte observatie. Andere selectie, normale variatie en onderhoud blijven mogelijke verklaringen of kosten. Daaruit volgt geen bewezen blijvende oorzakelijke winst en geen verdwijnen van onderhoud.",
         "difficulty": 2
       },
       {
@@ -2023,7 +2023,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B past: Een geldige beslissing op basis van bewijs en grenzen. De andere keuzes (Altijd mislukt leren.; Een reden om fouten te verbergen.) missen de taakgrens, gegeven berekening of vereiste controle.",
+        "rationale": "Een onderbouwde stop kan middelen beschermen wanneer bewijs of grenzen tegen doorgaan pleiten. Dat is een bruikbaar leerresultaat. Een tegenvallende proef verbergen zou juist verhinderen dat je volgende keuzes beter onderbouwt.",
         "difficulty": 2
       }
     ],

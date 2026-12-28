@@ -19,7 +19,6 @@ Een groter bedrijf kan meer geld vastleggen zonder een betere verhouding tussen 
 
 Groei in omzet is geen volledige maat voor waardecreatie. Extra levering, onderhoud, controle en werkkapitaal kunnen meer geld en tijd vragen. Vergelijk de aanvullende inzet met aanvullende kasstromen, zonder bestaande opbrengsten opnieuw aan de verbetering toe te schrijven. Ook reserveren of uitstel kan passen wanneer bewijs of verliesruimte ontbreekt. Geen model voert een herinvestering uit.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Een grotere onderneming kan meer omzet en tegelijk minder vrije kas hebben wanne
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Omzetgroei gebruiken als bewijs van rendabele uitbreiding slaat extra kosten en voorfinanciering over. Onderzoek welke aanvullende kasstromen de extra inzet daadwerkelijk kan dragen.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Niet automatisch rendabele extra inzet.
 - C: Altijd vrije kasgroei.
 
-Antwoord B: B: Niet automatisch rendabele extra inzet. De andere opties (Altijd vrije kasgroei. / Dat financiering overbodig is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Meer omzet zegt nog niet welke extra kosten, investering en betaalvertraging ermee samenhangen. Groei kan dus waarde vernietigen of kasdruk verhogen. Financiering en vrije kas volgen niet automatisch dezelfde richting als omzet.
 
 2. Wat kan groei vragen?
 - A: Geen middelen.
 - B: Alleen een groter logo.
 - C: Extra werkkapitaal en capaciteit.
 
-Antwoord C: C: Extra werkkapitaal en capaciteit. De andere opties (Geen middelen. / Alleen een groter logo.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Groei kan voorraad, mensen en voorfinanciering vragen vóór klanten betalen. Dat zijn echte eisen aan werkkapitaal en capaciteit. Geen middelen of alleen een groter logo aannemen laat die uitvoeringslast buiten beeld.
 
 3. Welke vergelijking helpt?
 - A: Extra inzet tegenover extra kasstromen.
 - B: Alleen totale omzet.
 - C: Alleen de nieuwste techniek.
 
-Antwoord A: A: Extra inzet tegenover extra kasstromen. De andere opties (Alleen totale omzet. / Alleen de nieuwste techniek.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Voor een uitbreidingskeuze vergelijk je extra inzet met extra kasstromen die door die stap ontstaan. Totale bestaande omzet of technische nieuwigheid kan die marginale afweging niet vervangen en kan het project onterecht gunstig laten lijken.
 
 ## Oefening
 

@@ -1,4 +1,5 @@
 "use client";
+import { useDraftState } from "@/lib/progress/use-draft-state";
 import { useState, type FormEvent } from "react";
 import Link from "next/link";
 import { useProgress } from "./progress-provider";
@@ -6,27 +7,30 @@ import { capstoneStages, capstoneCriteria, capstoneResult, masteryHistory, maste
 import { useUnsavedChanges, UNSAVED_MESSAGE } from "@/lib/progress/use-unsaved-changes";
 import { eventBase } from "@/lib/progress/model";
 function StageForm({ stage, ventureId, previous, onSaved, onStageChange }: { stage: number; ventureId: string; previous?: CapstoneRecord; onSaved: (text: string) => void; onStageChange: (stage: number) => void }) {
-  const { store, status } = useProgress();
-  const [fields, setFields] = useState<string[]>(previous?.fields ?? ["", "", ""]), [sources, setSources] = useState(previous?.sources ?? ""), [assumptions, setAssumptions] = useState(previous?.assumptions ?? "");
-  const [kind, setKind] = useState(previous?.kind ?? "practice"), [decision, setDecision] = useState(previous?.decision ?? "pending");
-  const [criteria, setCriteria] = useState(capstoneCriteria.map(c => previous?.criteria?.find(r => r.id === c.id) ?? ({ id: c.id, score: 0, evidence: "" })));
+  const { store, status, progress } = useProgress();
+  const [fields, setFields] = useDraftState<string[]>(`capstone:${ventureId}:${stage}`, "fields", previous?.fields ?? ["", "", ""]), [sources, setSources] = useDraftState(`capstone:${ventureId}:${stage}`, "sources", previous?.sources ?? ""), [assumptions, setAssumptions] = useDraftState(`capstone:${ventureId}:${stage}`, "assumptions", previous?.assumptions ?? "");
+  const [kind, setKind] = useDraftState(`capstone:${ventureId}:${stage}`, "kind", previous?.kind ?? "practice"), [decision, setDecision] = useDraftState(`capstone:${ventureId}:${stage}`, "decision", previous?.decision ?? "pending");
+  const [criteria, setCriteria] = useDraftState(`capstone:${ventureId}:${stage}`, "criteria", capstoneCriteria.map(c => previous?.criteria?.find(r => r.id === c.id) ?? ({ id: c.id, score: 0, evidence: "" })));
   const [error, setError] = useState("");
   const [initial] = useState(() => JSON.stringify({ fields: previous?.fields ?? ["", "", ""], sources: previous?.sources ?? "", assumptions: previous?.assumptions ?? "", kind: previous?.kind ?? "practice", decision: previous?.decision ?? "pending", criteria: capstoneCriteria.map(c => previous?.criteria?.find(r => r.id === c.id) ?? { id: c.id, score: 0, evidence: "" }) }));
   const dirty = JSON.stringify({ fields, sources, assumptions, kind, decision, criteria }) !== initial;
-  useUnsavedChanges(dirty);
+  useUnsavedChanges(dirty, true);
+  const draftValues = progress.drafts?.find(d => d.scope === `capstone:${ventureId}:${stage}`)?.values;
+  const recoverable = status === "ready" && Object.entries({ fields, sources, assumptions, kind, decision, criteria }).every(([key, value]) => JSON.stringify(value) === draftValues?.[key] || JSON.stringify(value) === JSON.stringify(JSON.parse(initial)[key]));
   const spec = capstoneStages[stage - 1];
   function save(e: FormEvent, ready: boolean) {
     e.preventDefault();
     try {
       const d = masterySchema.parse({ version:1, mode:"capstone", recordId:crypto.randomUUID(), ventureId, stage, status:ready ? "ready" : "draft", kind, fields, sources, assumptions, decision, ...(stage === 4 ? {criteria} : {}) });
       if (!store.dispatch({ ...eventBase(masteryId(d)), type:"reflection-saved", payload:{text:JSON.stringify(d)} })) throw Error();
+      store.clearDraft(`capstone:${ventureId}:${stage}`);
       onSaved(store.getSnapshot().status === "session" ? "Fase alleen in dit tabblad bewaard; exporteer vóór sluiten." : `Fase ${stage} als nieuwe ${ready ? "volledige zelfreview" : "conceptversie"} bewaard, zonder XP.`);
     } catch {setError("Bewaren lukte niet. Volledig vraagt alle velden, bronnen en aannames; fase vier ook besluit en zes onderbouwde scores. Houd de volledige fase onder 4000 tekens en controleer opslag. Invoer blijft staan.");}
   }
   return <form className="workspace-form module-panel" onSubmit={e => save(e, false)}>
-    <div className="button-row">{capstoneStages.map(s => <button type="button" className="button button-secondary" key={s.id} aria-pressed={stage === s.id} onClick={() => { if (s.id !== stage && (!dirty || window.confirm(UNSAVED_MESSAGE))) onStageChange(s.id); }}>Fase {s.id}: {s.title}</button>)}</div>
+    <div className="button-row">{capstoneStages.map(s => <button type="button" className="button button-secondary" key={s.id} aria-pressed={stage === s.id} onClick={() => { if (s.id !== stage && (!dirty || recoverable || window.confirm(UNSAVED_MESSAGE))) onStageChange(s.id); }}>Fase {s.id}: {s.title}</button>)}</div>
     <fieldset disabled={status === "loading" || status === "blocked"}>
-    <h2>Week {spec.week} · {spec.title}</h2><p>Maximaal 600 tekens per kernveld, 4000 tekens per volledige fase. Nieuwe versies behouden eerdere vastleggingen. Open invoer bewaren vóór fase-, venture- of paginawisseling.</p>
+    <h2>Week {spec.week} · {spec.title}</h2><p>Maximaal 600 tekens per kernveld, 4000 tekens per volledige fase. Nieuwe versies behouden eerdere vastleggingen. Open invoer wordt automatisch per fase en venture bewaard. Gebruik de knoppen om bewust een faseversie vast te leggen.</p>
     <label htmlFor="cap-kind">Soort bewijs in deze fase</label><select id="cap-kind" value={kind} onChange={e => setKind(e.target.value as typeof kind)}><option value="practice">Fictieve oefening</option><option value="real">Werkelijk, zelfgerapporteerd</option><option value="mixed">Gemengd, licht per claim toe</option></select>
     {spec.fields.map((label,i) => <div key={label}><label htmlFor={`cap-field-${i}`}>{label}</label><textarea id={`cap-field-${i}`} rows={4} maxLength={600} value={fields[i]} onChange={e => setFields(fields.map((v,j) => i === j ? e.target.value : v))}/></div>)}
     <label htmlFor="cap-sources">Bronnen en bewijsverwijzingen met datum (geanonimiseerd)</label><textarea id="cap-sources" rows={3} maxLength={400} value={sources} onChange={e => setSources(e.target.value)}/>
@@ -40,7 +44,7 @@ function StageForm({ stage, ventureId, previous, onSaved, onStageChange }: { sta
 }
 export function Capstone() {
   const { progress } = useProgress();
-  const [stage, setStage] = useState(1), [message, setMessage] = useState("");
+  const [stage, setStage] = useDraftState(`capstone:selection:${progress.profile.activeVentureId ?? "general"}`, "stage", 1, value => typeof value === "number" && Number.isInteger(value) && value >= 1 && value <= 4), [message, setMessage] = useState("");
   const ventureId = progress.profile.activeVentureId;
   const records = masteryHistory(progress.events).filter((n): n is typeof n & {data:CapstoneRecord} => n.data.mode === "capstone" && n.data.ventureId === ventureId);
   const result = capstoneResult(records.map(n => n.data));

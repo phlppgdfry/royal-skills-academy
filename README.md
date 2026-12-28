@@ -1,6 +1,6 @@
 # Royal Skills Academy
 
-**MP01–MP11 lokaal gebouwd. Versie 0.11.3.** Een Nederlandstalige persoonlijke ondernemersopleiding met zeven academies, geïntegreerde bedrijfscases en een capstone. Beschikbaar: **156 lessen, 468 lesvragen, 52 weekmissies, zeven academy-examens en veertien scenario-oefeningen**. Dit is gepubliceerde inhoud, geen afgeronde opleiding of onafhankelijke beoordeling van jouw vaardigheden.
+**MP01–MP11 lokaal gebouwd. Versie 0.11.4.** Een Nederlandstalige persoonlijke ondernemersopleiding met zeven academies, geïntegreerde bedrijfscases en een capstone. Beschikbaar: **156 lessen, 468 lesvragen, 52 weekmissies, zeven academy-examens en veertien scenario-oefeningen**. Dit is gepubliceerde inhoud, geen afgeronde opleiding of onafhankelijke beoordeling van jouw vaardigheden.
 
 ## Starten
 
@@ -18,7 +18,7 @@ Nieuwe gebruiker: begin met **Eerst begrijpen, dan voorstellen**. Markeer bewust
 
 ## GitHub Pages
 
-[Online app](https://phlppgdfry.github.io/royal-skills-academy/) (versie 0.11.3). Resultaten worden ook daar in je browser bijgehouden, zonder synchronisatie tussen apparaten. Download lokaal eerst een JSON-backup en zet die op het nieuwe adres terug via Instellingen. [Uitleg en publicatiecontrole](docs/GITHUB-PAGES.md).
+[Online app](https://phlppgdfry.github.io/royal-skills-academy/) (versie 0.11.4). Resultaten worden ook daar in je browser bijgehouden, zonder synchronisatie tussen apparaten. Download lokaal eerst een JSON-backup en zet die op het nieuwe adres terug via Instellingen. [Uitleg en publicatiecontrole](docs/GITHUB-PAGES.md).
 
 ## Wat beschikbaar is
 
@@ -42,7 +42,7 @@ Alle casebedrijven, arena-uitkomsten en voorbeeldgetallen zijn fictief. Gebruik 
 
 ## Bewaren, backup en privacy
 
-Voortgang staat alleen in dit browserprofiel op deze origin. Browseropslag is niet versleuteld en kan verloren gaan. Bewaar open invoer vóór navigeren of wisselen van context. Gebruik **Instellingen → Download mijn backup** voor een herstelbare JSON-export. Importeren toont een preview en vervangt na bevestiging de huidige voortgang; geen automatische samenvoeging. Ongeldige imports en corrupte opslag worden niet stil gewist.
+Voortgang staat alleen in dit browserprofiel op deze origin. Browseropslag is niet versleuteld en kan verloren gaan. Open invoer wordt bij iedere wijziging automatisch als concept bewaard, per les, venture, werkblad of fase. Alleen bewust indienen telt als resultaat; concepten geven geen XP. Concepten zitten in dezelfde JSON-backup en kunnen afzonderlijk worden gewist via Instellingen. Gebruik **Instellingen → Download mijn backup** voor een herstelbare JSON-export. Importeren toont een preview en vervangt na bevestiging de huidige voortgang; geen automatische samenvoeging. Ongeldige imports en corrupte opslag worden niet stil gewist.
 
 Bij volle of geblokkeerde opslag blijft nieuw werk tijdelijk in het tabblad; download een backup vóór herladen of sluiten. Exporteer ook bij een conflict met een ander tabblad. De volledige website is niet als offline app gecachet; een reeds geladen oefening kan zonder netwerk doorgaan.
 
@@ -60,13 +60,16 @@ AI blijft optioneel en **niet aangesloten**. Begeleide reflectie gebruikt vaste 
 
 ```sh
 npm run check
+npm run review:content
 npm run build
 npm run verify:export
 python3 scripts/verify_packet.py
 python3 scripts/build_packet.py
 ```
 
-`check` valideert content, TypeScript, lint en 124 tests. De gecontroleerde productiebuild bevat 221 statische HTML-pagina’s. De lokale downloadlinks staan onderaan `/mastery/` en worden bij elke productiebuild vernieuwd. De pakketbouwer genereert `DOSSIER.html`, `MASTERPROMPTS-01-11.md` en `../royal-skills-academy-mp11.zip`; Git-historiek, dependencies, buildoutput, privémap en omgevingsbestanden blijven buiten het archief. [MP11-verificatie](docs/MP11-VERIFICATION.md) beschrijft de werkelijke browserflows en beperkingen; eerdere MP-verslagen blijven historische evidence.
+`check` valideert content, TypeScript, lint en 133 tests plus de eindredactiecontrole van alle 156 lessen en 468 vragen. De gecontroleerde productiebuild bevat 221 statische HTML-pagina’s. De lokale downloadlinks staan onderaan `/mastery/` en worden bij elke productiebuild vernieuwd. De pakketbouwer genereert `DOSSIER.html`, `MASTERPROMPTS-01-11.md` en `../royal-skills-academy-mp11.zip`; Git-historiek, dependencies, buildoutput, privémap en omgevingsbestanden blijven buiten het archief. [MP11-verificatie](docs/MP11-VERIFICATION.md) beschrijft de werkelijke browserflows en beperkingen; eerdere MP-verslagen blijven historische evidence.
+
+Zie ook [conceptopslag](docs/DRAFTS-0.11.4.md), [eindredactie en dekking](docs/CONTENT-REVIEW-0.11.4.md) en [releasecontrole 0.11.4](docs/RELEASE-0.11.4.md).
 
 Gepinde stack: Next.js 16.5.0, React 19.3.1, Tailwind 4.3.5, Zod 4.6.7 en TypeScript 5.9.3. Geen nieuwe dependency voor MP11. Lees [AGENTS.md](AGENTS.md), [PROGRESS.md](PROGRESS.md), [QA](docs/QA.md), [gegevenscontract](docs/DATA-CONTRACTS.md) en de [masterprompts](master-prompts/README.md) vóór wijzigingen.
 

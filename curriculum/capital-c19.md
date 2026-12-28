@@ -19,7 +19,6 @@ Vraag of verschillende projecten op dezelfde klanten, bron of tijdslot leunen. E
 
 Beoordeel samenhang in middelen en mogelijke tegenvallers. Spreiding kan afhankelijkheid verminderen, maar voegt coördinatie en onbekende uitvoering toe. Concentratie kan focus ondersteunen en tegelijk kwetsbaarheid vergroten. Het lab berekent geen optimaal portfolio. Een allocatieregel is een eigen afspraak over bewijs, inzet en heroverweging, geen voorspeller van rendement.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Twee projecten kunnen verschillende producten hebben en toch van dezelfde advert
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Vier projectnamen gebruiken als bewijs van spreiding kan gedeelde klanten, leveranciers of uitvoerders verbergen. Beschrijf die afhankelijkheden voordat je onbekende correlatie als nul behandelt.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Niet noodzakelijk.
 - C: Ja, automatisch.
 
-Antwoord B: B: Niet noodzakelijk. De andere opties (Ja, automatisch. / Altijd exact dezelfde kansen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Verschillende projectnamen betekenen niet dat hun risico’s onafhankelijk zijn. Ze kunnen dezelfde uitvoerder, klantgroep of leverancier delen. Zowel automatische onafhankelijkheid als automatisch gelijke kansen vereist meer onderbouwing dan de namen alleen.
 
 2. Welke samenhang kan relevant zijn?
 - A: Alleen verschillende kleuren.
 - B: Alleen het aantal webpagina’s.
 - C: Dezelfde klantbron en uitvoerder.
 
-Antwoord C: C: Dezelfde klantbron en uitvoerder. De andere opties (Alleen verschillende kleuren. / Alleen het aantal webpagina’s.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Dezelfde klantbron of uitvoerder kan projecten tegelijk raken bij uitval of vraagverandering. Verschillende kleuren of aantallen pagina’s zeggen weinig over die operationele samenhang. Onderzoek gedeelde afhankelijkheden expliciet.
 
 3. Onbekende correlatie behandel je als?
 - A: Onbekend, met kwalitatieve afhankelijkheden.
 - B: Een verzonnen precies getal.
 - C: Altijd nul.
 
-Antwoord A: A: Onbekend, met kwalitatieve afhankelijkheden. De andere opties (Een verzonnen precies getal. / Altijd nul.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Als correlatie onbekend is, blijft zij onbekend. Beschrijf wel concrete gezamenlijke afhankelijkheden. Een precies getal verzinnen of nul aannemen kan spreiding suggereren die in de werkelijkheid niet is aangetoond.
 
 ## Oefening
 

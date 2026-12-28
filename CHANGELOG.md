@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.11.4 — 2026-12-28 · Concepten en eindredactie
+
+- Automatische concepten voor leerinvoer, scenario’s, arena, capstone, de zes labs en ventureformulieren; per context en inclusief JSON-backup, zonder events of XP.
+- Hervatten van examenherkansing behoudt onafgewerkte praktijktekst; nieuwe werkbladen en fases blijven afzonderlijk.
+- Veilig herstel, importpreview, conceptbeheer, quota-, tabconflict- en corrupte-data-controles. Oude backups blijven bruikbaar; backups met concepten vragen 0.11.4 of nieuwer.
+- Alle 156 lessen en 468 vragen systematisch gecontroleerd; 257 verklaringen, 66 valkuilen, twaalf vraagstellingen en drie optiesets aangescherpt. Antwoord-ID’s en scores blijven gelijk.
+- Herhaalbare corpuscontrole en dekking per les toegevoegd. Geen nieuwe dependency, AI, account of cloudsync.
+
+
 ## 0.11.3 — 2026-12-20 · Statische hosting en gegevensbehoud
 
 - GitHub Pages-projectpad configureerbaar zonder de lokale URL of v1-opslag te veranderen.

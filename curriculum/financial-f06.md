@@ -38,21 +38,21 @@ Bereken 5000 en 1000 onder beide definities. Waarom mogen ze niet als dezelfde r
 - B: 5000 onder deze definitie.
 - C: 1000 kas.
 
-Antwoord B: B trekt de genoemde posten af. A telt op; C gebruikt een andere betekenis.
+Antwoord B: Volgens de genoemde definitie is het werkkapitaal 7000−2000 = 5000 EUR. Optellen tot 9000 gebruikt de verkeerde bewerking. Het resultaat is niet dezelfde grootheid als het direct beschikbare kassaldo.
 
 2. Waarom is een betaalplanning nog nodig?
 - A: Bezittingen worden niet noodzakelijk vóór iedere vervaldag geld.
 - B: Omdat een balans geen cijfers bevat.
 - C: Omdat alle vorderingen oninbaar zijn.
 
-Antwoord A: A wijst op timing. B en C zijn te absoluut.
+Antwoord A: Vorderingen of voorraad worden niet noodzakelijk vóór een concrete vervaldag geld. Daarom blijft betaalplanning nodig. Dat bewijst niet dat alle vorderingen oninbaar zijn of dat een balans geen financiële informatie bevat.
 
 3. Wat ondersteunt een zinvol besluit?
 - A: Een vaste ratio zonder context.
 - B: Een hoge omzetclaim.
 - C: Definitie, betaalmomenten, inning en onzekerheden samen beoordelen.
 
-Antwoord C: C verbindt voorraad-/financieringsposities met liquiditeit. A en B zijn onvoldoende.
+Antwoord C: Beoordeel naast de definitie ook inning, betaalmomenten en onzekerheden. Een vaste ratio kan dezelfde eindstand tonen bij verschillende tijdelijke tekorten. Hoge omzet alleen beantwoordt evenmin of verplichtingen op tijd betaald kunnen worden.
 
 ## Oefening
 

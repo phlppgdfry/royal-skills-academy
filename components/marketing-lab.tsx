@@ -1,4 +1,5 @@
 "use client";
+import { useDraftState } from "@/lib/progress/use-draft-state";
 import Link from "next/link";
 import { registry } from "@/lib/content/registry";
 import { useState } from "react";
@@ -115,10 +116,10 @@ function Sheet({
   const saved = note ? parseMarketingNote(note.text) : undefined;
   const [recordId] = useState(() => saved?.recordId ?? crypto.randomUUID());
   const entityId = marketingEntityId({ recordId, worksheet });
-  const [values, setValues] = useState<Record<string, string>>(
+  const [values, setValues] = useDraftState<Record<string, string>>(`marketing:${ventureId}:${worksheet}`, "values",
     saved ? draftToFields(saved) : {},
   );
-  const [kind, setKind] = useState<"practice" | "real">(
+  const [kind, setKind] = useDraftState<"practice" | "real">(`marketing:${ventureId}:${worksheet}`, "kind",
     saved?.kind ?? "practice",
   );
   const [message, setMessage] = useState("");
@@ -149,6 +150,7 @@ function Sheet({
             throw new Error(
               "Bewaren lukte niet. Herstel je opslag via Instellingen; je invoer blijft hier staan.",
             );
+          store.clearDraft(`marketing:${ventureId}:${worksheet}`);
           setError("");
           setMessage(
             `Werkblad bewaard${missingFields(draft).length ? " als onvolledig concept" : " met alle planvelden ingevuld"}. Dit is geen onafhankelijke inhoudsbeoordeling.`,
@@ -163,10 +165,8 @@ function Sheet({
       <h2>{title.title}</h2>
       <p className="muted">
         Weekmissie:{" "}
-        {registry.missions.find((m) => m.id === title.missionId)?.title}. Alleen
-        bewaarde versies komen in je backup. Open invoer blijft behouden bij
-        wisselen tussen de vier werkbladen, zolang je op deze pagina en venture
-        blijft.
+        {registry.missions.find((m) => m.id === title.missionId)?.title}. Automatische concepten en bewust bewaarde versies komen in je backup.
+        Open invoer wordt per werkblad en venture hersteld.
       </p>
       {saved && (
         <p className="small muted">
@@ -290,7 +290,7 @@ function Sheet({
   );
 }
 function Funnel() {
-  const [stages, setStages] = useState<FunnelStage[]>(
+  const [stages, setStages] = useDraftState<FunnelStage[]>("marketing:funnel", "stages",
     stageNames.map((name, i) => ({
       count: null,
       definition: i
@@ -300,13 +300,13 @@ function Funnel() {
       end: "",
     })),
   );
-  const [label, setLabel] = useState(
+  const [label, setLabel] = useDraftState("marketing:funnel", "label",
     "Eigen invoer — onbekende velden blijven leeg",
   );
   const result = calculateFunnel(stages);
   const update = (i: number, patch: Partial<FunnelStage>) => {
     setStages((s) => s.map((v, j) => (i === j ? { ...v, ...patch } : v)));
-    setLabel("Open rekeninvoer — niet opgeslagen, geen uitgevoerde campagne");
+    setLabel("Open rekenconcept — automatisch bewaard bij beschikbare browseropslag, geen uitgevoerde campagne");
   };
   return (
     <section className="module-panel" id="funnel">
@@ -428,7 +428,7 @@ function Funnel() {
 }
 export function MarketingLab() {
   const { progress, store, status } = useProgress();
-  const [tab, setTab] = useState<Worksheet>("positioning");
+  const [tab, setTab] = useDraftState<Worksheet>(`marketing:selection:${progress.profile.activeVentureId ?? "general"}`, "tab", "positioning", value => sheets.some(s => s.id === value));
   if (status === "loading") return <p>Je marketingwerk laden…</p>;
   const active = progress.ventures.find(
     (v) => v.id === progress.profile.activeVentureId,

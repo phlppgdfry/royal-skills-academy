@@ -19,7 +19,6 @@ De handberekening is −1000 + 600/1,1 + 600/1,1² = 41,32231404958668. Weergave
 
 NPV trekt de initiële inzet af van de contante waarde van latere kasstromen. De tijdstippen en rente moeten dezelfde periodebetekenis hebben. Het lab rekent nooit automatisch een maandrente om naar een jaarrente. Ontbrekende stromen blijven onbekend. Een positieve NPV binnen deze aannames bewijst geen vraag, beschikbare kas of professionele goedkeuring. Alle scenario’s zijn ingevoerde mogelijkheden, geen voorspelde uitkomsten.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Reken eerst de contante ontvangsten: 545,4545 plus 495,8678. Trek vervolgens é�
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Ontvangsten optellen en de investering vergeten noemt een bruto som ten onrechte projectwaarde. Reken eerst de afzonderlijke tijdstippen na en trek de initiële inzet op t=0 één keer af.
 
 ## Haal op zonder terug te lezen
 
@@ -35,26 +34,26 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 
 ## Quiz
 
-1. De NPV bij 10% is ongeveer?
+1. Een inzet van 1000 EUR op t=0 geeft twee ontvangsten van 600 EUR op jaareinden. Wat is de NPV bij 10% per jaar?
 - A: 41,32 EUR.
 - B: 2000 EUR.
 - C: Een zekere winst van 1200.
 
-Antwoord A: A: 41,32 EUR. De andere opties (2000 EUR. / Een zekere winst van 1200.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: De berekening is −1000 + 600/1,10 + 600/1,10² ≈ 41,32 EUR. De initiële uitgave wordt dus afgetrokken en beide ontvangsten worden verdisconteerd. Dat modelbedrag is geen gegarandeerde winst of betaling.
 
 2. Bij nul rente geeft −1000+600+600?
 - A: −1000 EUR.
 - B: 200 EUR.
 - C: 0 EUR.
 
-Antwoord B: B: 200 EUR. De andere opties (0 EUR. / −1000 EUR.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Bij 0% verandert de waarde door discontering niet: −1000+600+600 = 200 EUR. Alleen de initiële uitgave rapporteren mist beide ontvangsten; nul als antwoord laat de positieve netto som weg.
 
 3. Wat bij rente ≤−100%?
 - A: Infinity als rendement tonen.
 - B: Een onbekende rente stil nul maken.
 - C: Geen geldige formule-uitkomst tonen.
 
-Antwoord C: C: Geen geldige formule-uitkomst tonen. De andere opties (Infinity als rendement tonen. / Een onbekende rente stil nul maken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Bij −100% wordt de noemer nul; voor een lagere voet ondersteunt dit lab de financiële interpretatie niet. Toon daarom geen geldige modeluitkomst. Infinity of een stil vervangen rente doet alsof de invoer bruikbaar is.
 
 ## Oefening
 
@@ -66,7 +65,7 @@ Gebruik week 35 en één bestaande focusventure. Bewaar observatie, interpretati
 
 ## Reflectie en herhaling
 
-- De NPV bij 10% is ongeveer?
+- Een inzet van 1000 EUR op t=0 geeft twee ontvangsten van 600 EUR op jaareinden. Wat is de NPV bij 10% per jaar?
 - Bij nul rente geeft −1000+600+600?
 - Welke bron, aanname of beperking bleef in jouw afweging open?
 

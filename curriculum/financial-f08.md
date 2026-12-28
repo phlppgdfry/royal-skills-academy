@@ -38,21 +38,21 @@ Waarom geeft begin kas vijf en einde kas vier modelmaanden? Welke tekst past bij
 - B: Vijf euro winst.
 - C: Een zekere einddatum zonder risico.
 
-Antwoord A: A is de verhouding met begrenzing. B heeft verkeerde eenheid; C voorspelt te sterk.
+Antwoord A: 5000 EUR gedeeld door 1000 EUR maandburn geeft vijf modelmaanden bij gelijkblijvende aannames. De eenheid is tijd, geen winstbedrag. Wisselende ontvangst, betalingen en verplichtingen maken dit geen zekere einddatum.
 
 2. Wat is netto burn bij 4000 betaling en 3000 ontvangst?
 - A: 7000.
 - B: 1000 per gelijke periode.
 - C: −3000 omzet.
 
-Antwoord B: B trekt ontvangsten af van uitgaven. A telt stromen op; C mengt termen.
+Antwoord B: Netto burn is hier 4000 uitgaand minus 3000 inkomend = 1000 EUR per gelijke periode. Optellen tot 7000 meet niet het netto verbruik. Een negatief omzetlabel beschrijft deze kasberekening evenmin.
 
 3. Wat doe je met ontbrekende ontvangsten?
 - A: Automatisch nul nemen.
 - B: Een gunstige schatting als feit invullen.
 - C: Onbekend laten en het scenario niet berekenen alsof het gegeven is.
 
-Antwoord C: C bewaart onzekerheid. A en B verzinnen invoer.
+Antwoord C: Ontbrekende ontvangsten zijn onbekend, geen gemeten nul. Laat een afhankelijke uitkomst daarom open tot een aanname bewust is gekozen. Een gunstig getal als feit invullen kan de runway ten onrechte verlengen.
 
 ## Oefening
 

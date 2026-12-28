@@ -19,11 +19,10 @@ Met drie uur kun je niet stil zes uur werk beloven. Kies welke stap binnen de be
 
 Een doel helpt alleen wanneer de meetbetekenis duidelijk is. Noteer wat een observatie zou bevestigen en wat nog onbekend blijft. Het doel is niet dat een formulier vol staat. Een beperkte keuze kan een betere uitkomst geven dan meer parallel werk. De eigenaar houdt de levering, tijdsgrens en ontbrekende toegang expliciet naast de leerambitie. Een andere capaciteit of betalingscontext kan tot een andere afweging leiden.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Alle prioriteiten behouden terwijl de beschikbare uren dalen verandert alleen de takenlijst. Benoem wat je uitstelt, welke verplichting beschermd blijft en welk nieuw gegeven de volgorde zou wijzigen.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Geen rekening houden met levering.
 - C: Een beperkte keuze en expliciet uitstel.
 
-Antwoord C: C: Een beperkte keuze en expliciet uitstel. De andere opties (Zes uur toezeggen zonder wijziging. / Geen rekening houden met levering.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Drie beschikbare uren vragen een keuze over wat binnen die ruimte past en wat wordt uitgesteld. Zes uur toezeggen maakt geen tijd vrij; bestaande levering negeren verschuift het probleem naar anderen.
 
 2. Wat betekent niet doen?
 - A: Een bewuste grens met reden.
 - B: Voor altijd ieder experiment verbieden.
 - C: Een taak onzichtbaar vergeten.
 
-Antwoord A: A: Een bewuste grens met reden. De andere opties (Voor altijd ieder experiment verbieden. / Een taak onzichtbaar vergeten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Niet doen betekent hier een taak bewust buiten de huidige scope plaatsen en de reden vastleggen. Dat is iets anders dan haar vergeten of zonder heroverweging alle toekomstige proeven verbieden.
 
 3. Bij een nieuw leverprobleem past?
 - A: Een automatische groeibelofte.
 - B: Prioriteiten opnieuw afwegen.
 - C: De oude capaciteit dubbel tellen.
 
-Antwoord B: B: Prioriteiten opnieuw afwegen. De andere opties (De oude capaciteit dubbel tellen. / Een automatische groeibelofte.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Een nieuw leverprobleem verandert de druk op dezelfde beperkte capaciteit. Weeg de prioriteiten daarom opnieuw af. Een groeibelofte of dezelfde uren tweemaal toewijzen herstelt het capaciteitsconflict niet.
 
 ## Oefening
 

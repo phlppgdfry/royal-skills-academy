@@ -38,21 +38,21 @@ Bereken 200 en benoem kostendefinitie en noemer. Waarom kan een tijdsvertraging 
 - B: 200.
 - C: 6%.
 
-Antwoord B: B deelt het gekozen kostenpakket door nieuwe klanten. A vermenigvuldigt; C heeft een verkeerde eenheid.
+Antwoord B: 1200 EUR acquisitiekosten gedeeld door zes nieuwe klanten is 200 EUR per klant. Vermenigvuldigen geeft 7200 en gebruikt de verkeerde bewerking. Een percentage heeft voor deze kost-per-klantverhouding de verkeerde eenheid.
 
 2. Wat maakt twee CAC-cijfers vergelijkbaar?
 - A: Dezelfde kosten-, klant- en periode/cohortdefinities.
 - B: Alleen dezelfde kleur in een dashboard.
 - C: De laagste uitkomst kiezen.
 
-Antwoord A: A bewaart de basis. B en C lossen definitieverschillen niet op.
+Antwoord A: Gebruik voor vergelijking dezelfde kostenafbakening, klantdefinitie en periode of cohortbasis. Anders kunnen twee CAC-getallen verschillende activiteiten meten. De laagste uitkomst of dezelfde dashboardkleur herstelt dat verschil niet.
 
 3. Wat bewijst een periode-CAC niet automatisch?
 - A: Een rekenkundige verhouding.
 - B: Welke posten in je eigen pakket staan.
 - C: Dat het gekozen kanaal alle nieuwe klanten veroorzaakte.
 
-Antwoord C: C vereist meer onderbouwing. A en B kunnen wel worden beschreven.
+Antwoord C: Periode-CAC deelt gekozen kosten door nieuwe klanten, maar bewijst niet dat een kanaal die klanten veroorzaakte. De verhouding en opgenomen posten kun je beschrijven; causale toerekening vraagt aanvullende onderbouwing.
 
 ## Oefening
 

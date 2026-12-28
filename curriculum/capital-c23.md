@@ -19,7 +19,6 @@ Stel fictief dat de allocatie tegenviel en beschrijf welke middelen toen tekortk
 
 Een allocatiememo verbindt cijfers, bewijs, capaciteit en een keuze. Benoem afgewezen opties en opportuniteitskosten. Bewaar aannames en een signaal dat herziening vraagt. De werkplaats koppelt een eerder Leadership-besluit van dezelfde venture, zonder het te herschrijven. Er is geen automatische opdracht, transactie of financieringsaanvraag. De export bevat jouw redenering, geen professionele goedkeuring.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Stel dat de gekozen verbetering mislukt: extra werk loopt uit, ontvangsten blijv
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Een risicomaatregel opschrijven zonder de benodigde middelen mee te nemen overschat het beschikbare budget. Geef de eigenaar ook een herkenbaar signaal en een uitvoerbare reactie binnen tijd en verliesruimte.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Een kans uit willekeurige schalen maken.
 - C: Kwetsbaarheden en signalen onderzoeken.
 
-Antwoord C: C: Kwetsbaarheden en signalen onderzoeken. De andere opties (Exacte toekomstige verliezen voorspellen. / Een kans uit willekeurige schalen maken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Een premortem onderzoekt hoe een denkbeeldige mislukking zou kunnen ontstaan en waaraan je dat eerder zou merken. Zij meet geen exacte toekomstige verliezen en levert zonder kansgegevens geen betrouwbaar waarschijnlijkheidsgetal op.
 
 2. Een maatregel kost mogelijk?
 - A: Ook tijd, geld of aandacht.
 - B: Nooit iets.
 - C: Alleen een woord in het memo.
 
-Antwoord A: A: Ook tijd, geld of aandacht. De andere opties (Nooit iets. / Alleen een woord in het memo.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Een maatregel kan tijd, geld of aandacht vragen en zo de vergelijking tussen opties veranderen. Alleen de maatregel opschrijven voert haar niet uit. Neem de benodigde middelen en eigenaar expliciet mee in het plan.
 
 3. Een vroeg signaal vraagt?
 - A: Automatisch een aankoop.
 - B: Een herkenbare bron en reactie.
 - C: Alleen een rood icoon.
 
-Antwoord B: B: Een herkenbare bron en reactie. De andere opties (Alleen een rood icoon. / Automatisch een aankoop.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Een vroeg signaal moet uit een herkenbare bron komen en aan een passende reactie zijn gekoppeld. Een rood icoon zonder die afspraken is geen monitoringplan. Het signaal geeft ook geen automatische koopopdracht.
 
 ## Oefening
 

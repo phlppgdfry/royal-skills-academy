@@ -19,11 +19,10 @@ Een omkeerbare stap kan vaak met kleinere consequenties worden onderzocht. Dat b
 
 Een keuze onder onzekerheid hoeft niet zeker te eindigen om zorgvuldig te zijn. Beoordeel eerst welke informatie toen beschikbaar was, welke alternatieven serieus zijn bekeken en wat niet bekend was. Beoordeel daarna de uitkomst met haar bron en beperking. Geluk of pech is niet automatisch bewijs voor goede of slechte proceskwaliteit. Een toekomstig besluit kan wel veranderen door nieuw bewijs.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Een keuze omkeerbaar noemen omdat een document nog aangepast kan worden mist eerdere toezeggingen. Onderzoek of mensen, geld of vertrouwen al zijn vastgelegd en welk herstel dan werkelijk mogelijk is.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Ieder contract altijd.
 - C: Een intern concept.
 
-Antwoord C: C: Een intern concept. De andere opties (Een reeds gedane vaste belofte zonder kosten. / Ieder contract altijd.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Een intern concept kun je meestal relatief eenvoudig pauzeren. Een gedane belofte of contract kan al verwachtingen, verplichtingen en herstelkosten hebben veroorzaakt; die gevolgen verdwijnen niet door het besluit terug te nemen.
 
 2. Omkeerbaar betekent?
 - A: Niet noodzakelijk kosteloos.
 - B: Altijd zonder reputatie-effect.
 - C: Geen eigenaar nodig.
 
-Antwoord A: A: Niet noodzakelijk kosteloos. De andere opties (Altijd zonder reputatie-effect. / Geen eigenaar nodig.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Omkeerbaarheid gaat over de mogelijkheid om te herstellen, niet over kosteloosheid. Ook een teruggedraaide keuze kan tijd of vertrouwen kosten en vraagt iemand die het herstel beoordeelt.
 
 3. Wat bepaalt onderzoeksdiepte mee?
 - A: Alleen enthousiasme.
 - B: Gevolgen en herstelmogelijkheden.
 - C: Alleen snelheid.
 
-Antwoord B: B: Gevolgen en herstelmogelijkheden. De andere opties (Alleen snelheid. / Alleen enthousiasme.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Hoe ernstiger de gevolgen en moeilijker het herstel, hoe meer vooronderzoek passend kan zijn. Alleen enthousiasme of snelheid beoordeelt niet wat anderen kunnen verliezen als de keuze verkeerd uitpakt.
 
 ## Oefening
 

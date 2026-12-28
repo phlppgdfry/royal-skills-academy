@@ -19,11 +19,10 @@ Neem het mislukte voorstel als tijdelijke denkopdracht en zoek concrete mogelijk
 
 Een risicoverkenning is een manier om kwetsbaarheden zichtbaar te maken, geen voorspelling van het precieze verloop. Onderscheid de ongewenste gebeurtenis, mogelijke gevolgen en wat je vroeg zou kunnen zien. Kans blijft een kwalitatieve inschatting of onbekend. Een willekeurige schaal vermenigvuldigen met een andere schaal maakt de kennis niet nauwkeuriger. De vijf eigen oefenrisico’s krijgen daarom geen totaalscore.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Een premortem als voorspelling behandelen kan tot onnodige verlamming leiden. Gebruik de denkbeeldige mislukking om concrete oorzaken en vroege waarnemingen te zoeken, niet om zekerheid over de toekomst te suggereren.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Een onderzoekshypothese, geen voorspeld feit.
 - C: Een gegarandeerde uitkomst.
 
-Antwoord B: B: Een onderzoekshypothese, geen voorspeld feit. De andere opties (Een gegarandeerde uitkomst. / Een reden om ieder plan te verbieden.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Een denkbeeldige mislukking is een manier om mogelijke oorzaken te onderzoeken. Het is geen voorspelling dat het plan zal falen en evenmin een reden om alle plannen zonder afweging te verbieden.
 
 2. Een concrete mogelijke oorzaak is?
 - A: Alles gaat misschien fout.
 - B: Een willekeurig risicogetal.
 - C: Deelnemertoegang ontbreekt.
 
-Antwoord C: C: Deelnemertoegang ontbreekt. De andere opties (Alles gaat misschien fout. / Een willekeurig risicogetal.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Ontbrekende deelnemertoegang benoemt een specifieke afhankelijkheid die je kunt controleren. Alles kan fout is te breed voor een actie; een willekeurig getal maakt de oorzaak niet meetbaar of waarschijnlijker.
 
 3. Voor solo-werk kan helpen?
 - A: Apart de kritische reviewerrol aannemen.
 - B: Een echt team verzinnen.
 - C: Kritiek altijd onderdrukken.
 
-Antwoord A: A: Apart de kritische reviewerrol aannemen. De andere opties (Een echt team verzinnen. / Kritiek altijd onderdrukken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Ook alleen kun je op een apart moment kritisch naar je eigen aannames kijken. Daarvoor hoef je geen team te verzinnen. Kritiek onderdrukken laat juist de kwetsbaarheden buiten beeld die de oefening probeert te vinden.
 
 ## Oefening
 

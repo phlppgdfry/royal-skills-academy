@@ -25,7 +25,7 @@ Schrijf de grootheden en bewijsstukken eerst los op. Onderscheid wat in deze fic
 
 ## Alternatief en beperking
 
-Campagne pauzeren en bestaande voorraad gecontroleerd verkopen.. Dit is een optie om te onderzoeken, geen universeel recept. Alle honderd orders zijn betaald; het retourbedrag is een oefenvoorziening, geen gemeten toekomstige retourlast. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
+Campagne pauzeren en bestaande voorraad gecontroleerd verkopen. Dit is een optie om te onderzoeken, geen universeel recept. Alle honderd orders zijn betaald; het retourbedrag is een oefenvoorziening, geen gemeten toekomstige retourlast. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
 
 ## Veelgemaakte fout
 
@@ -60,7 +60,7 @@ Antwoord B: Retours en betaalmomenten veranderen bijdrage en kas. Een omzetdoel 
 
 ## Oefening
 
-Maak voor Linde een memo van maximaal één pagina over “Groei tegenover liquiditeit afwegen”. Beantwoord: Welke groei is binnen de gekozen kasgrens uitvoerbaar? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Omzet, bijdrage, acquisitie en vaste kosten correct scheiden.; Voorraadmoment en buffer expliciet doorrekenen.; Een uitvoerbare optie plus gevoeligheid voor retouren beschrijven.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
+Maak voor Linde een memo van maximaal één pagina over “Groei tegenover liquiditeit afwegen”. Beantwoord: Welke groei is binnen de gekozen kasgrens uitvoerbaar? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Omzet, bijdrage, acquisitie en vaste kosten correct scheiden; Voorraadmoment en buffer expliciet doorrekenen; Een uitvoerbare optie plus gevoeligheid voor retouren beschrijven. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
 
 ## Praktijkmissie
 

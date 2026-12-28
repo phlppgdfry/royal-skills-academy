@@ -1,4 +1,5 @@
 "use client";
+import { useDraftState } from "@/lib/progress/use-draft-state";
 import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { registry, getExam, getQuestion } from "@/lib/content/registry";
@@ -15,18 +16,21 @@ function Form({ examId }: { examId: string }) {
       e.type === "exam-submitted" && e.entityId === EXAM_ID,
   );
   const previous = history.at(-1);
-  const [result, setResult] = useState<ExamEvent | undefined>(previous);
-  const [answers, setAnswers] = useState<string[]>(
-    previous?.payload.chosenOptionIds ?? [],
+  const priorPractical = history.findLast(e => e.payload.practical)?.payload.practical;
+  const [retry, setRetry] = useDraftState(`exam:${EXAM_ID}`, "retry", false);
+  const [savedResult, setResult] = useState<ExamEvent | undefined>(previous);
+  const result = retry ? undefined : savedResult;
+  const [answers, setAnswers] = useDraftState<string[]>(`exam:${EXAM_ID}`, "answers",
+    previous?.payload.chosenOptionIds ?? Array<string>(questions.length).fill(""),
   );
-  const [response, setResponse] = useState(
-    previous?.payload.practical?.response ?? "",
+  const [response, setResponse] = useDraftState(`exam:${EXAM_ID}`, "response",
+    priorPractical?.response ?? "",
   );
-  const [revision, setRevision] = useState(
-    previous?.payload.practical?.revision ?? "",
+  const [revision, setRevision] = useDraftState(`exam:${EXAM_ID}`, "revision",
+    priorPractical?.revision ?? "",
   );
-  const [criteria, setCriteria] = useState(
-    previous?.payload.practical?.criteria ??
+  const [criteria, setCriteria] = useDraftState(`exam:${EXAM_ID}`, "criteria",
+    priorPractical?.criteria ??
       exam.rubric.map((c) => ({ id: c.id, score: 0, evidence: "" })),
   );
   const [error, setError] = useState("");
@@ -71,6 +75,8 @@ function Form({ examId }: { examId: string }) {
         throw new Error(
           "Bewaren lukte niet. Herstel je opslag via Instellingen; je invoer blijft hier staan.",
         );
+      setRetry(false);
+      store.clearDraft(`exam:${EXAM_ID}`, practical ? undefined : ["answers", "retry"]);
       setResult(record);
       setError("");
       setMessage(
@@ -180,8 +186,9 @@ function Form({ examId }: { examId: string }) {
             <button
               className="button button-secondary"
               onClick={() => {
+                setRetry(true);
                 setResult(undefined);
-                setAnswers([]);
+                setAnswers(Array<string>(questions.length).fill(""));
                 setMessage("");
               }}
             >

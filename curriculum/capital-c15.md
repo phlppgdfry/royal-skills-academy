@@ -19,7 +19,6 @@ Een aankoop kan technisch of financieel aantrekkelijk lijken en toch te veel man
 
 Diligence is gericht onderzoek naar beweringen, ontbrekende informatie en mogelijke redenen om niet door te gaan. Een complete checklist is geen afgeronde controle. Benoem per vraag gewenst bewijs, ontbrekend gegeven, rode vlag, stopcriterium en eigenaar. Bij juridische, fiscale of contractuele consequenties blijft passende deskundigheid nodig. Het lab voert geen aankoop, aanvraag of contactactie uit.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Veronderstel dat het werk na overdracht niet zelfstandig kan doorgaan. Wie kent 
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+De integratiekosten laten stoppen op de transactiedatum mist overdracht en uitvoering. Beoordeel ook mensen, bevoegdheden, processen en terugval, met een eigenaar voor open verplichtingen.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Alleen een som geld.
 - C: Geen planning na de handtekening.
 
-Antwoord A: A: Mensen, processen, bevoegdheden en middelen. De andere opties (Alleen een som geld. / Geen planning na de handtekening.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Integratie vraagt dat mensen, processen, bevoegdheden en middelen werkelijk op elkaar aansluiten. Een betaling regelt die overdracht niet vanzelf. Ook na ondertekening kunnen planning, informatieoverdracht en verantwoordelijkheden openstaan.
 
 2. Onduidelijke verplichtingen kunnen?
 - A: Automatisch verdwijnen.
 - B: Een stop- of uitstelcriterium zijn.
 - C: Altijd genegeerd worden.
 
-Antwoord B: B: Een stop- of uitstelcriterium zijn. De andere opties (Altijd genegeerd worden. / Automatisch verdwijnen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Onbekende verplichtingen kunnen de kosten, bevoegdheid of uitvoerbaarheid wezenlijk veranderen. Stoppen of uitstellen tot ze duidelijk zijn kan daarom passend zijn. Negeer ze niet en neem niet aan dat ze vanzelf vervallen.
 
 3. Een spreadsheet voert integratie uit?
 - A: Ja, na bewaren.
 - B: Alleen bij positieve NPV.
 - C: Nee, het blijft een plan en analyse.
 
-Antwoord C: C: Nee, het blijft een plan en analyse. De andere opties (Ja, na bewaren. / Alleen bij positieve NPV.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Een spreadsheet ondersteunt analyse en planning, maar wijzigt geen werkprocessen en instrueert geen mensen. Dat blijft ook zo bij positieve NPV. Werkelijke integratie vraagt afzonderlijke bevoegde uitvoering en controle.
 
 ## Oefening
 

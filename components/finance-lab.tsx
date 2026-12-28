@@ -1,4 +1,5 @@
 "use client";
+import { useDraftState } from "@/lib/progress/use-draft-state";
 import Link from "next/link";
 import { useState } from "react";
 import { z } from "zod";
@@ -63,13 +64,13 @@ function Workbook({ ventureId }: { ventureId: string }) {
   const note = financeNotes(progress.notes, ventureId)[0];
   const saved = note ? parseFinanceNote(note.text) : undefined;
   const [recordId] = useState(() => saved?.recordId ?? crypto.randomUUID());
-  const [fields, setFields] = useState<Record<string, string>>(
+  const [fields, setFields] = useDraftState<Record<string, string>>(`finance:${ventureId}`, "fields",
     saved ? financeFields(saved) : {},
   );
-  const [kind, setKind] = useState<"practice" | "real">(
+  const [kind, setKind] = useDraftState<"practice" | "real">(`finance:${ventureId}`, "kind",
     saved?.kind ?? "practice",
   );
-  const [view, setView] = useState<View>("unit");
+  const [view, setView] = useDraftState<View>(`finance:${ventureId}`, "view", "unit", value => views.some(([id]) => id === value));
   const [message, setMessage] = useState(""),
     [error, setError] = useState("");
   const update = (k: string, v: string) => {
@@ -139,6 +140,7 @@ function Workbook({ ventureId }: { ventureId: string }) {
             throw new Error(
               "Bewaren lukte niet. Herstel je opslag via Instellingen; je invoer blijft hier staan.",
             );
+          store.clearDraft(`finance:${ventureId}`);
           setError("");
           setMessage(
             "Financieel rekenblad bewaard, inclusief alle scenario’s, kasweken en memo. Dit is geen professionele goedkeuring.",

@@ -23,7 +23,7 @@ Voer een droge proef uit met gedeeltelijk succes en actieve stop. De eigenaar mo
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+De hele keten herstarten kan al afgeronde stappen verdubbelen. Onderzoek welke stap werkelijk ontbreekt en welke eerdere effecten behouden moeten blijven, voordat de eigenaar hervatten toestaat.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: Alleen ontbrekende stap gecontroleerd herstellen.
 - C: Bestaand concept verwijderen zonder controle.
 
-Antwoord B: B past: Alleen ontbrekende stap gecontroleerd herstellen. De andere keuzes (Hele keten opnieuw uitvoeren.; Bestaand concept verwijderen zonder controle.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: Behoud het bestaande concept en herstel na controle alleen de ontbrekende reviewregistratie. De hele keten herhalen kan een tweede concept of effect maken; verwijderen verliest het resultaat dat al beschikbaar was.
 
 2. Wat vraagt hervatten na stop?
 - A: Alleen een groene knop.
 - B: Een willekeurige timeout.
 - C: Controle en expliciet besluit van de eigenaar.
 
-Antwoord C: C past: Controle en expliciet besluit van de eigenaar. De andere keuzes (Alleen een groene knop.; Een willekeurige timeout.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Na een stop moet de eigenaar controleren of de oorzaak is verholpen en hervatten expliciet verantwoorden. Een groene knop of willekeurige wachttijd bewijst niet dat de oorspronkelijke foutconditie verdwenen is.
 
 3. Een verzonden bericht terugdraaien kan door?
 - A: Niet simpelweg een lokaal statuslabel te wijzigen.
 - B: Altijd de status te wissen.
 - C: Dezelfde actie nogmaals uit te voeren.
 
-Antwoord A: A past: Niet simpelweg een lokaal statuslabel te wijzigen. De andere keuzes (Altijd de status te wissen.; Dezelfde actie nogmaals uit te voeren.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: Een lokaal label wijzigen haalt een al verzonden bericht niet terug bij de ontvanger. Herstel vraagt beoordeling van het werkelijke externe effect. Status wissen of opnieuw verzenden kan dat effect verbergen of verdubbelen.
 
 ## Oefening
 

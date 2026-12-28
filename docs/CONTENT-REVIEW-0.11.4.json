@@ -1,0 +1,4297 @@
+{
+  "release": "0.11.4",
+  "reviewedAt": "2026-12-28",
+  "lessons": 156,
+  "questions": 468,
+  "method": "Volledige corpuscontrole en gerichte inhoudelijke eindredactie. Geen onafhankelijke vakexpert-, broninhoud- of accreditatieaudit.",
+  "changes": {
+    "rewrittenRationales": 257,
+    "lessonSpecificPitfalls": 66,
+    "clarifiedPrompts": 12,
+    "clarifiedOptionSets": 3
+  },
+  "repeatedContext": "Gedeelde weekcases, modelgegevens en bronbeperkingen blijven bewust herhaald; niet iedere herhaling is inhoudelijk dubbel werk.",
+  "sharedTheoryParagraphs": [
+    {
+      "excerpt": "Fictief Atelier Kader, oktober 2026, EUR exclusief belastingen. Vijftig geleverde orders à 100 geven 5000 omzet. Variabele productkosten (COGS in dit model) zijn 1500, overige vari",
+      "lessonIds": [
+        "financial-f01",
+        "financial-f02",
+        "financial-f03"
+      ]
+    },
+    {
+      "excerpt": "Fictief Atelier Kader, 1 naar 31 oktober 2026, EUR exclusief belastingen. Beginbezittingen: kas 5000, vorderingen 0, voorraad 1000, apparatuur 3000; financiering: leveranciers 2000",
+      "lessonIds": [
+        "financial-f04",
+        "financial-f05",
+        "financial-f06"
+      ]
+    },
+    {
+      "excerpt": "Fictief Atelier Kader, oktober 2026, EUR exclusief belastingen. Omzet 5000; toegerekende productkosten 1500, overige variabele kosten 500 en vaste kosten 2000. Kasontvangsten van k",
+      "lessonIds": [
+        "financial-f07",
+        "financial-f08",
+        "financial-f09"
+      ]
+    },
+    {
+      "excerpt": "Afzonderlijke fictieve acquisitiecase, november 2026, EUR exclusief belastingen. Aan nieuwe acquisitie toegerekende uitgaven 1200, zes nieuwe klanten uit dezelfde gekozen cohortdef",
+      "lessonIds": [
+        "financial-f10",
+        "financial-f11",
+        "financial-f12"
+      ]
+    },
+    {
+      "excerpt": "Fictieve maandscenario’s, EUR exclusief belastingen, geen investeringen, financiering of aparte belastingen. Base: prijs 100, totale variabele kosten 40 per geleverd product, vaste",
+      "lessonIds": [
+        "financial-f13",
+        "financial-f14",
+        "financial-f15"
+      ]
+    },
+    {
+      "excerpt": "Fictief managementpakket Atelier Kader, oktober 2026, EUR exclusief belastingen. Vijftig geleverde orders geven 5000 omzet; COGS 1500, overige variabele kosten 500, vaste kosten 20",
+      "lessonIds": [
+        "financial-f16",
+        "financial-f17",
+        "financial-f18"
+      ]
+    },
+    {
+      "excerpt": "Fictieve oefencase Linde, december 2026. Noor behandelt vier publieke handleidingvragen per maand, geen contracten. Vraag K-17 noemt een fictief product en bevat geen persoonsgegev",
+      "lessonIds": [
+        "leverage-l01",
+        "leverage-l02",
+        "leverage-l03",
+        "leverage-l04",
+        "leverage-l05",
+        "leverage-l06",
+        "leverage-l07",
+        "leverage-l08",
+        "leverage-l09",
+        "leverage-l10",
+        "leverage-l11",
+        "leverage-l12",
+        "leverage-l13",
+        "leverage-l14",
+        "leverage-l15",
+        "leverage-l16",
+        "leverage-l17",
+        "leverage-l18"
+      ]
+    },
+    {
+      "excerpt": "Fictief Havenlicht, solo, kwartaal 1. Er zijn drie uur per week naast bestaande levering. Er zijn twee vraagnotities, geen bewezen koopgedrag. De eigenaar wil niet blind groeien. M",
+      "lessonIds": [
+        "leadership-s01",
+        "leadership-s02",
+        "leadership-s03"
+      ]
+    },
+    {
+      "excerpt": "Een doel helpt alleen wanneer de meetbetekenis duidelijk is. Noteer wat een observatie zou bevestigen en wat nog onbekend blijft. Het doel is niet dat een formulier vol staat. Een ",
+      "lessonIds": [
+        "leadership-s01",
+        "leadership-s02",
+        "leadership-s03"
+      ]
+    },
+    {
+      "excerpt": "Fictief Havenlicht kan zes uur gebruiken voor gesprekken voorbereiden, een klein prototype of bestaande levering verbeteren. Betalingsbereidheid is onbekend. Twee signalen lijken p",
+      "lessonIds": [
+        "leadership-s04",
+        "leadership-s05",
+        "leadership-s06"
+      ]
+    },
+    {
+      "excerpt": "Een keuze onder onzekerheid hoeft niet zeker te eindigen om zorgvuldig te zijn. Beoordeel eerst welke informatie toen beschikbaar was, welke alternatieven serieus zijn bekeken en w",
+      "lessonIds": [
+        "leadership-s04",
+        "leadership-s05",
+        "leadership-s06"
+      ]
+    },
+    {
+      "excerpt": "Fictief Havenlicht kan kiezen voor een smalle dienst voor één bereikbaar klanttype of een breder generiek product. De smalle variant vraagt contextkennis en begrensde levering; de ",
+      "lessonIds": [
+        "leadership-s07",
+        "leadership-s08",
+        "leadership-s09"
+      ]
+    },
+    {
+      "excerpt": "De HBS-bron benadrukt dat strategie keuzes tussen onverenigbare activiteiten bevat. De Academy past alleen die beperkte gedachte toe, zonder bekende bedrijfscases of een volledige ",
+      "lessonIds": [
+        "leadership-s07",
+        "leadership-s08",
+        "leadership-s09"
+      ]
+    },
+    {
+      "excerpt": "Fictief Havenlicht wordt alleen bestuurd, maar bevat onderzoeks-, leverings- en beslisserrollen. In een samenwerkingsvariant kan Sam één concept voorbereiden; Noor beslist over ext",
+      "lessonIds": [
+        "leadership-s10",
+        "leadership-s11",
+        "leadership-s12"
+      ]
+    },
+    {
+      "excerpt": "Rollen zijn afspraken over resultaat en beslissingen, geen ranglijst van personen. Eenzelfde eigenaar kan meerdere rollen dragen, maar moet conflicterende doelen herkennen. Een ove",
+      "lessonIds": [
+        "leadership-s10",
+        "leadership-s11",
+        "leadership-s12"
+      ]
+    },
+    {
+      "excerpt": "Fictief Sam leverde maandag een concept zonder bronvermelding. De reviewer besteedde extra tijd aan opnieuw zoeken. Sams bedoeling en omstandigheden zijn onbekend. Er is geen reden",
+      "lessonIds": [
+        "leadership-s13",
+        "leadership-s14",
+        "leadership-s15"
+      ]
+    },
+    {
+      "excerpt": "CCL beschrijft situatie, observeerbaar gedrag en impact, met ruimte om intentie te onderzoeken. De Academy gebruikt eigen voorbeelden en neemt geen effectpercentages over. Dit is e",
+      "lessonIds": [
+        "leadership-s13",
+        "leadership-s14",
+        "leadership-s15"
+      ]
+    },
+    {
+      "excerpt": "Fictief vraagt een samenwerkingspartner dagelijks overleg; jij wilt minder onderbrekingen. Haar zorg kan leverzekerheid, bereikbaarheid of iets anders zijn. Er is nog geen bevestig",
+      "lessonIds": [
+        "leadership-s16",
+        "leadership-s17",
+        "leadership-s18"
+      ]
+    },
+    {
+      "excerpt": "Een standpunt benoemt wat iemand vraagt; een belang gaat over wat die vraag voor die persoon moet beschermen. Vraag dit na in plaats van de zorg te verzinnen. Een alternatief zonde",
+      "lessonIds": [
+        "leadership-s16",
+        "leadership-s17",
+        "leadership-s18"
+      ]
+    },
+    {
+      "excerpt": "Fictief is Havenlichts kleine leerproef mislukt: bestaande levering kwam in de knel en bruikbaar inzicht bleef uit. Dit is een denkbeeldige situatie vóór uitvoering. Mogelijke oorz",
+      "lessonIds": [
+        "leadership-s19",
+        "leadership-s20",
+        "leadership-s21"
+      ]
+    },
+    {
+      "excerpt": "Een risicoverkenning is een manier om kwetsbaarheden zichtbaar te maken, geen voorspelling van het precieze verloop. Onderscheid de ongewenste gebeurtenis, mogelijke gevolgen en wa",
+      "lessonIds": [
+        "leadership-s19",
+        "leadership-s20",
+        "leadership-s21"
+      ]
+    },
+    {
+      "excerpt": "Fictief Havenlicht wil zorgvuldig leren maar beloont zichzelf vooral voor veel opgeleverde concepten. Daardoor verdwijnen lastige vragen naar achteren. In een latere review blijkt ",
+      "lessonIds": [
+        "leadership-s22",
+        "leadership-s23",
+        "leadership-s24"
+      ]
+    },
+    {
+      "excerpt": "Uitvoering vraagt terugkerend gedrag en concrete afspraken, ook zonder team. Een reviewritme moet een beslissing helpen en niet alleen meer overleg creëren. Wat mensen of rollen me",
+      "lessonIds": [
+        "leadership-s22",
+        "leadership-s23",
+        "leadership-s24"
+      ]
+    },
+    {
+      "excerpt": "Fictief Bronhaven heeft 2500 EUR startkas en kiest zelf 2000 als minimale kasgrens. Dit is geen professionele buffernorm. Vier exclusieve alternatieven voor dezelfde middelen: nieu",
+      "lessonIds": [
+        "capital-c01",
+        "capital-c02",
+        "capital-c03"
+      ]
+    },
+    {
+      "excerpt": "Middelen zijn schaars, dus een keuze sluit andere inzet voorlopig uit. Vergelijk niet alleen één aantrekkelijk project met een lege pagina, maar ook wat je opgeeft. Dezelfde euro e",
+      "lessonIds": [
+        "capital-c01",
+        "capital-c02",
+        "capital-c03"
+      ]
+    },
+    {
+      "excerpt": "Fictieve proef: 1000 EUR op t=0, daarna netto kasstromen 600 en 600 op einde van jaar 1 en 2. Discontovoet 10% per jaar is uitsluitend een oefenaanname, geen actuele marktrente of ",
+      "lessonIds": [
+        "capital-c04",
+        "capital-c05",
+        "capital-c06"
+      ]
+    },
+    {
+      "excerpt": "NPV trekt de initiële inzet af van de contante waarde van latere kasstromen. De tijdstippen en rente moeten dezelfde periodebetekenis hebben. Het lab rekent nooit automatisch een m",
+      "lessonIds": [
+        "capital-c04",
+        "capital-c05",
+        "capital-c06"
+      ]
+    },
+    {
+      "excerpt": "Fictieve bestaande-leveringsverbetering kost 300 EUR en zes opzeturen. Base netto extra kasstromen zijn 250 en 250 per jaar; upside 350 en 350; downside 50 en 50. Het zijn alleen e",
+      "lessonIds": [
+        "capital-c07",
+        "capital-c08",
+        "capital-c09"
+      ]
+    },
+    {
+      "excerpt": "Groei in omzet is geen volledige maat voor waardecreatie. Extra levering, onderhoud, controle en werkkapitaal kunnen meer geld en tijd vragen. Vergelijk de aanvullende inzet met aa",
+      "lessonIds": [
+        "capital-c07",
+        "capital-c08",
+        "capital-c09"
+      ]
+    },
+    {
+      "excerpt": "Voor dezelfde fictieve proef variëren twee jaarlijkse kasstromen: downside 300/300, base 600/600 en upside 800/800. Bij de fictieve 10% is de contante waarde van die stromen ongeve",
+      "lessonIds": [
+        "capital-c10",
+        "capital-c11",
+        "capital-c12"
+      ]
+    },
+    {
+      "excerpt": "Prijs is wat iemand vraagt of betaalt; waarde komt uit een model en zijn aannames. De band laat zien dat een precies schermgetal naast grote onzekerheid kan bestaan. Houd horizon, ",
+      "lessonIds": [
+        "capital-c10",
+        "capital-c11",
+        "capital-c12"
+      ]
+    },
+    {
+      "excerpt": "Fictief biedt een verkoper een kleine onderneming aan. Er zijn samenvattingen, geen geverifieerde documenten. Kasstromen, klantconcentratie, afhankelijkheid van de eigenaar en verp",
+      "lessonIds": [
+        "capital-c13",
+        "capital-c14",
+        "capital-c15"
+      ]
+    },
+    {
+      "excerpt": "Diligence is gericht onderzoek naar beweringen, ontbrekende informatie en mogelijke redenen om niet door te gaan. Een complete checklist is geen afgeronde controle. Benoem per vraa",
+      "lessonIds": [
+        "capital-c13",
+        "capital-c14",
+        "capital-c15"
+      ]
+    },
+    {
+      "excerpt": "Fictief kan een project eigen middelen of geleend geld gebruiken. Er zijn geen echte financieringsvoorwaarden beschikbaar. Een kasstroom kan later binnenkomen dan een betaling. De ",
+      "lessonIds": [
+        "capital-c16",
+        "capital-c17",
+        "capital-c18"
+      ]
+    },
+    {
+      "excerpt": "Financiering verandert wie welke aanspraak heeft en welke kasdruk ontstaat. Het risico van een project verdwijnt niet omdat een ander geld verstrekt. Vergelijk looptijd, betaalmome",
+      "lessonIds": [
+        "capital-c16",
+        "capital-c17",
+        "capital-c18"
+      ]
+    },
+    {
+      "excerpt": "Fictief heeft een eigenaar meerdere projecten die dezelfde klantgroep, advertentiebron en eigen uitvoeringsuren gebruiken. Vier projectnamen betekenen daardoor niet vanzelf vier on",
+      "lessonIds": [
+        "capital-c19",
+        "capital-c20",
+        "capital-c21"
+      ]
+    },
+    {
+      "excerpt": "Beoordeel samenhang in middelen en mogelijke tegenvallers. Spreiding kan afhankelijkheid verminderen, maar voegt coördinatie en onbekende uitvoering toe. Concentratie kan focus ond",
+      "lessonIds": [
+        "capital-c19",
+        "capital-c20",
+        "capital-c21"
+      ]
+    },
+    {
+      "excerpt": "Fictief Bronhaven vergelijkt proef, verbetering, reserve en uitstel op dezelfde horizon. De proef heeft bij 10% ongeveer 41,32 EUR base-NPV, maar verlaagt onmiddellijke kas tot 150",
+      "lessonIds": [
+        "capital-c22",
+        "capital-c23",
+        "capital-c24"
+      ]
+    },
+    {
+      "excerpt": "Een allocatiememo verbindt cijfers, bewijs, capaciteit en een keuze. Benoem afgewezen opties en opportuniteitskosten. Bewaar aannames en een signaal dat herziening vraagt. De werkp",
+      "lessonIds": [
+        "capital-c22",
+        "capital-c23",
+        "capital-c24"
+      ]
+    },
+    {
+      "excerpt": "Fictieve case. Baken heeft in vier weken 20 demo-aanvragen, acht gevoerde demo’s en twee proefgebruikers. Er is nog geen betaling. Drie van de acht gesprekspartners noemen hetzelfd",
+      "lessonIds": [
+        "integration-i01",
+        "integration-i02",
+        "integration-i03"
+      ]
+    },
+    {
+      "excerpt": "Het dilemma: Bouw je de gevraagde rapportfunctie of onderzoek je eerst het overdrachtsprobleem met een begrensde proef? Het gaat hier niet om het raden van de favoriete keuze van d",
+      "lessonIds": [
+        "integration-i01",
+        "integration-i02",
+        "integration-i03"
+      ]
+    },
+    {
+      "excerpt": "De verhouding acht demo’s op twintig aanvragen is 40%; twee proefgebruikers op acht demo’s is 25%. Geen van beide bewijst betaalde vraag. De rapportfunctie laat tien uur over; de p",
+      "lessonIds": [
+        "integration-i01",
+        "integration-i02",
+        "integration-i03"
+      ]
+    },
+    {
+      "excerpt": "Schrijf de grootheden en bewijsstukken eerst los op. Onderscheid wat in deze fictieve case vastligt van wat alleen wordt verondersteld. Maak vervolgens de stap naar je keuze zichtb",
+      "lessonIds": [
+        "integration-i01",
+        "integration-i02",
+        "integration-i03",
+        "integration-i04",
+        "integration-i05",
+        "integration-i06",
+        "integration-i07",
+        "integration-i08",
+        "integration-i09",
+        "integration-i10",
+        "integration-i11",
+        "integration-i12",
+        "integration-i13",
+        "integration-i14",
+        "integration-i15",
+        "integration-i16",
+        "integration-i17",
+        "integration-i18",
+        "integration-i19",
+        "integration-i20",
+        "integration-i21",
+        "graduation-i22",
+        "graduation-i23",
+        "graduation-i24",
+        "graduation-i25",
+        "graduation-i26",
+        "graduation-i27",
+        "graduation-i28",
+        "graduation-i29",
+        "graduation-i30",
+        "graduation-i31",
+        "graduation-i32",
+        "graduation-i33"
+      ]
+    },
+    {
+      "excerpt": "Een zichtbaar gunstig getal of een overtuigend verhaal als volledige rechtvaardiging gebruiken. Dat is verleidelijk omdat de andere domeinen dan geen aandacht meer lijken te vragen",
+      "lessonIds": [
+        "integration-i01",
+        "integration-i02",
+        "integration-i03",
+        "integration-i04",
+        "integration-i05",
+        "integration-i06",
+        "integration-i07",
+        "integration-i08",
+        "integration-i09",
+        "integration-i10",
+        "integration-i11",
+        "integration-i12",
+        "integration-i13",
+        "integration-i14",
+        "integration-i15",
+        "integration-i16",
+        "integration-i17",
+        "integration-i18",
+        "integration-i19",
+        "integration-i20",
+        "integration-i21",
+        "graduation-i22",
+        "graduation-i23",
+        "graduation-i24",
+        "graduation-i25",
+        "graduation-i26",
+        "graduation-i27",
+        "graduation-i28",
+        "graduation-i29",
+        "graduation-i30",
+        "graduation-i31",
+        "graduation-i32",
+        "graduation-i33"
+      ]
+    },
+    {
+      "excerpt": "Fictieve case. Linde verkoopt in één maand 100 producten voor 50 EUR per stuk. Inkoop is 25 EUR, verzending 6 EUR en betaling/retourvoorziening 4 EUR per product. Acquisitie kost d",
+      "lessonIds": [
+        "integration-i04",
+        "integration-i05",
+        "integration-i06"
+      ]
+    },
+    {
+      "excerpt": "Het dilemma: Een campagne verdubbelen of eerst bijdrage, voorraadbetaling en buffer herstellen? Het gaat hier niet om het raden van de favoriete keuze van de auteur. Je moet kunnen",
+      "lessonIds": [
+        "integration-i04",
+        "integration-i05",
+        "integration-i06"
+      ]
+    },
+    {
+      "excerpt": "Omzet is 5000 EUR. Variabele productkosten zijn 3500 EUR en bijdrage vóór acquisitie 1500 EUR. Na acquisitie blijft 500 EUR; na 1200 vaste kosten is het vereenvoudigde resultaat mi",
+      "lessonIds": [
+        "integration-i04",
+        "integration-i05",
+        "integration-i06"
+      ]
+    },
+    {
+      "excerpt": "Fictieve case. Papier verkoopt een digitaal planningpakket. In vier weken zijn er 2000 listingbezoeken, 60 aankopen en tien terugbetalingen binnen diezelfde groep. Prijs is 20 EUR;",
+      "lessonIds": [
+        "integration-i07",
+        "integration-i08",
+        "integration-i09"
+      ]
+    },
+    {
+      "excerpt": "Het dilemma: De listing verbreden voor meer verkeer, de belofte versmallen of direct een eigen verkoopkanaal bouwen? Het gaat hier niet om het raden van de favoriete keuze van de a",
+      "lessonIds": [
+        "integration-i07",
+        "integration-i08",
+        "integration-i09"
+      ]
+    },
+    {
+      "excerpt": "Aankopen op bezoeken geven 3%; behouden aankopen zijn vijftig, of 2,5% van de bezoeken. Onder de fictieve regel is de bijdrage vóór eigen werktijd en overige kosten 50 maal 16 = 80",
+      "lessonIds": [
+        "integration-i07",
+        "integration-i08",
+        "integration-i09"
+      ]
+    },
+    {
+      "excerpt": "Fictieve case. Ritme heeft een gesloten startcohort van 100 nieuwe accounts. Zestig maken in week nul één planning; twintig van de honderd maken in week één opnieuw een planning. T",
+      "lessonIds": [
+        "integration-i10",
+        "integration-i11",
+        "integration-i12"
+      ]
+    },
+    {
+      "excerpt": "Het dilemma: Herinneringen toevoegen, export bouwen of eerst vaststellen welk terugkeerpatroon voor deze gebruikers nuttig is? Het gaat hier niet om het raden van de favoriete keuz",
+      "lessonIds": [
+        "integration-i10",
+        "integration-i11",
+        "integration-i12"
+      ]
+    },
+    {
+      "excerpt": "Activatie is zestig op honderd, dus 60%. Retentie van het gehele startcohort in week één is twintig op honderd, dus 20%. Delen door zestig beantwoordt een andere vraag: terugkeer o",
+      "lessonIds": [
+        "integration-i10",
+        "integration-i11",
+        "integration-i12"
+      ]
+    },
+    {
+      "excerpt": "Fictieve case. Atelier krijgt deze week twaalf vergelijkbare opdrachten aangeboden. Elke opdracht levert 300 EUR omzet, 60 EUR externe variabele kosten en vraagt vier leveruren. Er",
+      "lessonIds": [
+        "integration-i13",
+        "integration-i14",
+        "integration-i15"
+      ]
+    },
+    {
+      "excerpt": "Het dilemma: Meer opdrachten aannemen, een procesproef doen, een helper inzetten of de wachtrij begrenzen? Het gaat hier niet om het raden van de favoriete keuze van de auteur. Je ",
+      "lessonIds": [
+        "integration-i13",
+        "integration-i14",
+        "integration-i15"
+      ]
+    },
+    {
+      "excerpt": "Twaalf opdrachten vragen 48 uur; 32 uur kan acht opdrachten dragen. Bijdrage vóór eigen arbeid en vaste kosten is 240 EUR per opdracht. De checklist verlaagt deze week eerst beschi",
+      "lessonIds": [
+        "integration-i13",
+        "integration-i14",
+        "integration-i15"
+      ]
+    },
+    {
+      "excerpt": "Fictieve case. Kompas test een fictieve tekstassistent op twintig vooraf gekozen voorbeelden. Veertien zijn bruikbaar, vier vragen kleine correctie en twee bevatten een verzonnen t",
+      "lessonIds": [
+        "integration-i16",
+        "integration-i17",
+        "integration-i18"
+      ]
+    },
+    {
+      "excerpt": "Het dilemma: Volledig automatiseren, gecontroleerde concepten gebruiken, regels toepassen of handwerk behouden? Het gaat hier niet om het raden van de favoriete keuze van de auteur",
+      "lessonIds": [
+        "integration-i16",
+        "integration-i17",
+        "integration-i18"
+      ]
+    },
+    {
+      "excerpt": "Veertien van twintig is 70% direct bruikbaar op deze set, geen algemene nauwkeurigheid. Handwerk voor honderd gevallen vraagt 500 minuten. Als het herstelpatroon hypothetisch gelij",
+      "lessonIds": [
+        "integration-i16",
+        "integration-i17",
+        "integration-i18"
+      ]
+    },
+    {
+      "excerpt": "Fictieve case. Duin heeft 6000 EUR beschikbare kas en kiest zelf een ondergrens van 2500 EUR. Er zijn veertig vrije projecturen. Optie A vraagt nu 2000 EUR en twintig uur, met twee",
+      "lessonIds": [
+        "integration-i19",
+        "integration-i20",
+        "integration-i21"
+      ]
+    },
+    {
+      "excerpt": "Het dilemma: De hoogste model-NPV kiezen, de buffer behouden of wachten op sterker bewijs? Het gaat hier niet om het raden van de favoriete keuze van de auteur. Je moet kunnen uitl",
+      "lessonIds": [
+        "integration-i19",
+        "integration-i20",
+        "integration-i21"
+      ]
+    },
+    {
+      "excerpt": "A heeft NPV -2000 + 1300/1,1 + 1300/1,21 = circa 256,20 EUR. B geeft circa 338,84 EUR. A laat 4000 EUR kas over, B 2000 EUR. B schendt dus de eigen ondergrens ondanks de hogere mod",
+      "lessonIds": [
+        "integration-i19",
+        "integration-i20",
+        "integration-i21"
+      ]
+    },
+    {
+      "excerpt": "Fictieve case. Oever onderzoekt een overdrachtsdienst voor kleine ontwerpstudio’s. Er zijn twee losse gesprekken, één oude offerte en geen gemeten doorlooptijd. Eén gesprekspartner",
+      "lessonIds": [
+        "graduation-i22",
+        "graduation-i23",
+        "graduation-i24"
+      ]
+    },
+    {
+      "excerpt": "Het dilemma: Welke kleine vraag kun je verantwoord onderzoeken voordat je een product en succesclaim kiest? Het gaat hier niet om het raden van de favoriete keuze van de auteur. Je",
+      "lessonIds": [
+        "graduation-i22",
+        "graduation-i23",
+        "graduation-i24"
+      ]
+    },
+    {
+      "excerpt": "Begin met één segment en één overdrachtsmoment. Bewaar de datum en bron van elk bestaand signaal; maak ontbrekende tijdgegevens niet nul. Een proef met drie vrijwillige observaties",
+      "lessonIds": [
+        "graduation-i22",
+        "graduation-i23",
+        "graduation-i24"
+      ]
+    },
+    {
+      "excerpt": "Fictieve case. In de fictieve vervolgcase zijn drie toegestane observaties beschikbaar. Twee tonen herstel bij een overdracht, één niet. Oever kan een handmatige controle voor 80 E",
+      "lessonIds": [
+        "graduation-i25",
+        "graduation-i26",
+        "graduation-i27"
+      ]
+    },
+    {
+      "excerpt": "Het dilemma: Hoe test je een beperkte belofte zonder interesse als betaling of een plan als uitvoering te tellen? Het gaat hier niet om het raden van de favoriete keuze van de aute",
+      "lessonIds": [
+        "graduation-i25",
+        "graduation-i26",
+        "graduation-i27"
+      ]
+    },
+    {
+      "excerpt": "Beloof een controle van één overdracht, geen gegarandeerde urenbesparing. Houd benaderd, bereikt, ingestemd en uitgevoerd apart met dezelfde periode. Twee probleemsituaties op drie",
+      "lessonIds": [
+        "graduation-i25",
+        "graduation-i26",
+        "graduation-i27"
+      ]
+    },
+    {
+      "excerpt": "Fictieve case. Een fictieve uitgevoerde proef levert twee betaalde controles van 80 EUR op. Externe kosten zijn 10 EUR per controle. Elke controle vraagt twee eigen uren; werving e",
+      "lessonIds": [
+        "graduation-i28",
+        "graduation-i29",
+        "graduation-i30"
+      ]
+    },
+    {
+      "excerpt": "Het dilemma: Opschalen, handmatig verbeteren, uitstellen of stoppen na het eerste kleine bewijs? Het gaat hier niet om het raden van de favoriete keuze van de auteur. Je moet kunne",
+      "lessonIds": [
+        "graduation-i28",
+        "graduation-i29",
+        "graduation-i30"
+      ]
+    },
+    {
+      "excerpt": "160 EUR omzet min 20 EUR externe kosten is 140 EUR bijdrage vóór eigen arbeid en overige kosten. De proef vroeg vier leveruren plus zes voorbereidingsuren: tien uur. Dat is 14 EUR ",
+      "lessonIds": [
+        "graduation-i28",
+        "graduation-i29",
+        "graduation-i30"
+      ]
+    },
+    {
+      "excerpt": "Fictieve case. Het fictieve Oever-dossier bevat drie observaties, twee betaalde controles en een procesvoorstel. Bij één controle was herstel nodig. De oorspronkelijke succesregel ",
+      "lessonIds": [
+        "graduation-i31",
+        "graduation-i32",
+        "graduation-i33"
+      ]
+    },
+    {
+      "excerpt": "Het dilemma: Hoe verdedig je eerlijk doorgaan, aanpassen of stoppen wanneer de oorspronkelijke succesregel niet gehaald is? Het gaat hier niet om het raden van de favoriete keuze v",
+      "lessonIds": [
+        "graduation-i31",
+        "graduation-i32",
+        "graduation-i33"
+      ]
+    },
+    {
+      "excerpt": "Maak de mislukte succesregel zichtbaar in plaats van hem achteraf te verlagen. Twee betalingen bewijzen dat twee deelnemers betaalden, niet dat de dienst schaalbaar is. Herstelwerk",
+      "lessonIds": [
+        "graduation-i31",
+        "graduation-i32",
+        "graduation-i33"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "id": "queen-q01",
+      "title": "Eerst begrijpen, dan voorstellen",
+      "words": 1151,
+      "sourceIds": [
+        "S04"
+      ],
+      "questionIds": [
+        "queen-q01-1",
+        "queen-q01-2",
+        "queen-q01-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "5cfaf086f17764bdf3a2221bfa653a77b64f6adba997a988072d4442a014daca"
+    },
+    {
+      "id": "queen-q02",
+      "title": "Luisteren en doorvragen",
+      "words": 850,
+      "sourceIds": [
+        "S04"
+      ],
+      "questionIds": [
+        "queen-q02-1",
+        "queen-q02-2",
+        "queen-q02-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "4d3aa719e1267497943aa54dd201d88c9812bcf89060ec4cf77615de7934dcd3"
+    },
+    {
+      "id": "queen-q03",
+      "title": "Een kleine stap die iets leert",
+      "words": 896,
+      "sourceIds": [
+        "S04"
+      ],
+      "questionIds": [
+        "queen-q03-1",
+        "queen-q03-2",
+        "queen-q03-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "d0fe21ba72b6eaa96280e7d41e5d122839a6f96d39768df4a349a8015cae6ac8"
+    },
+    {
+      "id": "queen-q04",
+      "title": "Van probleem naar aantoonbare impact",
+      "words": 890,
+      "sourceIds": [
+        "S04"
+      ],
+      "questionIds": [
+        "queen-q04-1",
+        "queen-q04-2",
+        "queen-q04-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "bb63902a98e2888314ba09e7c58a735edf210a7d1e82c5824cebff4b33146543"
+    },
+    {
+      "id": "queen-q05",
+      "title": "Prioriteit en koopproces begrijpen",
+      "words": 868,
+      "sourceIds": [
+        "S15"
+      ],
+      "questionIds": [
+        "queen-q05-1",
+        "queen-q05-2",
+        "queen-q05-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "c40831e24caad07015fe9f1b05a679a8aee2dbc216e3900025760ea3783b3a08"
+    },
+    {
+      "id": "queen-q06",
+      "title": "Kwalificeren zonder jezelf te overtuigen",
+      "words": 847,
+      "sourceIds": [
+        "S15"
+      ],
+      "questionIds": [
+        "queen-q06-1",
+        "queen-q06-2",
+        "queen-q06-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "b9ae2c060c513135c24c6c2bced579aa0e1db300d1e7188b58e5b296fb206ac8"
+    },
+    {
+      "id": "queen-q07",
+      "title": "Een aanbod dat je kunt waarmaken",
+      "words": 862,
+      "sourceIds": [
+        "S04"
+      ],
+      "questionIds": [
+        "queen-q07-1",
+        "queen-q07-2",
+        "queen-q07-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "a9efc0062f631e1b4c95296ff1c4f652e27b66071021de9935b33771f1e38b57"
+    },
+    {
+      "id": "queen-q08",
+      "title": "Een bezwaar eerst begrijpen",
+      "words": 866,
+      "sourceIds": [
+        "S16"
+      ],
+      "questionIds": [
+        "queen-q08-1",
+        "queen-q08-2",
+        "queen-q08-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "5a58e93956c810ea8b37bc95b1d131d3ee7bfc58617a43cc95f30c29f389be31"
+    },
+    {
+      "id": "queen-q09",
+      "title": "Onderhandelen met grenzen en alternatieven",
+      "words": 895,
+      "sourceIds": [
+        "S14"
+      ],
+      "questionIds": [
+        "queen-q09-1",
+        "queen-q09-2",
+        "queen-q09-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "4de5b93973f49a759354cc3cec0682099d040fa02e23333053433c1107b97d80"
+    },
+    {
+      "id": "queen-q10",
+      "title": "Een gezamenlijke volgende stap",
+      "words": 883,
+      "sourceIds": [
+        "S04"
+      ],
+      "questionIds": [
+        "queen-q10-1",
+        "queen-q10-2",
+        "queen-q10-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "33be914339702ed0ac9d1bacce5dc6b646584444ea6f64858e37ab38d9e8ac26"
+    },
+    {
+      "id": "queen-q11",
+      "title": "Opvolgen en een nee respecteren",
+      "words": 900,
+      "sourceIds": [
+        "S04"
+      ],
+      "questionIds": [
+        "queen-q11-1",
+        "queen-q11-2",
+        "queen-q11-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "58e297524dc5e3daa59d21cf541a8f7de1351937d8acb01e194340ff2abc2a3c"
+    },
+    {
+      "id": "queen-q12",
+      "title": "Je gesprek kritisch terugkijken",
+      "words": 864,
+      "sourceIds": [
+        "S04"
+      ],
+      "questionIds": [
+        "queen-q12-1",
+        "queen-q12-2",
+        "queen-q12-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "5f35c22dc266a4f3787c412689f86087e072608b1cc161f63b11c8654df40d31"
+    },
+    {
+      "id": "king-k01",
+      "title": "Een segment waarmee je kunt werken",
+      "words": 810,
+      "sourceIds": [
+        "S17"
+      ],
+      "questionIds": [
+        "king-k01-1",
+        "king-k01-2",
+        "king-k01-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "49911c96f01df6ff9327fe64a70adaaeeeef86bcbb1e0960e4f441efef365e6a"
+    },
+    {
+      "id": "king-k02",
+      "title": "Alternatieven en betekenisvol onderscheid",
+      "words": 803,
+      "sourceIds": [
+        "S17"
+      ],
+      "questionIds": [
+        "king-k02-1",
+        "king-k02-2",
+        "king-k02-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "a4cf41c6f058763f8b6a018911a8a6787cf77984e93f08c6990d50024d9371de"
+    },
+    {
+      "id": "king-k03",
+      "title": "Een positioneringshypothese formuleren",
+      "words": 796,
+      "sourceIds": [
+        "S17"
+      ],
+      "questionIds": [
+        "king-k03-1",
+        "king-k03-2",
+        "king-k03-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "27ddb5d887415659f413cfd341b20a1f76d7113fc715d5a84b06aa3ae3c9ab78"
+    },
+    {
+      "id": "king-k04",
+      "title": "Een concrete en begrensde belofte",
+      "words": 805,
+      "sourceIds": [
+        "S17"
+      ],
+      "questionIds": [
+        "king-k04-1",
+        "king-k04-2",
+        "king-k04-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "9678b2adcd7b97edb085491d2a55e473bb507f9ad7b343da031d4d0ae3f6545a"
+    },
+    {
+      "id": "king-k05",
+      "title": "Copy schrijven rond kopercontext",
+      "words": 795,
+      "sourceIds": [
+        "S17"
+      ],
+      "questionIds": [
+        "king-k05-1",
+        "king-k05-2",
+        "king-k05-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "9a7ac48cffebb9b57e690c48d94429ffc08cb9ddc2ecfabff400ebfb2b9760bf"
+    },
+    {
+      "id": "king-k06",
+      "title": "Claims controleren vóór publicatie",
+      "words": 803,
+      "sourceIds": [
+        "S17"
+      ],
+      "questionIds": [
+        "king-k06-1",
+        "king-k06-2",
+        "king-k06-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "37677258709c08b730a95c37e73a06b2d4811703775ccb45619a89af2701d31b"
+    },
+    {
+      "id": "king-k07",
+      "title": "Kanalen kiezen op doelgroepgedrag",
+      "words": 804,
+      "sourceIds": [
+        "S17"
+      ],
+      "questionIds": [
+        "king-k07-1",
+        "king-k07-2",
+        "king-k07-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "6e0cac5136c8626ba78dde9ac03f09d08893d78741d5f360e846b1730eb2fb04"
+    },
+    {
+      "id": "king-k08",
+      "title": "Content en zoekintentie verbinden",
+      "words": 782,
+      "sourceIds": [
+        "S18"
+      ],
+      "questionIds": [
+        "king-k08-1",
+        "king-k08-2",
+        "king-k08-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "19c5bb71558d6cc757460bbab044412355c1fbf79b111aaca4004bc8b0c583ee"
+    },
+    {
+      "id": "king-k09",
+      "title": "Een kleine acquisitieroute ontwerpen",
+      "words": 827,
+      "sourceIds": [
+        "S17"
+      ],
+      "questionIds": [
+        "king-k09-1",
+        "king-k09-2",
+        "king-k09-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "7f75f6a0d63f2d9bdfaad60ce77dbb703540b2328248a9cbbe54aee223918829"
+    },
+    {
+      "id": "king-k10",
+      "title": "Een funnel met noemers definiëren",
+      "words": 788,
+      "sourceIds": [
+        "S17"
+      ],
+      "questionIds": [
+        "king-k10-1",
+        "king-k10-2",
+        "king-k10-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "ddb1d55c861a8eef0bcb5c5c8e4cd5aa590092a6980978e7805627301cbc386c"
+    },
+    {
+      "id": "king-k11",
+      "title": "Conversie en attributie begrenzen",
+      "words": 832,
+      "sourceIds": [
+        "S17"
+      ],
+      "questionIds": [
+        "king-k11-1",
+        "king-k11-2",
+        "king-k11-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "0fefedd82013d5c9c3a29127ea1f251f56460a39ea108e06747eb6dbd5da9de2"
+    },
+    {
+      "id": "king-k12",
+      "title": "Een experiment plannen en beoordelen",
+      "words": 836,
+      "sourceIds": [
+        "S17"
+      ],
+      "questionIds": [
+        "king-k12-1",
+        "king-k12-2",
+        "king-k12-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "f164eeed2a6197e75e78e2d02fd63f9920e9d23c4eaba7b0d2c475ee02dce1bf"
+    },
+    {
+      "id": "emperor-e01",
+      "title": "Een probleemhypothese die kan falen",
+      "words": 719,
+      "sourceIds": [
+        "S19"
+      ],
+      "questionIds": [
+        "emperor-e01-1",
+        "emperor-e01-2",
+        "emperor-e01-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "999263649388679d9a16246ef7402f17ad630b196e5f88a062564e20fd0f1096"
+    },
+    {
+      "id": "emperor-e02",
+      "title": "Gedrag en bestaande alternatieven onderzoeken",
+      "words": 724,
+      "sourceIds": [
+        "S19"
+      ],
+      "questionIds": [
+        "emperor-e02-1",
+        "emperor-e02-2",
+        "emperor-e02-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "d7b545ab9e4fd1584f033f7fa1486b3874588094e515d21d0996107332900fd8"
+    },
+    {
+      "id": "emperor-e03",
+      "title": "Een interviewpatroon kritisch beoordelen",
+      "words": 753,
+      "sourceIds": [
+        "S19"
+      ],
+      "questionIds": [
+        "emperor-e03-1",
+        "emperor-e03-2",
+        "emperor-e03-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "cdd007a30b566131922d07347552ab96011ace6308abdb760cbbca709b75ab9f"
+    },
+    {
+      "id": "emperor-e04",
+      "title": "De taak en gewenste uitkomst beschrijven",
+      "words": 769,
+      "sourceIds": [
+        "S19"
+      ],
+      "questionIds": [
+        "emperor-e04-1",
+        "emperor-e04-2",
+        "emperor-e04-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "060d2ae87257f0477a71b8bd8f658990c386b58085644fb9193859daebf86a7d"
+    },
+    {
+      "id": "emperor-e05",
+      "title": "Kosten van verandering begrijpen",
+      "words": 759,
+      "sourceIds": [
+        "S19"
+      ],
+      "questionIds": [
+        "emperor-e05-1",
+        "emperor-e05-2",
+        "emperor-e05-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "9a8194c6249a1598a7da13e8c208f5f425c97719e4c0bfa112e3278b813de2ab"
+    },
+    {
+      "id": "emperor-e06",
+      "title": "Een waardepropositie afbakenen",
+      "words": 747,
+      "sourceIds": [
+        "S19"
+      ],
+      "questionIds": [
+        "emperor-e06-1",
+        "emperor-e06-2",
+        "emperor-e06-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "acae08edb7a3ac309b17fc77b082f669a08607684be17107d4cf1f95e2f1f9fb"
+    },
+    {
+      "id": "emperor-e07",
+      "title": "De riskantste aanname kiezen",
+      "words": 728,
+      "sourceIds": [
+        "S19"
+      ],
+      "questionIds": [
+        "emperor-e07-1",
+        "emperor-e07-2",
+        "emperor-e07-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "d2b326023bcb61d842ec0d3bd3ac95585d99ac25cd60f8eeccb437bbd0f87e53"
+    },
+    {
+      "id": "emperor-e08",
+      "title": "Een minimale proef ontwerpen",
+      "words": 744,
+      "sourceIds": [
+        "S19"
+      ],
+      "questionIds": [
+        "emperor-e08-1",
+        "emperor-e08-2",
+        "emperor-e08-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "09e436bc45381810d62ce78072bf69c115335040a3ee50fd28dbf91540118b0e"
+    },
+    {
+      "id": "emperor-e09",
+      "title": "Besliscriteria vooraf vastleggen",
+      "words": 780,
+      "sourceIds": [
+        "S19"
+      ],
+      "questionIds": [
+        "emperor-e09-1",
+        "emperor-e09-2",
+        "emperor-e09-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "857ac4389266a1234439b6eb2ae0a62f28ca5902e6fdb827cd2decae513db9f1"
+    },
+    {
+      "id": "emperor-e10",
+      "title": "Prijs en waarde onderscheiden",
+      "words": 745,
+      "sourceIds": [
+        "S19"
+      ],
+      "questionIds": [
+        "emperor-e10-1",
+        "emperor-e10-2",
+        "emperor-e10-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "86f0967112b6e44edae070a77d4710a79c94b26ef7194f54502934ae158a17e9"
+    },
+    {
+      "id": "emperor-e11",
+      "title": "Prijsopties economisch vergelijken",
+      "words": 748,
+      "sourceIds": [
+        "S19"
+      ],
+      "questionIds": [
+        "emperor-e11-1",
+        "emperor-e11-2",
+        "emperor-e11-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "96cc94d61c918a7b629f6c3dfe7c5f604260674c56b81474cee27e80efb7aacd"
+    },
+    {
+      "id": "emperor-e12",
+      "title": "Interesse van betalingsgedrag scheiden",
+      "words": 742,
+      "sourceIds": [
+        "S19"
+      ],
+      "questionIds": [
+        "emperor-e12-1",
+        "emperor-e12-2",
+        "emperor-e12-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "1014961cb553ca6cf4ee409b3cc7a636ed565a8673425d679e4f7378853d81ec"
+    },
+    {
+      "id": "emperor-e13",
+      "title": "Activering en herhaalgebruik definiëren",
+      "words": 739,
+      "sourceIds": [
+        "S19"
+      ],
+      "questionIds": [
+        "emperor-e13-1",
+        "emperor-e13-2",
+        "emperor-e13-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "267df136ec3bfaa408a2d4d4a6c4d21b53c9c2be938dfa6a6876425226c9275d"
+    },
+    {
+      "id": "emperor-e14",
+      "title": "Cohorten en kleine aantallen interpreteren",
+      "words": 767,
+      "sourceIds": [
+        "S19"
+      ],
+      "questionIds": [
+        "emperor-e14-1",
+        "emperor-e14-2",
+        "emperor-e14-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "f0f10849ee3f60da691fd5963d025ece99417946f36e5a9b18be6da19be73ecb"
+    },
+    {
+      "id": "emperor-e15",
+      "title": "Doorgaan, aanpassen of stoppen onderbouwen",
+      "words": 761,
+      "sourceIds": [
+        "S19"
+      ],
+      "questionIds": [
+        "emperor-e15-1",
+        "emperor-e15-2",
+        "emperor-e15-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "53c8778108fef7c088f9f2b6db644624693a829d87d0fbc138d0080838e983c4"
+    },
+    {
+      "id": "financial-f01",
+      "title": "Een resultatenrekening lezen",
+      "words": 728,
+      "sourceIds": [
+        "S20"
+      ],
+      "questionIds": [
+        "financial-f01-1",
+        "financial-f01-2",
+        "financial-f01-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "0f2424de8a1e27bfc2a689b1d7b733554480fd43aa8310c011d06ea76604f18f"
+    },
+    {
+      "id": "financial-f02",
+      "title": "Vaste en variabele kosten onderscheiden",
+      "words": 803,
+      "sourceIds": [
+        "S20"
+      ],
+      "questionIds": [
+        "financial-f02-1",
+        "financial-f02-2",
+        "financial-f02-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "e1172ade1e955956e6dbd4353e7b4a98295cc9baf1bc0d78e95dd93de15445c6"
+    },
+    {
+      "id": "financial-f03",
+      "title": "Bruto- en contributiemarge uit elkaar houden",
+      "words": 749,
+      "sourceIds": [
+        "S20"
+      ],
+      "questionIds": [
+        "financial-f03-1",
+        "financial-f03-2",
+        "financial-f03-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "9d314a98f9983313468028f87dda3fa8aab3d02f45e748567dcf19a728f768f8"
+    },
+    {
+      "id": "financial-f04",
+      "title": "Bezittingen en financiering verbinden",
+      "words": 708,
+      "sourceIds": [
+        "S20"
+      ],
+      "questionIds": [
+        "financial-f04-1",
+        "financial-f04-2",
+        "financial-f04-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "5ef32cb46689f3b10708c9e4399b86203646fd91280ae1ae4cb8ae095ce6d57a"
+    },
+    {
+      "id": "financial-f05",
+      "title": "Vorderingen en voorraad begrijpen",
+      "words": 730,
+      "sourceIds": [
+        "S20"
+      ],
+      "questionIds": [
+        "financial-f05-1",
+        "financial-f05-2",
+        "financial-f05-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "737286405f22591aaaffdf6f2aab9d5f1fb645ddceeb2ef7f50ada17b69ef8bf"
+    },
+    {
+      "id": "financial-f06",
+      "title": "Werkkapitaal en liquiditeit afwegen",
+      "words": 703,
+      "sourceIds": [
+        "S20"
+      ],
+      "questionIds": [
+        "financial-f06-1",
+        "financial-f06-2",
+        "financial-f06-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "986e901a0bb6a0dc6815206197d9b9b44a3a71b83d7c20ac7baaaa64e6a8b6c0"
+    },
+    {
+      "id": "financial-f07",
+      "title": "Winst van kasstroom onderscheiden",
+      "words": 709,
+      "sourceIds": [
+        "S20"
+      ],
+      "questionIds": [
+        "financial-f07-1",
+        "financial-f07-2",
+        "financial-f07-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "f5ca4159e872dc624bbca5a20744546a15a18f28bfd0166972474a3da512a964"
+    },
+    {
+      "id": "financial-f08",
+      "title": "Netto burn en runway berekenen",
+      "words": 702,
+      "sourceIds": [
+        "S20"
+      ],
+      "questionIds": [
+        "financial-f08-1",
+        "financial-f08-2",
+        "financial-f08-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "66167772e544246961c89a91e48fc47ea1a00bedab0eb8911fda284878cd8e6a"
+    },
+    {
+      "id": "financial-f09",
+      "title": "Een dertienweken-kasplan maken",
+      "words": 756,
+      "sourceIds": [
+        "S20"
+      ],
+      "questionIds": [
+        "financial-f09-1",
+        "financial-f09-2",
+        "financial-f09-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "d812c184ced6f20cba1b5da44dafb6981a8801e3a89cc2fb9cc8ad12b3e2c117"
+    },
+    {
+      "id": "financial-f10",
+      "title": "Bijdrage per product beoordelen",
+      "words": 697,
+      "sourceIds": [
+        "S20"
+      ],
+      "questionIds": [
+        "financial-f10-1",
+        "financial-f10-2",
+        "financial-f10-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "6dd527e9c4cf2905bcacd0498f38058ed141dcd664780dcc8088b8028cc05abe"
+    },
+    {
+      "id": "financial-f11",
+      "title": "CAC met consistente definities bepalen",
+      "words": 678,
+      "sourceIds": [
+        "S22"
+      ],
+      "questionIds": [
+        "financial-f11-1",
+        "financial-f11-2",
+        "financial-f11-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "94ff3184be2b2803a15af784adc1e3431e6c7b4479a1b9f82ba07df9298caf60"
+    },
+    {
+      "id": "financial-f12",
+      "title": "Terugverdientijd en LTV-aannames begrenzen",
+      "words": 712,
+      "sourceIds": [
+        "S22"
+      ],
+      "questionIds": [
+        "financial-f12-1",
+        "financial-f12-2",
+        "financial-f12-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "da5aa7bed8e75c981308ce39d66faa3e32840cfb63da516d41a08e947ce6debb"
+    },
+    {
+      "id": "financial-f13",
+      "title": "Break-even onder voorwaarden bepalen",
+      "words": 736,
+      "sourceIds": [
+        "S21"
+      ],
+      "questionIds": [
+        "financial-f13-1",
+        "financial-f13-2",
+        "financial-f13-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "4f68fc5634ab64a6983657db36b9445fc566bca188af0a59118f63a37980f09d"
+    },
+    {
+      "id": "financial-f14",
+      "title": "Gevoeligheid voor prijs en kosten onderzoeken",
+      "words": 694,
+      "sourceIds": [
+        "S21"
+      ],
+      "questionIds": [
+        "financial-f14-1",
+        "financial-f14-2",
+        "financial-f14-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "af41d39673725814ace760095d77ef331fbeb2403bbb55102a87c3969327dd13"
+    },
+    {
+      "id": "financial-f15",
+      "title": "Een tegenvallerscenario modelleren",
+      "words": 754,
+      "sourceIds": [
+        "S21"
+      ],
+      "questionIds": [
+        "financial-f15-1",
+        "financial-f15-2",
+        "financial-f15-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "23e89390f817c85f1d60736c9938bc356da12e25623a246a6d9f76b62e97d31a"
+    },
+    {
+      "id": "financial-f16",
+      "title": "Een klein financieel dashboard kiezen",
+      "words": 680,
+      "sourceIds": [
+        "S20"
+      ],
+      "questionIds": [
+        "financial-f16-1",
+        "financial-f16-2",
+        "financial-f16-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "f27e7a9e0baf2b846305668ecbaefa0a16932e707f5f77983c2378a63b9e6771"
+    },
+    {
+      "id": "financial-f17",
+      "title": "Misleidende ratio’s herkennen",
+      "words": 702,
+      "sourceIds": [
+        "S20"
+      ],
+      "questionIds": [
+        "financial-f17-1",
+        "financial-f17-2",
+        "financial-f17-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "039d611159ffbcab2765bb670abe157a671dc8e5e3fffec27da8c3dcd2b3f97f"
+    },
+    {
+      "id": "financial-f18",
+      "title": "Een financieel besluit onderbouwen",
+      "words": 716,
+      "sourceIds": [
+        "S20"
+      ],
+      "questionIds": [
+        "financial-f18-1",
+        "financial-f18-2",
+        "financial-f18-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "260165bdbd49670b8efe2995d9ff1527c2d0cad0322019fa7c140e0861bf7158"
+    },
+    {
+      "id": "leverage-l01",
+      "title": "Een proces in stappen beschrijven",
+      "words": 769,
+      "sourceIds": [
+        "S23"
+      ],
+      "questionIds": [
+        "leverage-l01-1",
+        "leverage-l01-2",
+        "leverage-l01-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "46fb49c89316e9f720992d12a73c8ff4518d0d24e6423d757f6c379f668a4134"
+    },
+    {
+      "id": "leverage-l02",
+      "title": "Een knelpunt observeren",
+      "words": 744,
+      "sourceIds": [
+        "S23"
+      ],
+      "questionIds": [
+        "leverage-l02-1",
+        "leverage-l02-2",
+        "leverage-l02-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "72238dd3b551e608990c20431ca9be565c19626b6ba03690b5b7e0f5c72c9176"
+    },
+    {
+      "id": "leverage-l03",
+      "title": "Waarde van verbetering ramen",
+      "words": 764,
+      "sourceIds": [
+        "S23"
+      ],
+      "questionIds": [
+        "leverage-l03-1",
+        "leverage-l03-2",
+        "leverage-l03-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "7bb8bec3ce12ab630671fea9b1da0c81aa79bfc7bb9445e9f0eba867f9e8bfb1"
+    },
+    {
+      "id": "leverage-l04",
+      "title": "Een uitvoerbare SOP schrijven",
+      "words": 761,
+      "sourceIds": [
+        "S23"
+      ],
+      "questionIds": [
+        "leverage-l04-1",
+        "leverage-l04-2",
+        "leverage-l04-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "dd7a7b633cef8dc7c4374f6fa7cda8572c68dc858c788aaacdc93a59a97c486f"
+    },
+    {
+      "id": "leverage-l05",
+      "title": "Invoer en uitvoercriteria vastleggen",
+      "words": 727,
+      "sourceIds": [
+        "S24"
+      ],
+      "questionIds": [
+        "leverage-l05-1",
+        "leverage-l05-2",
+        "leverage-l05-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "b9aa635001919d69d2caa7368087704a372478dcf8354a83de1bce1901603f35"
+    },
+    {
+      "id": "leverage-l06",
+      "title": "Controle en escalatie ontwerpen",
+      "words": 740,
+      "sourceIds": [
+        "S24"
+      ],
+      "questionIds": [
+        "leverage-l06-1",
+        "leverage-l06-2",
+        "leverage-l06-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "1e7534f7507e9d2b9d1f255b688d7e1e776075396547f90b65d09f4d6d8e3e30"
+    },
+    {
+      "id": "leverage-l07",
+      "title": "Een taak op AI-geschiktheid beoordelen",
+      "words": 740,
+      "sourceIds": [
+        "S24"
+      ],
+      "questionIds": [
+        "leverage-l07-1",
+        "leverage-l07-2",
+        "leverage-l07-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "7a950b80ff0d597dd053cc08fd17f06045df8e0ef6d45b633e5c9b8ae1cccaa2"
+    },
+    {
+      "id": "leverage-l08",
+      "title": "Regels en modelwerk onderscheiden",
+      "words": 750,
+      "sourceIds": [
+        "S24"
+      ],
+      "questionIds": [
+        "leverage-l08-1",
+        "leverage-l08-2",
+        "leverage-l08-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "716f6aee41bac6b6c94a0ad5cf834fbf271132901d3592847ed655356241914f"
+    },
+    {
+      "id": "leverage-l09",
+      "title": "Een kleine evaluatieset ontwerpen",
+      "words": 744,
+      "sourceIds": [
+        "S24"
+      ],
+      "questionIds": [
+        "leverage-l09-1",
+        "leverage-l09-2",
+        "leverage-l09-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "c6da49ce0bb0deed39a53c7ca276252906b09b62fc4b2340276e95ce11f4cb92"
+    },
+    {
+      "id": "leverage-l10",
+      "title": "Een trigger en toestand definiëren",
+      "words": 754,
+      "sourceIds": [
+        "S25"
+      ],
+      "questionIds": [
+        "leverage-l10-1",
+        "leverage-l10-2",
+        "leverage-l10-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "6b35fb81a299045f3a6abf1481f9184c80a92490b0ae0af51755a7fba2286e96"
+    },
+    {
+      "id": "leverage-l11",
+      "title": "Dubbele acties en fouten afhandelen",
+      "words": 771,
+      "sourceIds": [
+        "S25"
+      ],
+      "questionIds": [
+        "leverage-l11-1",
+        "leverage-l11-2",
+        "leverage-l11-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "c0f2d318633d8cde2ed396de98d9aecc3ea525e0e5109fb4e5a918612f9da8b9"
+    },
+    {
+      "id": "leverage-l12",
+      "title": "Een terugvalprocedure ontwerpen",
+      "words": 752,
+      "sourceIds": [
+        "S25"
+      ],
+      "questionIds": [
+        "leverage-l12-1",
+        "leverage-l12-2",
+        "leverage-l12-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "4c7039acd71c9f0b40b033662553226726eba4147ea9b000d46f1cbf9abad86d"
+    },
+    {
+      "id": "leverage-l13",
+      "title": "Een resultaatgerichte opdracht schrijven",
+      "words": 750,
+      "sourceIds": [
+        "S23"
+      ],
+      "questionIds": [
+        "leverage-l13-1",
+        "leverage-l13-2",
+        "leverage-l13-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "42dd9dea06ff1c56e9c6357f1bb05556c32df83a742713fd927cbdc20208f994"
+    },
+    {
+      "id": "leverage-l14",
+      "title": "Controlepunten en eigenaarschap kiezen",
+      "words": 738,
+      "sourceIds": [
+        "S23"
+      ],
+      "questionIds": [
+        "leverage-l14-1",
+        "leverage-l14-2",
+        "leverage-l14-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "ffc437a9299863dd52efe61500f1d332f7a2c7975ec40c7b3841ad94d0f469a7"
+    },
+    {
+      "id": "leverage-l15",
+      "title": "Totale kosten van delegatie afwegen",
+      "words": 760,
+      "sourceIds": [
+        "S23"
+      ],
+      "questionIds": [
+        "leverage-l15-1",
+        "leverage-l15-2",
+        "leverage-l15-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "c1ba457142915fd9b4b40ea6ca8090801e4dcc30b3705acc431bbfa64028706f"
+    },
+    {
+      "id": "leverage-l16",
+      "title": "Een capaciteitsgrens herkennen",
+      "words": 739,
+      "sourceIds": [
+        "S23"
+      ],
+      "questionIds": [
+        "leverage-l16-1",
+        "leverage-l16-2",
+        "leverage-l16-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "ebff82b28116d8306e1bc7f9b8be03c80618b14ca6eeb5b39119dad66d741175"
+    },
+    {
+      "id": "leverage-l17",
+      "title": "Betrouwbaarheid en snelheid afwegen",
+      "words": 734,
+      "sourceIds": [
+        "S25"
+      ],
+      "questionIds": [
+        "leverage-l17-1",
+        "leverage-l17-2",
+        "leverage-l17-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "68b08537b6c8129e96438cc7f5dc1afa1aae21fc2d06ed3a2a2906a6e84fb420"
+    },
+    {
+      "id": "leverage-l18",
+      "title": "Een systeemverbetering meten",
+      "words": 736,
+      "sourceIds": [
+        "S23"
+      ],
+      "questionIds": [
+        "leverage-l18-1",
+        "leverage-l18-2",
+        "leverage-l18-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "99034f3ffff34c878d508b222d837c4db4a91b0d8c3690da32c1eee736db621b"
+    },
+    {
+      "id": "leadership-s01",
+      "title": "Een uitkomst van activiteit onderscheiden",
+      "words": 661,
+      "sourceIds": [
+        "S27"
+      ],
+      "questionIds": [
+        "leadership-s01-1",
+        "leadership-s01-2",
+        "leadership-s01-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "9274f84ad26512deb517560e402a95d9a65ec02e3680b191d8f34bfc2d406e6d"
+    },
+    {
+      "id": "leadership-s02",
+      "title": "Beperkingen en prioriteiten kiezen",
+      "words": 689,
+      "sourceIds": [
+        "S27"
+      ],
+      "questionIds": [
+        "leadership-s02-1",
+        "leadership-s02-2",
+        "leadership-s02-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "0a5e87c0c1e80d3e64b8f2d1d15560f81bf3d5e2cd30988796c3bcdecc944fa5"
+    },
+    {
+      "id": "leadership-s03",
+      "title": "Een klein doelensysteem maken",
+      "words": 663,
+      "sourceIds": [
+        "S27"
+      ],
+      "questionIds": [
+        "leadership-s03-1",
+        "leadership-s03-2",
+        "leadership-s03-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "27f79f3a2a2706d3c02668f2a3710703863781ec1df920e8def168cee271bc53"
+    },
+    {
+      "id": "leadership-s04",
+      "title": "Feit en aanname scheiden",
+      "words": 666,
+      "sourceIds": [
+        "S27"
+      ],
+      "questionIds": [
+        "leadership-s04-1",
+        "leadership-s04-2",
+        "leadership-s04-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "0a93cf3a1b5135997e54989fbcda03481c3fcbfb59e51eba9890115fe7110e8a"
+    },
+    {
+      "id": "leadership-s05",
+      "title": "Reversibiliteit beoordelen",
+      "words": 648,
+      "sourceIds": [
+        "S27"
+      ],
+      "questionIds": [
+        "leadership-s05-1",
+        "leadership-s05-2",
+        "leadership-s05-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "a1834b9c6a42a238b1eab26d68f81b0bc062e776ea0ef15e14732a0f127f79aa"
+    },
+    {
+      "id": "leadership-s06",
+      "title": "Een beslislogboek gebruiken",
+      "words": 673,
+      "sourceIds": [
+        "S27"
+      ],
+      "questionIds": [
+        "leadership-s06-1",
+        "leadership-s06-2",
+        "leadership-s06-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "29442eb14f88d02665a8801a9eb08f8a6fdb056ebc5d86227a2ef4a5dd744fa8"
+    },
+    {
+      "id": "leadership-s07",
+      "title": "Een keuze en trade-off formuleren",
+      "words": 658,
+      "sourceIds": [
+        "S27"
+      ],
+      "questionIds": [
+        "leadership-s07-1",
+        "leadership-s07-2",
+        "leadership-s07-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "22b3da5ef10600f06474680d46e65bd1ba07dfa8110320d7396c873bc6f3489b"
+    },
+    {
+      "id": "leadership-s08",
+      "title": "Concurrentie en substituten onderzoeken",
+      "words": 633,
+      "sourceIds": [
+        "S27"
+      ],
+      "questionIds": [
+        "leadership-s08-1",
+        "leadership-s08-2",
+        "leadership-s08-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "ca99f65d73d2b40141243e1d53ddd56b39e9b3a534d02b459d99b0264634871e"
+    },
+    {
+      "id": "leadership-s09",
+      "title": "Een strategie op samenhang toetsen",
+      "words": 644,
+      "sourceIds": [
+        "S27"
+      ],
+      "questionIds": [
+        "leadership-s09-1",
+        "leadership-s09-2",
+        "leadership-s09-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "1c8b9dc07158be940606f3ad84a922f24dc00e738fc732c6c3eec8229ecf6da7"
+    },
+    {
+      "id": "leadership-s10",
+      "title": "Een rol op resultaat beschrijven",
+      "words": 636,
+      "sourceIds": [
+        "S23"
+      ],
+      "questionIds": [
+        "leadership-s10-1",
+        "leadership-s10-2",
+        "leadership-s10-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "ca18d7d0b07c6c4e84310c57bbb315c67849928dbc1f8e101701d3ba9d16186b"
+    },
+    {
+      "id": "leadership-s11",
+      "title": "Beslisrechten verduidelijken",
+      "words": 631,
+      "sourceIds": [
+        "S23"
+      ],
+      "questionIds": [
+        "leadership-s11-1",
+        "leadership-s11-2",
+        "leadership-s11-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "bdad2f78b5131c29127bde7b8c0f34e1a616987488c07905abaf6da286676510"
+    },
+    {
+      "id": "leadership-s12",
+      "title": "Afhankelijkheden zichtbaar maken",
+      "words": 632,
+      "sourceIds": [
+        "S23"
+      ],
+      "questionIds": [
+        "leadership-s12-1",
+        "leadership-s12-2",
+        "leadership-s12-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "cc9d2dce919886bfe793cb445da5fcda74995db04d39ba9e448c26bf625ad626"
+    },
+    {
+      "id": "leadership-s13",
+      "title": "Concreet gedrag bespreken",
+      "words": 631,
+      "sourceIds": [
+        "S26"
+      ],
+      "questionIds": [
+        "leadership-s13-1",
+        "leadership-s13-2",
+        "leadership-s13-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "df07cb665bd8b8f696500fe17fe4e7efff0c01e5cf0260a1856d8ed6b5baedb1"
+    },
+    {
+      "id": "leadership-s14",
+      "title": "Een moeilijk gesprek voorbereiden",
+      "words": 644,
+      "sourceIds": [
+        "S26"
+      ],
+      "questionIds": [
+        "leadership-s14-1",
+        "leadership-s14-2",
+        "leadership-s14-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "333ac7d612412d2f3ba7df9c9c89f89348a09f629cae789af5ec7eda3a8eb825"
+    },
+    {
+      "id": "leadership-s15",
+      "title": "Feedback in een actie omzetten",
+      "words": 648,
+      "sourceIds": [
+        "S26"
+      ],
+      "questionIds": [
+        "leadership-s15-1",
+        "leadership-s15-2",
+        "leadership-s15-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "11568891fd32929127ccd2e94b88b5a24cb203221639315a701faa63b9eebc46"
+    },
+    {
+      "id": "leadership-s16",
+      "title": "Standpunten van belangen onderscheiden",
+      "words": 634,
+      "sourceIds": [
+        "S14"
+      ],
+      "questionIds": [
+        "leadership-s16-1",
+        "leadership-s16-2",
+        "leadership-s16-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "d0f247bafea40f907c0719c3a0cea0b68a7e01be491f3ceedf8b10ffb77eda0f"
+    },
+    {
+      "id": "leadership-s17",
+      "title": "Een alternatief en grens bepalen",
+      "words": 645,
+      "sourceIds": [
+        "S14"
+      ],
+      "questionIds": [
+        "leadership-s17-1",
+        "leadership-s17-2",
+        "leadership-s17-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "4ef60166212291f84817b15b515953face154efed38c52b134d2d611f5e97391"
+    },
+    {
+      "id": "leadership-s18",
+      "title": "Een wederzijds werkbare afspraak zoeken",
+      "words": 642,
+      "sourceIds": [
+        "S14"
+      ],
+      "questionIds": [
+        "leadership-s18-1",
+        "leadership-s18-2",
+        "leadership-s18-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "8e2e4731ae50d67146d14e93d3c8b11c9776eb0eb71687a9a882f775c2aabe8c"
+    },
+    {
+      "id": "leadership-s19",
+      "title": "Een mislukking vooraf verkennen",
+      "words": 650,
+      "sourceIds": [
+        "S28"
+      ],
+      "questionIds": [
+        "leadership-s19-1",
+        "leadership-s19-2",
+        "leadership-s19-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "92c6d6b85f97e0dc3d56b3d50ce2a9273940143322ecd7df01f19257bbf09621"
+    },
+    {
+      "id": "leadership-s20",
+      "title": "Waarschuwingssignalen kiezen",
+      "words": 646,
+      "sourceIds": [
+        "S28"
+      ],
+      "questionIds": [
+        "leadership-s20-1",
+        "leadership-s20-2",
+        "leadership-s20-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "35c157d3e44fec9d288c7b925d7f92af735a96e866a5c69357db0dd8f09273b9"
+    },
+    {
+      "id": "leadership-s21",
+      "title": "Een reactie en eigenaar toewijzen",
+      "words": 637,
+      "sourceIds": [
+        "S28"
+      ],
+      "questionIds": [
+        "leadership-s21-1",
+        "leadership-s21-2",
+        "leadership-s21-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "e45a49b8a0e7ba558ef5bb037ae6cdd5f2c4b834ff6eb557188fc04e74f325c0"
+    },
+    {
+      "id": "leadership-s22",
+      "title": "Gedrag en prikkels verbinden",
+      "words": 628,
+      "sourceIds": [
+        "S23"
+      ],
+      "questionIds": [
+        "leadership-s22-1",
+        "leadership-s22-2",
+        "leadership-s22-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "c51802888f188f9bd4aba24deab9ae6609ad046baba84bc9af5a6473574ad329"
+    },
+    {
+      "id": "leadership-s23",
+      "title": "Een vergaderritme beoordelen",
+      "words": 630,
+      "sourceIds": [
+        "S23"
+      ],
+      "questionIds": [
+        "leadership-s23-1",
+        "leadership-s23-2",
+        "leadership-s23-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "b8a1ba38a81f5359349cc6eb472187aac2391f4f84460f658bb3be9909d1b97b"
+    },
+    {
+      "id": "leadership-s24",
+      "title": "Een besluit achteraf eerlijk evalueren",
+      "words": 644,
+      "sourceIds": [
+        "S23"
+      ],
+      "questionIds": [
+        "leadership-s24-1",
+        "leadership-s24-2",
+        "leadership-s24-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "fe09a2b63a3f4a9480515426af7fb81e71628f023fbcc3434c9aa3a841b0fc39"
+    },
+    {
+      "id": "capital-c01",
+      "title": "Schaarse middelen inventariseren",
+      "words": 725,
+      "sourceIds": [
+        "S30"
+      ],
+      "questionIds": [
+        "capital-c01-1",
+        "capital-c01-2",
+        "capital-c01-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "a70a59c00f4d08d369da3b39197064c08f6bb2c3c57a8e8afbb1f73f6d34366f"
+    },
+    {
+      "id": "capital-c02",
+      "title": "Een alternatief rendement afwegen",
+      "words": 737,
+      "sourceIds": [
+        "S30"
+      ],
+      "questionIds": [
+        "capital-c02-1",
+        "capital-c02-2",
+        "capital-c02-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "d1e2d82099475464e9ff07b585d209b9e6445b6b9d9b79b35c2906e9ccc3c761"
+    },
+    {
+      "id": "capital-c03",
+      "title": "Tijd en geld samen beoordelen",
+      "words": 727,
+      "sourceIds": [
+        "S30"
+      ],
+      "questionIds": [
+        "capital-c03-1",
+        "capital-c03-2",
+        "capital-c03-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "1650af983f7010a772cf2ee09824e79c7d399a8e69257a055322ba6914c81d66"
+    },
+    {
+      "id": "capital-c04",
+      "title": "Kasstromen in perioden structureren",
+      "words": 706,
+      "sourceIds": [
+        "S29"
+      ],
+      "questionIds": [
+        "capital-c04-1",
+        "capital-c04-2",
+        "capital-c04-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "29f958d66d98b44d952a1137c8ab57d9c71aed028ffbb8725155dd722058b7c3"
+    },
+    {
+      "id": "capital-c05",
+      "title": "Discontering met aannames uitleggen",
+      "words": 736,
+      "sourceIds": [
+        "S29"
+      ],
+      "questionIds": [
+        "capital-c05-1",
+        "capital-c05-2",
+        "capital-c05-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "a54e6aa3ca39775bea09c9e1acbd34a32abb847b5ef52381905727b88408099d"
+    },
+    {
+      "id": "capital-c06",
+      "title": "NPV in eenvoudige situaties berekenen",
+      "words": 735,
+      "sourceIds": [
+        "S29"
+      ],
+      "questionIds": [
+        "capital-c06-1",
+        "capital-c06-2",
+        "capital-c06-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "68f42bce3727fad4fedb19f4845eafcea464df0823cd816991f8f644f0330eba"
+    },
+    {
+      "id": "capital-c07",
+      "title": "Groei en rendement onderscheiden",
+      "words": 690,
+      "sourceIds": [
+        "S30"
+      ],
+      "questionIds": [
+        "capital-c07-1",
+        "capital-c07-2",
+        "capital-c07-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "430b44700fcb6a6f0adb9167e488d0fe72e4f9448fbf1e93044d6994312c9b5e"
+    },
+    {
+      "id": "capital-c08",
+      "title": "Marginale opbrengst beoordelen",
+      "words": 704,
+      "sourceIds": [
+        "S30"
+      ],
+      "questionIds": [
+        "capital-c08-1",
+        "capital-c08-2",
+        "capital-c08-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "a07bcad264913a7067a01fc71a1ea5ac67865c2effd41aa5e03fe29773ad5295"
+    },
+    {
+      "id": "capital-c09",
+      "title": "Herinvestering tegenover reserve afwegen",
+      "words": 690,
+      "sourceIds": [
+        "S30"
+      ],
+      "questionIds": [
+        "capital-c09-1",
+        "capital-c09-2",
+        "capital-c09-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "91f5f2b8187e037e5bb2f7de714c14fcef61656f3c24fad54a3ec1baa24a2227"
+    },
+    {
+      "id": "capital-c10",
+      "title": "Prijs en waarde onderscheiden",
+      "words": 696,
+      "sourceIds": [
+        "S29"
+      ],
+      "questionIds": [
+        "capital-c10-1",
+        "capital-c10-2",
+        "capital-c10-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "e56731f2ddb03435a3388f5be550eb94ad6eda4846ecd718c75654d1278f7e68"
+    },
+    {
+      "id": "capital-c11",
+      "title": "Een waarderingsrange vormen",
+      "words": 682,
+      "sourceIds": [
+        "S29"
+      ],
+      "questionIds": [
+        "capital-c11-1",
+        "capital-c11-2",
+        "capital-c11-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "66210bf6da945d3c87d52cb1170bbf5c29a8d7176a40b18887fd728ac4785d5a"
+    },
+    {
+      "id": "capital-c12",
+      "title": "Terminalaannames kritisch onderzoeken",
+      "words": 707,
+      "sourceIds": [
+        "S29"
+      ],
+      "questionIds": [
+        "capital-c12-1",
+        "capital-c12-2",
+        "capital-c12-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "ff352ac60d7c12c6a35004d052a9a4c65f9642c7d7e631d65a4a3343461c0b1a"
+    },
+    {
+      "id": "capital-c13",
+      "title": "Een overnamethese afbakenen",
+      "words": 675,
+      "sourceIds": [
+        "S31"
+      ],
+      "questionIds": [
+        "capital-c13-1",
+        "capital-c13-2",
+        "capital-c13-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "3cdb251d02f7a7085706c4328c5558c53e3bb2e2e2f3b189a98e12d9a8012301"
+    },
+    {
+      "id": "capital-c14",
+      "title": "Operationele en financiële vragen formuleren",
+      "words": 692,
+      "sourceIds": [
+        "S31"
+      ],
+      "questionIds": [
+        "capital-c14-1",
+        "capital-c14-2",
+        "capital-c14-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "13fa68925195c33a2d240bffcfa58618aceac379944968bfc6df5ae60314022c"
+    },
+    {
+      "id": "capital-c15",
+      "title": "Integratierisico beoordelen",
+      "words": 665,
+      "sourceIds": [
+        "S31"
+      ],
+      "questionIds": [
+        "capital-c15-1",
+        "capital-c15-2",
+        "capital-c15-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "d56b8c5d1f44ebd6d66c1320827f28fc49beaa8c177bb1c76ac66080208b7c49"
+    },
+    {
+      "id": "capital-c16",
+      "title": "Eigen en vreemd vermogen vergelijken",
+      "words": 676,
+      "sourceIds": [
+        "S30"
+      ],
+      "questionIds": [
+        "capital-c16-1",
+        "capital-c16-2",
+        "capital-c16-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "1ef603c57b183e35d95a3271906bb9acc01e40d113c94ac8ea26b4e506ea48e0"
+    },
+    {
+      "id": "capital-c17",
+      "title": "Looptijd en kasdruk beoordelen",
+      "words": 674,
+      "sourceIds": [
+        "S30"
+      ],
+      "questionIds": [
+        "capital-c17-1",
+        "capital-c17-2",
+        "capital-c17-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "6a0283c519c9d6e470cde07c3285781b1bbabceb4cb9182e9ffcb430fa95b846"
+    },
+    {
+      "id": "capital-c18",
+      "title": "Verliescapaciteit en buffers bespreken",
+      "words": 688,
+      "sourceIds": [
+        "S30"
+      ],
+      "questionIds": [
+        "capital-c18-1",
+        "capital-c18-2",
+        "capital-c18-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "7ae73a202726f5b11ce943f4d296d49e070b5c57af4368cf33fad62ba99eec40"
+    },
+    {
+      "id": "capital-c19",
+      "title": "Samenhang tussen projecten beoordelen",
+      "words": 650,
+      "sourceIds": [
+        "S30"
+      ],
+      "questionIds": [
+        "capital-c19-1",
+        "capital-c19-2",
+        "capital-c19-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "09a8bb2da2261a80b3e8363b400d564ea489a6bca91160ace64f22c3d81a114c"
+    },
+    {
+      "id": "capital-c20",
+      "title": "Concentratie en diversificatie afwegen",
+      "words": 657,
+      "sourceIds": [
+        "S30"
+      ],
+      "questionIds": [
+        "capital-c20-1",
+        "capital-c20-2",
+        "capital-c20-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "268e19dd45b70276dc44adb7fd874e70f478c40d105ada75f551c5a9692730bb"
+    },
+    {
+      "id": "capital-c21",
+      "title": "Een allocatieregel vastleggen",
+      "words": 681,
+      "sourceIds": [
+        "S30"
+      ],
+      "questionIds": [
+        "capital-c21-1",
+        "capital-c21-2",
+        "capital-c21-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "47e2bf054d234fa4cad38b7f6a65f1c0d0abc8e94a82a998833a84d34364d3db"
+    },
+    {
+      "id": "capital-c22",
+      "title": "Alternatieven consequent vergelijken",
+      "words": 676,
+      "sourceIds": [
+        "S30"
+      ],
+      "questionIds": [
+        "capital-c22-1",
+        "capital-c22-2",
+        "capital-c22-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "dd0f0615c92a4efc240a96b66bf2a7a32effcfa482124d962018941ea05deed5"
+    },
+    {
+      "id": "capital-c23",
+      "title": "Een premortem koppelen aan middelen",
+      "words": 692,
+      "sourceIds": [
+        "S30"
+      ],
+      "questionIds": [
+        "capital-c23-1",
+        "capital-c23-2",
+        "capital-c23-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "d0e40f0010284879899fd7b3fa751f0d1c84d519f69beb4323a2dc5b6140fe05"
+    },
+    {
+      "id": "capital-c24",
+      "title": "Een besluit opvolgbaar formuleren",
+      "words": 701,
+      "sourceIds": [
+        "S30"
+      ],
+      "questionIds": [
+        "capital-c24-1",
+        "capital-c24-2",
+        "capital-c24-3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "116d73d262161a72fbe5677f2788747d8347af793df3d4f209416a4292167a06"
+    },
+    {
+      "id": "integration-i01",
+      "title": "Koperbewijs beoordelen",
+      "words": 958,
+      "sourceIds": [
+        "S04",
+        "S32"
+      ],
+      "questionIds": [
+        "integration-i01-q1",
+        "integration-i01-q2",
+        "integration-i01-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "2c74466b3a7b78bdb68d6f8261b8f0cd030b9a7d70971576e3bd760d07b22175"
+    },
+    {
+      "id": "integration-i02",
+      "title": "Een aanbod en kanaal kiezen",
+      "words": 993,
+      "sourceIds": [
+        "S04",
+        "S32"
+      ],
+      "questionIds": [
+        "integration-i02-q1",
+        "integration-i02-q2",
+        "integration-i02-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "d6786a54db09747835fc113ef88c07aa82e94b6e6e6a2d1918d412d31abdc8f6"
+    },
+    {
+      "id": "integration-i03",
+      "title": "Bouwtijd tegenover klantwerk afwegen",
+      "words": 983,
+      "sourceIds": [
+        "S04",
+        "S32"
+      ],
+      "questionIds": [
+        "integration-i03-q1",
+        "integration-i03-q2",
+        "integration-i03-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "dee01126d39d863ca518d977329866441b5bdec40efb66a607ceadeb1fd9d98e"
+    },
+    {
+      "id": "integration-i04",
+      "title": "Conversie van marge onderscheiden",
+      "words": 969,
+      "sourceIds": [
+        "S33"
+      ],
+      "questionIds": [
+        "integration-i04-q1",
+        "integration-i04-q2",
+        "integration-i04-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "fa1db67242e0a5ea1480d2d7a5e09fbb428f693508706afb92ee33aff59cd668"
+    },
+    {
+      "id": "integration-i05",
+      "title": "Voorraad en kasdruk onderzoeken",
+      "words": 959,
+      "sourceIds": [
+        "S33"
+      ],
+      "questionIds": [
+        "integration-i05-q1",
+        "integration-i05-q2",
+        "integration-i05-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "00339a8f3954af7372fd7146fe28e113907711b504241451bdd52ebc03cb94c0"
+    },
+    {
+      "id": "integration-i06",
+      "title": "Groei tegenover liquiditeit afwegen",
+      "words": 961,
+      "sourceIds": [
+        "S33"
+      ],
+      "questionIds": [
+        "integration-i06-q1",
+        "integration-i06-q2",
+        "integration-i06-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "1b532990d9e75a0d2aca168a4fb322619a782f328aff05ae177f93036f5a2a2c"
+    },
+    {
+      "id": "integration-i07",
+      "title": "Zoekintentie en aanbod vergelijken",
+      "words": 947,
+      "sourceIds": [
+        "S32",
+        "S33"
+      ],
+      "questionIds": [
+        "integration-i07-q1",
+        "integration-i07-q2",
+        "integration-i07-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "c80756e08dab40c42bd215c32b2b4a76d3ce3ea2a6b26043ed21c864e8303ecd"
+    },
+    {
+      "id": "integration-i08",
+      "title": "Platformafhankelijkheid afwegen",
+      "words": 964,
+      "sourceIds": [
+        "S32",
+        "S33"
+      ],
+      "questionIds": [
+        "integration-i08-q1",
+        "integration-i08-q2",
+        "integration-i08-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "ece07b59cfb86876f2476441352e9b4353889550673c2043ff88099af7306cd2"
+    },
+    {
+      "id": "integration-i09",
+      "title": "Een gecontroleerde verbetering kiezen",
+      "words": 965,
+      "sourceIds": [
+        "S32",
+        "S33"
+      ],
+      "questionIds": [
+        "integration-i09-q1",
+        "integration-i09-q2",
+        "integration-i09-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "d8747664fb93fc9bdd38005335bb1ed86c0c4421a555970a2b33543d80dc86ff"
+    },
+    {
+      "id": "integration-i10",
+      "title": "Retentie meetbaar definiëren",
+      "words": 938,
+      "sourceIds": [
+        "S32"
+      ],
+      "questionIds": [
+        "integration-i10-q1",
+        "integration-i10-q2",
+        "integration-i10-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "7c40017ca5efe16057b1e52649a878fdc154f25d1dc536d4471ed2058f3e822e"
+    },
+    {
+      "id": "integration-i11",
+      "title": "Gebruikersbewijs interpreteren",
+      "words": 952,
+      "sourceIds": [
+        "S32"
+      ],
+      "questionIds": [
+        "integration-i11-q1",
+        "integration-i11-q2",
+        "integration-i11-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "aecc05b82a8ea6dc9a7c17d71e735727aa3cf69f60525f6e3ddce398d4296876"
+    },
+    {
+      "id": "integration-i12",
+      "title": "Een verbeterhypothese kiezen",
+      "words": 945,
+      "sourceIds": [
+        "S32"
+      ],
+      "questionIds": [
+        "integration-i12-q1",
+        "integration-i12-q2",
+        "integration-i12-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "7aadbc111c4b9651d6c6a2635cf81b5001c5ad80a323582459b7459b882c915b"
+    },
+    {
+      "id": "integration-i13",
+      "title": "Vraag en levercapaciteit verbinden",
+      "words": 942,
+      "sourceIds": [
+        "S33",
+        "S24"
+      ],
+      "questionIds": [
+        "integration-i13-q1",
+        "integration-i13-q2",
+        "integration-i13-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "0e994c9213334c92ea4a89fbd990bb407b71697e133b9daada39a4109578ea37"
+    },
+    {
+      "id": "integration-i14",
+      "title": "Procesverbetering en aanwerving afwegen",
+      "words": 979,
+      "sourceIds": [
+        "S33",
+        "S24"
+      ],
+      "questionIds": [
+        "integration-i14-q1",
+        "integration-i14-q2",
+        "integration-i14-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "1198ae2d9bb0cae6bffa67cf24b60e13c4b58d1b9145578bc9b9ace282df2a66"
+    },
+    {
+      "id": "integration-i15",
+      "title": "Kwaliteit en marge bewaken",
+      "words": 981,
+      "sourceIds": [
+        "S33",
+        "S24"
+      ],
+      "questionIds": [
+        "integration-i15-q1",
+        "integration-i15-q2",
+        "integration-i15-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "3c20e6b867d9411539f4636a21525bc0b56040682fddeeb713a80a66f763cffa"
+    },
+    {
+      "id": "integration-i16",
+      "title": "Een foutpatroon analyseren",
+      "words": 938,
+      "sourceIds": [
+        "S24"
+      ],
+      "questionIds": [
+        "integration-i16-q1",
+        "integration-i16-q2",
+        "integration-i16-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "42d7c0582422234308fcc17ecad06b2b6ee861539e319825813a554c38cbc1af"
+    },
+    {
+      "id": "integration-i17",
+      "title": "Evaluatie en fallback ontwerpen",
+      "words": 941,
+      "sourceIds": [
+        "S24"
+      ],
+      "questionIds": [
+        "integration-i17-q1",
+        "integration-i17-q2",
+        "integration-i17-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "778d6025905acd1253817c123d6b56d9219f4bcbf8e707ba1593eab339c945ec"
+    },
+    {
+      "id": "integration-i18",
+      "title": "Waarde tegenover beheerkosten toetsen",
+      "words": 977,
+      "sourceIds": [
+        "S24"
+      ],
+      "questionIds": [
+        "integration-i18-q1",
+        "integration-i18-q2",
+        "integration-i18-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "ce49ea425ce2e08af724ed194f0082f19117c41ad89959454c5908c1075e2817"
+    },
+    {
+      "id": "integration-i19",
+      "title": "Onvergelijkbare claims normaliseren",
+      "words": 949,
+      "sourceIds": [
+        "S29",
+        "S30"
+      ],
+      "questionIds": [
+        "integration-i19-q1",
+        "integration-i19-q2",
+        "integration-i19-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "e2d21650681808275e3a7566b1080d81ae31e145bded6d30f0ceeca298f169b6"
+    },
+    {
+      "id": "integration-i20",
+      "title": "Onzekerheid en kasruimte beoordelen",
+      "words": 943,
+      "sourceIds": [
+        "S29",
+        "S30"
+      ],
+      "questionIds": [
+        "integration-i20-q1",
+        "integration-i20-q2",
+        "integration-i20-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "16abe86c5ed1cea86a74ad222e3ba36c039b2c40af83a174a80b66b691a20cfe"
+    },
+    {
+      "id": "integration-i21",
+      "title": "Een allocatie verdedigen",
+      "words": 970,
+      "sourceIds": [
+        "S29",
+        "S30"
+      ],
+      "questionIds": [
+        "integration-i21-q1",
+        "integration-i21-q2",
+        "integration-i21-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "18db1b39c9a2fe9868a22e06172cb866472ecc6dd18d5d36f2071c3fb8999fa2"
+    },
+    {
+      "id": "graduation-i22",
+      "title": "Een probleem en klantsegment afbakenen",
+      "words": 892,
+      "sourceIds": [
+        "S04",
+        "S32"
+      ],
+      "questionIds": [
+        "graduation-i22-q1",
+        "graduation-i22-q2",
+        "graduation-i22-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "143b6ff79b2fd034c7ecd89a6bd95d236738dedea2651bc7b488b9f7753ed59b"
+    },
+    {
+      "id": "graduation-i23",
+      "title": "Bestaand bewijs en leemten benoemen",
+      "words": 887,
+      "sourceIds": [
+        "S04",
+        "S32"
+      ],
+      "questionIds": [
+        "graduation-i23-q1",
+        "graduation-i23-q2",
+        "graduation-i23-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "f7d84d94a1dc62c334bbdcf1d70b5220b59beb212e25f6376d8e7616dc35d60e"
+    },
+    {
+      "id": "graduation-i24",
+      "title": "Een realistisch proefplan maken",
+      "words": 900,
+      "sourceIds": [
+        "S04",
+        "S32"
+      ],
+      "questionIds": [
+        "graduation-i24-q1",
+        "graduation-i24-q2",
+        "graduation-i24-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "3dbab7028a4f2bf6360ecfb1029ac9ccc37c582324cf20b17fb3301c3e165c4c"
+    },
+    {
+      "id": "graduation-i25",
+      "title": "Een aanbod koppelen aan bewijs",
+      "words": 899,
+      "sourceIds": [
+        "S04",
+        "S32"
+      ],
+      "questionIds": [
+        "graduation-i25-q1",
+        "graduation-i25-q2",
+        "graduation-i25-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "75f914156ee19f7d26ea9a2dd21d7991a84d2068f1e4413fdcfbcc46e7bc1387"
+    },
+    {
+      "id": "graduation-i26",
+      "title": "Een passende acquisitieproef uitvoeren",
+      "words": 909,
+      "sourceIds": [
+        "S04",
+        "S32"
+      ],
+      "questionIds": [
+        "graduation-i26-q1",
+        "graduation-i26-q2",
+        "graduation-i26-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "16dab24478fb804d5ee675ccc5e21f7a1b054456aecf91be3a3e3d0e2bc823d2"
+    },
+    {
+      "id": "graduation-i27",
+      "title": "Werkelijke observaties bijhouden",
+      "words": 893,
+      "sourceIds": [
+        "S04",
+        "S32"
+      ],
+      "questionIds": [
+        "graduation-i27-q1",
+        "graduation-i27-q2",
+        "graduation-i27-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "059b73f58c615e12b495e1f5a43c575fd3549997692182c319556589c059a2f0"
+    },
+    {
+      "id": "graduation-i28",
+      "title": "Eenheidskosten en cash modelleren",
+      "words": 936,
+      "sourceIds": [
+        "S33",
+        "S29"
+      ],
+      "questionIds": [
+        "graduation-i28-q1",
+        "graduation-i28-q2",
+        "graduation-i28-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "c5104aec637951614162a82278b7318b9a1accd89478278e8841f2da4d5144a9"
+    },
+    {
+      "id": "graduation-i29",
+      "title": "Proces en risico documenteren",
+      "words": 911,
+      "sourceIds": [
+        "S33",
+        "S29"
+      ],
+      "questionIds": [
+        "graduation-i29-q1",
+        "graduation-i29-q2",
+        "graduation-i29-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "a87464d1cdf27c5ea99941465ad615c15b838ade0602ef6a81879b167b77f029"
+    },
+    {
+      "id": "graduation-i30",
+      "title": "Alternatieven vergelijken",
+      "words": 913,
+      "sourceIds": [
+        "S33",
+        "S29"
+      ],
+      "questionIds": [
+        "graduation-i30-q1",
+        "graduation-i30-q2",
+        "graduation-i30-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "8e10464bfd35b49542789d54b284c3cf329cabc4ecc11c70238581960cd3903b"
+    },
+    {
+      "id": "graduation-i31",
+      "title": "Claims met bewijs verbinden",
+      "words": 890,
+      "sourceIds": [
+        "S32",
+        "S24"
+      ],
+      "questionIds": [
+        "graduation-i31-q1",
+        "graduation-i31-q2",
+        "graduation-i31-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "3d80bbfd76d8539cb3f21a27c49014fa4ec14c814f7b9a840567c73efcab70e6"
+    },
+    {
+      "id": "graduation-i32",
+      "title": "Tegenargumenten eerlijk behandelen",
+      "words": 903,
+      "sourceIds": [
+        "S32",
+        "S24"
+      ],
+      "questionIds": [
+        "graduation-i32-q1",
+        "graduation-i32-q2",
+        "graduation-i32-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "d60824ab30d67f656c129a0545d61c8f9ad13909f8ab4eca8054ece4bb2791b9"
+    },
+    {
+      "id": "graduation-i33",
+      "title": "Een vervolgbesluit presenteren",
+      "words": 894,
+      "sourceIds": [
+        "S32",
+        "S24"
+      ],
+      "questionIds": [
+        "graduation-i33-q1",
+        "graduation-i33-q2",
+        "graduation-i33-q3"
+      ],
+      "checks": [
+        "onderdelen",
+        "leerdoelen",
+        "bronverwijzingen",
+        "drie-vragen",
+        "unieke-opties",
+        "verklaring",
+        "leesversie"
+      ],
+      "sha256": "f72c22f2bedc2e249516a1ac1ccfd49ed7739e0f6ce7115edba875e67a9f9cd3"
+    }
+  ]
+}

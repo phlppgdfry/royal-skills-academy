@@ -23,7 +23,7 @@ Leg de grens vast met een tegenvoorbeeld. Een vraag over een contract valt buite
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+Een proces beginnen bij de gewenste tool laat de echte overdrachten buiten beeld. Teken eerst waar de vraag binnenkomt, welke bron nodig is en wie de conceptuitvoer mag beoordelen.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: Bij iedere mogelijke klantbeslissing.
 - C: Na automatisch verzenden.
 
-Antwoord A: A past: Bij één gecontroleerd concept voor review. De andere keuzes (Bij iedere mogelijke klantbeslissing.; Na automatisch verzenden.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: De proef stopt bij één controleerbaar concept: review is een aparte stap. Alle klantbeslissingen vallen buiten de taakgrens; automatisch verzenden zou zonder bevoegd besluit een externe handeling uitvoeren.
 
 2. Welke stap komt eerst?
 - A: Een model kiezen.
 - B: De feitelijke stappen en overdrachten observeren.
 - C: Een dashboard bouwen zonder observaties.
 
-Antwoord B: B past: De feitelijke stappen en overdrachten observeren. De andere keuzes (Een model kiezen.; Een dashboard bouwen zonder observaties.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: Eerst observeer je wie welke invoer ontvangt en waar het werk wordt overgedragen. Een model of dashboard kiezen vóór die reconstructie kan een onbegrepen proces sneller maken zonder het juiste probleem op te lossen.
 
 3. Een contractvraag komt binnen. Wat past?
 - A: De publieke handleiding willekeurig sturen.
 - B: De vraag automatisch verwijderen.
 - C: De afbakeningsgrens volgen en eigenaar inschakelen.
 
-Antwoord C: C past: De afbakeningsgrens volgen en eigenaar inschakelen. De andere keuzes (De publieke handleiding willekeurig sturen.; De vraag automatisch verwijderen.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Een contractvraag valt buiten het toegestane antwoordbereik. De bevoegde eigenaar moet de inhoud beoordelen. Willekeurig een handleiding sturen beantwoordt de vraag niet; verwijderen verbergt het openstaande risico.
 
 ## Oefening
 

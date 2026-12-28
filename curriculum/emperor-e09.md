@@ -47,7 +47,7 @@ Antwoord C: C maakt een eigen beslissing vooraf expliciet. A en B bieden geen br
 - B: Het oude resultaat verwijderen.
 - C: De proef automatisch als succesvol markeren.
 
-Antwoord A: A bewaart de redenering. B en C vervormen geschiedenis.
+Antwoord A: Een gewijzigd criterium krijgt een nieuwe bewaarde versie met datum en reden. Zo blijft zichtbaar tegen welke oorspronkelijke afspraak een uitkomst is beoordeeld. Oude resultaten verwijderen of automatisch succes toekennen zou de geschiedenis vervormen.
 
 3. Waarom link je een resultaat aan een specifieke planversie?
 - A: Om alle latere plannen te blokkeren.

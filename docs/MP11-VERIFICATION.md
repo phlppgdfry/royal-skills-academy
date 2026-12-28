@@ -113,3 +113,7 @@ Publicatiestatus: [repository](https://github.com/phlppgdfry/royal-skills-academ
 | Audit | `npm audit --omit=dev --audit-level=high`: 0 bekende kwetsbaarheden |
 
 Dit zijn synthetische browserproeven, geen eigen leerresultaten. De echte gebruikersbackup op poort 3017 is niet geopend, gedownload of naar de website verplaatst. De gebruiker moet die eigen overdracht eenmaal uitvoeren. Geen Safari/Firefox-, volledige WCAG- of onafhankelijke cursusreview uitgevoerd.
+
+## Automatische concepten en eindredactie — 0.11.4, 28 december 2026
+
+De twee gekozen verbeteringen zijn gerealiseerd. Alle 156 lessen en 468 vragen vallen onder de [corpuscontrole](CONTENT-REVIEW-0.11.4.md); 257 verklaringen en 66 lesgebonden valkuilen zijn aangescherpt. Automatische concepten blijven apart van resultaten en XP, inclusief herstelbare JSON-backup. 133 tests slagen. De statische projectbuild heeft 221 Next-pagina’s en 8.893 geldige lokale links/assets. Werkelijke browserflows, screenshots en beperkingen staan in [de releasecontrole](RELEASE-0.11.4.md) en [het opslagcontract](DRAFTS-0.11.4.md).

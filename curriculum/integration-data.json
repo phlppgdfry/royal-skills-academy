@@ -999,7 +999,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "Vijftig behouden aankopen maal twintig EUR min vier EUR fictieve kosten geeft 800 EUR. Duizend negeert die kosten; 1200 telt bovendien alle zestig oorspronkelijke aankopen mee.",
+        "rationale": "Vijftig behouden aankopen maal (20 EUR prijs − 4 EUR fictieve kosten) geeft 50 × 16 = 800 EUR. Duizend negeert de kosten; 1200 telt bovendien alle zestig oorspronkelijke aankopen mee.",
         "difficulty": 3
       },
       {
@@ -2373,7 +2373,7 @@
       {
         "id": "integration-i18-q2",
         "conceptId": "integration-i18-concept",
-        "prompt": "Waardoor ontstaat 80 minuten herstel?",
+        "prompt": "Welk foutpatroon levert volgens de gegeven case 80 minuten herstel op?",
         "options": [
           {
             "id": "a",
@@ -2389,7 +2389,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "Het voorbeeld trekt het patroon hypothetisch door naar tien ernstige fouten per honderd, elk acht minuten. Twintig keer vier is een andere berekening; er is geen productie gemeten.",
+        "rationale": "Het voorbeeld trekt het patroon hypothetisch door naar tien ernstige fouten per honderd, elk acht minuten. Twintig keer vier geeft dezelfde som maar gebruikt een ander foutpatroon en een andere herstelduur dan gegeven. Er is geen productie gemeten.",
         "difficulty": 3
       },
       {
@@ -3701,17 +3701,17 @@
   {
     "id": "graduation-i28",
     "moduleId": "graduation-w51",
-    "title": "Eenheidskosten en cash modeleren",
+    "title": "Eenheidskosten en cash modelleren",
     "contentPath": "curriculum/graduation-i28.md",
     "durationMinutes": 18,
     "objectives": [
-      "Eenheidskosten en cash modeleren met expliciete onderbouwing",
+      "Eenheidskosten en cash modelleren met expliciete onderbouwing",
       "Een alternatief toetsen aan bewijs en middelen"
     ],
     "concepts": [
       "graduation-i28-concept"
     ],
-    "conceptTitle": "Eenheidskosten en cash modeleren",
+    "conceptTitle": "Eenheidskosten en cash modelleren",
     "prerequisiteIds": [],
     "sourceIds": [
       "S33",

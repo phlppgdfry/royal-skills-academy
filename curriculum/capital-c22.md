@@ -19,7 +19,6 @@ Gebruik dezelfde horizon, valuta, periodedefinitie en nuloptie. Een project met 
 
 Een allocatiememo verbindt cijfers, bewijs, capaciteit en een keuze. Benoem afgewezen opties en opportuniteitskosten. Bewaar aannames en een signaal dat herziening vraagt. De werkplaats koppelt een eerder Leadership-besluit van dezelfde venture, zonder het te herschrijven. Er is geen automatische opdracht, transactie of financieringsaanvraag. De export bevat jouw redenering, geen professionele goedkeuring.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Leg dezelfde periode, valuta, horizon en definitie van extra netto kas bij alle 
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Een nette rangorde maken door verschillende horizons of kostenpakketten te negeren levert schijnvergelijkbaarheid. Normaliseer wat vergelijkbaar kan worden gemaakt en laat echte uitvoeringsverschillen daarnaast staan.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Horizon, periode en kasstroomdefinitie.
 - C: Alleen de tabelkleur.
 
-Antwoord B: B: Horizon, periode en kasstroomdefinitie. De andere opties (Alleen de tabelkleur. / Alleen de projectnaam.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Een gelijke horizon, periode en kasstroomdefinitie maken berekende alternatieven onderling interpreteerbaar. Projectnaam of tabelkleur herstelt verschillen in tijdsduur en kostenafbakening niet. Controleer die basis vóór je uitkomsten rangschikt.
 
 2. Wat mag je niet wegpoetsen?
 - A: Alleen overbodige decoratie.
 - B: Een dubbele spatie.
 - C: Verschillen in uitvoering en risico.
 
-Antwoord C: C: Verschillen in uitvoering en risico. De andere opties (Alleen overbodige decoratie. / Een dubbele spatie.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Verschillen in uitvoerbaarheid en risico kunnen beslissend zijn, ook als de financiële tabellen vergelijkbaar zijn. Poets ze niet weg voor een nette rangorde. Decoratie aanpassen verandert die inhoudelijke verschillen niet.
 
 3. Hoogste NPV geeft?
 - A: Geen automatische volledige keuze.
 - B: Een persoonlijk koopadvies.
 - C: Verplicht extra lenen.
 
-Antwoord A: A: Geen automatische volledige keuze. De andere opties (Een persoonlijk koopadvies. / Verplicht extra lenen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: De hoogste NPV is één modeluitkomst onder aannames. Capaciteit, verliesruimte, timing en bewijs kunnen tot een andere keuze leiden. De uitkomst is geen koopadvies en geeft geen verplichting om extra te lenen.
 
 ## Oefening
 

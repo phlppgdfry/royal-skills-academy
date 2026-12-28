@@ -23,7 +23,7 @@ Kies een beperkte proef met fictieve voorbeelden en een expliciet stopcriterium.
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+De nieuwste modelnaam als startpunt nemen veronderstelt al dat taalinterpretatie de beperking oplost. Vergelijk eerst handwerk, vaste regels en scripts op dezelfde taak, kwaliteit en totale inzet.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: Altijd meerdere agents.
 - C: Regels, script, mens en model voor dezelfde taak.
 
-Antwoord C: C past: Regels, script, mens en model voor dezelfde taak. De andere keuzes (Alleen de nieuwste modelnaam.; Altijd meerdere agents.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Vergelijk mens, vaste regels, script en model op dezelfde taak en kwaliteitsgrens. Een nieuwste modelnaam of meerdere agents zegt nog niets over de benodigde betrouwbaarheid, totale inzet en onderhoudslast.
 
 2. Vier simpele vragen per maand kunnen leiden tot?
 - A: Nu handmatig blijven werken.
 - B: Verplicht een AI-abonnement nemen.
 - C: Zeker positieve ROI.
 
-Antwoord A: A past: Nu handmatig blijven werken. De andere keuzes (Verplicht een AI-abonnement nemen.; Zeker positieve ROI.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: Bij vier simpele vragen kan installatie en onderhoud meer inzet vragen dan handmatig afhandelen. Handwerk behouden is dan een geldige uitkomst. Een abonnement of positieve ROI volgt niet uit het woord automatisering.
 
 3. Vloeiende taal bewijst?
 - A: Altijd correcte bronkeuze.
 - B: Geen inhoudelijke juistheid zonder toetsing.
 - C: Dat review overbodig is.
 
-Antwoord B: B past: Geen inhoudelijke juistheid zonder toetsing. De andere keuzes (Altijd correcte bronkeuze.; Dat review overbodig is.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: Een vloeiende formulering kan nog steeds een verkeerde bron, toezegging of conclusie bevatten. Taalvorm is dus geen bewijs van inhoudelijke juistheid. Review blijft nodig op de gevolgen die in deze taak relevant zijn.
 
 ## Oefening
 

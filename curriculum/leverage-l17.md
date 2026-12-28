@@ -23,7 +23,7 @@ De AWS-bron ondersteunt de gedachte dat herhalen een expliciet contract over bed
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+Een snelle gemiddelde uitvoer kan een ernstige uitzondering verhullen. Houd tijd tot bruikbaar resultaat en de afzonderlijke stopregels naast elkaar; een gemiddelde compenseert geen onbevoegde toezegging.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: Tijd tot bruikbare uitvoer inclusief controle en herstel.
 - C: Alleen wachttijd zonder kwaliteit.
 
-Antwoord B: B past: Tijd tot bruikbare uitvoer inclusief controle en herstel. De andere keuzes (Alleen generatietijd.; Alleen wachttijd zonder kwaliteit.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: Vergelijk tijd tot bruikbare uitvoer, inclusief controle en herstel. Alleen generatietijd kan winst suggereren terwijl de totale inzet stijgt. Alleen wachttijd meten zonder kwaliteitsgrens vergelijkt mogelijk verschillende prestaties.
 
 2. Ernstige fout bij verder snelle uitvoer vraagt?
 - A: Een hoger snelheidsgemiddelde.
 - B: Automatisch doorgaan.
 - C: Afzonderlijke stop- en onderzoekbeslissing.
 
-Antwoord C: C past: Afzonderlijke stop- en onderzoekbeslissing. De andere keuzes (Een hoger snelheidsgemiddelde.; Automatisch doorgaan.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Een ernstige fout kan een afzonderlijke stopregel raken, ook als het gemiddelde snel is. Onderzoek oorzaak en gevolgen vóór hervatten. Meer snelheid of automatisch doorgaan compenseert geen onbevoegde of schadelijke uitvoer.
 
 3. Een vaste droge proef bewijst?
 - A: Alleen het getoonde oefengedrag, geen integratiegarantie.
 - B: Dat elke API veilig is.
 - C: Dat productie zonder review kan.
 
-Antwoord A: A past: Alleen het getoonde oefengedrag, geen integratiegarantie. De andere keuzes (Dat elke API veilig is.; Dat productie zonder review kan.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: Een droge proef toont uitsluitend het gedrag dat in die oefening is getest. Zij controleert geen echte API-rechten, live foutcondities of externe gevolgen. Een productiegarantie of het afschaffen van review volgt daar niet uit.
 
 ## Oefening
 

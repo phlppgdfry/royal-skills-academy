@@ -1,5 +1,6 @@
 import { appendEvent, eventBase } from "./model";
 import { z } from "zod";
+import { draftSchema } from "./drafts";
 import { isoWeek } from "./calendar";
 import {
   emptyProgress,
@@ -137,6 +138,29 @@ export class ProgressStore {
     return this.commit(
       progressSchema.parse(appendEvent(this.current.progress, validated)),
     );
+  };
+
+  saveDraft = (scope: string, field: string, value: unknown) => {
+    const previous = this.current.progress.drafts?.find(d => d.scope === scope);
+    const serialized = JSON.stringify(value);
+    if (previous?.values[field] === serialized) return true;
+    const draft = draftSchema.parse({ scope, updatedAt: new Date().toISOString(), values: { ...previous?.values, [field]: serialized } });
+    return this.commit(progressSchema.parse({
+      ...this.current.progress,
+      drafts: [...(this.current.progress.drafts ?? []).filter(d => d.scope !== scope), draft],
+    }));
+  };
+
+  clearDraft = (scope?: string, fields?: string[]) => {
+    const { drafts, ...rest } = this.current.progress;
+    if (!drafts?.length) return true;
+    const remaining = scope ? drafts.flatMap(d => {
+      if (d.scope !== scope) return [d];
+      if (!fields) return [];
+      const values = Object.fromEntries(Object.entries(d.values).filter(([field]) => !fields.includes(field)));
+      return Object.keys(values).length ? [{ ...d, values }] : [];
+    }) : [];
+    return this.commit({ ...rest, ...(remaining.length ? { drafts: remaining } : {}) });
   };
 
   chooseVenture = (name: string) => {

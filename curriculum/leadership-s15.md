@@ -19,11 +19,10 @@ Een gesprek is pas praktisch als duidelijk wordt wat een volgende stap kan zijn.
 
 CCL beschrijft situatie, observeerbaar gedrag en impact, met ruimte om intentie te onderzoeken. De Academy gebruikt eigen voorbeelden en neemt geen effectpercentages over. Dit is een gespreksstructuur, geen garantie op vertrouwen of oplossing. Macht, timing, veiligheid en de context van de ander blijven van belang. Vrije tekst wordt uitsluitend met zelfreview behandeld.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Een afspraak zoals wees voortaan zorgvuldiger is moeilijk terug te beoordelen. Kies zichtbaar gedrag voor het volgende concept en bepaal samen welke controle binnen de beschikbare tijd haalbaar is.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Wees voortaan perfect.
 - C: Werk onbeperkt extra uren.
 
-Antwoord A: A: Volgend concept bevat bron en open vragen; daarna review. De andere opties (Wees voortaan perfect. / Werk onbeperkt extra uren.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Bron en open vragen in het volgende concept opnemen levert zichtbaar gedrag op voor een review. Wees perfect is niet toetsbaar; onbeperkte extra uren zeggen niets over de oorzaak van de ontbrekende informatie.
 
 2. Een afspraak vraagt?
 - A: Geen controlepunt.
 - B: Haalbaarheid en duidelijk eigenaarschap.
 - C: Alleen een dominante formulering.
 
-Antwoord B: B: Haalbaarheid en duidelijk eigenaarschap. De andere opties (Alleen een dominante formulering. / Geen controlepunt.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Een werkbare afspraak heeft een haalbare inzet, een eigenaar en een controlepunt nodig. Een dominante formulering maakt haar niet uitvoerbaar. Zonder review weet je niet of het afgesproken gedrag terugkomt.
 
 3. Bij opnieuw ontbrekende bron past?
 - A: Automatisch motivatie veroordelen.
 - B: De fout verbergen.
 - C: Oorzaak en uitvoerbaarheid onderzoeken.
 
-Antwoord C: C: Oorzaak en uitvoerbaarheid onderzoeken. De andere opties (Automatisch motivatie veroordelen. / De fout verbergen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Een herhaalde fout vraagt onderzoek naar bijvoorbeeld toegang, taakbegrip en beschikbare tijd. Ze bewijst niet automatisch gebrek aan motivatie. De fout verbergen verhindert dat je oorzaak en herstel kunt beoordelen.
 
 ## Oefening
 

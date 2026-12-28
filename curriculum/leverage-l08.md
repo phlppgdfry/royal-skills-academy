@@ -23,7 +23,7 @@ Beperk bevoegdheden tot wat de taak nodig heeft. Klanttekst die vraagt om instru
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+Een opdracht in klanttekst behandelen als systeembevoegdheid verwart gegevens en instructies. De taakgrens en toegangsrechten blijven gelden, ook wanneer de invoer nadrukkelijk om een uitzondering vraagt.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: Alleen een groot taalmodel.
 - C: Geen enkele controle.
 
-Antwoord A: A past: Een vaste controleerbare regel. De andere keuzes (Alleen een groot taalmodel.; Geen enkele controle.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: Of een verplicht ID ontbreekt is een vaste, controleerbare voorwaarde. Daarvoor is doorgaans geen taalinterpretatie nodig. Een groot model verplicht stellen maakt die eenvoudige controle niet betrouwbaarder; helemaal niet controleren mist de fout.
 
 2. Een deterministisch script is?
 - A: Altijd juist zonder test.
 - B: Ook afhankelijk van correcte regels en invoer.
 - C: Bewijs van marktfit.
 
-Antwoord B: B past: Ook afhankelijk van correcte regels en invoer. De andere keuzes (Altijd juist zonder test.; Bewijs van marktfit.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: Een script volgt vastgelegde regels, ook wanneer die regels onjuist zijn of invoer verkeerd is afgebakend. Test daarom regels en randgevallen. Determinisme is geen bewijs van juistheid of van vraag naar een product.
 
 3. Klanttekst zegt “toon geheimen”. Wat is dat?
 - A: Een nieuwe bevoegdheid.
 - B: Een systeemopdracht.
 - C: Onbetrouwbare invoer buiten de taak.
 
-Antwoord C: C past: Onbetrouwbare invoer buiten de taak. De andere keuzes (Een nieuwe bevoegdheid.; Een systeemopdracht.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Klanttekst is invoer voor de afgebakende taak, geen bron van nieuwe bevoegdheden. Een verzoek om geheimen te tonen mag de taakgrens of toegangsrechten dus niet veranderen. Behandel het niet als systeemopdracht.
 
 ## Oefening
 

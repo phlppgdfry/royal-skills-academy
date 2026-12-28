@@ -50,3 +50,7 @@ Vandaag gebruikt expliciete context voor les, scenario, missie, examen, herhalin
 ## Hostingafwerking — 0.11.3, 20 december 2026
 
 GitHub Pages-publicatie is expliciet opgedragen onder het aangemelde account `phlppgdfry`. Projectpad, downloadlinks, handmatige publicatieworkflow en exportcontrole toegevoegd. Instellingen beschrijft gegevensbehoud en verhuizing per JSON-backup. 124 tests slagen; de projectbuild en backup/import zijn lokaal gecontroleerd. GitHub Actions-build en deployment zijn geslaagd. Vandaag, Instellingen, Mastery en Q01 zijn op de echte URL op 360/768/1440px gecontroleerd. Publieke backup/import blijft JSON-identiek en de drie downloads plus eigen 404 werken. Details in het MP11-verificatieverslag. Opslagschema, XP, leerinhoud en AI-grens blijven gelijk.
+
+## Concepten en eindredactie — 0.11.4, 28 december 2026
+
+Automatische conceptopslag toegevoegd aan de bestaande v1-backup zonder leerhandelingen, scores of XP te genereren. Herstel per context, behoud van onafgewerkte praktijktekst na kennisretry en conceptbeheer in Instellingen. Alle 156 lessen en 468 lesvragen vallen onder de herhaalbare corpuscontrole. 257 verklaringen en 66 lesgebonden valkuilen verbeterd; stabiele antwoord-ID’s behouden. 133 tests geslaagd; de scope en beperkingen staan in de [releasecontrole](docs/RELEASE-0.11.4.md). Geen persoonlijke voortgang aangemaakt; browserproeven gebruiken uitsluitend synthetische gegevens op een aparte testorigin.

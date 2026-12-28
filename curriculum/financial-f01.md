@@ -33,26 +33,26 @@ Reken 3500 en 1000 uit. Waarom zegt 1000 nog niets over de volledige beschikbare
 
 ## Quiz
 
-1. Wat is het resultaat in het getoonde model?
+1. Atelier Kader: omzet 5000 EUR, COGS 1500, overige variabele kosten 500 en vast 2000. Wat is het resultaat vóór weggelaten posten?
 - A: 3000, de ontvangen betalingen.
 - B: 1000, na de genoemde toegerekende kosten.
 - C: 5000, omdat omzet winst is.
 
-Antwoord B: B rekent alle genoemde kosten af. A is ontvangst; C laat kosten weg.
+Antwoord B: Het resultaat is 5000−1500−500−2000 = 1000 EUR, vóór de weggelaten posten. De 3000 betreft ontvangen geld; de 5000 is omzet zonder kostenaftrek. Winst en kas zijn verschillende grootheden.
 
 2. Wat moet vóór vergelijking van maandresultaten duidelijk zijn?
 - A: Periode en dezelfde omzet-/kostendefinities.
 - B: Alleen welke maand het hoogste getal heeft.
 - C: Een nieuwe kleur voor de grafiek.
 
-Antwoord A: A maakt de vergelijking betekenisvol. B en C lossen definitieverschillen niet op.
+Antwoord A: Vergelijk maanden met dezelfde periode- en omzet-/kostendefinities. Anders kan een verschil door de afbakening ontstaan. Alleen het hoogste bedrag of een andere grafiekkleur controleert die vergelijkbaarheid niet.
 
 3. Welke conclusie is te sterk?
 - A: De oefenrekening rekent zonder belastingen.
 - B: Er is nog 2000 aan klantfacturen open.
 - C: De 1000 is zonder deskundige controle een volledig goedgekeurde nettowinst.
 
-Antwoord C: C presenteert onderwijsoutput als goedkeuring. A en B zijn gegeven modelinformatie.
+Antwoord C: Het model laat onder meer belastingen buiten beschouwing en is niet onafhankelijk goedgekeurd. De 1000 mag daarom geen goedgekeurde nettowinst heten. De uitgesloten belastingen en open facturen zijn wel expliciet in de case gegeven.
 
 ## Oefening
 

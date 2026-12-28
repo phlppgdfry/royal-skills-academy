@@ -37,26 +37,26 @@ Reken −1700 en +1500 opnieuw uit. Waarom kan het kasverschil iets anders zijn?
 
 ## Quiz
 
-1. Welke downside-uitkomst klopt?
+1. Downside: 40 eenheden à 90 EUR, 50 EUR variabele kosten per eenheid en 3300 EUR vast. Welk resultaat klopt?
 - A: 1600 winst.
 - B: −1700 resultaat na de genoemde vaste kosten.
 - C: 3600 vrije kas.
 
-Antwoord B: B trekt 3300 af van 1600 bijdrage. A vergeet vaste kosten; C is omzet.
+Antwoord B: Downside heeft 3600 omzet minus 2000 variabele kosten = 1600 bijdrage; min 3300 vast is −1700 EUR resultaat. De bijdrage als winst tonen vergeet vaste kosten. Omzet is bovendien geen vrije kas.
 
-2. Wat geeft upside in dit model?
+2. Upside: 60 eenheden à 110 EUR, 35 EUR variabele kosten per eenheid en 3000 EUR vast. Welk resultaat klopt?
 - A: 1500 resultaat vóór weggelaten posten.
 - B: 6600 nettowinst.
 - C: Een gegarandeerde toekomstige marktuitkomst.
 
-Antwoord A: A rekent de genoemde kosten mee. B en C gaan te ver.
+Antwoord A: Upside geeft 6600 omzet minus 2100 variabele kosten en 3000 vast = 1500 EUR vóór weggelaten posten. De volledige omzet als nettowinst noemen vergeet kosten. Een scenario voorspelt niet dat de markt dit zal leveren.
 
 3. Welke extra vraag past bij een kasscenario?
 - A: Welke naam het gunstigst klinkt.
 - B: Hoeveel likes de voorspelling krijgt.
 - C: Wanneer ontvangsten en betalingen werkelijk of verondersteld plaatsvinden.
 
-Antwoord C: C bepaalt timing. A en B vervangen geen gegevens.
+Antwoord C: Een kasscenario vraagt wanneer geld wordt ontvangen en betaald. Een gunstige naam of veel likes verandert die timing niet en vervangt geen gegevens. Onderscheid aannames over betaalmomenten van werkelijk geregistreerde mutaties.
 
 ## Oefening
 

@@ -959,7 +959,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A bewaart de redenering. B en C vervormen geschiedenis.",
+        "rationale": "Een gewijzigd criterium krijgt een nieuwe bewaarde versie met datum en reden. Zo blijft zichtbaar tegen welke oorspronkelijke afspraak een uitkomst is beoordeeld. Oude resultaten verwijderen of automatisch succes toekennen zou de geschiedenis vervormen.",
         "difficulty": 2
       },
       {
@@ -1541,7 +1541,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C betreft meetbaarheid. A en B geven geen inhoudelijke reden.",
+        "rationale": "Een onvoltooid observatievenster heeft nog niet alle bedoelde terugkeermomenten kunnen bevatten. Het percentage zou daardoor anders gemeten zijn dan in een voltooid venster. Een gunstigere uitslag of nettere grafiek is geen geldige reden om de meetduur te veranderen.",
         "difficulty": 2
       }
     ],
@@ -1631,7 +1631,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B bewaart onzekerheid. A en C verzinnen een uitkomst.",
+        "rationale": "Zonder uitgevoerde proef zijn er nog geen waargenomen reacties of resultaten. Bewaar het werk daarom als plan. Een gewenst aantal klanten of bewezen vraag invullen zou een doel veranderen in verzonnen uitvoering.",
         "difficulty": 2
       },
       {

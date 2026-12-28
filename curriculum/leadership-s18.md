@@ -19,11 +19,10 @@ Zoek een vorm die getoetste belangen met haalbare inspanning bedient. Een korte 
 
 Een standpunt benoemt wat iemand vraagt; een belang gaat over wat die vraag voor die persoon moet beschermen. Vraag dit na in plaats van de zorg te verzinnen. Een alternatief zonder akkoord helpt een grens beoordelen, maar is geen dreigement dat je moet fabriceren. De BATNA-bron ondersteunt alleen dat beperkte alternatiefbegrip. De concrete gespreksvormen hieronder zijn eigen oefeningen.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Een korte update eenzijdig opleggen kan de zorg van de ander onbesproken laten. Onderzoek eerst welk probleem de vorm moet oplossen en maak een proef alleen met expliciete wederzijdse afspraken.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Altijd zonder overleg.
 - C: Alleen om contact te vermijden.
 
-Antwoord A: A: Als zij de onderzochte zorg binnen haalbare grenzen afdekt. De andere opties (Altijd zonder overleg. / Alleen om contact te vermijden.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Een update kan een werkbare vorm zijn als ze de onderzochte zorg dekt en uitvoerbaar is voor beide partijen. Ze werkt niet automatisch en is geen eenzijdig middel om gewenst contact te vermijden.
 
 2. Wat hoort bij een proefafspraak?
 - A: Automatische instemming.
 - B: Reviewmoment en escalatie.
 - C: Een onbeperkte onduidelijke belofte.
 
-Antwoord B: B: Reviewmoment en escalatie. De andere opties (Een onbeperkte onduidelijke belofte. / Automatische instemming.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Een proefafspraak vraagt een moment om te beoordelen of ze werkt en een route voor uitzonderingen. Ze schept geen automatische instemming met verdere stappen. Een onbeperkte belofte maakt de grens juist onduidelijk.
 
 3. Geen akkoord kan?
 - A: Nooit toegestaan zijn.
 - B: Bewijs van persoonlijk falen zijn.
 - C: Een verdedigbare uitkomst zijn.
 
-Antwoord C: C: Een verdedigbare uitkomst zijn. De andere opties (Nooit toegestaan zijn. / Bewijs van persoonlijk falen zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Geen akkoord kan passend zijn wanneer belangen of middelen niet verenigbaar blijken. Dat is niet automatisch persoonlijk falen. Een afspraak forceren is geen verbetering als geen van beiden haar verantwoord kan nakomen.
 
 ## Oefening
 

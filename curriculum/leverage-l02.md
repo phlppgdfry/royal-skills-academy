@@ -23,7 +23,7 @@ Een begrensde verbetering is de publieke bronnenlijst bij de taak plaatsen en é
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+Actieve schrijftijd behandelen alsof zij de volledige doorlooptijd verklaart kan het verkeerde knelpunt aanwijzen. Leg wachten en bewerken afzonderlijk vast, ook wanneer wachten moeilijker te meten is.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: Alleen het aantal woorden.
 - C: Twee dagen winst als feit.
 
-Antwoord A: A past: Wachten en actieve bewerkingstijd. De andere keuzes (Alleen het aantal woorden.; Twee dagen winst als feit.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: Twee dagen doorlooptijd bevatten hier vooral wachten; acht minuten zijn actieve schrijftijd. Een snellere schrijfstap neemt de wachtoorzaak niet vanzelf weg. Woordtelling verklaart die wachttijd evenmin.
 
 2. Wat kan meer conceptproductie veroorzaken?
 - A: Altijd minder wachttijd.
 - B: Een grotere reviewwachtrij.
 - C: Automatisch betere bronkwaliteit.
 
-Antwoord B: B past: Een grotere reviewwachtrij. De andere keuzes (Altijd minder wachttijd.; Automatisch betere bronkwaliteit.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: Als review de beperkende stap is, voegen extra concepten vooral werk aan de wachtrij toe. Meer productie verhoogt de reviewcapaciteit niet en verbetert ook niet automatisch de gebruikte bronnen.
 
 3. Vier eenvoudige proefvragen bewijzen wat?
 - A: Universele tijdwinst.
 - B: Dat review weg kan.
 - C: Alleen wat binnen die beperkte selectie is waargenomen.
 
-Antwoord C: C past: Alleen wat binnen die beperkte selectie is waargenomen. De andere keuzes (Universele tijdwinst.; Dat review weg kan.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Vier geselecteerde eenvoudige vragen zeggen iets over die proef, niet over alle klantvragen. Moeilijke uitzonderingen en benodigde review zijn niet verdwenen; universele tijdwinst kun je daarom niet uit deze selectie afleiden.
 
 ## Oefening
 

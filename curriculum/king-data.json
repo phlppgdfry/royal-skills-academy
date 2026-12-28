@@ -159,7 +159,7 @@
       {
         "id": "king-k02-2",
         "conceptId": "marketing-alternatives",
-        "prompt": "Welke vergelijking is het eerlijkst?",
+        "prompt": "Hoe vergelijkt Papierpad zijn aanbod het eerlijkst met bestaande alternatieven?",
         "options": [
           {
             "id": "a",

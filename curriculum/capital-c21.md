@@ -19,7 +19,6 @@ Een bruikbare regel maakt concreet wat je eerst moet weten voordat meer middelen
 
 Beoordeel samenhang in middelen en mogelijke tegenvallers. Spreiding kan afhankelijkheid verminderen, maar voegt coördinatie en onbekende uitvoering toe. Concentratie kan focus ondersteunen en tegelijk kwetsbaarheid vergroten. Het lab berekent geen optimaal portfolio. Een allocatieregel is een eigen afspraak over bewijs, inzet en heroverweging, geen voorspeller van rendement.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Schrijf een regel met aanleiding, begrenzing en uitzondering. Bijvoorbeeld: eers
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Een regel gebruiken als verbod op nieuwe informatie maakt haar een doel op zichzelf. Leg vast wie uitzonderingen beoordeelt en welk signaal een nieuwe afweging vraagt, zonder de oorspronkelijke keuze te herschrijven.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Altijd één winnaar te voorspellen.
 - C: Alle toekomstige besluiten te vervangen.
 
-Antwoord A: A: Bewijs- en heroverwegingsgrenzen expliciet te maken. De andere opties (Altijd één winnaar te voorspellen. / Alle toekomstige besluiten te vervangen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Een allocatieregel maakt vooraf zichtbaar welk bewijs nodig is en wanneer je opnieuw kijkt. Ze voorspelt geen zekere winnaar en kan niet alle toekomstige omstandigheden of beslissingen vervangen.
 
 2. Wat hoort naast een regel?
 - A: Verbod op tegenbewijs.
 - B: Uitzondering, beslisser en review.
 - C: Alleen een streng motto.
 
-Antwoord B: B: Uitzondering, beslisser en review. De andere opties (Alleen een streng motto. / Verbod op tegenbewijs.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Een uitzondering vraagt een bevoegde beslisser, een reden en review. Een streng motto of verbod op tegenbewijs maakt de regel niet betrouwbaarder. Leg vast hoe je met nieuwe informatie omgaat zonder de geschiedenis te verbergen.
 
 3. De oefenregel is?
 - A: Een gegarandeerd financieel optimum.
 - B: Een universeel rendement.
 - C: Een eigen keuze met context.
 
-Antwoord C: C: Een eigen keuze met context. De andere opties (Een gegarandeerd financieel optimum. / Een universeel rendement.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: De oefenregel geeft jouw keuze binnen een expliciete context weer. Zonder bewezen doelstelling en volledige gegevens is dat geen universeel rendement of gegarandeerd financieel optimum. Blijf de aannames bij de regel vermelden.
 
 ## Oefening
 

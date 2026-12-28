@@ -19,7 +19,6 @@ Begin bij beschikbare kas, verplichtingen, tijd en afhankelijkheden. Startkas is
 
 Middelen zijn schaars, dus een keuze sluit andere inzet voorlopig uit. Vergelijk niet alleen één aantrekkelijk project met een lege pagina, maar ook wat je opgeeft. Dezelfde euro en hetzelfde uur zijn niet gelijktijdig voor alle opties beschikbaar. Een buffer kan ruimte voor onzekerheid behouden zonder in dit model een rendement op te leveren. Een keuze die op papier waarde toevoegt kan toch niet uitvoerbaar zijn binnen kas of tijd.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Begin met een kasbrug: 2500 beschikbaar, 1000 initiële betaling, 1500 direct ov
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Het volledige banksaldo als vrij budget gebruiken kan bestaande verplichtingen overslaan. Trek die niet stil uit beeld wanneer je de resterende ruimte met een zelfgekozen buffer vergelijkt.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: 1500 EUR.
 - C: 3500 EUR.
 
-Antwoord B: B: 1500 EUR. De andere opties (3500 EUR. / Een gegarandeerde winst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Na de genoemde uitgave resteert 2500−1000 = 1500 EUR. Dit is een kasstand binnen het voorbeeld, geen winstberekening. Optellen tot 3500 keert het effect van de uitgave om.
 
 2. Startkas is?
 - A: Altijd vrij van verplichtingen.
 - B: Gelijk aan omzet.
 - C: Niet automatisch volledig vrij besteedbaar.
 
-Antwoord C: C: Niet automatisch volledig vrij besteedbaar. De andere opties (Altijd vrij van verplichtingen. / Gelijk aan omzet.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Startkas kan al nodig zijn voor belastingen, leveranciers of andere bestaande verplichtingen. Het banksaldo is daarom niet automatisch vrij besteedbaar en evenmin gelijk aan de omzet van een periode.
 
-3. De grens van 2000 is?
+3. De case gebruikt een zelfgekozen kasgrens van 2000 EUR. Hoe behandel je die grens?
 - A: Een fictieve eigen keuze, geen universele norm.
 - B: Een wettelijke norm in deze les.
 - C: Een gegarandeerde veilige buffer.
 
-Antwoord A: A: Een fictieve eigen keuze, geen universele norm. De andere opties (Een wettelijke norm in deze les. / Een gegarandeerde veilige buffer.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: De grens van 2000 EUR is in deze fictieve case door de beslisser gekozen. Ze is geen wettelijke norm en garandeert geen veiligheid. Voor een echte buffer moet je verplichtingen en onzekerheden beoordelen.
 
 ## Oefening
 

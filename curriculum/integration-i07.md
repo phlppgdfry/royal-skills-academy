@@ -25,7 +25,7 @@ Schrijf de grootheden en bewijsstukken eerst los op. Onderscheid wat in deze fic
 
 ## Alternatief en beperking
 
-Belofte en voorbeeldbestand versmallen; bezoeken, aankopen en terugbetalingen per cohort volgen.. Dit is een optie om te onderzoeken, geen universeel recept. De platformkosten zijn uitsluitend een fictieve rekenregel, geen actueel marketplace-tarief. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
+Belofte en voorbeeldbestand versmallen; bezoeken, aankopen en terugbetalingen per cohort volgen. Dit is een optie om te onderzoeken, geen universeel recept. De platformkosten zijn uitsluitend een fictieve rekenregel, geen actueel marketplace-tarief. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
 
 ## Veelgemaakte fout
 
@@ -60,7 +60,7 @@ Antwoord C: Retourredenen helpen onderzoeken of de belofte bij gebruik past; com
 
 ## Oefening
 
-Maak voor Papier een memo van maximaal één pagina over “Zoekintentie en aanbod vergelijken”. Beantwoord: Welke belofte past bij aantoonbaar geleverd nut? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Noemers en terugbetalingen consequent definiëren.; Belofte en werkelijk product op elkaar laten aansluiten.; Platformrisico plus extra beheer van een eigen kanaal afwegen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
+Maak voor Papier een memo van maximaal één pagina over “Zoekintentie en aanbod vergelijken”. Beantwoord: Welke belofte past bij aantoonbaar geleverd nut? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Noemers en terugbetalingen consequent definiëren; Belofte en werkelijk product op elkaar laten aansluiten; Platformrisico plus extra beheer van een eigen kanaal afwegen. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
 
 ## Praktijkmissie
 

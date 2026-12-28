@@ -1,4 +1,5 @@
 "use client";
+import { useDraftState } from "@/lib/progress/use-draft-state";
 import Link from "next/link";
 import { useState } from "react";
 import { z } from "zod";
@@ -43,10 +44,10 @@ function Sheet({
     ),
     saved = note ? parseProductNote(note.text) : undefined;
   const [recordId] = useState(() => saved?.recordId ?? crypto.randomUUID());
-  const [values, setValues] = useState<Record<string, string>>(
+  const [values, setValues] = useDraftState<Record<string, string>>(`product:${ventureId}:${worksheet}`, "values",
     saved ? productFields(saved) : {},
   );
-  const [kind, setKind] = useState<"practice" | "real">(
+  const [kind, setKind] = useDraftState<"practice" | "real">(`product:${ventureId}:${worksheet}`, "kind",
     saved?.kind ?? "practice",
   );
   const [message, setMessage] = useState("");
@@ -107,6 +108,7 @@ function Sheet({
             throw new Error(
               "Bewaren lukte niet. Herstel je opslag via Instellingen; je invoer blijft hier staan.",
             );
+          store.clearDraft(`product:${ventureId}:${worksheet}`);
           setError("");
           setMessage(
             "Productwerkblad bewaard. Dit is zelfgerapporteerd werk, geen onafhankelijke validatie. Alleen bewaarde versies komen in je backup.",
@@ -463,7 +465,7 @@ function VersionLog({ ventureId }: { ventureId: string }) {
 }
 export function ProductLab() {
   const { progress, store, status } = useProgress();
-  const [tab, setTab] = useState<ProductSheet>("problem");
+  const [tab, setTab] = useDraftState<ProductSheet>(`product:selection:${progress.profile.activeVentureId ?? "general"}`, "tab", "problem", value => productSheets.some(s => s.id === value));
   if (status === "loading") return <p>Je productwerk laden…</p>;
   const active = progress.ventures.find(
     (v) => v.id === progress.profile.activeVentureId,

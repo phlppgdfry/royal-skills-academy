@@ -23,7 +23,7 @@ Een raming is een scenario. Observeer later echte tijden en herstelgevallen binn
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+Alleen de snellere deelstap waarderen laat controle, herstel en onderhoud weg. De fictieve vier maandvragen leveren daardoor netto tijdverlies op; zet die uitkomst niet om in een besparingsclaim.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: −12 minuten per maand.
 - C: 120 minuten.
 
-Antwoord B: B past: −12 minuten per maand. De andere keuzes (24 minuten.; 120 minuten.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: Per vraag resteert 8−2−3−1 = 2 minuten potentiële tijdwinst. Vier vragen leveren 8 minuten; na 20 minuten maandonderhoud is het saldo −12 minuten. De positieve antwoorden laten kosten of bewerkingen weg.
 
 2. Wat betekent uurwaarde hier?
 - A: Een gegarandeerde ontvangst.
 - B: Een marktprijs die altijd geldt.
 - C: Een expliciete waarderingsaanname.
 
-Antwoord C: C past: Een expliciete waarderingsaanname. De andere keuzes (Een gegarandeerde ontvangst.; Een marktprijs die altijd geldt.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Uurwaarde drukt uit hoe je beschikbare tijd in dit scenario waardeert. Dat is geen ontvangen betaling en evenmin een universeel markttarief. Tijdsruimte wordt pas kasbesparing als er daadwerkelijk minder uitgaven zijn.
 
 3. Onderhoud is onbekend. Wat doe je?
 - A: Uitkomst openlaten en de aanname onderzoeken.
 - B: Automatisch nul invullen.
 - C: De gunstigste uitkomst publiceren.
 
-Antwoord A: A past: Uitkomst openlaten en de aanname onderzoeken. De andere keuzes (Automatisch nul invullen.; De gunstigste uitkomst publiceren.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: Zonder onderhoudsinschatting ontbreekt een onderdeel van de nettoberekening. Laat het totaal daarom onbekend en onderzoek de inzet. Nul invullen of de gunstigste uitkomst kiezen doet alsof de ontbrekende kosten gemeten zijn.
 
 ## Oefening
 

@@ -41,7 +41,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Drie gesprekken voorbereiden. De andere opties (Bewezen betalingsbereidheid. / Een geverifieerd terugkerend probleem.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Gesprekken voorbereiden is een handeling, nog geen waargenomen effect. Een geverifieerd probleem of aangetoonde betalingsbereidheid zou een resultaat vragen; dat ontstaat niet door de voorbereiding zelf.",
         "difficulty": 2
       },
       {
@@ -63,7 +63,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Geen gemeten baseline. De andere opties (Honderd betalende klanten. / Een omzetgroei van 20%.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "De case geeft geen gemeten beginwaarde. Noteer die als onbekend, zodat je later geen verandering claimt tegenover een verzonnen uitgangspunt. Klantaantallen en omzetgroei zijn hier niet gemeten.",
         "difficulty": 2
       },
       {
@@ -85,7 +85,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Onderbouwd ontdekken dat de hypothese niet past. De andere opties (Alleen veel pagina’s schrijven. / Aannames als feiten herhalen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een hypothese onderbouwd verwerpen vermindert onzekerheid en kan verdere verspilling voorkomen. Veel pagina’s of herhaalde aannames tonen alleen productie, niet wat er over de hypothese is geleerd.",
         "difficulty": 2
       }
     ],
@@ -155,7 +155,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Een beperkte keuze en expliciet uitstel. De andere opties (Zes uur toezeggen zonder wijziging. / Geen rekening houden met levering.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Drie beschikbare uren vragen een keuze over wat binnen die ruimte past en wat wordt uitgesteld. Zes uur toezeggen maakt geen tijd vrij; bestaande levering negeren verschuift het probleem naar anderen.",
         "difficulty": 2
       },
       {
@@ -177,7 +177,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Een bewuste grens met reden. De andere opties (Voor altijd ieder experiment verbieden. / Een taak onzichtbaar vergeten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Niet doen betekent hier een taak bewust buiten de huidige scope plaatsen en de reden vastleggen. Dat is iets anders dan haar vergeten of zonder heroverweging alle toekomstige proeven verbieden.",
         "difficulty": 2
       },
       {
@@ -199,7 +199,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Prioriteiten opnieuw afwegen. De andere opties (De oude capaciteit dubbel tellen. / Een automatische groeibelofte.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een nieuw leverprobleem verandert de druk op dezelfde beperkte capaciteit. Weeg de prioriteiten daarom opnieuw af. Een groeibelofte of dezelfde uren tweemaal toewijzen herstelt het capaciteitsconflict niet.",
         "difficulty": 2
       }
     ],
@@ -269,7 +269,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Een gerichte kleine stap met review. De andere opties (Een gegarandeerde omzetformule. / Alleen een lange takenlijst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een weekactie verbindt het doel met werk dat je kunt uitvoeren en daarna beoordelen. Een lange lijst of omzetformule maakt niet duidelijk welke onzekerheid de eerstvolgende stap moet verkleinen.",
         "difficulty": 2
       },
       {
@@ -291,7 +291,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: De aandacht van de beslissing afleiden. De andere opties (Altijd kwaliteit bewijzen. / Onbekenden automatisch oplossen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Meer indicatoren vragen aandacht en onderhoud en kunnen de eigenlijke keuze verhullen. Ze meten ontbrekende gegevens niet vanzelf en bewijzen geen kwaliteit; kies maten die een benoemd besluit ondersteunen.",
         "difficulty": 2
       },
       {
@@ -313,7 +313,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Selectie, bron en tegenbewijs. De andere opties (Alleen gunstige voorbeelden. / Alleen bestede uren.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Selectie en bron bepalen wat aantallen betekenen; tegenbewijs begrenst de conclusie. Alleen gunstige voorbeelden of bestede uren vertellen niet of het resultaat representatief, relevant of werkelijk waargenomen is.",
         "difficulty": 2
       }
     ],
@@ -383,7 +383,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Twee fictieve notities bestaan. De andere opties (Alle klanten gaan betalen. / De markt is bewezen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "De twee notities zijn binnen de fictieve case gegeven. Ze bewijzen niet dat de markt gevalideerd is of dat alle klanten betalen. Houd het bestaan van documenten apart van hun bewijskracht.",
         "difficulty": 2
       },
       {
@@ -405,7 +405,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Bereikbaarheid van passende deelnemers. De andere opties (De genoemde tijdsgrens van zes uur. / Dat er drie besproken opties zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "De case noemt tijd en opties expliciet, maar bevestigt nog geen toegang tot passende deelnemers. Die bereikbaarheid is dus een te onderzoeken aanname en kan de uitvoerbaarheid van de proef beperken.",
         "difficulty": 2
       },
       {
@@ -427,7 +427,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Benoemen wat de interpretatie zou weerleggen. De andere opties (Een willekeurig percentage kiezen. / Tegenbewijs verwijderen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een mogelijke weerlegging maakt duidelijk welk nieuw bewijs jouw interpretatie zou veranderen. Een willekeurig percentage geeft schijnprecisie; tegenbewijs verwijderen maakt de keuze juist minder controleerbaar.",
         "difficulty": 2
       }
     ],
@@ -497,7 +497,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Een intern concept. De andere opties (Een reeds gedane vaste belofte zonder kosten. / Ieder contract altijd.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een intern concept kun je meestal relatief eenvoudig pauzeren. Een gedane belofte of contract kan al verwachtingen, verplichtingen en herstelkosten hebben veroorzaakt; die gevolgen verdwijnen niet door het besluit terug te nemen.",
         "difficulty": 2
       },
       {
@@ -519,7 +519,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Niet noodzakelijk kosteloos. De andere opties (Altijd zonder reputatie-effect. / Geen eigenaar nodig.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Omkeerbaarheid gaat over de mogelijkheid om te herstellen, niet over kosteloosheid. Ook een teruggedraaide keuze kan tijd of vertrouwen kosten en vraagt iemand die het herstel beoordeelt.",
         "difficulty": 2
       },
       {
@@ -541,7 +541,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Gevolgen en herstelmogelijkheden. De andere opties (Alleen snelheid. / Alleen enthousiasme.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Hoe ernstiger de gevolgen en moeilijker het herstel, hoe meer vooronderzoek passend kan zijn. Alleen enthousiasme of snelheid beoordeelt niet wat anderen kunnen verliezen als de keuze verkeerd uitpakt.",
         "difficulty": 2
       }
     ],
@@ -611,7 +611,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Vóór de uitkomst. De andere opties (Na succes met aangepast verhaal. / Alleen wanneer het goed afloopt.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Vóór de uitkomst vastleggen bewaart wat je op dat moment wist, aannam en koos. Achteraf een succesverhaal aanpassen verbergt of de oorspronkelijke afweging werkelijk door het toenmalige bewijs werd gedragen.",
         "difficulty": 2
       },
       {
@@ -633,13 +633,13 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Aparte review of nieuw besluit. De andere opties (Origineel stil overschrijven. / Oude onzekerheid wissen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Leg gewijzigde aannames vast in een aparte review of nieuw besluit. Zo blijven oorspronkelijke informatie en latere kennis onderscheidbaar. Stil overschrijven of onzekerheid wissen maakt een eerlijke evaluatie onmogelijk.",
         "difficulty": 2
       },
       {
         "id": "leadership-s06-3",
         "conceptId": "leadership-concept-06",
-        "prompt": "Een lokaal log bewijst?",
+        "prompt": "Wat bewijst een lokaal beslislogboek op zichzelf?",
         "options": [
           {
             "id": "a",
@@ -651,11 +651,11 @@
           },
           {
             "id": "c",
-            "text": "Niet onafhankelijk dat alle feiten waar zijn."
+            "text": "Geen onafhankelijke juistheid van alle geregistreerde feiten."
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Niet onafhankelijk dat alle feiten waar zijn. De andere opties (Een externe certificering. / Een vast leiderschapsniveau.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een lokaal log registreert jouw vastlegging; het controleert de bronnen niet onafhankelijk. Het is daarom geen certificering of meting van leiderschapsniveau, ook als het dossier volledig is ingevuld.",
         "difficulty": 2
       }
     ],
@@ -725,7 +725,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Smalle levering kiezen en brede lancering uitstellen. De andere opties (Alles voor iedereen tegelijk. / Alleen meer kwaliteit beloven.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Smalle levering kiezen en brede lancering uitstellen benoemt zowel de winst als wat je opgeeft. Alleen kwaliteit beloven of alles tegelijk aanbieden laat die spanning tussen doelen en middelen onbesproken.",
         "difficulty": 2
       },
       {
@@ -747,7 +747,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Passende uitvoering en toetsbare aannames. De andere opties (Geen review meer. / Een gegarandeerde marktpositie.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een gekozen richting moet nog uitgevoerd en getoetst worden. Ze geeft geen gegarandeerde positie en maakt review niet overbodig. Controleer of aannames over toegang, levering en middelen werkelijk standhouden.",
         "difficulty": 2
       },
       {
@@ -769,7 +769,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Een passende keuze bij capaciteit of onzekerheid zijn. De andere opties (Nooit strategisch zijn. / Alleen uit luiheid volgen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Bij beperkte capaciteit of zwak bewijs kan stabiliseren beter passen dan uitbreiden. Niet groeien is daarmee een mogelijke strategische keuze; het is geen betrouwbare diagnose van inzet of motivatie.",
         "difficulty": 2
       }
     ],
@@ -839,7 +839,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Handmatig werk of niets veranderen. De andere opties (Alleen een identiek product. / Alleen een groter bedrijf.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een klant kan dezelfde taak handmatig oplossen of niets veranderen. Dat zijn relevante substituten, ook zonder vergelijkbaar product of grote aanbieder. Alleen identieke producten opnemen onderschat de werkelijke keuzeruimte.",
         "difficulty": 2
       },
       {
@@ -861,7 +861,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Ook aandacht voor veranderlast. De andere opties (Alleen een nieuw logo. / Geen bewijs van nut.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Overstappen vraagt naast aanschaf bijvoorbeeld leren, invoer overzetten en routines wijzigen. Een nieuw logo of ongetoetste belofte neemt die veranderlast niet weg. Vergelijk voordeel en benodigde inzet samen.",
         "difficulty": 2
       },
       {
@@ -883,7 +883,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Geen daadwerkelijke keuze van klanten. De andere opties (Alle betalingscontext. / Zeker concurrentievoordeel.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een concurrentielijst toont welke opties je hebt beschreven, niet wat klanten daadwerkelijk kiezen. Daarvoor is gedrag in context nodig. Een lijst alleen bewijst dus geen voordeel of volledige betalingscontext.",
         "difficulty": 2
       }
     ],
@@ -953,7 +953,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Belofte, bereik, levering en middelen. De andere opties (Alleen huisstijl. / Alleen een missie op papier.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Samenhang vraagt dat de belofte bereikbaar, leverbaar en betaalbaar is met de gekozen middelen. Huisstijl of een missie kan die keten beschrijven, maar bewijst niet dat de onderdelen op elkaar aansluiten.",
         "difficulty": 2
       },
       {
@@ -975,7 +975,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Een expliciete grens of andere inrichting. De andere opties (Dubbel tellen van uren. / Stil controles overslaan.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Onbeperkt maatwerk past niet vanzelf in weinig beschikbare uren. Begrens de levering of wijzig de inrichting expliciet. Controles overslaan of uren dubbel tellen maakt de feitelijke capaciteit niet groter.",
         "difficulty": 2
       },
       {
@@ -997,7 +997,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Nog geen bewezen klantvraag. De andere opties (Automatisch winstgevend. / Vrijgesteld van onderzoek.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een intern samenhangend plan kan nog steeds een ongewenst aanbod zijn. Onderzoek daarom klantvraag en uitvoering afzonderlijk. Logische samenhang alleen bewijst geen winstgevendheid en vervangt geen observatie.",
         "difficulty": 2
       }
     ],
@@ -1067,7 +1067,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Lever een probleemoverzicht met bronnen en onbekenden. De andere opties (Regel groei. / Doe alles wat nodig is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een probleemoverzicht met bronnen en onbekenden is herkenbare uitvoer die gereviewd kan worden. Doe alles en regel groei laten open wat af moet zijn, op welke basis en binnen welke grens.",
         "difficulty": 2
       },
       {
@@ -1089,7 +1089,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Ja, met expliciete grenzen en review. De andere opties (Nee, altijd een team nodig. / Alleen zonder controle.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Eén persoon kan meerdere rollen uitvoeren door de beslisruimte en reviewmomenten expliciet te maken. Een team is niet altijd nodig; het weglaten van controle maakt tegengestelde rollen echter niet vanzelf verenigbaar.",
         "difficulty": 2
       },
       {
@@ -1111,7 +1111,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Bevoegdheid en uitgesloten acties. De andere opties (Alleen functietitel. / Alleen status in een organigram.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Bevoegdheid en uitgesloten acties begrenzen wat een rol mag beslissen of uitvoeren. Een functietitel of plek in een schema maakt bijvoorbeeld nog niet duidelijk wie een externe toezegging mag doen.",
         "difficulty": 2
       }
     ],
@@ -1181,7 +1181,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Geen automatisch recht op externe beloften. De andere opties (Alle betaalbevoegdheid. / Onbeperkte accounttoegang.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een concept voorbereiden is een andere bevoegdheid dan geld uitgeven, accounts openen of extern beloven. Geef per handeling expliciet aan wie mag beslissen. Een voorbereidingsrol verleent die rechten niet automatisch.",
         "difficulty": 2
       },
       {
@@ -1203,7 +1203,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Een expliciete escalatie of stopregel. De andere opties (Stil extra bevoegdheid nemen. / Een status groen maken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Als de beslisser onbereikbaar is, volg je een vooraf afgesproken escalatie of stopregel. De afwezigheid geeft geen extra bevoegdheid. Een groene status zou ten onrechte suggereren dat het besluit al genomen is.",
         "difficulty": 2
       },
       {
@@ -1225,7 +1225,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Nee, het werkblad is een lokale oefening. De andere opties (Ja, na iedere save. / Alleen bij een hoge zelfscore.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Het werkblad bewaart alleen jouw lokale beschrijving van rollen. Het benadert niemand en registreert geen echte aanvaarding. Een hoge zelfscore of opslagactie benoemt dus geen uitvoerder in de werkelijkheid.",
         "difficulty": 2
       }
     ],
@@ -1295,7 +1295,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Benodigde invoer, resultaat en open vragen. De andere opties (Alleen het woord klaar. / Alleen een deadline.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een overdracht vraagt bruikbare invoer, herkenbaar resultaat en zichtbare open vragen. Alleen klaar melden of een deadline noemen laat de ontvanger raden welke informatie ontbreekt en welke vervolgstap is toegestaan.",
         "difficulty": 2
       },
       {
@@ -1317,7 +1317,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Een ontbrekend besluit of bron. De andere opties (Alleen gebrek aan motivatie. / Altijd een te langzaam model.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Werk kan wachten op informatie of een bevoegd besluit, ook als de verwerking snel is. Een sneller model of een motiverende oproep verhelpt die ontbrekende afhankelijkheid niet automatisch.",
         "difficulty": 2
       },
       {
@@ -1339,7 +1339,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Een notitie voor het volgende eigen werkmoment. De andere opties (Een verzonnen teamvergadering. / Een automatische klantmail.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een notitie voor je volgende eigen werkmoment maakt een solo-overdracht concreet zonder teamleden te verzinnen. Een klantmail is een externe handeling en volgt niet vanzelf uit een interne rolwisseling.",
         "difficulty": 2
       }
     ],
@@ -1409,7 +1409,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Bij het concept van maandag ontbrak de bron; ik moest opnieuw zoeken. De andere opties (Je bent lui. / Je doet altijd alles fout.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "De ontbrekende bron in het concept van maandag is een afgebakende observatie met een beschreven gevolg. Altijd fout en lui zijn brede oordelen die niet laten zien welk gedrag je wilt onderzoeken of veranderen.",
         "difficulty": 2
       },
       {
@@ -1431,7 +1431,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Sams bedoeling en omstandigheden. De andere opties (Dat de bron ontbrak in de fictieve case. / Dat herstelwerk werd beschreven.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "De case beschrijft de ontbrekende bron en het herstelwerk, maar niet Sams bedoeling of omstandigheden. Die moet je navragen. Een fout observeren geeft geen toegang tot iemands motivatie.",
         "difficulty": 2
       },
       {
@@ -1453,7 +1453,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Naar context vragen en luisteren. De andere opties (Intentie als feit invullen. / Een algemene karakterdiagnose.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een open vraag kan jouw interpretatie laten corrigeren en onbekende omstandigheden zichtbaar maken. Intenties invullen of een karakterdiagnose stellen maakt de beschuldiging groter zonder extra feitelijke onderbouwing.",
         "difficulty": 2
       }
     ],
@@ -1523,7 +1523,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Concrete observatie, doel en open vraag. De andere opties (Een gedwongen bekentenis. / Een sanctie buiten je bevoegdheid.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een concrete observatie, doel en open vraag geven het gesprek een onderzoekbaar begin. Een bekentenis afdwingen of een onbevoegde sanctie voorbereiden kiest de schuld en gevolgen al vóór de context is onderzocht.",
         "difficulty": 2
       },
       {
@@ -1545,17 +1545,17 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Eerst rustig context onderzoeken. De andere opties (Zekerheid veinzen. / Publiek beschuldigen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Als feiten onzeker zijn, kan eerst rustig navragen passend zijn. Zekerheid veinzen of publiek beschuldigen vergroot de stelligheid van het oordeel zonder de ontbrekende informatie toe te voegen.",
         "difficulty": 2
       },
       {
         "id": "leadership-s14-3",
         "conceptId": "leadership-concept-14",
-        "prompt": "Welke uitkomst is niet gegarandeerd?",
+        "prompt": "Wat kun je ondanks een goede gespreksvoorbereiding niet zelf bepalen?",
         "options": [
           {
             "id": "a",
-            "text": "Dat jij jouw vraag kunt opschrijven."
+            "text": "Welke concrete vraag je als opening opschrijft."
           },
           {
             "id": "b",
@@ -1563,11 +1563,11 @@
           },
           {
             "id": "c",
-            "text": "Dat er een gesprek gepland kan worden."
+            "text": "Welke beschikbare observatie je in je eigen notitie vermeldt."
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Dat de ander jouw uitleg deelt. De andere opties (Dat er een gesprek gepland kan worden. / Dat jij jouw vraag kunt opschrijven.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Voorbereiding kan jouw vraag verduidelijken, maar bepaalt niet hoe de ander die beoordeelt. Gedeeld begrip of instemming kun je niet garanderen. Ook een gepland gesprek is nog geen inhoudelijk akkoord.",
         "difficulty": 2
       }
     ],
@@ -1637,7 +1637,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Volgend concept bevat bron en open vragen; daarna review. De andere opties (Wees voortaan perfect. / Werk onbeperkt extra uren.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Bron en open vragen in het volgende concept opnemen levert zichtbaar gedrag op voor een review. Wees perfect is niet toetsbaar; onbeperkte extra uren zeggen niets over de oorzaak van de ontbrekende informatie.",
         "difficulty": 2
       },
       {
@@ -1659,7 +1659,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Haalbaarheid en duidelijk eigenaarschap. De andere opties (Alleen een dominante formulering. / Geen controlepunt.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een werkbare afspraak heeft een haalbare inzet, een eigenaar en een controlepunt nodig. Een dominante formulering maakt haar niet uitvoerbaar. Zonder review weet je niet of het afgesproken gedrag terugkomt.",
         "difficulty": 2
       },
       {
@@ -1681,7 +1681,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Oorzaak en uitvoerbaarheid onderzoeken. De andere opties (Automatisch motivatie veroordelen. / De fout verbergen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een herhaalde fout vraagt onderzoek naar bijvoorbeeld toegang, taakbegrip en beschikbare tijd. Ze bewijst niet automatisch gebrek aan motivatie. De fout verbergen verhindert dat je oorzaak en herstel kunt beoordelen.",
         "difficulty": 2
       }
     ],
@@ -1751,7 +1751,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Dagelijks overleg willen. De andere opties (Een nog onbekende behoefte als bewezen feit. / Iedere verborgen zorg kennen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Dagelijks overleg willen beschrijft de gevraagde vorm: het standpunt. Welke zorg daarmee beschermd wordt, is nog onbekend. Een veronderstelde behoefte als feit presenteren verwart die twee niveaus.",
         "difficulty": 2
       },
       {
@@ -1773,7 +1773,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Vragen welk probleem de vorm oplost. De andere opties (Motieven verzinnen. / Direct een ultimatum stellen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Vraag welk probleem dagelijks overleg voor de ander moet oplossen. Dat maakt het belang bespreekbaar zonder het motief te verzinnen. Een ultimatum kan dat ontbrekende begrip niet vervangen.",
         "difficulty": 2
       },
       {
@@ -1795,7 +1795,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Een hypothese totdat die is onderzocht. De andere opties (Altijd leverzekerheid. / Automatisch een zwakte om uit te buiten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Leverzekerheid kan een mogelijke zorg zijn, maar moet worden nagevraagd. Behandel haar als hypothese. Een onbekende behoefte staat niet vast en is evenmin vanzelf een zwakte die je mag uitbuiten.",
         "difficulty": 2
       }
     ],
@@ -1865,7 +1865,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Een werkelijk beschikbare andere route. De andere opties (Een verzonnen bod. / Een zekere overwinning.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een alternatief zonder akkoord is een route die je werkelijk kunt uitvoeren. Een verzonnen bod is bluf en een zekere overwinning is geen route. Controleer beschikbaarheid en gevolgen vóór je het alternatief meeweegt.",
         "difficulty": 2
       },
       {
@@ -1887,7 +1887,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Kosten, haalbaarheid en bestaande afspraken. De andere opties (Alleen bluf. / De ander geen keuze laten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Kosten, uitvoerbaarheid en bestaande afspraken laten zien welke grens je kunt dragen. Bluf verandert die randvoorwaarden niet. De ander geen keuze laten is geen onderbouwing van jouw eigen grens.",
         "difficulty": 2
       },
       {
@@ -1909,7 +1909,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Niet automatisch dat manipulatie nodig is. De andere opties (Altijd verder druk zetten. / Dat een akkoord al bestaat.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een afwijzing kan tonen dat de voorgestelde ruil niet past. Ze is geen akkoord en verplicht niet tot verdere druk. Onderzoek een passende aanpassing of beëindig het overleg binnen de bestaande grenzen.",
         "difficulty": 2
       }
     ],
@@ -1979,7 +1979,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Als zij de onderzochte zorg binnen haalbare grenzen afdekt. De andere opties (Altijd zonder overleg. / Alleen om contact te vermijden.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een update kan een werkbare vorm zijn als ze de onderzochte zorg dekt en uitvoerbaar is voor beide partijen. Ze werkt niet automatisch en is geen eenzijdig middel om gewenst contact te vermijden.",
         "difficulty": 2
       },
       {
@@ -2001,7 +2001,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Reviewmoment en escalatie. De andere opties (Een onbeperkte onduidelijke belofte. / Automatische instemming.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een proefafspraak vraagt een moment om te beoordelen of ze werkt en een route voor uitzonderingen. Ze schept geen automatische instemming met verdere stappen. Een onbeperkte belofte maakt de grens juist onduidelijk.",
         "difficulty": 2
       },
       {
@@ -2023,7 +2023,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Een verdedigbare uitkomst zijn. De andere opties (Nooit toegestaan zijn. / Bewijs van persoonlijk falen zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Geen akkoord kan passend zijn wanneer belangen of middelen niet verenigbaar blijken. Dat is niet automatisch persoonlijk falen. Een afspraak forceren is geen verbetering als geen van beiden haar verantwoord kan nakomen.",
         "difficulty": 2
       }
     ],
@@ -2093,7 +2093,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Een onderzoekshypothese, geen voorspeld feit. De andere opties (Een gegarandeerde uitkomst. / Een reden om ieder plan te verbieden.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een denkbeeldige mislukking is een manier om mogelijke oorzaken te onderzoeken. Het is geen voorspelling dat het plan zal falen en evenmin een reden om alle plannen zonder afweging te verbieden.",
         "difficulty": 2
       },
       {
@@ -2115,7 +2115,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Deelnemertoegang ontbreekt. De andere opties (Alles gaat misschien fout. / Een willekeurig risicogetal.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Ontbrekende deelnemertoegang benoemt een specifieke afhankelijkheid die je kunt controleren. Alles kan fout is te breed voor een actie; een willekeurig getal maakt de oorzaak niet meetbaar of waarschijnlijker.",
         "difficulty": 2
       },
       {
@@ -2137,7 +2137,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Apart de kritische reviewerrol aannemen. De andere opties (Een echt team verzinnen. / Kritiek altijd onderdrukken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Ook alleen kun je op een apart moment kritisch naar je eigen aannames kijken. Daarvoor hoef je geen team te verzinnen. Kritiek onderdrukken laat juist de kwetsbaarheden buiten beeld die de oefening probeert te vinden.",
         "difficulty": 2
       }
     ],
@@ -2207,7 +2207,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Nog geen toegang binnen het afgesproken eerste venster. De andere opties (Alleen de eindmislukking achteraf. / Een precies maar ongefundeerd percentage.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Nog geen toegang binnen een vooraf gekozen venster kan vroeg tonen dat de uitvoering in gevaar komt. De uiteindelijke mislukking is te laat als vroeg signaal; een ongefundeerd percentage levert geen waarneming op.",
         "difficulty": 2
       },
       {
@@ -2229,7 +2229,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Niet automatisch de oorzaak. De andere opties (Altijd de volledige verklaring. / Dat maatregelen overbodig zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een signaal wijst op iets dat aandacht vraagt, maar vertelt niet vanzelf waarom het gebeurde. Onderzoek mogelijke oorzaken vóór je een maatregel kiest. Het signaal maakt handelen of verdere monitoring niet overbodig.",
         "difficulty": 2
       },
       {
@@ -2251,7 +2251,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Bron, moment en heroverwegingsregel. De andere opties (Alleen een rood icoon. / Een onbeperkte takenlijst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Bron, controlemoment en heroverwegingsregel bepalen wat je bekijkt en wanneer je reageert. Een rood icoon zonder die afspraken geeft geen handelingsinformatie. Een eindeloze takenlijst maakt monitoring niet gerichter.",
         "difficulty": 2
       }
     ],
@@ -2321,7 +2321,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Eigenaar, grens en heroverweging. De andere opties (Alleen “opletten”. / Een automatische externe opdracht.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een maatregel vraagt iemand die binnen een benoemde grens mag reageren en een moment van heroverweging. Opletten laat dat open. Een naam invullen in deze app verstuurt geen werkelijke opdracht.",
         "difficulty": 2
       },
       {
@@ -2343,7 +2343,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Een passende reactie op capaciteitsdruk zijn. De andere opties (Nooit verstandig zijn. / Alle risico’s definitief oplossen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Pauzeren kan tijdelijk ruimte maken wanneer capaciteit te krap is. Het lost de onderliggende risico’s niet definitief op; spreek af wat je eerst moet onderzoeken en onder welke voorwaarden hervatten verantwoord is.",
         "difficulty": 2
       },
       {
@@ -2365,7 +2365,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Geen echte aanvaarding van de rol. De andere opties (Een getekend contract. / Dat monitoring al plaatsvond.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een eigenaar noemen legt jouw voorstel vast. De persoon heeft de rol daarmee niet noodzakelijk aanvaard en er is nog geen monitoring uitgevoerd. Controleer die aanvaarding en uitvoering afzonderlijk.",
         "difficulty": 2
       }
     ],
@@ -2435,7 +2435,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Moeilijke gevallen onzichtbaar maken. De andere opties (Altijd kwaliteit verbeteren. / Review overbodig maken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Alleen aantallen belonen kan het aantrekkelijk maken eenvoudige gevallen te kiezen en moeilijke gevallen te laten liggen. Een hoger volume bewijst dan geen betere kwaliteit en maakt review niet overbodig.",
         "difficulty": 2
       },
       {
@@ -2457,7 +2457,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Kwaliteit, herstel en selectie apart bespreken. De andere opties (Alleen meer volume eisen. / Fouten verbergen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Bespreek naast volume welke gevallen zijn geselecteerd, welke fouten ontstonden en hoeveel herstel nodig was. Meer volume eisen of fouten verbergen kan precies het ongewenste gedrag versterken dat je wilt begrijpen.",
         "difficulty": 2
       },
       {
@@ -2479,7 +2479,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Ook daar kunnen prikkels aandacht sturen. De andere opties (Nooit. / Alleen bij grote teams.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Ook je eigen doelen en beloningen kunnen je aandacht naar makkelijke of zichtbare resultaten sturen. Het effect vereist geen groot team. Controleer daarom ook bij solo-werk wat je maatstaf buiten beeld laat.",
         "difficulty": 2
       }
     ],
@@ -2549,7 +2549,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Een concrete informatie- of beslisbehoefte. De andere opties (Alleen gewoonte. / Een drukke agenda als doel.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een overlegmoment is bruikbaar wanneer het een concrete informatie- of beslisbehoefte ondersteunt. Gewoonte of een volle agenda is geen inhoudelijke rechtvaardiging. Maak duidelijk welk vervolg zonder dat moment zou vastlopen.",
         "difficulty": 2
       },
       {
@@ -2571,7 +2571,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: Een korte eigen reviewnotitie. De andere opties (Een verzonnen team verplichten. / Geen besluiten ooit bekijken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een korte eigen reviewnotitie kan bij solo-werk dezelfde beslisfunctie vervullen als een overleg. Daarvoor is geen fictief team nodig. Nooit terugkijken laat gewijzigde aannames en open afspraken onopgemerkt.",
         "difficulty": 2
       },
       {
@@ -2593,7 +2593,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Veranderingssnelheid en benodigde reactie. De andere opties (Altijd dagelijks contact. / Alleen de titel van de eigenaar.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Stem het ritme af op hoe snel relevante informatie verandert en hoe snel een reactie nodig is. Dagelijks contact is geen universele norm; de titel van de eigenaar bepaalt die informatiebehoefte niet.",
         "difficulty": 2
       }
     ],
@@ -2663,7 +2663,7 @@
           }
         ],
         "correctOptionId": "a",
-        "rationale": "A: De oorspronkelijke afweging. De andere opties (Een achteraf gunstig gemaakt verhaal. / Alleen de uitkomstscore.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Lees de oorspronkelijke informatie, aannames en afweging vóór je de uitkomst beoordeelt. Alleen de eindscore of een mooier gemaakt verhaal maakt het moeilijk onderscheid te houden tussen toenmalige kennis en wijsheid achteraf.",
         "difficulty": 2
       },
       {
@@ -2685,7 +2685,7 @@
           }
         ],
         "correctOptionId": "b",
-        "rationale": "B: Niet op zichzelf een slecht besluitproces. De andere opties (Altijd onbekwaamheid. / Dat alle opties verkeerd waren.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Een zorgvuldig besluit onder onzekerheid kan slecht aflopen. De uitkomst alleen bewijst daarom geen slecht proces of onbekwaamheid. Beoordeel ook welke informatie beschikbaar was en welke alternatieven toen uitvoerbaar waren.",
         "difficulty": 2
       },
       {
@@ -2707,7 +2707,7 @@
           }
         ],
         "correctOptionId": "c",
-        "rationale": "C: Aparte review en volgende keuze vastleggen. De andere opties (Origineel stil herschrijven. / Alle tegenbewijs vergeten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.",
+        "rationale": "Leg nieuwe kennis en de volgende keuze zichtbaar vast in een aparte review. Zo kun je leren zonder de oorspronkelijke redenering te vervormen. Stil herschrijven of tegenbewijs vergeten vernietigt die vergelijkingsbasis.",
         "difficulty": 2
       }
     ],

@@ -1,4 +1,5 @@
 "use client";
+import { useDraftState } from "@/lib/progress/use-draft-state";
 import { financeSummary, parseFinanceNote } from "@/lib/finance/draft";
 import { marketingSummary, parseMarketingNote } from "@/lib/marketing/drafts";
 import { productSummary, parseProductNote } from "@/lib/product/drafts";
@@ -101,16 +102,16 @@ const cases = [
   },
 ] as const;
 function Choices() {
-  const [selected, setSelected] = useState(0),
-    [choice, setChoice] = useState<number | null>(null),
-    [reflection, setReflection] = useState("");
+  const [selected, setSelected] = useDraftState("leadership:choices", "selected", 0, value => typeof value === "number" && Number.isInteger(value) && value >= 0 && value < cases.length),
+    [choice, setChoice] = useDraftState<number | null>(`leadership:choice:${selected}`, "choice", null, value => value === null || typeof value === "number" && Number.isInteger(value) && value >= 0 && value < cases[selected].choices.length),
+    [reflection, setReflection] = useDraftState(`leadership:choice:${selected}`, "reflection", "");
   const c = cases[selected];
   return (
     <section className="module-panel">
       <h2>Keuzeoefeningen · meerdere afwegingen mogelijk</h2>
       <p>
-        Vaste feedback, geen AI-score of XP. De keuze en open reflectie zijn
-        tijdelijk; leg een bruikbare observatie vast in je werkblad.
+        Vaste feedback, geen AI-score of XP. De keuze en open reflectie worden als
+        automatisch concept bewaard; leg een bruikbare observatie bewust vast in je werkblad.
       </p>
       <label htmlFor="lead-case">Dilemma</label>
       <select
@@ -118,8 +119,6 @@ function Choices() {
         value={selected}
         onChange={(e) => {
           setSelected(Number(e.target.value));
-          setChoice(null);
-          setReflection("");
         }}
       >
         {cases.map((c, i) => (
@@ -166,8 +165,8 @@ function Journal({ ventureId }: { ventureId: string }) {
     decisions = history.filter(
       (h) => h.draft.worksheet === "decision" && h.draft.status === "ready",
     );
-  const [sheet, setSheet] = useState<LeadershipSheet>("decision"),
-    [draft, setDraft] = useState(() => blankLeadership("decision", ventureId)),
+  const [sheet, setSheet] = useDraftState<LeadershipSheet>(`leadership:${ventureId}`, "sheet", "decision", value => leadershipSheets.some(s => s.id === value)),
+    [draft, setDraft] = useDraftState(`leadership:${ventureId}:${sheet}`, "draft", blankLeadership(sheet, ventureId), value => leadershipSchema.safeParse(value).success),
     [locked, setLocked] = useState(false),
     [message, setMessage] = useState(""),
     [error, setError] = useState("");
@@ -187,15 +186,19 @@ function Journal({ ventureId }: { ventureId: string }) {
         return false;
       }
     });
-  const fresh = (s: LeadershipSheet) => {
+  const fresh = (s: LeadershipSheet, reset = false, reference?: string) => {
+    if (reset) {
+      if (!window.confirm("Een nieuw werkblad starten? Download eerst een backup als je het huidige automatische concept wilt behouden.")) return;
+      const ref = decisions.find(h => h.eventId === reference) ?? (s === "review" ? decisions.at(-1) : undefined);
+      const d = blankLeadership(s, ventureId, ref?.eventId ?? null);
+      if (ref) d.kind = ref.draft.kind;
+      if (s === "review") d.values.reviewDate = localDate();
+      store.saveDraft(`leadership:${ventureId}:${s}`, "draft", d);
+      if (s === sheet) setDraft(d);
+    }
     setSheet(s);
-    const ref = s === "review" ? decisions.at(-1) : undefined;
-    const d = blankLeadership(s, ventureId, ref?.eventId ?? null);
-    if (ref) d.kind = ref.draft.kind;
-    if (s === "review") d.values.reviewDate = localDate();
-    setDraft(d);
     setLocked(false);
-    setMessage("Nieuw werkblad; nog niet opgeslagen.");
+    setMessage("Werkblad geopend; automatische concepten blijven per type behouden.");
     setError("");
   };
   const update = (d: LeadershipDraft) => {
@@ -242,6 +245,7 @@ function Journal({ ventureId }: { ventureId: string }) {
               throw Error(
                 "Bewaren lukte niet. Controleer verplichte velden, besluitreferentie of opslag via Instellingen; open invoer blijft staan.",
               );
+            store.clearDraft(`leadership:${ventureId}:${sheet}`);
             setLocked(true);
             setError("");
             setMessage(
@@ -265,7 +269,7 @@ function Journal({ ventureId }: { ventureId: string }) {
         <section className="module-panel">
           <h2>{leadershipSheets.find((s) => s.id === sheet)!.title}</h2>
           <p>
-            Bewaar vóór navigatie, werkblad- of venturewisseling. Een bewaard
+            Open invoer wordt automatisch per werkblad en venture bewaard. Een bewaard
             werkblad blijft als origineel staan; maak voor nieuwe aannames een
             nieuw besluit of een review. Dit is lokale zelfrapportage, geen
             onafhankelijk auditbewijs.
@@ -273,11 +277,11 @@ function Journal({ ventureId }: { ventureId: string }) {
           <button
             className="button button-secondary"
             type="button"
-            onClick={() => fresh(sheet)}
+            onClick={() => fresh(sheet, true)}
           >
             Nieuw werkblad van dit type
           </button>
-          <fieldset disabled={status === "blocked" || locked}>
+          <fieldset disabled={status === "blocked" || locked || history.some(h => h.draft.recordId === draft.recordId)}>
             <label htmlFor="lead-kind">Soort invoer</label>
             <select
               id="lead-kind"
@@ -621,12 +625,7 @@ function Journal({ ventureId }: { ventureId: string }) {
                     type="button"
                     className="button button-secondary"
                     onClick={() => {
-                      fresh("review");
-                      setDraft((d) => ({
-                        ...d,
-                        referenceEventId: h.eventId,
-                        kind: h.draft.kind,
-                      }));
+                      fresh("review", true, h.eventId);
                     }}
                   >
                     Review dit besluit

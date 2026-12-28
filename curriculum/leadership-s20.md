@@ -19,11 +19,10 @@ Een signaal moet tijdig genoeg zijn om nog te reageren. “De proef heeft niets 
 
 Een risicoverkenning is een manier om kwetsbaarheden zichtbaar te maken, geen voorspelling van het precieze verloop. Onderscheid de ongewenste gebeurtenis, mogelijke gevolgen en wat je vroeg zou kunnen zien. Kans blijft een kwalitatieve inschatting of onbekend. Een willekeurige schaal vermenigvuldigen met een andere schaal maakt de kennis niet nauwkeuriger. De vijf eigen oefenrisico’s krijgen daarom geen totaalscore.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Pas bij de eindmislukking meten maakt het signaal te laat om nog bij te sturen. Kies een eerdere waarneembare afhankelijkheid en leg vast wanneer die een nader onderzoek of heroverweging vraagt.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Een precies maar ongefundeerd percentage.
 - C: Nog geen toegang binnen het afgesproken eerste venster.
 
-Antwoord C: C: Nog geen toegang binnen het afgesproken eerste venster. De andere opties (Alleen de eindmislukking achteraf. / Een precies maar ongefundeerd percentage.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Nog geen toegang binnen een vooraf gekozen venster kan vroeg tonen dat de uitvoering in gevaar komt. De uiteindelijke mislukking is te laat als vroeg signaal; een ongefundeerd percentage levert geen waarneming op.
 
 2. Een signaal bewijst?
 - A: Niet automatisch de oorzaak.
 - B: Altijd de volledige verklaring.
 - C: Dat maatregelen overbodig zijn.
 
-Antwoord A: A: Niet automatisch de oorzaak. De andere opties (Altijd de volledige verklaring. / Dat maatregelen overbodig zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Een signaal wijst op iets dat aandacht vraagt, maar vertelt niet vanzelf waarom het gebeurde. Onderzoek mogelijke oorzaken vóór je een maatregel kiest. Het signaal maakt handelen of verdere monitoring niet overbodig.
 
 3. Wat maakt monitoring concreet?
 - A: Een onbeperkte takenlijst.
 - B: Bron, moment en heroverwegingsregel.
 - C: Alleen een rood icoon.
 
-Antwoord B: B: Bron, moment en heroverwegingsregel. De andere opties (Alleen een rood icoon. / Een onbeperkte takenlijst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Bron, controlemoment en heroverwegingsregel bepalen wat je bekijkt en wanneer je reageert. Een rood icoon zonder die afspraken geeft geen handelingsinformatie. Een eindeloze takenlijst maakt monitoring niet gerichter.
 
 ## Oefening
 

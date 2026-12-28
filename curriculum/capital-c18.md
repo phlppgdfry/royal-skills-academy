@@ -19,7 +19,6 @@ Risicotolerantie als voorkeur is niet hetzelfde als feitelijk een verlies kunnen
 
 Financiering verandert wie welke aanspraak heeft en welke kasdruk ontstaat. Het risico van een project verdwijnt niet omdat een ander geld verstrekt. Vergelijk looptijd, betaalmomenten en ruimte voor een tegenvaller. Een gemiddeld positief scenario kan tussentijdse tekorten verbergen. De beperkte periode-eindencontrole in het lab is daarom geen volledig liquiditeitsplan.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Na de proef rest direct 1500 EUR. Tegen de eigen fictieve grens van 2000 is de r
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Bereidheid tot risico verwarren met draagbaar verlies kan bestaande verplichtingen in gevaar brengen. Motiveer de eigen buffer met feitelijke ruimte en scenario’s, niet met een universeel percentage.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Alleen zin in risico.
 - C: Een gegarandeerd reservepercentage.
 
-Antwoord A: A: Wat feitelijk gedragen kan worden. De andere opties (Alleen zin in risico. / Een gegarandeerd reservepercentage.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Verliescapaciteit betreft wat je feitelijk kunt dragen na rekening te houden met verplichtingen en herstelruimte. Risico willen nemen is iets anders dan verlies kunnen opvangen. Er bestaat hier geen gegarandeerd reservepercentage.
 
 2. Een buffergrens in de case is?
 - A: Een wettelijke zekerheid.
 - B: Een expliciete aanname.
 - C: Persoonlijk advies voor iedereen.
 
-Antwoord B: B: Een expliciete aanname. De andere opties (Persoonlijk advies voor iedereen. / Een wettelijke zekerheid.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: De buffergrens in de case is een gekozen modelaanname. Ze volgt niet uit een wettelijke norm en is geen persoonlijk advies voor alle situaties. Benoem daarom op welke verplichtingen en onzekerheden jouw eigen grens zou steunen.
 
 3. Reserveren bij onzekerheid kan?
 - A: Nooit waarde hebben.
 - B: Alle risico’s uitsluiten.
 - C: Een verdedigbare zakelijke keuze zijn.
 
-Antwoord C: C: Een verdedigbare zakelijke keuze zijn. De andere opties (Nooit waarde hebben. / Alle risico’s uitsluiten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Reserveren kan verstandig zijn als bewijs of verliesruimte tekortschiet. Het voorkomt niet alle risico’s en is niet automatisch waardeloos. Vergelijk de beschikbare bescherming met de kansen die je ermee uitstelt.
 
 ## Oefening
 

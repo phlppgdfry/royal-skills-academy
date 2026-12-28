@@ -19,7 +19,6 @@ Een discontovoet vertaalt latere stromen naar dezelfde waarderingsdatum. In de o
 
 NPV trekt de initiële inzet af van de contante waarde van latere kasstromen. De tijdstippen en rente moeten dezelfde periodebetekenis hebben. Het lab rekent nooit automatisch een maandrente om naar een jaarrente. Ontbrekende stromen blijven onbekend. Een positieve NPV binnen deze aannames bewijst geen vraag, beschikbare kas of professionele goedkeuring. Alle scenario’s zijn ingevoerde mogelijkheden, geen voorspelde uitkomsten.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Bij de fictieve jaarvoet van 10% is 600 over één jaar in dit model 600/1,1 = 5
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Een disconteringsvoet behandelen als gemeten waarheid verbergt een belangrijke aanname. Onderzoek haar betekenis en gevoeligheid; een hogere voet heeft bij gemengde tekens niet automatisch hetzelfde effect als bij alleen ontvangsten.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Een ontbrekende kasstroom meten.
 - C: Stromen naar een gemeenschappelijk waarderingsmoment brengen.
 
-Antwoord C: C: Stromen naar een gemeenschappelijk waarderingsmoment brengen. De andere opties (Zekerheid over betaling creëren. / Een ontbrekende kasstroom meten.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Discontering brengt bedragen op verschillende momenten naar één waarderingsmoment met een gekozen voet. Het maakt betalingen niet zeker en meet geen ontbrekende kasstroom. De invoer en aannames blijven dus bepalend.
 
-2. Waar komt 10% vandaan?
+2. Welke status heeft de disconteringsvoet van 10% in deze oefening?
 - A: Uit de fictieve oefenaanname.
 - B: Uit live marktdata.
 - C: Uit persoonlijk advies.
 
-Antwoord A: A: Uit de fictieve oefenaanname. De andere opties (Uit live marktdata. / Uit persoonlijk advies.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: De 10% is een expliciete fictieve oefenaanname. Er is geen actuele marktmeting of persoonlijke beoordeling achter deze voet. Een modelparameter overnemen is daarom geen onderbouwde rente- of rendementskeuze voor jouw situatie.
 
 3. Een hogere voet verlaagt altijd elke gemengde NPV?
 - A: Alleen bij nul rente.
 - B: Nee, het teken en moment van stromen doen ertoe.
 - C: Ja, ongeacht stromen.
 
-Antwoord B: B: Nee, het teken en moment van stromen doen ertoe. De andere opties (Ja, ongeacht stromen. / Alleen bij nul rente.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Bij gemengde positieve en negatieve toekomstige stromen worden beide tekens gedisconteerd. Een hogere voet kan daardoor een ander netto-effect hebben dan bij uitsluitend ontvangsten. Het woord altijd negeert die teken- en timingverschillen.
 
 ## Oefening
 
@@ -67,7 +66,7 @@ Gebruik week 35 en één bestaande focusventure. Bewaar observatie, interpretati
 ## Reflectie en herhaling
 
 - Wat doet discontering?
-- Waar komt 10% vandaan?
+- Welke status heeft de disconteringsvoet van 10% in deze oefening?
 - Welke bron, aanname of beperking bleef in jouw afweging open?
 
 ## Bronnen en grenzen

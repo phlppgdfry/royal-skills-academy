@@ -1,4 +1,5 @@
 "use client";
+import { useDraftState } from "@/lib/progress/use-draft-state";
 import Link from "next/link";
 import { useState } from "react";
 import { useProgress } from "./progress-provider";
@@ -35,10 +36,10 @@ function Sheet({
     .map((n) => parseCapital(n.text))
     .find((d) => d.worksheet === sheet);
   const [base] = useState(() => note ?? blankCapital(sheet, ventureId));
-  const [fields, setFields] = useState(() => capitalFields(base)),
+  const [fields, setFields] = useDraftState(`capital:${ventureId}:${sheet}`, "fields", () => capitalFields(base)),
     [error, setError] = useState(""),
     [message, setMessage] = useState("");
-  const [alternative, setAlternative] = useState(0);
+  const [alternative, setAlternative] = useDraftState(`capital:${ventureId}:${sheet}`, "alternative", 0, value => typeof value === "number" && Number.isInteger(value) && value >= 0 && value < 4);
   const decisions = leadershipHistory(progress.events, ventureId).filter(
     (h) => h.draft.worksheet === "decision" && h.draft.status === "ready",
   );
@@ -111,6 +112,7 @@ function Sheet({
             throw Error(
               "Bewaren lukte niet. Herstel opslag of controleer de gekoppelde besluitversie; open invoer blijft staan.",
             );
+          store.clearDraft(`capital:${ventureId}:${sheet}`);
           setError("");
           setMessage(
             status === "session"
@@ -602,7 +604,7 @@ function errorText(e: unknown) {
 }
 export function CapitalLab() {
   const { progress, store, status } = useProgress();
-  const [sheet, setSheet] = useState<CapitalDraft["worksheet"]>("allocation");
+  const [sheet, setSheet] = useDraftState<CapitalDraft["worksheet"]>(`capital:selection:${progress.profile.activeVentureId ?? "general"}`, "sheet", "allocation", value => value === "allocation" || value === "diligence");
   if (status === "loading") return <p>Je allocatiewerk laden…</p>;
   const active = progress.ventures.find(
     (v) => v.id === progress.profile.activeVentureId,

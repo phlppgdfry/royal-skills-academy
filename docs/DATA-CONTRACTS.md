@@ -89,3 +89,7 @@ Scenario’s, begeleide reflectie en weekbrief werken lokaal. Nieuwe optionele p
 ## MP11
 
 [Storage contract](MP11-STORAGE.md): bestaande v1-key en IDs blijven gelijk; nieuwe gereserveerde `mastery:`-snapshots voor arena/capstone. `case-<id>` zijn bekende reflectie-entiteiten. Geen extra XP.
+
+## Optionele concepten — 0.11.4
+
+`Progress.drafts` is optioneel binnen schemaVersion 1. Eén gevalideerde transactie en dezelfde backup bewaren concepten en ingediende voortgang samen. Oude gegevens zonder dit veld blijven ongewijzigd bruikbaar. Geen nieuwe eventsoort, awardKey of score. Structuur, begrenzing, contextscheiding en compatibiliteit staan in [het conceptcontract](DRAFTS-0.11.4.md).

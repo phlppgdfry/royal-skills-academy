@@ -19,11 +19,10 @@ Als alleen aantallen concepten tellen, kan snelheid ten koste van broncontrole a
 
 Uitvoering vraagt terugkerend gedrag en concrete afspraken, ook zonder team. Een reviewritme moet een beslissing helpen en niet alleen meer overleg creëren. Wat mensen of rollen merken van fouten melden, uitstellen en grenzen stellen beïnvloedt wat zij zichtbaar maken. De Academy gebruikt eigen scenario’s; echte samenwerking, vertrouwen en effecten van macht zijn hier niet onafhankelijk gemeten.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Alleen afgeronde aantallen beoordelen kan selectie van makkelijke gevallen belonen. Bespreek ook wat openblijft, welke herstelkosten ontstaan en hoe de gekozen maatstaf dat gedrag aantrekkelijk maakt.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Moeilijke gevallen onzichtbaar maken.
 - C: Altijd kwaliteit verbeteren.
 
-Antwoord B: B: Moeilijke gevallen onzichtbaar maken. De andere opties (Altijd kwaliteit verbeteren. / Review overbodig maken.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Alleen aantallen belonen kan het aantrekkelijk maken eenvoudige gevallen te kiezen en moeilijke gevallen te laten liggen. Een hoger volume bewijst dan geen betere kwaliteit en maakt review niet overbodig.
 
 2. Wat helpt als tegengewicht?
 - A: Alleen meer volume eisen.
 - B: Fouten verbergen.
 - C: Kwaliteit, herstel en selectie apart bespreken.
 
-Antwoord C: C: Kwaliteit, herstel en selectie apart bespreken. De andere opties (Alleen meer volume eisen. / Fouten verbergen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Bespreek naast volume welke gevallen zijn geselecteerd, welke fouten ontstonden en hoeveel herstel nodig was. Meer volume eisen of fouten verbergen kan precies het ongewenste gedrag versterken dat je wilt begrijpen.
 
 3. Dit geldt voor solo-werk?
 - A: Ook daar kunnen prikkels aandacht sturen.
 - B: Nooit.
 - C: Alleen bij grote teams.
 
-Antwoord A: A: Ook daar kunnen prikkels aandacht sturen. De andere opties (Nooit. / Alleen bij grote teams.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Ook je eigen doelen en beloningen kunnen je aandacht naar makkelijke of zichtbare resultaten sturen. Het effect vereist geen groot team. Controleer daarom ook bij solo-werk wat je maatstaf buiten beeld laat.
 
 ## Oefening
 

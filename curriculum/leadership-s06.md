@@ -19,11 +19,10 @@ Bewaar context, doel, opties, bewijs, aannames, trade-off en signalen vóór je 
 
 Een keuze onder onzekerheid hoeft niet zeker te eindigen om zorgvuldig te zijn. Beoordeel eerst welke informatie toen beschikbaar was, welke alternatieven serieus zijn bekeken en wat niet bekend was. Beoordeel daarna de uitkomst met haar bron en beperking. Geluk of pech is niet automatisch bewijs voor goede of slechte proceskwaliteit. Een toekomstig besluit kan wel veranderen door nieuw bewijs.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Een logboek pas na de uitslag netjes maken verbergt wat je toen niet wist. Bewaar het oorspronkelijke uitgangspunt vóór uitvoering en zet latere kennis in een afzonderlijke review.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Na succes met aangepast verhaal.
 - C: Alleen wanneer het goed afloopt.
 
-Antwoord A: A: Vóór de uitkomst. De andere opties (Na succes met aangepast verhaal. / Alleen wanneer het goed afloopt.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Vóór de uitkomst vastleggen bewaart wat je op dat moment wist, aannam en koos. Achteraf een succesverhaal aanpassen verbergt of de oorspronkelijke afweging werkelijk door het toenmalige bewijs werd gedragen.
 
 2. Wat doe je met gewijzigde aannames?
 - A: Oude onzekerheid wissen.
 - B: Aparte review of nieuw besluit.
 - C: Origineel stil overschrijven.
 
-Antwoord B: B: Aparte review of nieuw besluit. De andere opties (Origineel stil overschrijven. / Oude onzekerheid wissen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Leg gewijzigde aannames vast in een aparte review of nieuw besluit. Zo blijven oorspronkelijke informatie en latere kennis onderscheidbaar. Stil overschrijven of onzekerheid wissen maakt een eerlijke evaluatie onmogelijk.
 
-3. Een lokaal log bewijst?
+3. Wat bewijst een lokaal beslislogboek op zichzelf?
 - A: Een externe certificering.
 - B: Een vast leiderschapsniveau.
-- C: Niet onafhankelijk dat alle feiten waar zijn.
+- C: Geen onafhankelijke juistheid van alle geregistreerde feiten.
 
-Antwoord C: C: Niet onafhankelijk dat alle feiten waar zijn. De andere opties (Een externe certificering. / Een vast leiderschapsniveau.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Een lokaal log registreert jouw vastlegging; het controleert de bronnen niet onafhankelijk. Het is daarom geen certificering of meting van leiderschapsniveau, ook als het dossier volledig is ingevuld.
 
 ## Oefening
 

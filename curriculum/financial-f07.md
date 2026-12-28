@@ -38,21 +38,21 @@ Waarom is de kasmutatie −1000 terwijl het resultaat +1000 is? Welke andere pos
 - B: −1000.
 - C: +5000.
 
-Antwoord B: B rekent geld in min geld uit. A draait het teken om; C is omzet.
+Antwoord B: De kasmutatie is 3000 ontvangst minus 4000 betaling = −1000 EUR. Het positieve antwoord keert het teken om. De omzet van 5000 hoort bij de resultatenrekening en is niet het hier ontvangen geld.
 
 2. Wat verklaart hier het verschil met +1000 resultaat?
 - A: De stijging van nog niet geïnde vorderingen met 2000.
 - B: Een verzonnen belastingvrijstelling.
 - C: Alleen een andere valuta.
 
-Antwoord A: A volgt uit de case. B en C zijn niet gegeven.
+Antwoord A: Het resultaat is 1000, maar 2000 van de omzet is nog niet geïnd. Daardoor is de kasmutatie in deze case 2000 lager: −1000. Een belastingvrijstelling of valutawissel is niet gegeven als verklaring.
 
 3. Wat moet een groter kasstroommodel doen?
 - A: Resultaat altijd één op één kopiëren.
 - B: Financiering als verkoop tellen.
 - C: Ook andere relevante mutaties, categorieën en betaalmomenten expliciet meenemen.
 
-Antwoord C: C houdt het model volledig genoeg voor zijn doel. A en B mengen begrippen.
+Antwoord C: Een groter model moet relevante investeringen, financiering, werkkapitaal en betaalmomenten zichtbaar meenemen. Resultaat kopiëren mist kasmutaties; financiering als verkoop tellen verwart een geldbron met omzet uit levering.
 
 ## Oefening
 

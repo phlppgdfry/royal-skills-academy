@@ -23,7 +23,7 @@ Werk het procesdocument bij wanneer de manier van werken verandert. Noteer eigen
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+Een gunstige kleine proef direct naar blijvende bedrijfswinst vertalen slaat selectie en onderhoud over. Bewaar ook afwijkende gevallen en onderzoek of een vergelijkbare meting dezelfde kwaliteitsbetekenis heeft.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: Andere taakgrenzen vóór en na.
 - C: Dezelfde afbakening, selectie en kwaliteitsbetekenis.
 
-Antwoord C: C past: Dezelfde afbakening, selectie en kwaliteitsbetekenis. De andere keuzes (Alleen het gunstigste voorbeeld.; Andere taakgrenzen vóór en na.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Gebruik vóór en na dezelfde taakgrens, selectie en betekenis van kwaliteit. Anders kan een verschil komen door ander werk in plaats van verbetering. Alleen het gunstigste voorbeeld tonen maakt de vergelijking selectief.
 
 2. Een kleine gunstige proef bewijst?
 - A: Een beperkte observatie met onzekerheid.
 - B: Altijd oorzakelijke blijvende winst.
 - C: Dat onderhoud vervalt.
 
-Antwoord A: A past: Een beperkte observatie met onzekerheid. De andere keuzes (Altijd oorzakelijke blijvende winst.; Dat onderhoud vervalt.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: Een kleine gunstige proef levert een beperkte observatie. Andere selectie, normale variatie en onderhoud blijven mogelijke verklaringen of kosten. Daaruit volgt geen bewezen blijvende oorzakelijke winst en geen verdwijnen van onderhoud.
 
 3. Een goed onderbouwde stop is?
 - A: Altijd mislukt leren.
 - B: Een geldige beslissing op basis van bewijs en grenzen.
 - C: Een reden om fouten te verbergen.
 
-Antwoord B: B past: Een geldige beslissing op basis van bewijs en grenzen. De andere keuzes (Altijd mislukt leren.; Een reden om fouten te verbergen.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: Een onderbouwde stop kan middelen beschermen wanneer bewijs of grenzen tegen doorgaan pleiten. Dat is een bruikbaar leerresultaat. Een tegenvallende proef verbergen zou juist verhinderen dat je volgende keuzes beter onderbouwt.
 
 ## Oefening
 

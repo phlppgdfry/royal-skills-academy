@@ -38,21 +38,21 @@ Welke onzekerheid in de case moet het memo benoemen? Waarom is een positief mode
 - B: Winst, kas, vordering, timing en tegenvalleraannames samen afwegen.
 - C: De onzekere ontvangst als binnengekomen tellen.
 
-Antwoord B: B gebruikt de relevante gegevens. A en C verbergen liquiditeitsrisico.
+Antwoord B: Een positief resultaat kan samengaan met te weinig kas door open vorderingen of ongunstige betaalmomenten. Weeg daarom winst, kas, inning en downside samen. Een onzekere ontvangst als binnengekomen tellen verbergt juist het risico.
 
 2. Welke vervolgstap is begrensd?
 - A: Eerst inning en betaalmomenten verhelderen en het kasplan bijwerken.
 - B: Automatisch een lening starten.
 - C: Alle scenario’s als voorspelling publiceren.
 
-Antwoord A: A past bij het open gegeven. B en C zijn niet onderbouwd of geautoriseerd.
+Antwoord A: De open vraag betreft inning en betaalmomenten; die eerst verhelderen maakt het kasplan bruikbaarder. Een lening starten is een afzonderlijk besluit. Scenario’s als voorspelling publiceren neemt de onzekerheid niet weg.
 
 3. Wat blijft bij echte financiële toepassingen mogelijk nodig?
 - A: Alleen meer decimalen.
 - B: Geen verdere beoordeling ooit.
 - C: Deskundige review van belasting, waardering, voorwaarden en volledige gegevens.
 
-Antwoord C: C benoemt de grens van deze opleiding. A en B lossen die niet op.
+Antwoord C: Bij echte toepassingen kunnen belastingen, waardering, voorwaarden en ontbrekende gegevens specialistische beoordeling vragen. Meer decimalen controleert die inhoud niet. Een volledig oefenblad maakt verdere review niet voor altijd overbodig.
 
 ## Oefening
 

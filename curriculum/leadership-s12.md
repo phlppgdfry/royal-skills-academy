@@ -19,11 +19,10 @@ Een concept kan pas goed worden gereviewd als de bron en onzekerheid meekomen. E
 
 Rollen zijn afspraken over resultaat en beslissingen, geen ranglijst van personen. Eenzelfde eigenaar kan meerdere rollen dragen, maar moet conflicterende doelen herkennen. Een overdracht die alleen werk verschuift zonder benodigde informatie maakt een nieuw knelpunt. De werkbladen zijn eigen praktische onderwijskeuzes, niet een gevalideerd organisatiemodel of advies over arbeidsrecht.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Een overdracht afsluiten met alleen klaar laat onbekenden bij de volgende rol terechtkomen. Geef de benodigde bron, open besluiten en acceptatie mee; dat geldt ook voor je volgende eigen werkmoment.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Alleen het woord klaar.
 - C: Alleen een deadline.
 
-Antwoord A: A: Benodigde invoer, resultaat en open vragen. De andere opties (Alleen het woord klaar. / Alleen een deadline.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Een overdracht vraagt bruikbare invoer, herkenbaar resultaat en zichtbare open vragen. Alleen klaar melden of een deadline noemen laat de ontvanger raden welke informatie ontbreekt en welke vervolgstap is toegestaan.
 
 2. Wat kan wachten veroorzaken?
 - A: Altijd een te langzaam model.
 - B: Een ontbrekend besluit of bron.
 - C: Alleen gebrek aan motivatie.
 
-Antwoord B: B: Een ontbrekend besluit of bron. De andere opties (Alleen gebrek aan motivatie. / Altijd een te langzaam model.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Werk kan wachten op informatie of een bevoegd besluit, ook als de verwerking snel is. Een sneller model of een motiverende oproep verhelpt die ontbrekende afhankelijkheid niet automatisch.
 
 3. Een solo-overdracht kan zijn?
 - A: Een verzonnen teamvergadering.
 - B: Een automatische klantmail.
 - C: Een notitie voor het volgende eigen werkmoment.
 
-Antwoord C: C: Een notitie voor het volgende eigen werkmoment. De andere opties (Een verzonnen teamvergadering. / Een automatische klantmail.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Een notitie voor je volgende eigen werkmoment maakt een solo-overdracht concreet zonder teamleden te verzinnen. Een klantmail is een externe handeling en volgt niet vanzelf uit een interne rolwisseling.
 
 ## Oefening
 

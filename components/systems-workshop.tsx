@@ -1,4 +1,5 @@
 "use client";
+import { useDraftState } from "@/lib/progress/use-draft-state";
 import Link from "next/link";
 import { useState } from "react";
 import { useProgress } from "./progress-provider";
@@ -26,10 +27,11 @@ function Editor({ ventureId, sheet }: { ventureId: string; sheet: Sheet }) {
   const saved = workshopNotes(progress.notes, ventureId)
     .map((n) => parseWorkshop(n.text))
     .find((d) => d.worksheet === sheet);
-  const [draft, setDraft] = useState<Workshop>(
+  const [draft, setDraft] = useDraftState<Workshop>(`systems:${ventureId}:${sheet}`, "draft",
     () => saved ?? blankWorkshop(sheet, ventureId),
+    value => workshopSchema.safeParse(value).success,
   );
-  const [roiFields, setROI] = useState<Record<string, string>>(() =>
+  const [roiFields, setROI] = useDraftState<Record<string, string>>(`systems:${ventureId}:${sheet}`, "roiFields", () =>
     Object.fromEntries(
       Object.entries(draft.roi).map(([k, v]) => [
         k,
@@ -84,6 +86,7 @@ function Editor({ ventureId, sheet }: { ventureId: string; sheet: Sheet }) {
             throw Error(
               "Bewaren lukte niet; herstel opslag via Instellingen. Je open invoer blijft staan.",
             );
+          store.clearDraft(`systems:${ventureId}:${sheet}`);
           setError("");
           setMessage(
             status === "session"
@@ -416,7 +419,7 @@ function Editor({ ventureId, sheet }: { ventureId: string; sheet: Sheet }) {
 }
 export function SystemsWorkshop() {
   const { progress, store, status } = useProgress();
-  const [sheet, setSheet] = useState<Sheet>("process");
+  const [sheet, setSheet] = useDraftState<Sheet>(`systems:selection:${progress.profile.activeVentureId ?? "general"}`, "sheet", "process", value => sheets.some(s => s.id === value));
   if (status === "loading") return <p>Je werkplaats laden…</p>;
   const active = progress.ventures.find(
     (v) => v.id === progress.profile.activeVentureId,

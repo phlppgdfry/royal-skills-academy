@@ -19,11 +19,10 @@ De klant vergelijkt niet alleen software met vergelijkbare software. Handmatig w
 
 De HBS-bron benadrukt dat strategie keuzes tussen onverenigbare activiteiten bevat. De Academy past alleen die beperkte gedachte toe, zonder bekende bedrijfscases of een volledige methode over te nemen. Een gekozen richting moet passen bij levering, bereik en tijd. Een expliciete trade-off maakt zichtbaar welke aantrekkelijke mogelijkheid voorlopig buiten scope blijft. De keuze blijft toetsbaar aan nieuwe informatie.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen leiderschapsniveau. Werkelijke samenwerking kan andere belangen, machtsverschillen en beperkingen zichtbaar maken dan deze oefening.
+Alleen vergelijkbare aanbieders als concurrenten tellen mist de huidige routine van de koper. Handwerk of niets veranderen kan de sterkste andere optie zijn, juist omdat overstappen extra inzet vraagt.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +35,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Alleen een groter bedrijf.
 - C: Handmatig werk of niets veranderen.
 
-Antwoord C: C: Handmatig werk of niets veranderen. De andere opties (Alleen een identiek product. / Alleen een groter bedrijf.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Een klant kan dezelfde taak handmatig oplossen of niets veranderen. Dat zijn relevante substituten, ook zonder vergelijkbaar product of grote aanbieder. Alleen identieke producten opnemen onderschat de werkelijke keuzeruimte.
 
 2. Wat vraagt overstappen?
 - A: Ook aandacht voor veranderlast.
 - B: Alleen een nieuw logo.
 - C: Geen bewijs van nut.
 
-Antwoord A: A: Ook aandacht voor veranderlast. De andere opties (Alleen een nieuw logo. / Geen bewijs van nut.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Overstappen vraagt naast aanschaf bijvoorbeeld leren, invoer overzetten en routines wijzigen. Een nieuw logo of ongetoetste belofte neemt die veranderlast niet weg. Vergelijk voordeel en benodigde inzet samen.
 
 3. Een concurrentielijst bewijst?
 - A: Zeker concurrentievoordeel.
 - B: Geen daadwerkelijke keuze van klanten.
 - C: Alle betalingscontext.
 
-Antwoord B: B: Geen daadwerkelijke keuze van klanten. De andere opties (Alle betalingscontext. / Zeker concurrentievoordeel.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Een concurrentielijst toont welke opties je hebt beschreven, niet wat klanten daadwerkelijk kiezen. Daarvoor is gedrag in context nodig. Een lijst alleen bewijst dus geen voordeel of volledige betalingscontext.
 
 ## Oefening
 

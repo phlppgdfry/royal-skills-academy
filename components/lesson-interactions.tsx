@@ -1,4 +1,5 @@
 "use client";
+import { useDraftState } from "@/lib/progress/use-draft-state";
 import { useUnsavedChanges } from "@/lib/progress/use-unsaved-changes";
 
 import Link from "next/link";
@@ -58,7 +59,7 @@ export function Quiz({
   const entry = getQuiz(quizId)!;
   const questions = entry.questionIds.map((id) => getQuestion(id)!);
   const { store, status, progress } = useProgress();
-  const [answers, setAnswers] = useState<string[]>([]);
+  const [answers, setAnswers] = useDraftState<string[]>(`quiz:${quizId}`, "answers", Array<string>(questions.length).fill(""));
   const [result, setResult] = useState<ReturnType<typeof quizPayload> | null>(
     null,
   );
@@ -77,6 +78,7 @@ export function Quiz({
         throw new Error(
           "Herstel eerst je opslag of kies een tijdelijke sessie via Instellingen.",
         );
+      store.clearDraft(`quiz:${quizId}`);
       setResult(payload);
       setError("");
     } catch (issue) {
@@ -198,7 +200,7 @@ export function Quiz({
               className="button button-secondary"
               onClick={() => {
                 setResult(null);
-                setAnswers([]);
+                setAnswers(Array<string>(questions.length).fill(""));
               }}
             >
               Opnieuw proberen
@@ -213,9 +215,9 @@ export function Quiz({
 function ReflectionForm({ lessonId }: { lessonId: string }) {
   const { progress, store, status } = useProgress();
   const note = progress.notes.find((item) => item.entityId === lessonId);
-  const [text, setText] = useState(note?.text ?? "");
+  const [text, setText] = useDraftState(`reflection:${lessonId}`, "text", note?.text ?? "");
   const [saved, setSaved] = useState(false);
-  useUnsavedChanges(text !== (note?.text ?? ""));
+  useUnsavedChanges(text !== (note?.text ?? ""), true);
   return (
     <form
       className="reflection-form"
@@ -229,6 +231,7 @@ function ReflectionForm({ lessonId }: { lessonId: string }) {
           })
         ) {
           setText(text.trim());
+          store.clearDraft(`reflection:${lessonId}`);
           setSaved(true);
         }
       }}

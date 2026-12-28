@@ -19,7 +19,6 @@ Een vraagprijs kan hoger of lager liggen dan jouw berekende projectwaarde. Dat b
 
 Prijs is wat iemand vraagt of betaalt; waarde komt uit een model en zijn aannames. De band laat zien dat een precies schermgetal naast grote onzekerheid kan bestaan. Houd horizon, cashflowdefinitie en discontovoet consistent. Voeg een restwaarde niet als gratis sluitpost toe om een ongunstige conclusie te veranderen. Het lab eindigt bewust bij de ingevoerde perioden.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Een gevraagde prijs is wat de andere partij wil ontvangen; modelwaarde volgt uit
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Een verkopersprijs naast twee berekende kasstromen zetten zonder rechten en verplichtingen te vergelijken kan verschillende zaken gelijkstellen. Schrijf eerst op wat in de prijs en in jouw model ontbreekt.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Een gevraagde vergoeding, geen objectieve waarde.
 - C: Altijd gelijk aan modelwaarde.
 
-Antwoord B: B: Een gevraagde vergoeding, geen objectieve waarde. De andere opties (Altijd gelijk aan modelwaarde. / Een zekere toekomstige opbrengst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: De vraagprijs is wat een aanbieder vraagt. Ze is niet vanzelf gelijk aan jouw modelwaarde of toekomstige ontvangsten. Vergelijk daarom wat je precies krijgt en onder welke aannames het voor jou waarde kan hebben.
 
 2. PV van twee stromen is?
 - A: Altijd een aankoopprijs.
 - B: Een gegarandeerde marktwaarde.
 - C: Geen volledige bedrijfswaardering op zichzelf.
 
-Antwoord C: C: Geen volledige bedrijfswaardering op zichzelf. De andere opties (Altijd een aankoopprijs. / Een gegarandeerde marktwaarde.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: De contante waarde van twee stromen beschrijft alleen dat beperkte kasstroommodel. Rechten, schulden, overige stromen en de tijd na de horizon kunnen ontbreken. Het is dus geen volledige bedrijfswaardering of gegarandeerde marktprijs.
 
 3. Wat controleer je bij vergelijking?
 - A: Rechten, verplichtingen en kasstroomdefinitie.
 - B: Alleen het grootste getal.
 - C: Alleen een multiple uit geheugen.
 
-Antwoord A: A: Rechten, verplichtingen en kasstroomdefinitie. De andere opties (Alleen het grootste getal. / Alleen een multiple uit geheugen.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Vergelijk welke rechten je krijgt, welke verplichtingen meegaan en hoe de kasstromen zijn afgebakend. Alleen het grootste getal of een onthouden multiple kan wezenlijk verschillende transacties ten onrechte gelijk laten lijken.
 
 ## Oefening
 

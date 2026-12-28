@@ -23,7 +23,7 @@ Tien voorbeelden geven beperkte dekking. Een ernstig fout resultaat mag niet ver
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+Voorbereide testvoorbeelden als geslaagde tests tellen verwart ontwerp en waarneming. Noteer pas een resultaat na uitvoering en laat een ernstige fout niet verdwijnen in een gunstig gemiddelde.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: Verwacht gedrag en ernstige fout per voorbeeld.
 - C: Het mooiste antwoord achteraf.
 
-Antwoord B: B past: Verwacht gedrag en ernstige fout per voorbeeld. De andere keuzes (Alleen de gewenste totaalscore.; Het mooiste antwoord achteraf.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: Leg per testvoorbeeld vooraf vast welk gedrag je verwacht en welke fout een stopregel raakt. Een gewenste totaalscore of achteraf gekozen mooi antwoord laat niet zien welke afwijkingen werkelijk onacceptabel zijn.
 
 2. Tien niet-uitgevoerde rijen betekenen?
 - A: Tien geslaagde tests.
 - B: Een gemeten kwaliteitspercentage.
 - C: Een voorbereide set zonder resultaten.
 
-Antwoord C: C past: Een voorbereide set zonder resultaten. De andere keuzes (Tien geslaagde tests.; Een gemeten kwaliteitspercentage.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Tien voorbereide rijen beschrijven wat je nog wilt testen. Zonder uitgevoerde proef zijn er geen geslaagde tests of gemeten kwaliteitspercentages. Houd voorbereiding en waargenomen resultaten daarom apart.
 
 3. Eén ernstige fout tussen negen goede antwoorden vraagt?
 - A: Afzonderlijk onderzoek en een begrensd besluit.
 - B: Verbergen in het gemiddelde.
 - C: Automatisch productiegebruik.
 
-Antwoord A: A past: Afzonderlijk onderzoek en een begrensd besluit. De andere keuzes (Verbergen in het gemiddelde.; Automatisch productiegebruik.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: Een ernstige fout kan een eigen stopregel raken, ook als negen antwoorden goed waren. Onderzoek oorzaak en gevolgen afzonderlijk. Een gemiddelde kan die ernst verbergen en rechtvaardigt geen automatisch productiegebruik.
 
 ## Oefening
 

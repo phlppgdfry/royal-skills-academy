@@ -1,8 +1,9 @@
 "use client";
+import { useDraftState } from "@/lib/progress/use-draft-state";
 import Link from "next/link";
 import { useState } from "react";
 import { useUnsavedChanges, UNSAVED_MESSAGE } from "@/lib/progress/use-unsaved-changes";
-import { getScenario, type ScenarioStep } from "@/lib/content/scenario";
+import { getScenario, validPartialScenarioPath, type ScenarioStep } from "@/lib/content/scenario";
 import { scenarioRubric } from "@/lib/content/scenario-catalog";
 import { eventBase } from "@/lib/progress/model";
 import { SCENARIO_ID } from "@/lib/content/catalog";
@@ -11,16 +12,15 @@ function Runner({ scenarioId }: { scenarioId: string }) {
   const scenario = getScenario(scenarioId)!;
   const { progress, store, status } = useProgress();
   const rubric = scenarioRubric(scenario);
-  const [nodeId, setNodeId] = useState(scenario.initialNodeId),
-    [selected, setSelected] = useState<string | null>(null);
-  const [path, setPath] = useState<ScenarioStep[]>([]),
-    [started, setStarted] = useState(false);
-  const [preparation, setPreparation] = useState(""),
-    [reflection, setReflection] = useState("");
-  const [ventureId, setVentureId] = useState(
+  const [selected, setSelected] = useDraftState<string | null>(`scenario:${scenarioId}`, "selected", null);
+  const [path, setPath] = useDraftState<ScenarioStep[]>(`scenario:${scenarioId}`, "path", [], value => validPartialScenarioPath(value, scenarioId)),
+    [started, setStarted] = useDraftState(`scenario:${scenarioId}`, "started", false);
+  const [preparation, setPreparation] = useDraftState(`scenario:${scenarioId}`, "preparation", ""),
+    [reflection, setReflection] = useDraftState(`scenario:${scenarioId}`, "reflection", "");
+  const [ventureId, setVentureId] = useDraftState(`scenario:${scenarioId}`, "ventureId",
     progress.profile.activeVentureId ?? "",
   );
-  const [criteria, setCriteria] = useState(
+  const [criteria, setCriteria] = useDraftState(`scenario:${scenarioId}`, "criteria",
     rubric.map((c) => ({ id: c.id, score: 0, evidence: "" })),
   );
   const [message, setMessage] = useState(""),
@@ -28,7 +28,8 @@ function Runner({ scenarioId }: { scenarioId: string }) {
   const [savedInput, setSavedInput] = useState("");
   const draftInput = JSON.stringify({ preparation, reflection, ventureId, criteria, path });
   const dirty = Boolean(preparation || reflection || path.length || criteria.some(c => c.evidence)) && draftInput !== savedInput;
-  useUnsavedChanges(dirty);
+  useUnsavedChanges(dirty, true);
+  const nodeId = path.reduce((id, step) => scenario.nodes.find(n => n.id === id)!.choices.find(c => c.id === step.choiceId)!.nextNodeId, scenario.initialNodeId);
   const node = scenario.nodes.find((n) => n.id === nodeId)!,
     choice = node.choices.find((c) => c.id === selected);
   const attempts = progress.events.filter(
@@ -126,7 +127,6 @@ function Runner({ scenarioId }: { scenarioId: string }) {
                       className="button button-primary"
                       onClick={() => {
                         setPath((p) => [...p, { nodeId, choiceId: choice.id }]);
-                        setNodeId(choice.nextNodeId);
                         setSelected(null);
                       }}
                     >
@@ -174,6 +174,7 @@ function Runner({ scenarioId }: { scenarioId: string }) {
                     );
                     return;
                   }
+                  store.clearDraft(`scenario:${scenarioId}`);
                   setSavedInput(draftInput);
                   setMessage(
                     store.getSnapshot().status === "session"
@@ -274,7 +275,6 @@ function Runner({ scenarioId }: { scenarioId: string }) {
           onClick={() => {
             if (dirty && !window.confirm(UNSAVED_MESSAGE)) return;
             setSavedInput("");
-            setNodeId(scenario.initialNodeId);
             setSelected(null);
             setPath([]);
             setStarted(false);

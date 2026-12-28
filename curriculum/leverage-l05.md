@@ -23,7 +23,7 @@ Leg criteria vóór de proef vast en bewaar wijzigingen met reden. Pas je de nor
 
 ## Veelgemaakte fout
 
-Een volledig formulier, snelle deelstap of gunstige oefenuitkomst als bewezen bedrijfsverbetering presenteren. De verleiding is dat een zichtbaar systeem professioneel aanvoelt. Controleer juist de taakgrens, eigenaar, kwaliteitsnorm en onbekenden. Een opgeslagen plan is nog niet uitgevoerd en vrije tekst krijgt hier alleen zelfreview.
+Een uitvoer beoordelen voordat het acceptatiecriterium vaststaat maakt succes rekbaar. Bepaal vooraf welke ontbrekende invoer een vraag vereist en welke fout een afzonderlijke blokkade krijgt.
 
 ## Haal op zonder terug te lezen
 
@@ -36,21 +36,21 @@ Beantwoord de eerste quizvraag in je eigen woorden. Welke onzekerheid of uitzond
 - B: Een volledige verzonnen instructie.
 - C: Een verduidelijkingsvraag.
 
-Antwoord C: C past: Een verduidelijkingsvraag. De andere keuzes (Een willekeurig product kiezen.; Een volledige verzonnen instructie.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord C: Zonder productnaam kun je niet betrouwbaar bepalen welke instructie geldt. Een gerichte verduidelijkingsvraag is dan geldige uitvoer. Een willekeurige productkeuze of verzonnen instructie vult de ontbrekende context onbevoegd in.
 
 2. Wanneer leg je de proefcriteria vast?
 - A: Vóór beoordeling van de uitkomsten.
 - B: Alleen na een gunstige uitkomst.
 - C: Nooit, stijl volstaat.
 
-Antwoord A: A past: Vóór beoordeling van de uitkomsten. De andere keuzes (Alleen na een gunstige uitkomst.; Nooit, stijl volstaat.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord A: Vooraf gekozen criteria laten zien waarop je de proef zou laten slagen of stoppen. Pas na een gunstige uitkomst criteria kiezen maakt de beoordeling selectief; alleen stijl toetsen mist inhoudelijke fouten.
 
 3. Een contractbelofte en een tikfout wegen hoe?
 - A: Altijd hetzelfde gemiddelde.
 - B: Ernstige en herstelbare fouten apart behandelen.
 - C: Alleen tekstlengte vergelijken.
 
-Antwoord B: B past: Ernstige en herstelbare fouten apart behandelen. De andere keuzes (Altijd hetzelfde gemiddelde.; Alleen tekstlengte vergelijken.) missen de taakgrens, gegeven berekening of vereiste controle.
+Antwoord B: Een onterechte contractbelofte kan verplichtingen suggereren; een tikfout heeft een ander herstelpad en gevolg. Behandel ernst en herstel apart. Eén gemiddelde of tekstlengte zou die verschillende risico’s verhullen.
 
 ## Oefening
 

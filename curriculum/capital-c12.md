@@ -19,7 +19,6 @@ Een terminalwaarde probeert waarde na de expliciete horizon samen te vatten. Zo�
 
 Prijs is wat iemand vraagt of betaalt; waarde komt uit een model en zijn aannames. De band laat zien dat een precies schermgetal naast grote onzekerheid kan bestaan. Houd horizon, cashflowdefinitie en discontovoet consistent. Voeg een restwaarde niet als gratis sluitpost toe om een ongunstige conclusie te veranderen. Het lab eindigt bewust bij de ingevoerde perioden.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ De tweejaarsgrens sluit latere ontvangsten én betalingen buiten de berekening. 
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Een terminalwaarde toevoegen om de gewenste uitkomst te bereiken maakt de horizonaanname een sluitpost. Onderbouw eventuele waarde na de horizon afzonderlijk; dit lab rekent alleen expliciete stromen mee.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Een gratis gegarandeerd extra bedrag.
 - C: Een gemeten ontvangst.
 
-Antwoord A: A: Een onderbouwingsplichtige aanname over na de horizon. De andere opties (Een gratis gegarandeerd extra bedrag. / Een gemeten ontvangst.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Terminalwaarde betreft een aanname over waarde na de expliciete modelhorizon. Die vraagt eigen onderbouwing. Ze is geen gemeten ontvangst en mag niet als gratis extra bedrag worden toegevoegd om een project aantrekkelijker te maken.
 
 2. Dit lab gebruikt terminalwaarde?
 - A: Altijd als sluitpost.
 - B: Nee, alleen expliciete stromen.
 - C: Ja, verborgen in elke uitkomst.
 
-Antwoord B: B: Nee, alleen expliciete stromen. De andere opties (Ja, verborgen in elke uitkomst. / Altijd als sluitpost.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Het allocatielab telt alleen de expliciet ingevoerde stromen mee. Er is geen verborgen terminalwaarde of automatische sluitpost. Daardoor blijft de beperkte horizon zichtbaar in de interpretatie van de berekende waarde.
 
 3. Geen restwaarde modelleren betekent?
 - A: Dat het bedrijf ophoudt te bestaan.
 - B: Dat de koopprijs exact bekend is.
 - C: Dat het model beperkt is, niet dat de toekomst zeker nul is.
 
-Antwoord C: C: Dat het model beperkt is, niet dat de toekomst zeker nul is. De andere opties (Dat het bedrijf ophoudt te bestaan. / Dat de koopprijs exact bekend is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Geen restwaarde opnemen betekent dat het model daarover geen bedrag vastlegt. Het bewijst niet dat alle toekomstige waarde nul is, dat het bedrijf stopt of dat de koopprijs exact bekend is.
 
 ## Oefening
 

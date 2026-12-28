@@ -25,7 +25,7 @@ Schrijf de grootheden en bewijsstukken eerst los op. Onderscheid wat in deze fic
 
 ## Alternatief en beperking
 
-Zelfde belofte behouden en eerst retourredenen verzamelen.. Dit is een optie om te onderzoeken, geen universeel recept. Terugbetalingen kunnen op misverwachting wijzen; oorzaak is nog niet onderzocht. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
+Zelfde belofte behouden en eerst retourredenen verzamelen. Dit is een optie om te onderzoeken, geen universeel recept. Terugbetalingen kunnen op misverwachting wijzen; oorzaak is nog niet onderzocht. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
 
 ## Veelgemaakte fout
 
@@ -42,7 +42,7 @@ Wat is bijdrage onder de fictieve regel? Leg het antwoord uit zonder alleen het 
 - B: 800 EUR
 - C: 1000 EUR
 
-Antwoord B: Vijftig behouden aankopen maal twintig EUR min vier EUR fictieve kosten geeft 800 EUR. Duizend negeert die kosten; 1200 telt bovendien alle zestig oorspronkelijke aankopen mee.
+Antwoord B: Vijftig behouden aankopen maal (20 EUR prijs − 4 EUR fictieve kosten) geeft 50 × 16 = 800 EUR. Duizend negeert de kosten; 1200 telt bovendien alle zestig oorspronkelijke aankopen mee.
 
 2. Wat betekent een eigen kanaal?
 - A: Gratis acquisitie
@@ -60,7 +60,7 @@ Antwoord A: De vier EUR geldt alleen als fictieve kostenregel van deze case. Zon
 
 ## Oefening
 
-Maak voor Papier een memo van maximaal één pagina over “Platformafhankelijkheid afwegen”. Beantwoord: Waarom zijn A en B geen overtuigend causaal experiment? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Noemers en terugbetalingen consequent definiëren.; Belofte en werkelijk product op elkaar laten aansluiten.; Platformrisico plus extra beheer van een eigen kanaal afwegen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
+Maak voor Papier een memo van maximaal één pagina over “Platformafhankelijkheid afwegen”. Beantwoord: Waarom zijn A en B geen overtuigend causaal experiment? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Noemers en terugbetalingen consequent definiëren; Belofte en werkelijk product op elkaar laten aansluiten; Platformrisico plus extra beheer van een eigen kanaal afwegen. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
 
 ## Praktijkmissie
 

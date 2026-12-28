@@ -19,7 +19,6 @@ Meer projecten kunnen spreiden én managementtijd versnipperen. Eén project kan
 
 Beoordeel samenhang in middelen en mogelijke tegenvallers. Spreiding kan afhankelijkheid verminderen, maar voegt coördinatie en onbekende uitvoering toe. Concentratie kan focus ondersteunen en tegelijk kwetsbaarheid vergroten. Het lab berekent geen optimaal portfolio. Een allocatieregel is een eigen afspraak over bewijs, inzet en heroverweging, geen voorspeller van rendement.
 
-Beantwoord voor deze toepassing drie vragen: welke observatie ligt vast, welke interpretatie voeg je toe en wie draagt de gevolgen als je ongelijk hebt? Een helder geformuleerde zin maakt een aanname niet waar. Kies een vervolgstap die past bij de beschikbare middelen en behoud de mogelijkheid om met nieuw bewijs opnieuw te beslissen. De beschreven cijfers, rollen en grenzen gelden uitsluitend binnen het fictieve voorbeeld.
 
 ## Werk de afweging uit
 
@@ -27,7 +26,7 @@ Spreiden kan afhankelijkheden veranderen maar gebruikt ook aandacht en opzetmidd
 
 ## Veelgemaakte fout
 
-Een zichtbaar resultaat gebruiken om de oorspronkelijke redenering achteraf mooier te maken. Dat is verleidelijk omdat succes en zekerheid prettig klinken. Bewaar daarom de bron en toenmalige onzekerheid vóór je de uitkomst kent. Een gelezen les, ingevuld werkblad of gunstige zelfscore bewijst geen financieel beoordelingsniveau. Echte verplichtingen, timing en ontbrekend bewijs kunnen de afweging veranderen; het model kent die alleen als jij ze invoert.
+Meer projecten toevoegen zonder coördinatielast kan spreiding uitvoerbaar laten lijken terwijl aandacht ontbreekt. Zet focuswinst, gezamenlijke kwetsbaarheid en onderhoud naast elkaar voordat je een extra project start.
 
 ## Haal op zonder terug te lezen
 
@@ -40,21 +39,21 @@ Wat zou je in dit dilemma eerst willen weten? Welke observatie zou jouw voorkeur
 - B: Alleen geld dat al ontvangen is.
 - C: Ja, onder meer coördinatie en aandacht.
 
-Antwoord C: C: Ja, onder meer coördinatie en aandacht. De andere opties (Nee, nooit. / Alleen geld dat al ontvangen is.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord C: Meerdere projecten vragen mogelijk extra coördinatie, kennis en aandacht. Spreiding is daarom niet kosteloos en hoeft niet alleen geld te kosten. Neem die inzet mee wanneer je een portefeuille uitvoerbaar wilt houden.
 
 2. Concentratie kan?
 - A: Focus en kwetsbaarheid tegelijk vergroten.
 - B: Alle risico’s verwijderen.
 - C: Altijd verboden zijn.
 
-Antwoord A: A: Focus en kwetsbaarheid tegelijk vergroten. De andere opties (Alle risico’s verwijderen. / Altijd verboden zijn.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord A: Concentratie kan aandacht bundelen en tegelijk de gevolgen van één tegenvaller vergroten. Beide effecten horen bij de afweging. Ze verwijdert geen risico en is niet zonder context altijd verboden of altijd verstandig.
 
 3. Niet starten is?
 - A: Automatisch luiheid.
 - B: Ook een keuze over middelen.
 - C: Geen keuze.
 
-Antwoord B: B: Ook een keuze over middelen. De andere opties (Geen keuze. / Automatisch luiheid.) verwarren de beschreven afweging met een ongefundeerde zekerheid, overschrijding of verkeerde definitie.
+Antwoord B: Niet starten houdt middelen beschikbaar voor bestaande verplichtingen, later bewijs of andere kansen. Het is dus ook een allocatiekeuze. Zonder de redenen te onderzoeken kun je daar geen motivatieoordeel uit afleiden.
 
 ## Oefening
 

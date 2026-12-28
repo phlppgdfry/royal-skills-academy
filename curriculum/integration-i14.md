@@ -25,7 +25,7 @@ Schrijf de grootheden en bewijsstukken eerst los op. Onderscheid wat in deze fic
 
 ## Alternatief en beperking
 
-Eén gecontroleerde checklistproef uitvoeren en huidige capaciteit tijdelijk lager beloven.. Dit is een optie om te onderzoeken, geen universeel recept. Leveruren zijn geen totale werktijd; kwaliteit en herwerk kunnen de uitkomst veranderen. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
+Eén gecontroleerde checklistproef uitvoeren en huidige capaciteit tijdelijk lager beloven. Dit is een optie om te onderzoeken, geen universeel recept. Leveruren zijn geen totale werktijd; kwaliteit en herwerk kunnen de uitkomst veranderen. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
 
 ## Veelgemaakte fout
 
@@ -60,7 +60,7 @@ Antwoord A: Vergelijk waarnemingen van totale tijd én kwaliteit bij vergelijkba
 
 ## Oefening
 
-Maak voor Atelier een memo van maximaal één pagina over “Procesverbetering en aanwerving afwegen”. Beantwoord: Hoe vergelijk je procesverbetering met hulp op dezelfde weekhorizon? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Vraag en capaciteit in uren op dezelfde horizon zetten.; Opzet, begeleiding, herwerk en kosten meenemen.; Eigenaar, kwaliteitsgrens en klantbelofte concreet maken.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
+Maak voor Atelier een memo van maximaal één pagina over “Procesverbetering en aanwerving afwegen”. Beantwoord: Hoe vergelijk je procesverbetering met hulp op dezelfde weekhorizon? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Vraag en capaciteit in uren op dezelfde horizon zetten; Opzet, begeleiding, herwerk en kosten meenemen; Eigenaar, kwaliteitsgrens en klantbelofte concreet maken. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
 
 ## Praktijkmissie
 

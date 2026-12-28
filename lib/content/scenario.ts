@@ -7,6 +7,18 @@ import {
 export type { ScenarioNode, ScenarioStep } from "./scenario-catalog";
 export const getScenario = (id: string) => scenarios.find((s) => s.id === id);
 export const scenario = getScenario(SCENARIO_ID)!;
+export function validPartialScenarioPath(value: unknown, id: string): value is ScenarioStep[] {
+  const scenario = getScenario(id);
+  if (!scenario || !Array.isArray(value) || value.length > 50) return false;
+  let nodeId = scenario.initialNodeId;
+  for (const step of value) {
+    if (!step || typeof step !== "object" || step.nodeId !== nodeId) return false;
+    const choice = scenario.nodes.find(n => n.id === nodeId)?.choices.find(c => c.id === step.choiceId);
+    if (!choice) return false;
+    nodeId = choice.nextNodeId;
+  }
+  return true;
+}
 export function validScenarioPath(steps: ScenarioStep[], id = SCENARIO_ID) {
   const scenario = getScenario(id);
   if (!scenario || steps.length === 0 || steps.length > 50) return false;

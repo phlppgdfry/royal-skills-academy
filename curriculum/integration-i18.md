@@ -25,7 +25,7 @@ Schrijf de grootheden en bewijsstukken eerst los op. Onderscheid wat in deze fic
 
 ## Alternatief en beperking
 
-Een beperkte deterministische regel voor een goed afgebakende taak testen.. Dit is een optie om te onderzoeken, geen universeel recept. Deze twintig voorbeelden zijn een oefenset; hun foutfrequentie is geen betrouwbare productieschatting. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
+Een beperkte deterministische regel voor een goed afgebakende taak testen. Dit is een optie om te onderzoeken, geen universeel recept. Deze twintig voorbeelden zijn een oefenset; hun foutfrequentie is geen betrouwbare productieschatting. Vergelijk de beste andere optie op dezelfde periode en met dezelfde beperkingen. Als het bewijs niet sterk genoeg is, mag de keuze kleiner worden, later plaatsvinden of stoppen. Door ontbrekende gegevens te benoemen voorkom je dat een net ingevuld werkblad de indruk van zekerheid wekt.
 
 ## Veelgemaakte fout
 
@@ -44,12 +44,12 @@ Wat is totale hypothetische automatische tijd? Leg het antwoord uit zonder allee
 
 Antwoord C: 300 minuten concept/controle plus 80 herstel plus 120 opzet en onderhoud geeft 500. Driehonderd en 380 laten respectievelijk herstel/onderhoud of alleen onderhoud weg.
 
-2. Waardoor ontstaat 80 minuten herstel?
+2. Welk foutpatroon levert volgens de gegeven case 80 minuten herstel op?
 - A: Hypothetisch tien keer acht
 - B: Twintig keer vier
 - C: Bewezen productiemeting
 
-Antwoord A: Het voorbeeld trekt het patroon hypothetisch door naar tien ernstige fouten per honderd, elk acht minuten. Twintig keer vier is een andere berekening; er is geen productie gemeten.
+Antwoord A: Het voorbeeld trekt het patroon hypothetisch door naar tien ernstige fouten per honderd, elk acht minuten. Twintig keer vier geeft dezelfde som maar gebruikt een ander foutpatroon en een andere herstelduur dan gegeven. Er is geen productie gemeten.
 
 3. Wat is een verdedigbaar besluit?
 - A: Onderhoud als nul boeken
@@ -60,7 +60,7 @@ Antwoord B: Begrenzen of handwerk behouden past bij ontbrekende nettowinst en er
 
 ## Oefening
 
-Maak voor Kompas een memo van maximaal één pagina over “Waarde tegenover beheerkosten toetsen”. Beantwoord: Blijft er waarde over na controle, herstel en onderhoud? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Ernst en frequentie apart bespreken.; Acceptatie, controle-eigenaar en terugval vastleggen.; Totale tijd vergelijken en onzekere extrapolatie labelen.. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
+Maak voor Kompas een memo van maximaal één pagina over “Waarde tegenover beheerkosten toetsen”. Beantwoord: Blijft er waarde over na controle, herstel en onderhoud? Zet er een werkelijk concurrerend alternatief naast. Zelfreview met drie criteria, elk 0 ontbreekt, 1 gedeeltelijk, 2 bruikbaar: Ernst en frequentie apart bespreken; Acceptatie, controle-eigenaar en terugval vastleggen; Totale tijd vergelijken en onzekere extrapolatie labelen. Licht iedere score toe met een concrete passage. Een score is zelfbeoordeling; de app leest je antwoord niet inhoudelijk na. Vergelijk daarna je keuze met de modelredenering en schrijf één verbetering in je memo zonder je oorspronkelijke antwoord te wissen.
 
 ## Praktijkmissie
 
@@ -69,7 +69,7 @@ Week 47: Een go/no-go voor automatisering schrijven. Gebruik één focusventure 
 ## Reflectie en herhaling
 
 - Wat is totale hypothetische automatische tijd?
-- Waardoor ontstaat 80 minuten herstel?
+- Welk foutpatroon levert volgens de gegeven case 80 minuten herstel op?
 - Welk tegenbewijs zou je gekozen vervolg verkleinen, wijzigen of stoppen?
 
 ## Bronnen en grenzen
